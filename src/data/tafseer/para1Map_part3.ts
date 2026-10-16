@@ -232,69 +232,178 @@ The Quran characterizes the gap between eloquent preaching and moral inaction as
   },
   45: {
     arabic: 'وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ',
-    translationUr: 'اور صبر اور نماز کے ذریعے (اللہ سے) مدد مانگو، اور بے شک نماز بہت بھاری چیز ہے مگر ان لوگوں کے لیے جو دل سے عاجزی کرنے والے ہیں۔',
+    translationUr: 'اور صبر اور نماز کے ذریعے (اللہ سے) مدد طلب کرو، اور بے شک یہ نماز بہت بھاری ہے سوائے عاجزی اور خشوع کرنے والوں کے۔',
     translationEn: 'And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive [to Allah].',
     words: [
       { arabic: 'وَاسْتَعِينُوا', transliteration: 'Wasta\'eenoo', translationEn: 'And seek help', translationUr: 'اور تم مدد طلب کرو' },
       { arabic: 'بِالصَّبْرِ', transliteration: 'bis-sabr', translationEn: 'through patience', translationUr: 'صبر کے ذریعے' },
       { arabic: 'وَالصَّلَاةِ', transliteration: 'was-salah', translationEn: 'and prayer', translationUr: 'اور نماز کے ذریعے' },
-      { arabic: 'وَإِنَّهَا لَكَبِيرَةٌ', transliteration: 'wa-innaha lakabeeratun', translationEn: 'and indeed it is heavy/difficult', translationUr: 'اور بے شک وہ بہت بھاری ہے' },
-      { arabic: 'إِلَّا عَلَى الْخَاشِعِينَ', transliteration: 'illa \'alal-khashi\'een', translationEn: 'except for the humble', translationUr: 'سوائے عاجزی کرنے والوں کے' }
+      { arabic: 'وَإِنَّهَا', transliteration: 'wa-innaha', translationEn: 'and indeed it', translationUr: 'اور بے شک وہ' },
+      { arabic: 'لَكَبِيرَةٌ', transliteration: 'lakabeeratun', translationEn: 'is surely difficult / heavy', translationUr: 'بہت بھاری اور کٹھن ہے' },
+      { arabic: 'إِلَّا', transliteration: 'illa', translationEn: 'except', translationUr: 'سوائے' },
+      { arabic: 'عَلَى الْخَاشِعِينَ', transliteration: '\'alal-khashi\'een', translationEn: 'upon the humbly reverent', translationUr: 'عاجزی کرنے والوں کے' }
     ],
-    tafseerUr: `📖 زندگی کے سفر میں جب بھی کوئی پریشانی، بیماری، غم، نفس کی خواہشات کا دباؤ یا دین پر قائم رہنے کی آزمائش آئے، تو اللہ تعالیٰ نے دو بے مثال روحانی سہارے اور ہتھیار عطا فرمائے ہیں: صبر اور نماز!
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۴۵
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ
 
-- وَاسْتَعِينُوا (اور تم اللہ سے مدد حاصل کرو):
-انسان کمزور ہے، اس لیے اسے قدم قدم پر اپنے پروردگار کی نصرت اور تائید کی ضرورت ہوتی ہے۔
+**ترجمہ:**
+**"اور صبر اور نماز کے ذریعے (اللہ سے) مدد طلب کرو، اور بے شک یہ نماز بہت بھاری ہے سوائے عاجزی اور خشوع کرنے والوں کے۔"**
 
-- بِالصَّبْرِ (صبر کے ذریعے):
-صبر کا آسان مفہوم یہ ہے:
-۱. گناہ کا موقع آئے تو اپنے نفس کو سختی سے قابو میں رکھنا۔
-۲. نیکی کرنے میں مشقت یا سستی آئے تو ڈٹ کر لگے رہنا۔
-۳. اور جب کوئی مصیبت، بیماری یا صدمہ آئے تو شکوہ شکایت کیے بغیر اللہ کی رضا پر راضی رہنا۔
+---
 
-- وَالصَّلَاةِ (اور نماز کے ذریعے):
-جب بھی دل بوجھل ہو یا کوئی مشکل آ پڑے تو فوراً وضو کر کے نماز کی طرف دوڑو۔ ہمارے پیارے نبی حضرت محمد مصطفیٰ ﷺ کا مبارک معمول تھا کہ جب بھی کوئی پریشانی یا مشکل پیش آتی تو آپ فوراً نماز میں مشغول ہو جاتے تھے، کیونکہ نماز روح کو براہِ راست اللہ کی لامحدود رحمت سے جوڑ دیتی ہے۔
+## 🌷 آیت مبارکہ کا بنیادی تعارف اور ربط
+زندگی کے سفر میں جب بھی کوئی پریشانی، بیماری، غم، غربت یا نفس کے برے تقاضوں کا دباؤ سامنے آئے، تو اللہ تعالیٰ نے ہمیں تنہا اور بے یار و مددگار نہیں چھوڑا۔ اس آیت مبارکہ میں اللہ جل شانہ نے تمام انسانوں اور مسلمانوں کو مشکلات پر فتح پانے کے لیے دو عظیم الشان روحانی قلعے اور مددگار ہتھیار عطا فرمائے ہیں: **صبر اور نماز!**
 
-- وَإِنَّهَا لَكَبِيرَةٌ (اور بے شک یہ نماز بہت بھاری اور مشکل لگتی ہے):
-پانچ وقت وقت نکالنا، سردی گرمی میں وضو کرنا اور خشوع سے کھڑے ہونا غافل انسان کے نفس پر بہت بھاری پڑتا ہے۔
+---
 
-- إِلَّا عَلَى الْخَاشِعِينَ (سوائے ان خوش نصیبوں کے جو دل سے عاجزی کرنے والے ہیں):
-'خاشعین' وہ بندے ہیں جن کے دلوں میں اللہ کی سچی محبت، عظمت اور احترام ہوتا ہے۔ ایسے لوگوں کے لیے نماز کوئی بوجھ نہیں بلکہ دل کا چین، روح کی تازگی اور آنکھوں کی ٹھنڈک بن جاتی ہے!
+## 🌷 "وَاسْتَعِينُوا" — اللہ سے مدد طلب کرنے کا سنہری اصول
+'استعانت' کا مطلب ہے عاجزی کے ساتھ اللہ تعالیٰ سے مدد، طاقت اور نصرت مانگنا۔ انسان اپنی فطرت کے اعتبار سے کمزور ہے، اور دنیا کی تدبیریں ایک حد کے بعد ختم ہو جاتی ہیں۔ اللہ تعالیٰ ہمیں سکھا رہا ہے کہ جب تمہاری اپنی طاقت جواب دے جائے، تو مایوس ہونے کے بجائے اپنے خالق کے دربار میں جھک جاؤ جو ہر چیز پر قادر ہے۔
 
-[سوال: زندگی کی ہر مشکل، بیماری اور پریشانی میں کن دو عظیم طریقوں سے مدد مانگنے کا حکم دیا گیا ہے؟ | جواب: صبر (برداشت و ضبطِ نفس) اور نماز کے ذریعے!]
+### ❓ سوال:
+**جب بھی زندگی میں کوئی مشکل، امتحان یا پریشانی آئے، تو سب سے پہلے کس سے مدد مانگنی چاہیے؟**
+👉 **صرف اور صرف اللہ تعالیٰ سے!**
 
-[سوال: نماز کس قسم کے انسان پر بوجھ نہیں بنتی بلکہ راحت بن جاتی ہے؟ | جواب: 'خاشعین' یعنی جن کے دلوں میں اللہ کا سچا پیار، خشوع اور عاجزی ہوتی ہے، ان کے لیے نماز بوجھ کے بجائے دلی سکون اور خوشی بن جاتی ہے!]
+[سوال: استعانت کا کیا مطلب ہے اور انسان کو کس سے مدد مانگنی چاہیے؟ | جواب: استعانت کا مطلب اللہ سے مدد چاہنا ہے، انسان کمزور ہے اس لیے اسے ہر مشکل میں اللہ ہی کی نصرت درکار ہوتی ہے!]
 
-✨ دل کو چھو لینے والا سبق: جب بھی دنیا کے تمام دروازے بند ہوتے نظر آئیں، اداس ہونے کے بجائے جائے نماز بچھا لو۔ صبر اور نماز وہ دو روحانی پر ہیں جن کے ذریعے انسان ہر غم کے طوفان سے نکل کر اللہ کی رحمت کے سایہ میں پہنچ جاتا ہے!`,
-    tafseerEn: `📖 In the journey of earthly life, whenever trials, emotional distress, or the pressures of worldly desires arise, Allah equips the believer with two invincible spiritual instruments: Patience (Sabr) and Prayer (Salah).
+---
 
-Let us explore the gentle and clear word-by-word meaning:
+## 🌷 "بِالصَّبْرِ" — صبر کا اصل مفہوم اور اس کی تین خوبصورت قسمیں
+بہت سے لوگ سمجھتے ہیں کہ صبر کا مطلب صرف مصیبت کے وقت مجبور ہو کر آنسو بہانا ہے۔ لیکن قرآنی اور اسلامی اصطلاح میں **صبر** ایک زبردست روحانی قوت اور ضبطِ نفس (Self-Discipline) کا نام ہے۔
+علماءِ کرام نے صبر کی تین عظیم قسمیں بیان فرمائی ہیں:
 
-- وَاسْتَعِينُوا (Wasta'eenoo - And seek assistance):
-Human beings are fragile by nature; we are in constant need of divine strength, serenity, and reinforcement.
+۱. **صبر علی الطاعۃ (نیکیوں پر جمے رہنا):**
+نفس اور سستی کو دبا کر اللہ کے احکامات پر مسلسل عمل کرتے رہنا۔ مثلاً سخت سردی میں صبح کے وقت نیند چھوڑ کر نمازِ فجر کے لیے وضو کرنا۔
 
-- بِالصَّبْرِ (Bis-sabr - Through patience and perseverance):
-Sabr comprises three essential dimensions:
-1. Restraining the ego from forbidden desires and harmful impulses.
-2. Steadfastly enduring hardship to maintain righteous deeds.
-3. Bearing unexpected trials, losses, or illnesses with calm trust in Allah's wisdom without despair.
+۲. **صبر عن المعصیۃ (گناہوں سے خود کو روکنا):**
+جب دل کسی برائی، جھوٹ، غیبت یا نافرمانی کی طرف للچائے، تو اللہ کے خوف اور محبت کی خاطر اپنے نفس کی لگام کھینچ لینا۔
 
-- وَالصَّلَاةِ (Was-salah - And through prayer):
-Whenever overwhelmed, turn to Salah. It was the beloved habit of the Prophet Muhammad ﷺ that whenever any distress overtook him, he immediately hurried to stand in prayer, connecting his heart directly to divine serenity.
+۳. **صبر علی المصیبۃ (تکلیف پر شکوہ نہ کرنا):**
+جب کوئی بیماری، معاشی تنگی یا اپنوں کی جدائی کا صدمہ پہنچے، تو واویلا اور شکوہ کرنے کے بجائے صبر کا دامن تھامنا اور اللہ کی حکمت پر راضی رہنا۔
 
-- وَإِنَّهَا لَكَبِيرَةٌ (Wa-innaha lakabeeratun - And indeed, it is burdensome / heavy):
-To the casual or heedless heart, waking for dawn prayer and detaching five times daily from worldly distractions feels like an arduous chore.
+### ❓ سوال:
+**صبر کی تین بنیادی قسمیں کون سی ہیں؟**
+👉 **نیکی پر ڈٹے رہنا، گناہوں سے بچنا، اور مصیبت کے وقت اللہ کی رضا پر راضی رہنا!**
 
-- إِلَّا عَلَى الْخَاشِعِينَ (Illa 'alal-khashi'een - Except for the humbly submissive):
-'Al-Khashi'een' are those whose hearts are illuminated by awe, love, and serene humility before Allah. For them, prayer is not a burden; it is the sanctuary of the heart, the healing of anxieties, and the supreme joy of the eyes!
+[سوال: صبر کے تین اہم درجات کون سے ہیں؟ | جواب: ۱. نیکی پر جمے رہنا، ۲. گناہ کے موقع پر نفس کو روکنا، اور ۳. مصیبت میں اللہ کا شکوہ نہ کرنا!]
 
-[QUESTION: Which two divine anchors are prescribed to overcome difficulties and emotional distress? | ANSWER: Patience (Sabr) to discipline the heart, and Prayer (Salah) to draw down divine strength and peace!]
+---
 
-[QUESTION: Why is prayer light and joyful rather than difficult for the 'Khashi'een'? | ANSWER: Because their hearts are filled with reverence, love, and certainty in meeting Allah, making prayer a sweet conversation rather than a ritual burden!]
+## 🌷 "وَالصَّلَاةِ" — نماز کی معجزاتی طاقت اور دل کا سکون
+صبر انسان کے اندر کی طاقت کو بیدار کرتا ہے، اور نماز انسان کا رشتہ براہِ راست آسمانوں اور زمین کے مالک سے جوڑ دیتی ہے۔
+ہمارے پیارے نبی حضرت محمد مصطفیٰ ﷺ کا مبارک معمول تھا کہ جب بھی کوئی پریشانی، اندیشہ یا غم پیش آتا تو آپ ﷺ فوراً وضو فرما کر نماز میں کھڑے ہو جاتے تھے (**كَانَ إِذَا حَزَبَهُ أَمْرٌ صَلَّى**)، اور فرماتے: **"أَرِحْنَا بِهَا يَا بِلَالُ"** (اے بلال! اذان دو اور نماز کے ذریعے ہمارے دلوں کو چین پہنچاؤ!)۔
 
-✨ Life's Vital Takeaway: When the world presses heavy on your shoulders, don't despair—spread your prayer mat. Patience calms the storm within, and prayer invites the help of the Lord of the heavens and the earth!`
+### ❓ سوال:
+**پیارے نبی کریم ﷺ پریشانی کے وقت دل کے سکون کے لیے کیا فرماتے تھے؟**
+👉 **فوراً نماز ادا فرماتے اور اپنے رب کے حضور سجدہ ریز ہو جاتے!**
+
+---
+
+## 🌷 "وَإِنَّهَا لَكَبِيرَةٌ" — نماز کس پر بھاری اور مشکل ہوتی ہے؟
+'کبیرہ' کا مطلب ہے بوجھل اور بھاری۔ جو شخص دنیا کے دھندوں میں گم ہو، جس کا دل اللہ کی یاد سے غافل ہو، اس کے لیے دن میں پانچ بار وضو کرنا، دنیاوی کام چھوڑنا اور خشوع کے ساتھ مصلے پر کھڑا ہونا بہت بوجھل اور مشکل کام لگتا ہے۔
+
+---
+
+## 🌷 "إِلَّا عَلَى الْخَاشِعِينَ" — خاشعین کون ہیں اور ان کے لیے نماز کیسی ہے؟
+'خاشعین' وہ خوش نصیب لوگ ہیں جن کے دلوں میں اللہ تعالیٰ کا سچا پیار، احترام اور عظمت بسی ہوتی ہے۔
+خشوع والے انسان کے لیے نماز کوئی بوجھ نہیں ہوتی، بلکہ یہ اس کے لیے:
+- آنکھوں کی ٹھنڈک ہے 🌸
+- دل کا سب سے بڑا چین اور سکون ہے 🌷
+- اپنے سب سے شفیق اور مہربان رب سے میٹھی گفتگو کا سنہری موقع ہے! ❤️
+
+### ❓ سوال:
+**نماز کن لوگوں کے لیے بوجھ کے بجائے دلی سکون اور خوشی بن جاتی ہے؟**
+👉 **'خاشعین' کے لیے، یعنی جن کے دلوں میں اللہ کی محبت، عظمت اور سچی عاجزی ہوتی ہے!**
+
+[سوال: لفظ 'خاشعین' کا کیا مفہوم ہے؟ | جواب: خاشعین وہ متقی لوگ ہیں جن کے دل اللہ کی عظمت کے آگے جھکے ہوئے ہوتے ہیں اور ان کے لیے نماز دلی راحت بن جاتی ہے!]
+
+---
+
+# 🌼 چھوٹا سبق
+آیت ۴۵ ہمیں سکھاتی ہے کہ دنیا کی کوئی بھی مشکل ایسی نہیں جو اللہ کے فضل سے حل نہ ہو سکے۔ جب بھی اداسی، پریشانی یا خوف کا غلبہ ہو، تو گھبرائیے مت! جائے نماز بچھائیے، اپنے رب کے سامنے سجدہ ریز ہو جائیے، اور صبر و نماز کے ذریعے مدد مانگیے۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں مشکل گھڑی میں شکوہ کرنے کے بجائے مصلے پر جا کر صبر اور نماز کے ذریعے اپنے رب سے مدد مانگتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 45
+
+### وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ
+
+**Meaning:**
+**“And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive [to Allah].”**
+
+---
+
+## 🌷 Context and Foundation of the Ayah
+In the arduous journey of human life, trials, anxieties, emotional storms, and internal struggles against base desires are inevitable. Allah does not abandon us to face these struggles alone. In this magnificent verse, Allah provides two invincible spiritual anchors and divine shields: **Patience (Sabr)** and **Prayer (Salah)!**
+
+---
+
+## 🌷 "Seek Help" (Wasta'eenoo) — The Golden Principle of Reliance
+The Arabic term *Isti'anah* means humbly calling upon Allah for strength, protection, and victory. Humans are frail by nature, and material means eventually reach their limits. When your earthly energy is exhausted, turn your heart toward the Infinite Creator who holds the keys to every closed door.
+
+### ❓ Question:
+**Whenever distress, illness, or trial strikes, to Whom should we turn first for ultimate help?**
+👉 **To Allah alone!**
+
+[QUESTION: What does 'Isti'anah' signify in this verse? | ANSWER: Humbly seeking divine reinforcement from Allah alone when human capacity reaches its limits!]
+
+---
+
+## 🌷 "Through Patience" (Bis-Sabr) — The 3 Dimensions of Spiritual Fortitude
+Patience (*Sabr*) in the Quran is not passive weakness or mere crying in helplessness. It is a dynamic superpower of self-discipline and perseverance. Classical scholars explain that Sabr encompasses three noble dimensions:
+
+1. **Patience in Obedience (Sabr 'ala al-Ta'ah):**
+Steadfastly fulfilling Allah's commands even when the ego feels lazy or tired—such as waking up for dawn prayer in freezing winter.
+
+2. **Patience in Restraint (Sabr 'an al-Ma'siyah):**
+Firmly reigning in your desires when tempted by forbidden acts, lies, backbiting, or anger out of deep love and awe of Allah.
+
+3. **Patience under Calamity (Sabr 'ala al-Maseebah):**
+Remaining emotionally poised, serene, and accepting of Allah's divine wisdom without bitter complaints when facing grief, loss, or hardship.
+
+### ❓ Question:
+**What are the three core dimensions of Quranic patience?**
+👉 **Persevering in goodness, restraining oneself from sin, and accepting trials with serene faith!**
+
+[QUESTION: What are the three levels of Sabr explained by Islamic scholars? | ANSWER: 1. Steadfastness in worship, 2. Self-control against temptations, and 3. Serenity and trust during painful life trials!]
+
+---
+
+## 🌷 "And Prayer" (Was-Salah) — The Direct Lifeline to Peace
+While patience fortifies your internal resilience, Salah connects your fragile spirit directly to the Lord of the heavens and earth.
+It was the cherished lifelong practice of Prophet Muhammad ﷺ that whenever any crisis, anxiety, or heavy trial arose, he immediately hurried to perform ablution and stood in prayer (*"Kana idha hazabahu amrun salla"*), saying: **"Relieve us with it, O Bilal!"**
+
+### ❓ Question:
+**What did our beloved Prophet Muhammad ﷺ do whenever he faced severe worry or crisis?**
+👉 **He immediately rushed to stand in Salah, finding tranquil solace in conversing with Allah!**
+
+---
+
+## 🌷 "Indeed It Is Difficult" (Wa-innaha Lakabeeratun) — Why Prayer Feels Heavy to the Heedless
+To a distracted, worldly, or negligent heart, tearing away five times a day from work and sleep to stand attentively before Allah feels like a heavy burden.
+
+---
+
+## 🌷 "Except for the Humbly Submissive" (Illa 'alal-Khashi'een)
+*Al-Khashi'een* are those noble souls whose hearts are permeated with awe, love, and serene humility before Allah.
+For the Khashi'een, prayer is never a chore; rather, it is:
+- The comfort and coolness of their eyes 🌸
+- The soothing medicine for their stressed hearts 🌷
+- An intimate, sweet conversation with their Loving Creator! ❤️
+
+### ❓ Question:
+**For whom does Salah become an exquisite delight and solace rather than a heavy burden?**
+👉 **For the 'Khashi'een'—those with humility, reverence, and deep love for Allah in their hearts!**
+
+[QUESTION: What makes prayer light, joyful, and serene for the 'Khashi'een'? | ANSWER: Their hearts are filled with awe, love, and certainty in meeting Allah, making prayer a beloved sanctuary!]
+
+---
+
+# 🌼 Golden Lesson
+Ayah 45 teaches us that no earthly sorrow or trial is insurmountable with Allah by our side. When anxiety strikes, do not collapse into despair. Spread your prayer mat, calm your heart through Sabr, and pour your soul out to Allah in Salah.
+
+### 🌟 Ask Yourself:
+**When I face difficulty, do I complain, or do I hurry to my prayer mat to seek Allah's help through patience and prayer?**`
   },
   46: {
     arabic: 'الَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَاقُو رَبِّهِمْ وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ',
@@ -309,46 +418,122 @@ To the casual or heedless heart, waking for dawn prayer and detaching five times
       { arabic: 'إِلَيْهِ', transliteration: 'ilayhi', translationEn: 'to Him alone', translationUr: 'اسی کی طرف' },
       { arabic: 'رَاجِعُونَ', transliteration: 'raji\'oon', translationEn: 'will return', translationUr: 'لوٹ کر جانے والے ہیں' }
     ],
-    tafseerUr: `📖 پچھلی آیت میں اللہ تعالیٰ نے فرمایا تھا کہ نماز بہت بھاری اور مشکل عمل ہے سوائے "خاشعین" (عاجزی کرنے والوں) کے۔ اب اس آیت میں اللہ تعالیٰ خاشعین کے دل کی سب سے خوبصورت صفت اور ان کا وہ راز کھول رہے ہیں جس کی وجہ سے ان کے لیے نماز اتنی آسان، پیاری اور باعثِ سکون بن جاتی ہے!
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۴۶
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان، تفصیلی اور دلنشین وضاحت سمجھتے ہیں:
+### الَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَاقُو رَبِّهِمْ وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ
 
-- الَّذِينَ يَظُنُّونَ (وہ لوگ جو کامل اور پختہ یقین رکھتے ہیں):
-عام روزمرہ گفتگو میں لفظ 'ظن' وہم، اندازے یا شک کے لیے بولا جاتا ہے۔ لیکن قرآنِ کریم اور فصیح عربی زبان میں جب یہ لفظ نیک مومنوں کے لیے آتا ہے تو اس کا مطلب "پختہ، مضبوط اور اٹل یقین" (یقینِ کامل) ہوتا ہے جس میں رتی برابر بھی شک نہیں ہوتا۔ مومن کا ایمان اتنا زندہ ہوتا ہے جیسے وہ آخرت کو اپنی آنکھوں سے دیکھ رہا ہو۔
+**ترجمہ:**
+**"جنہیں اس بات کا پختہ یقین ہے کہ وہ اپنے رب سے ملنے والے ہیں اور وہ اسی کی طرف لوٹ کر جانے والے ہیں۔"**
 
-- أَنَّهُم مُّلَاقُو رَبِّهِمْ (کہ وہ ضرور بالضرور اپنے پروردگار سے ملنے والے ہیں):
-'مُلاقاة' کا معنی ہے آمنے سامنے ہونا اور شرفِ ملاقات حاصل کرنا۔ اس میں دو پہلو ہیں:
-۱. ذمہ داری کا احساس: مومن کو معلوم ہے کہ ایک دن مجھے اپنے رب کے سامنے باوقار انداز میں کھڑے ہو کر اپنی زندگی، جوانی، مال اور وقت کے ایک ایک لمحے کا جواب دینا ہے۔
-۲. محبت اور تڑپ: سچا مومن اپنے پروردگار کی رحمت اور اس کے پیارے دیدار کا مشتاق رہتا ہے، اس لیے وہ نماز میں سجدہ ریز ہو کر اپنے رب سے سرگوشی کر کے سکون پاتا ہے۔
+---
 
-- وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ (اور بے شک وہ صرف اسی کی طرف پلٹ کر جانے والے ہیں):
-ہم سب مسافر ہیں اور یہ دنیا ایک عارضی اسٹیشن ہے۔ انسان جب یہ جان لیتا ہے کہ میرا اصل وطن آخرت ہے اور مجھے ہر حال میں اپنے حقیقی مالک کے پاس واپس جانا ہے، تو دنیا کی فانی لذتوں اور پریشانیوں کی حیثیت اس کی نظر میں ختم ہو جاتی ہے۔
+## 🌷 آیت مبارکہ کا پس منظر اور ربط
+پچھلی آیت (آیت ۴۵) میں اللہ تعالیٰ نے فرمایا تھا کہ نماز بہت بھاری اور مشکل عمل ہے سوائے **"خاشعین"** یعنی عاجزی کرنے والوں کے۔ اب اس آیت مبارکہ میں اللہ تعالیٰ خاشعین کے دل کی سب سے روشن صفت اور ان کا وہ عظیم باطنی راز کھول رہے ہیں جس کی وجہ سے ان کے لیے نماز اتنی آسان، میٹھی اور پرسکون بن جاتی ہے! وہ راز ہے: **آخرت اور پروردگار سے ملاقات کا سچا اور اٹل یقین!**
 
-[سوال: قرآن مجید میں لفظ 'يَظُنُّونَ' یہاں کس معنی میں آیا ہے؟ | جواب: یہاں 'ظن' شک کے بجائے 'پختہ اور کامل یقین' کے معنی میں ہے، یعنی جن کے دلوں میں آخرت کی پیشی پر ذرا برابر بھی شبہ نہیں ہوتا!]
+---
 
-[سوال: آخرت اور ملاقاتِ الٰہی کا یقین انسان کی عبادت پر کیا اثر ڈالتا ہے؟ | جواب: جب انسان کو یقین ہوتا ہے کہ وہ جلد اپنے رب سے ملنے والا ہے، تو نماز کا ہر سجدہ اس کے لیے بوجھ کے بجائے دلی سرور اور راحت بن جاتا ہے!]
+## 🌷 "الَّذِينَ يَظُنُّونَ" — قرآنی عربی میں 'ظن' کا خاص اور گہرا مفہوم
+عام بول چال میں لفظ 'ظن' اندازے، گمان یا شک کے لیے استعمال ہوتا ہے۔ لیکن فصیح عربی زبان اور قرآن مجید میں جب یہ لفظ سچے مومنوں کے لیے آتا ہے تو اس کا مطلب **"پختہ، کامل اور غیر متزلزل یقین" (یقینِ محکم)** ہوتا ہے جس میں رتی برابر بھی شک کی گنجائش نہیں ہوتی۔
+مومن کا ایمان آخرت پر اتنا زندہ اور روشن ہوتا ہے جیسے وہ قیامت، میزان اور جنت و دوزخ کو اپنی آنکھوں کے سامنے دیکھ رہا ہو۔
 
-✨ دل کو چھو لینے والا سبق: جب بھی نماز میں سستی آئے یا دنیا کا کوئی غم پریشان کرے، تو اپنے دل کو یاد دلاؤ کہ "مجھے اپنے شفیق رب کے پاس لوٹ کر جانا ہے"۔ آخرت کا دھیان زندگی کی ہر مشکل کو آسان اور ہر عبادت کو پرنور بنا دیتا ہے!`,
-    tafseerEn: `📖 In the preceding verse, Allah revealed that prayer is burdensome except for the 'Khashi'een' (the humbly reverent). Now, this verse unveils the golden secret of their hearts—the profound conviction that makes prayer effortless, sweet, and life-giving.
+### ❓ سوال:
+**قرآن پاک میں سچے مومنوں کے لیے لفظ 'يَظُنُّونَ' کس معنی میں استعمال ہوا ہے؟**
+👉 **پختہ اور اٹل یقین (کامل یقین) کے معنی میں، جس میں رتی برابر بھی شک نہیں ہوتا!**
 
-Let us explore the gentle, scholarly, and clear word-by-word meaning:
+[سوال: قرآن مجید میں مومنوں کے لیے لفظ 'ظن' کا کیا مفہوم ہے؟ | جواب: یہاں ظن شک نہیں بلکہ 'پختہ یقین اور کامل شعور' کے معنی میں ہے کہ وہ بلا شک و شبہ اپنے رب سے ملیں گے!]
 
-- الَّذِينَ يَظُنُّونَ (Allatheena yathunnoona - Those who possess absolute certainty):
-In casual speech, the Arabic root 'Dhann' might denote assumption or conjecture. However, in classical Qur'anic eloquence, when used regarding righteous believers, 'Dhann' denotes profound, unshakeable conviction and intuitive certitude (Yaqeen), completely free of skepticism.
+---
 
-- أَنَّهُم مُّلَاقُو رَبِّهِمْ (Annahum mulaqoo Rabbihim - That they will encounter their Lord):
-'Mulaqah' signifies a direct, face-to-face meeting. For the believer, this embodies two transformative dimensions:
-1. Sacred Accountability: Knowing that every heartbeat, spoken word, and deed will be presented before the All-Just Creator.
-2. Yearning and Love: The devout soul longs for divine proximity and the beatific vision of Allah's Majesty, viewing Salah as an intimate daily preview of that heavenly encounter.
+## 🌷 "أَنَّهُم مُّلَاقُو رَبِّهِمْ" — اپنے رب سے ملاقات کا احساس
+'ملاقات' کا لفظ دل کو جھنجھوڑ دینے والا ہے۔ ایک مومن جب اس حقیقت پر غور کرتا ہے تو اس کے دل میں دو عظیم کیفیتیں پیدا ہوتی ہیں:
 
-- وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ (Wa-annahum ilayhi raji'oon - And that unto Him alone they are returning):
-Earth is merely a temporary transit lounge; the true eternal home is with our Creator. When the heart realizes that everything in this world will perish and we are on an inevitable journey back to Allah, worldly attachments fade and devotional worship becomes pure joy.
+۱. **محبت اور شوقِ دیدار:**
+سچا بندہ اپنے پروردگار سے بے پناہ محبت کرتا ہے جس نے اسے وجود بخشا، پالا اور ہر نعمت دی۔ عاشق اپنے محبوب سے ملنے کی تڑپ رکھتا ہے، اسی لیے نماز مومن کے لیے اسی ملاقات کی ایک پیاری جھلک بن جاتی ہے۔
 
-[QUESTION: Why does the Qur'an use the term 'yathunnoona' here? | ANSWER: In classical Arabic usage, 'Dhann' here signifies rock-solid certainty and unshakeable inner conviction regarding the resurrection and divine encounter!]
+۲. **جوابدہی اور احساسِ ذمہ داری:**
+انسان کو یاد رہتا ہے کہ کل مجھے اپنے رب کے روبرو پیش ہونا ہے، جہاں میری زندگی کے ایک ایک لمحے، میری آنکھوں کے دیکھنے، زبان کے بولنے اور ہاتھوں کے اعمال کا حساب ہوگا۔ جب یہ احساس دل میں جاگ جائے تو انسان برائیوں سے خود بخود دور ہو جاتا ہے۔
 
-[QUESTION: How does consciousness of meeting Allah transform one's prayer? | ANSWER: It elevates prayer from a mechanical chore into a tranquil, sacred conversation with the beloved Lord whom one longs to meet!]
+### ❓ سوال:
+**جب انسان کو یاد رہے کہ وہ کل اپنے رب سے ملنے والا ہے، تو اس کی عبادت اور اخلاق پر کیا اثر پڑتا ہے؟**
+👉 **اس کی نماز میں عاجزی و خشوع پیدا ہو جاتا ہے اور وہ گناہوں سے بچنے لگتا ہے!**
 
-✨ Life's Vital Takeaway: Whenever prayer feels heavy or worldly trials overwhelm you, whisper to your soul: "I am returning home to my Lord." Remembering your final destination transforms every trial into patience and every prayer into peace!`
+---
+
+## 🌷 "وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ" — ہم سب مسافر ہیں اور اصل وطن آخرت ہے
+ہم میں سے کوئی بھی اس دنیا میں ہمیشہ رہنے کے لیے نہیں آیا۔ یہ دنیا ایک عارضی مسافر خانہ اور امتحانی کمرہ ہے۔
+سوچیے کہ ایک مسافر جب سفر میں ہو اور اسے معلوم ہو کہ میں جلد اپنے اصل گھر پہنچنے والا ہوں، تو راستے کی دھوپ، بھوک یا کھٹملوں سے وہ پریشان نہیں ہوتا۔ اسی طرح جب مومن کو یقین ہوتا ہے کہ میرا اصل ٹھکانہ اور دائمی گھر میرے رب کی رحمت ہے، تو دنیا کے دکھ اور تکالیف اس کی نظر میں ہیچ ہو جاتی ہیں!
+
+### ❓ سوال:
+**'إِلَيْهِ رَاجِعُونَ' کا تصور انسان کو دنیاوی پریشانیوں میں کیسی تسلی دیتا ہے؟**
+👉 **یہ یاد دلاتا ہے کہ دنیا فانی ہے، تمام غم عارضی ہیں، اور مومن کا اصل وطن اللہ کی رحمت اور جنت ہے!**
+
+[سوال: آخرت میں لوٹ کر جانے کا یقین انسان کی زندگی کو کیسے سنوارتا ہے؟ | جواب: انسان دنیا کے فانی لالچ اور غموں سے آزاد ہو کر نیک اعمال کی تیاری میں لگ جاتا ہے!]
+
+---
+
+# 🌼 چھوٹا سبق
+آیت ۴۶ ہمیں سکھاتی ہے کہ اگر ہم اپنی نمازوں کو پرنور بنانا چاہتے ہیں اور اپنے دل کو گناہوں سے پاک رکھنا چاہتے ہیں، تو ہر روز اپنے دل کو یاد دلائیں: **"مجھے اپنے پیارے اور مہربان رب کے پاس واپس جانا ہے۔"** آخرت کا یہ سچا احساس زندگی کے ہر غم کو آسان اور ہر عبادت کو لذت بخش بنا دیتا ہے۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں روزمرہ کے کام کرتے ہوئے یہ یاد رکھتا ہوں کہ ایک دن مجھے اپنے مہربان رب کے سامنے پیش ہونا ہے؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 46
+
+### الَّذِينَ يَظُنُّونَ أَنَّهُم مُّلَاقُو رَبِّهِمْ وَأَنَّهُمْ إِلَيْهِ رَاجِعُونَ
+
+**Meaning:**
+**“Who are certain that they will meet their Lord and that they will return to Him.”**
+
+---
+
+## 🌷 Context and Sublime Connection
+In the previous verse (Ayah 45), Allah explained that prayer is burdensome except for the *Khashi'een* (the humbly reverent). Now, this Ayah unlocks the golden inner secret of their hearts—the profound conviction that infuses their souls with tranquility and turns prayer into a wellspring of joy: **unshakeable certainty in meeting their Lord in the Hereafter!**
+
+---
+
+## 🌷 "Those Who Are Certain" (Yathunnoona) — The Classical Meaning of Certainty
+In conversational Arabic, the word *Dhann* often means conjecture or guess. However, in classical Qur'anic diction, when describing sincere believers, *Dhann* signifies **rock-solid certainty and unshakeable conviction (*Yaqeen*)**, utterly devoid of doubt.
+The believer's perception of the Hereafter is so crystalline and vivid that it is as though they can see the Day of Reckoning, the divine Scales, and the eternal gardens of Paradise right before their very eyes.
+
+### ❓ Question:
+**What does the word 'Yathunnoona' mean when used for sincere believers in the Quran?**
+👉 **Absolute, unshakeable certainty (*Yaqeen*) free of any doubt!**
+
+[QUESTION: Why does the Quran use 'yathunnoona' here? | ANSWER: In classical Qur'anic eloquence, when applied to believers, it denotes complete conviction and profound certainty in the resurrection!]
+
+---
+
+## 🌷 "They Will Meet Their Lord" (Mulaqoo Rabbihim)
+The word *Mulaqah* (meeting face-to-face) is deeply stirring. For the devoted heart, it evokes two magnificent realities:
+
+1. **Love and Longing for the Divine Presence:**
+The sincere believer cherishes Allah above all else—the Caring Creator who granted life, breath, and every blessing. The heart yearns for that sublime encounter; hence, daily prayer becomes a cherished preview of that heavenly reunion.
+
+2. **Reverent Accountability:**
+The consciousness that tomorrow we must stand before our Lord, where every heartbeat, every spoken word, and every secret deed will be accounted for. When this awareness illuminates the heart, sinful desires melt away.
+
+### ❓ Question:
+**How does the living awareness of meeting Allah transform one's prayer and conduct?**
+👉 **It fills prayer with sincere devotion, love, and awe, and naturally protects the heart from sin!**
+
+---
+
+## 🌷 "And Unto Him They Will Return" (Wa-annahum Ilayhi Raji'oon)
+None of us is here to stay forever. Earth is merely a temporary transit station and examination room.
+Imagine a traveler on a long journey who knows that home is waiting at the end of the road. Temporary inconveniences along the way do not crush his spirit. In the same way, when a believer knows that their eternal home is with their Merciful Creator, the trials of this fleeting world lose their sting!
+
+### ❓ Question:
+**How does remembering that we are returning to Allah comfort us through life's trials?**
+👉 **It reminds us that worldly life is fleeting, all sorrows are temporary, and our true home is in Allah's eternal mercy!**
+
+[QUESTION: How does certainty in the return to Allah impact daily life? | ANSWER: It frees the heart from worldly anxiety and greedy attachments, focusing effort on eternal good deeds!]
+
+---
+
+# 🌼 Golden Lesson
+Ayah 46 teaches us that the secret to tranquil prayer and pure character is keeping the Hereafter alive in our consciousness. Remind your soul each day: **“I am on an inevitable journey back to my Loving Lord.”** This awareness turns every prayer into peace and every trial into patient endurance.
+
+### 🌟 Ask Yourself:
+**Do I go through my day remembering that one day I will meet my Loving Lord and answer for my choices?**`
   },
   47: {
     arabic: 'يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ',
@@ -364,48 +549,134 @@ Earth is merely a temporary transit lounge; the true eternal home is with our Cr
       { arabic: 'فَضَّلْتُكُمْ', transliteration: 'faddaltukum', translationEn: 'preferred / favored you', translationUr: 'فضیلت اور برتری دی تمہیں' },
       { arabic: 'عَلَى الْعَالَمِينَ', transliteration: '\'alal-\'alameen', translationEn: 'over the worlds', translationUr: 'تمام جہان والوں پر' }
     ],
-    tafseerUr: `📖 چھٹے رکوع کی ابتدا میں اللہ تعالیٰ بنی اسرائیل کو ان کی تاریخی عظمت، خدائی انعامات اور ان کی ذمہ داری یاد دلا کر خوابِ غفلت سے بیدار فرما رہے ہیں تاکہ وہ آخری نبی حضرت محمد مصطفیٰ ﷺ پر ایمان لا کر اپنی گمشدہ عزت دوبارہ حاصل کریں۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۴۷
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ
 
-- يَا بَنِي إِسْرَائِيلَ (اے اسرائیل یعنی حضرت یعقوب علیہ السلام کی اولاد!):
-یہ ایک محبت بھرا اور پرتاثیر خطاب ہے۔ اسرائیل اللہ کے برگزیدہ پیغمبر حضرت یعقوب علیہ السلام کا لقب تھا جس کے معنی ہیں 'اللہ کا خالص بندہ'۔ اللہ نے ان کو ان کے نیک باپ دادا کی یاد دلا کر متوجہ فرمایا کہ تم ایسے عظیم نبی کے بیٹے ہو کر شرک اور ضد پر کیسے اڑ سکتے ہو!
+**ترجمہ:**
+**"اے بنی اسرائیل! میری اس نعمت کو یاد کرو جو میں نے تم پر انعام کی، اور اس بات کو کہ میں نے تمہیں (اپنے زمانے کے) تمام جہان والوں پر فضیلت دی تھی۔"**
 
-- اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ (میری ان نعمتوں کو یاد کرو جو میں نے تم پر نچھاور کیں):
-اللہ نے ان پر لاتعداد انعامات کیے: فرعون کی صدیوں پرانی خونی غلامی سے نجات دی، سمندر کو پھاڑ کر راستہ بنایا، تپتے صحرا میں بادلوں کا سایہ دیا، آسمان سے من و سلویٰ اتارا، اور ان میں ہزاروں انبیائے کرام مبعوث فرمائے۔ 'ذکر' کا مطلب صرف زبان سے گننا نہیں بلکہ عملی اطاعت اور شکر گزاری کرنا ہے۔
+---
 
-- وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ (اور اس بات کو کہ میں نے تمہیں تمام جہان والوں پر فضیلت دی تھی):
-اس فضیلت کا اصل مفہوم کیا ہے؟
-یہ فضیلت کسی نسلی برتری یا پیدائشی استحقاق کی بنیاد پر نہیں تھی، بلکہ اس وقت کی دنیا میں چونکہ ساری قومیں بت پرستی میں ڈوبی ہوئی تھیں، اس لیے اللہ نے بنی اسرائیل کو توحید کا علمبردار اور دنیا کا روحانی قائد بنایا تھا۔ لیکن جب انہوں نے احکامِ الٰہی سے غداری کی، انبیاء کو قتل کیا اور سچائی کو بیچا، تو یہ امامت ان سے چھین کر نبی آخر الزماں ﷺ اور آپ کی امت (امتِ مسلمہ) کے حوالے کر دی گئی جسے قرآن نے 'خیر امت' قرار دیا۔
+## 🌷 بنی اسرائیل سے شفقت بھرا اور یادگار خطاب
+یہاں سے قرآن مجید کے چھٹے رکوع کا آغاز ہوتا ہے۔ اللہ تعالیٰ بنی اسرائیل کو ان کی شاندار تاریخی عظمت، خدائی احسانات اور ان کے نیک آباؤ اجداد کی یاد دلا کر متوجہ فرما رہا ہے تاکہ وہ تعصب، ہٹ دھرمی اور ضد کی زنجیریں توڑ کر نبی آخر الزماں حضرت محمد مصطفیٰ ﷺ کی نبوت پر ایمان لائیں۔
 
-[سوال: بنی اسرائیل کو 'عالمین پر فضیلت' کس لحاظ سے دی گئی تھی؟ | جواب: یہ فضیلت ان کے اپنے زمانے کے اعتبار سے تھی کہ انہیں آسمانی کتابیں اور نبوتیں دے کر توحید کی امانت اور دنیا کی رہنمائی سونپی گئی تھی، نہ کہ کوئی نسلی برتری!]
+---
 
-[سوال: اللہ تعالیٰ کی نعمتوں کو یاد کرنے کا اصل مقصد کیا ہوتا ہے؟ | جواب: تاکہ انسان کے اندر سچی عاجزی اور شکر گزاری پیدا ہو اور وہ احکامِ الٰہی کے سامنے سرِ تسلیم خم کر دے!]
+## 🌷 "يَا بَنِي إِسْرَائِيلَ" — 'اسرائیل' کون ہیں اور یہ نام کیوں لیا گیا؟
+'اسرائیل' اللہ کے برگزیدہ اور جلیل القدر پیغمبر **حضرت یعقوب علیہ السلام** کا پیارا لقب تھا، جس کے عبرانی میں معنی ہیں: **"عبد اللہ" یعنی اللہ کا خالص بندہ!**
+اللہ تعالیٰ نے انہیں ان کے جلیل القدر بزرگوں (حضرت ابراہیم، حضرت اسحاق اور حضرت یعقوب علیہم السلام) کی یاد دلائی کہ تم ایسے پاکباز اور سچے انبیاء کی اولاد ہو، تمہیں تو سب سے بڑھ کر سچائی اور توحید کا علمبردار ہونا چاہیے تھا، نہ کہ ضد اور انا کا شکار بن کر حق سے منہ موڑو!
 
-✨ دل کو چھو لینے والا سبق: اللہ کے انعامات کسی خاص خاندان یا نسل کی میراث نہیں ہوتے، بلکہ یہ ایمان اور اخلاص سے مشروط ہوتے ہیں۔ جب بھی انسان نعمت پا کر مغرور ہو جاتا ہے تو نعمت اور عزت دونوں چھین لی جاتی ہیں!` ,
-    tafseerEn: `📖 Opening the sixth Ruku' (section), Allah addresses the Children of Israel with historical resonance, reminding them of unparalleled past favors to melt their obstinacy and guide them toward the final Prophet, Muhammad ﷺ.
+### ❓ سوال:
+**'بنی اسرائیل' سے کون لوگ مراد ہیں اور 'اسرائیل' کس عظیم نبی کا مبارک لقب تھا؟**
+👉 **حضرت یعقوب علیہ السلام کا، اور بنی اسرائیل ان کی اولاد کو کہا جاتا ہے!**
 
-Let us explore the gentle, scholarly, and clear word-by-word meaning:
+[سوال: بنی اسرائیل سے کیا مراد ہے اور اسرائیل کا لقب کس پیغمبر کا تھا؟ | جواب: اسرائیل حضرت یعقوب علیہ السلام کا لقب تھا جس کا معنی ہے 'اللہ کا بندہ'، اور بنی اسرائیل ان کی نسل ہے!]
 
-- يَا بَنِي إِسْرَائِيلَ (Ya Banee Isra'eel - O Children of Israel):
-'Isra'il' (Servant of God) was the sacred honorific title of Prophet Ya'qub (Jacob, peace be upon him). Calling them by this ancestral lineage was an affectionate wake-up call: "Remember your saintly forefather who spent his life in absolute surrender to the One True God!"
+---
 
-- اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ (Othkuroo ni'matiya allatee an'amtu 'alaykum - Remember My favor which I bestowed upon you):
-Their national history was surrounded by miracles: emancipation from Pharaoh's genocidal tyranny, miraculous split of the Red Sea, divine food (Manna and Salwa) from the sky, shade from clouds in the scorching Sinai desert, and the gift of the Torah through Moses. 'Remembering' demands practical gratitude through obedience, not complacent nostalgia.
+## 🌷 "اذْكُرُوا نِعْمَتِيَ" — نعمتوں کی یاد دہانی کیوں ضروری ہے؟
+انسان جب مسلسل نعمتوں، آرام اور عزت میں رہتا ہے تو رفتہ رفتہ وہ ناشکری، غفلت اور تکبر کا شکار ہو جاتا ہے اور نعمتوں کو اپنا پیدائشی حق سمجھنے لگتا ہے۔
+اللہ تعالیٰ نے بنی اسرائیل پر بے شمار اور لاجواب احسانات کیے تھے:
+- فرعون کی صدیوں پرانی خونی غلامی سے معجزانہ نجات دی 🌊
+- بحیرہ قلزم کا سمندر پھاڑ کر بارہ خشک راستے بنا دیے
+- تپتے صحرائے سینا میں بادلوں کا چھتری دار سایہ عطا فرمایا ☁️
+- بھوک لگی تو آسمان سے من و سلویٰ کی لذیذ غذائیں اتاریں 🕊️
+- اور ان کے اندر ہزاروں انبیائے کرام اور آسمانی کتابیں مبعوث فرمائیں! 📖
+نعمت کا 'ذکر' کرنے کا مطلب صرف زبان سے یاد کرنا نہیں، بلکہ عملی شکر گزاری اور احکامِ الٰہی کی فرمانبرداری کرنا ہے۔
 
-- وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ (Wa-annee faddaltukum 'alal-'alameen - And that I preferred you over the worlds):
-What did this preference entail?
-It was not genetic or tribal superiority. In an era where global civilizations were immersed in polytheism and darkness, Allah entrusted the Israelites with divine revelation and spiritual leadership. However, when they violated the covenant, suppressed the truth, and rejected the prophets, this trusteeship of world leadership was permanently transferred to the Ummah of Prophet Muhammad ﷺ, declared the "Best of Peoples" (Khayra Ummah).
+### ❓ سوال:
+**اللہ تعالیٰ نے بنی اسرائیل کو اپنے احسانات یاد کرنے کا حکم کیوں دیا؟**
+👉 **تاکہ ان کے دلوں سے تکبر اور ناشکری ختم ہو اور وہ عاجزی کے ساتھ حق کو قبول کریں!**
 
-[QUESTION: What is the nature of the favor 'preferred over the worlds' granted to Bani Isra'il? | ANSWER: It was contextual spiritual custodianship for their historical era—tasked with carrying monotheism when the rest of the world was steeped in idol worship!]
+---
 
-[QUESTION: Why does Allah repeatedly ask them to remember His blessings? | ANSWER: Because genuine remembrance of divine grace softens the stubborn ego, inspires humility, and leads naturally to accepting new truth!]
+## 🌷 "وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ" — عالمین پر فضیلت کی اصل حقیقت
+کیا بنی اسرائیل کو یہ فضیلت کسی نسلی، خاندانی یا پیدائشی برتری کی وجہ سے دی گئی تھی؟
+**ہرگز نہیں!** اسلام میں نسل، رنگ یا خون کی بنیاد پر کوئی برتری نہیں۔
+اس فضیلت کا اصل مفہوم یہ ہے کہ:
+اس دور میں جب دنیا کی تمام قومیں بت پرستی، شرک اور جہالت کے اندھیروں میں ڈوبی ہوئی تھیں، اللہ تعالیٰ نے بنی اسرائیل کو توحید کی امانت سونپی اور نبوت و کتاب دے کر دنیا کی روحانی امامت اور قیادت کا منصب عطا فرمایا۔
+لیکن جب انہوں نے اللہ سے کیے گئے عہد توڑے، تورات کے احکامات کو بدلا، اور انبیاء کو ستایا اور شہید کیا، تو اللہ تعالیٰ نے یہ روحانی قیادت ان سے ہمیشہ کے لیے واپس لے لی اور اسے نبی آخر الزماں حضرت محمد مصطفیٰ ﷺ اور آپ کی امت (امتِ مسلمہ) کے حوالے کر دیا، جسے قرآن نے **'خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ'** (بہترین امت) قرار دیا!
 
-✨ Life's Vital Takeaway: Divine honor is never an entitlement of ancestry; it is a sacred trust tied to obedience and integrity. When people betray the trust of knowledge, honor is transferred to those who will honor it!`
+### ❓ سوال:
+**بنی اسرائیل کو اپنے زمانے میں 'تمام جہانوں پر فضیلت' کس بنیاد پر دی گئی تھی؟**
+👉 **توحید کی امانت اٹھانے اور آسمانی کتاب کے ذریعے دنیا کی روحانی رہنمائی کے لیے!**
+
+[سوال: کیا بنی اسرائیل کو فضیلت نسلی بنیاد پر دی گئی تھی؟ | جواب: نہیں! یہ فضیلت ان کے دور کے اعتبار سے توحید اور رسالت کی امانت سونپنے کی وجہ سے تھی، نسلی برتری نہیں!]
+
+---
+
+# 🌼 چھوٹا سبق
+آیت ۴۷ ہمیں یہ سنہری سبق دیتی ہے کہ اللہ کے انعامات کسی خاص نسل، خاندان یا قبیلے کی جاگیر نہیں ہوتے۔ عزت ہمیشہ سچے ایمان، تقویٰ اور شکر گزاری سے ملتی ہے۔ جو قوم یا انسان نعمت پا کر مغرور ہو جاتا ہے، اس سے نعمت اور عزت دونوں چھین لی جاتی ہیں۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں اللہ تعالیٰ کی دی ہوئی بے شمار روزمرہ نعمتوں پر غرور کرنے کے بجائے عاجزی سے شکر ادا کرتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 47
+
+### يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ
+
+**Meaning:**
+**“O Children of Israel, remember My favor which I have bestowed upon you and that I preferred you over the worlds [of your era].”**
+
+---
+
+## 🌷 Context and the Majestic Appeal
+With this verse begins the sixth Ruku' of Surah Al-Baqarah. Here, Allah addresses the Children of Israel by evoking their illustrious ancestral heritage and historical miracles of divine grace. The compassionate purpose of this address is to dissolve tribal pride, soften hardened hearts, and guide them to embrace the final Prophet, Muhammad ﷺ.
+
+---
+
+## 🌷 "O Children of Israel" — Who Was Israel?
+*Isra'il* (Servant of God) was the sacred honorific title of Prophet **Ya'qub (Jacob, peace be upon him)**, the grandson of Prophet Ibrahim (Abraham).
+By addressing them as the children of this saintly prophet, Allah tenderly reminds them: “You are the descendants of illustrious prophets who lived entirely for Monotheism (*Tawheed*). How can you now allow stubborn pride to blind you from recognizing the truth in the Quran?”
+
+### ❓ Question:
+**Who does 'Israel' refer to, and whose descendants are Bani Isra'il?**
+👉 **Prophet Ya'qub (Jacob, peace be upon him), and Bani Isra'il are his descendants!**
+
+[QUESTION: What does the title 'Israel' mean and who did it belong to? | ANSWER: It means 'Servant of God' and was the title of Prophet Ya'qub (Jacob A.S.), whose descendants are the Israelites!]
+
+---
+
+## 🌷 "Remember My Favor" (Othkuroo Ni'matiya) — The Vital Duty of Gratitude
+When people live amidst generational privileges, they risk taking divine favors for granted, falling into entitlement, arrogance, and spiritual complacency.
+Allah surrounded their national history with extraordinary miracles:
+- Emancipation from centuries of Pharaonic slavery 🌊
+- The miraculous parting of the Red Sea into twelve dry highways
+- Protective canopies of clouds in the scorching Sinai desert ☁️
+- Heavenly food (Manna and Salwa) descending from the sky 🕊️
+- The continuous chain of thousands of prophets and heavenly scriptures! 📖
+To 'remember' divine favor means practical gratitude through obedience, not nostalgic pride.
+
+### ❓ Question:
+**Why does Allah command Bani Isra'il to remember His blessings?**
+👉 **To awaken humble gratitude in their hearts, erase arrogance, and inspire them to follow the truth!**
+
+---
+
+## 🌷 "And That I Preferred You Over the Worlds" — Spiritual Custodianship, Not Racial Supremacy
+Did this preference mean genetic or racial superiority?
+**Absolutely not!** In Islam, superiority is never based on race, bloodline, or ethnicity.
+The true meaning of this preference:
+In that historical era, when all neighboring civilizations were steeped in idolatry, polytheism, and moral decay, Allah chose the Israelites to carry the torch of Monotheism, entrusting them with revelation, scripture, and moral leadership of mankind.
+However, when they broke their covenant, altered the scripture, and rejected and persecuted the prophets, this spiritual custodianship was permanently transferred to the Ummah of Prophet Muhammad ﷺ, celebrated in the Quran as **"the best nation produced for mankind."**
+
+### ❓ Question:
+**What was the true nature of the preference granted to Bani Isra'il in their era?**
+👉 **It was the sacred trust of carrying Monotheism and guiding humanity with divine revelation!**
+
+[QUESTION: Was the preference granted to Bani Isra'il based on race? | ANSWER: No! It was a contextual spiritual responsibility of monotheistic leadership for their historical era, not genetic superiority!]
+
+---
+
+# 🌼 Golden Lesson
+Ayah 47 teaches us that divine honor is never an entitlement of birth or ancestry; it is a sacred trust earned through faith, humility, and obedience. When people grow arrogant and abuse divine gifts, honor is transferred to those who will cherish it with sincere hearts.
+
+### 🌟 Ask Yourself:
+**Do I thank Allah daily for the blessings of faith, health, and family, or do I take them for granted?**`
   },
   48: {
     arabic: 'وَاتَّقُوا يَوْمًا لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ وَلَا هُمْ يُنصَرُونَ',
-    translationUr: 'اور اس دن (قیامت) سے ڈرو جس دن کوئی جان کسی دوسری جان کے ذرا بھی کام نہ آئے گی، اور نہ اس کی طرف سے کوئی (من مانی) سفارش قبول ہوگی، اور نہ اس کے بدلے کوئی فدیہ (تاوان) لیا جائے گا، اور نہ ان کی کوئی مدد کی جا سکے گی۔',
+    translationUr: 'اور اس دن (قیامت) سے ڈرو جس دن کوئی جان کسی دوسری جان کے ذرا بھی کام نہ آئے گی، اور نہ اس کی طرف سے کوئی سفارش قبول ہوگی، اور نہ اس کے بدلے کوئی فدیہ (تاوان) لیا جائے گا، اور نہ ان کی کوئی مدد کی جا سکے گی۔',
     translationEn: 'And fear a Day when no soul will suffice for another soul at all, nor will intercession be accepted from it, nor will a compensation (ransom) be taken from it, nor will they be helped.',
     words: [
       { arabic: 'وَاتَّقُوا', transliteration: 'Wattaqoo', translationEn: 'And fear / guard against', translationUr: 'اور تم ڈرو / بچو' },
@@ -422,59 +693,141 @@ It was not genetic or tribal superiority. In an era where global civilizations w
       { arabic: 'عَدْلٌ', transliteration: '\'adlun', translationEn: 'any ransom / compensation', translationUr: 'کوئی بدلہ یا فدیہ' },
       { arabic: 'وَلَا هُمْ يُنصَرُونَ', transliteration: 'wala hum yunsaroon', translationEn: 'nor will they be helped', translationUr: 'اور نہ ان کی مدد کی جائے گی' }
     ],
-    tafseerUr: `📖 بنی اسرائیل میں ایک انتہائی خطرناک اور جھوٹا وسوسہ بیٹھ چکا تھا کہ چونکہ ہم حضرت ابراہیم، حضرت اسحاق اور حضرت یعقوب علیہم السلام جیسے جلیل القدر انبیاء کی اولاد ہیں، اس لیے ہم جو بھی گناہ کریں ہمیں کوئی عذاب نہیں ہوگا اور ہمارے بزرگ ہمیں خود بخشوا لیں گے۔ اس آیت میں اللہ تعالیٰ نے دنیاوی عدالتوں کے ان چاروں چور دروازوں کو ہمیشہ کے لیے بند کر دیا جن کے سہارے مجرم بچنے کا خواب دیکھتے ہیں!
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۴۸
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَاتَّقُوا يَوْمًا لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ وَلَا هُمْ يُنصَرُونَ
 
-- وَاتَّقُوا يَوْمًا (اور اس ہولناک دن یعنی قیامت سے ڈرو):
-قیامت کے دن اللہ کا انصاف کامل اور بے لاگ ہوگا۔ وہاں کسی کے ساتھ کوئی رو رعایت یا دھاندلی نہیں ہو سکے گی۔
+**ترجمہ:**
+**"اور اس دن (قیامت) سے ڈرو جس دن کوئی جان کسی دوسری جان کے ذرا بھی کام نہ آئے گی، اور نہ اس کی طرف سے کوئی سفارش قبول ہوگی، اور نہ اس کے بدلے کوئی فدیہ (تاوان) لیا جائے گا، اور نہ ان کی کوئی مدد کی جا سکے گی۔"**
 
-- لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا (کوئی جان کسی دوسری جان کے کچھ بھی کام نہ آئے گی):
-پہلا جھوٹا سہارا: دنیا میں باپ بیٹے کی جگہ یا دوست دوست کی جگہ قربانی دے دیتا ہے۔ لیکن قیامت کے دن ہر انسان کو اپنی پڑی ہوگی؛ ماں بیٹے سے اور شوہر بیوی سے بھاگے گا، کوئی کسی کا گناہ اپنے سر نہیں لے گا۔
+---
 
-- وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ (اور نہ اس کی طرف سے کوئی سفارش قبول ہوگی):
-دوسرا جھوٹا سہارا: کسی اثر و رسوخ والے سے سفارش کروا لینا۔ یاد رہے کہ کافر اور سرکش کے لیے قیامت کے دن کوئی سفارش کارگر نہیں ہوگی۔ اور مومنوں کے لیے بھی سفارش صرف وہی کر سکیں گے جنہیں اللہ خود اجازت دے گا اور ان کے لیے جن سے اللہ راضی ہوگا۔ اپنے بل بوتے پر کوئی زبردستی نہیں کر سکے گا۔
+## 🌷 بنی اسرائیل کی خطرناک خود فریبی کا مکمل خاتمہ
+بنی اسرائیل کے دلوں میں ایک انتہائی مہلک اور جھوٹا عقیدہ جڑ پکڑ چکا تھا۔ وہ سوچتے تھے کہ:
+*"چونکہ ہم جلیل القدر انبیائے کرام (حضرت ابراہیم، حضرت اسحاق، حضرت یعقوب علیہم السلام) کی اولاد ہیں، اس لیے ہم جو مرضی گناہ کریں، ہمارے بزرگ قیامت کے دن اللہ کے سامنے کھڑے ہو کر ہمیں زبردستی بخشوا لیں گے!"*
+اس آیت مبارکہ میں اللہ تعالیٰ نے دنیاوی عدالتوں کے ان چاروں چور دروازوں کو ہمیشہ کے لیے بند کر کے سچائی کا اعلان فرما دیا جن کے سہارے مجرم سزا سے بچنے کی امید لگاتے ہیں!
 
-- وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ (اور نہ اس کے بدلے کوئی فدیہ یا تاوان قبول کیا جائے گا):
-تیسرا جھوٹا سہارا: رشوت یا ضمانت کی رقم دینا۔ دنیا میں مجرم جرمانہ بھر کر چھوٹ جاتا ہے، مگر قیامت کے دن اگر کوئی زمین بھر کر سونا بھی فدیے میں دینا چاہے تو وہ مسترد کر دیا جائے گا۔
+---
 
-- وَلَا هُمْ يُنصَرُونَ (اور نہ ان کی کوئی بیرونی مدد کی جا سکے گی):
-چوتھا جھوٹا سہارا: کوئی مسلح گروہ یا فوج آ کر زبردستی قیدی کو چھڑا لے۔ اللہ کے جلال و جبروت کے سامنے پوری کائنات کے سب جن و انس مل کر بھی ایک مجرم کو اللہ کی گرفت سے نہیں بچا سکتے۔
+## 🌷 ۱. "لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا" — پہلا چور دروازہ: باہمی بدلہ یا قربانی
+دنیا میں اکثر کوئی باپ، بیٹا، وفادار دوست یا وکیل مجرم کی جگہ کھڑا ہو جاتا ہے، یا کہتا ہے کہ اس کی جگہ مجھے قید کر لو۔
+لیکن قیامت کے دن کا عالم یہ ہوگا کہ ہر انسان کو اپنی پڑی ہوگی (**لِكُلِّ امْرِئٍ مِّنْهُمْ يَوْمَئِذٍ شَأْنٌ يُغْنِيهِ**)! سگا باپ بیٹے سے اور ماں اپنی اولاد سے بھاگے گی، کوئی بھی اپنے اعمال کا بوجھ کسی دوسرے کے کھاتے میں نہیں ڈال سکے گا اور نہ کسی کا گناہ اپنے سر لے گا۔
 
-[سوال: بنی اسرائیل کے کس باطل عقیدے کو اس آیت میں رد کیا گیا ہے؟ | جواب: ان کا یہ باطل گمان کہ وہ انبیاء کی اولاد ہیں اس لیے بزرگوں کے سہارے اور بغیر ذاتی نیک اعمال کے بخشے جائیں گے!]
+### ❓ سوال:
+**کیا قیامت کے دن کوئی قریبی رشتہ دار یا دوست کسی دوسرے کا گناہ اپنے ذمے لے سکے گا؟**
+👉 **ہرگز نہیں! ہر جان کو اپنے ذاتی اعمال کا حساب خود ہی دینا ہوگا۔**
 
-[سوال: قیامت کے دن کن چار دنیاوی سہاروں کی مکمل نفی کی گئی ہے؟ | جواب: ۱. باہمی بدلہ، ۲. بے اجازت یا جبری سفارش، ۳. فدیہ یا رشوت، اور ۴. بیرونی طاقت کی مدد!]
+[سوال: قیامت کے دن باہمی بدلے یا متبادل کی کیا حیثیت ہوگی؟ | جواب: کوئی جان کسی دوسری جان کے کام نہیں آ سکے گی، ہر شخص کو اپنے ہی اعمال کا حساب دینا ہوگا!]
 
-✨ دل کو چھو لینے والا سبق: قیامت کی عدالت میں سفارشیں، حسب نسب اور دولت کی چمک کام نہیں آئے گی۔ وہاں صرف سچا ایمان، پاکیزہ کردار اور اچھے اعمال ہی انسان کا اصلی سرمایہ ہوں گے!`,
-    tafseerEn: `📖 The Israelites had fallen prey to a spiritually fatal delusion: believing that because they were biological descendants of illustrious prophets like Ibrahim, Ishaq, and Ya'qub, they enjoyed unconditional immunity from divine wrath.
-In this monumental verse, Allah systematically dismantles the four classic loopholes through which criminals escape worldly justice!
+---
 
-Let us explore the gentle, scholarly, and clear word-by-word meaning:
+## 🌷 ۲. "وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ" — دوسرا چور دروازہ: من مانی اور جبری سفارش
+دنیا کی عدالتوں میں اثر و رسوخ رکھنے والے سردار، سیاستدان یا جج کے رشتہ دار سفارش کر کے مجرموں کو چھڑوا لیتے ہیں۔
+قیامت کے دن اللہ تعالیٰ کے جلال و جبروت کے سامنے کسی کی مجال نہیں ہوگی کہ وہ اللہ کی مرضی اور اجازت کے بغیر زبردستی سفارش کر سکے (**مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ**)!
+کافروں، مشرکوں اور سرکشوں کے لیے تو سفارش کا دروازہ سرے سے بند ہوگا۔ اور گناہگار مومنوں کے لیے بھی سفارش صرف وہی کر سکیں گے جنہیں اللہ خود اجازت دے گا اور ان کے لیے جن سے اللہ راضی ہوگا۔
 
-- وَاتَّقُوا يَوْمًا (Wattaqoo yawman - And fear a Day):
-The Day of Judgment, where divine justice is absolute, transparent, and impervious to corruption.
+### ❓ سوال:
+**قیامت کے دن سفارش (شفاعت) کی قبولیت کی کیا بنیادی شرط ہوگی؟**
+👉 **صرف اور صرف اللہ تعالیٰ کی اجازت اور رضامندی!**
 
-- لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا (La tajzee nafsun 'an nafsin shay'an - No soul will avail another soul in the least):
-Loophole 1: Substitution. In this world, a loyal parent or friend might step forward to pay a fine or serve a sentence for someone. On Judgment Day, terror will make parents flee from their children—no one will bear even a grain of another's guilt.
+---
 
-- وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ (Wala yuqbalu minha shafa'atun - Nor will intercession be accepted from it):
-Loophole 2: Political mediation or lobbying. No self-appointed intercessor can demand forgiveness for an unrepentant rebel or denier of truth. Genuine intercession (Shafa'ah) exists solely by Allah's explicit permission and only for those with whom He is pleased.
+## 🌷 ۳. "وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ" — تیسرا چور دروازہ: فدیہ، تاوان یا رشوت
+دنیا میں کتنا ہی بڑا مجرم کیوں نہ ہو، وہ بھاری جرمانہ، ضمانت یا رشوت دے کر سزا سے بچ نکلتا ہے۔ 'عدل' کا مطلب ہے بدلہ، تاوان یا فدیہ۔
+قیامت کے دن اگر کوئی مجرم پوری زمین کے برابر ٹھوس سونا بھی فدیے میں پیش کر دے کہ یہ سارا خزانہ لے لو اور مجھے جہنم سے آزاد کر دو، تو اللہ تعالیٰ اس کا یہ فدیہ منہ پر مار دے گا اور ہرگز قبول نہیں فرمائے گا!
 
-- وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ (Wala yu'khathu minha 'adlun - Nor will monetary ransom be taken from it):
-Loophole 3: Bail or financial payoff. In human courts, exorbitant fines can secure freedom. On that Day, if an evil soul possessed the entire earth filled with solid gold, it would not be accepted as ransom!
+### ❓ سوال:
+**اگر کوئی مجرم قیامت کے دن زمین بھر سونا بھی فدیے میں دینا چاہے تو کیا وہ قبول ہوگا؟**
+👉 **ہرگز نہیں! وہاں صرف سچے ایمان اور نیک اعمال کا سکہ چلے گا۔**
 
-- وَلَا هُمْ يُنصَرُونَ (Wala hum yunsaroon - Nor will they be helped):
-Loophole 4: Armed rescue or militia breakout. No army, clan, or faction in the universe can challenge the sovereign might of Allah or break a prisoner out of His custody.
+[سوال: قیامت کے دن رشوت یا فدیے کی کیا حیثیت ہوگی؟ | جواب: کوئی فدیہ یا تاوان قبول نہیں کیا جائے گا، خواہ زمین بھر سونا ہی کیوں نہ ہو!]
 
-[QUESTION: Which dangerous misconception of Bani Isra'il is shattered in this verse? | ANSWER: The false assumption that ancestral lineage and prophetic heritage would automatically guarantee salvation without personal faith and righteous deeds!]
+---
 
-[QUESTION: What are the four escape routes of worldly courts that will be useless on Judgment Day? | ANSWER: 1. Personal substitution, 2. Unauthorized partisan intercession, 3. Monetary ransom or bail, and 4. Armed external rescue!]
+## 🌷 ۴. "وَلَا هُمْ يُنصَرُونَ" — چوتھا چور دروازہ: بیرونی طاقت یا مسلح چھاپہ
+دنیا میں بسا اوقات کوئی طاقتور قبیلہ، فوج یا مسلح گروہ جیل پر حملہ کر کے اپنے قیدی کو زبردستی چھڑا لیتا ہے۔
+لیکن اللہ تعالیٰ کائنات کا اکیلا شہنشاہ ہے! پوری کائنات کے سب جن، انسان اور طاقتور مل کر بھی اللہ کی گرفت سے ایک مجرم کو بھی نہیں چھڑا سکتے۔
 
-✨ Life's Vital Takeaway: On Judgment Day, ancestry cannot save you, money cannot buy you time, and hollow claims will vanish. The only currency that counts before Allah is a pure heart (Qalbun Saleem) and sincere deeds!`
+### ❓ سوال:
+**قیامت کے دن اللہ کے انصاف کے سامنے انسان کے کام آنے والی اصل دولت کیا ہے؟**
+👉 **سچا ایمان، خالص تقویٰ، اور اچھے اعمال!**
+
+---
+
+# 🌼 چھوٹا سبق
+آیت ۴۸ ہمیں یہ پختہ سبق دیتی ہے کہ کسی حسب و نسب، برادری، یا بزرگوں کی نسبت کے جھوٹے سہارے پر مت رہیے۔ کل قیامت کے دن نجات کا دارومدار صرف آپ کے اپنے سچے ایمان اور پاکیزہ کردار پر ہوگا۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں بزرگوں کے نام پر تکیہ کرنے کے بجائے اپنی آخرت کی کامیابی کے لیے خود نیک اعمال کر رہا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 48
+
+### وَاتَّقُوا يَوْمًا لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا شَفَاعَةٌ وَلَا يُؤْخَذُ مِنْهَا عَدْلٌ وَلَا هُمْ يُنصَرُونَ
+
+**Meaning:**
+**“And fear a Day when no soul will suffice for another soul at all, nor will intercession be accepted from it, nor will a compensation (ransom) be taken from it, nor will they be helped.”**
+
+---
+
+## 🌷 Shattering a Dangerous Spiritual Delusion
+The Israelites had succumbed to a fatal complacency. They convinced themselves:
+*“Because we are the biological grandchildren of noble prophets like Ibrahim, Ishaq, and Ya'qub, we enjoy divine immunity. No matter how much we sin, our saintly ancestors will intercede and save us on the Day of Judgment!”*
+In this monumental verse, Allah systematically seals the four classic loopholes through which criminals escape justice in worldly courts!
+
+---
+
+## 🌷 1. "No Soul Will Suffice for Another" (La Tajzee Nafsun 'an Nafsin Shay'an) — Loophole 1: Substitution
+In worldly courts, a loyal father, son, or devoted friend might volunteer to serve a sentence or pay a fine on another's behalf.
+On Judgment Day, absolute terror will reign—every soul will be consumed by its own crisis (*"Likulli imri'in minhum yawma'idhin sha'nun yughneeh"*). Parents will flee from their own children; no soul will carry even an atom's weight of another's guilt.
+
+### ❓ Question:
+**Can any beloved family member or friend take on your sins on the Day of Judgment?**
+👉 **Never! Every single soul must answer for its own personal deeds.**
+
+[QUESTION: Can one person bear another person's accountability on Judgment Day? | ANSWER: No! Every soul will stand accountable solely for its own personal deeds and choices!]
+
+---
+
+## 🌷 2. "Nor Will Intercession Be Accepted" (Wala Yuqbalu Minha Shafa'ah) — Loophole 2: Arbitrary Mediation
+In earthly courts, high-ranking politicians or influential friends use favors and connections to pull strings and dismiss charges.
+Before the Supreme Majesty of Allah, no one can step forward to demand arbitrary forgiveness (*"Who is it that can intercede with Him except by His permission?"*). For persistent disbelievers and unrepentant deniers, intercession is completely barred. For believers, intercession (*Shafa'ah*) occurs solely by Allah’s explicit permission and only for those with whom He is pleased.
+
+### ❓ Question:
+**What is the indispensable prerequisite for intercession (Shafa'ah) on Judgment Day?**
+👉 **Only by Allah's sovereign permission and pleasure!**
+
+---
+
+## 🌷 3. "Nor Will Ransom Be Taken" (Wala Yu'khathu Minha 'Adl) — Loophole 3: Bail, Fine, or Bribe
+In human systems, wealthy criminals post exorbitant bail or pay colossal fines to buy their freedom. *'Adl* signifies monetary ransom, bribe, or exchange.
+On Judgment Day, if an evil soul possessed the entire earth filled with solid gold and offered it to escape the punishment of Hellfire, it would be utterly rejected!
+
+### ❓ Question:
+**Will monetary wealth, gold, or worldly assets be accepted as ransom on Judgment Day?**
+👉 **Never! The only valid currency on that Day is sincere faith and righteous deeds.**
+
+[QUESTION: Can any amount of worldly wealth purchase salvation on Judgment Day? | ANSWER: No! Even an earth full of gold would be completely rejected as ransom!]
+
+---
+
+## 🌷 4. "Nor Will They Be Helped" (Wala Hum Yunsaroon) — Loophole 4: Armed Prison Break
+In worldly turmoil, a powerful clan, military force, or militia might stage an armed breakout to liberate a captive.
+Before the Almighty King of all existence, all combined forces of humans and Jinn are completely powerless. No external ally can challenge Allah's sovereign justice.
+
+### ❓ Question:
+**What is the only genuine asset that will grant safety before Allah's court?**
+👉 **Sincere Monotheism, pure character, and good deeds!**
+
+---
+
+# 🌼 Golden Lesson
+Ayah 48 delivers a powerful, sobering wake-up call: Never rely on family lineage, tribal prestige, or the spiritual status of your elders. Your eternal salvation depends squarely upon your own sincere faith, your own prayers, and your own moral character.
+
+### 🌟 Ask Yourself:
+**Am I preparing for the Day of Reckoning through personal good deeds, or am I falsely relying on the piety of others?**`
   },
   49: {
     arabic: 'وَإِذْ نَجَّيْنَاكُم مِّنْ آلِ فِرْعَوْنَ يَسُومُونَكُمْ سُوءَ الْعَذَابِ يُذَبِّحُونَ أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ ۚ وَفِي ذَٰلِكُم بَلَاءٌ مِّن رَّبِّكُمْ عَظِيمٌ',
-    translationUr: 'اور یاد کرو جب ہم نے تمہیں فرعون کے لوگوں سے نجات دی جو تمہیں بڑا دردناک عذاب دیتے تھے، تمہارے بیٹوں کو ذبح کر ڈالتے تھے اور تمہاری عورتوں (بچیوں) کو زندہ چھوڑ دیتے تھے، اور اس میں تمہارے رب کی طرف سے بڑی سخت آزمائش (اور عظیم احسان) تھا۔',
+    translationUr: 'اور یاد کرو جب ہم نے تمہیں فرعون کے لوگوں سے نجات دی جو تمہیں بدترین عذاب دیتے تھے، تمہارے بیٹوں کو ذبح کر ڈالتے تھے اور تمہاری عورتوں (بچیوں) کو زندہ چھوڑ دیتے تھے، اور اس میں تمہارے رب کی طرف سے بڑی سخت آزمائش (اور عظیم احسان) تھا۔',
     translationEn: 'And [recall] when We delivered you from the people of Pharaoh, who were afflicting you with horrific torment, slaughtering your sons and keeping your women alive. And in that was a great trial from your Lord.',
     words: [
       { arabic: 'وَإِذْ نَجَّيْنَاكُم', transliteration: 'Wa-ith najjaynakum', translationEn: 'And when We delivered you', translationUr: 'اور جب نجات دی ہم نے تمہیں' },
@@ -490,58 +843,128 @@ Loophole 4: Armed rescue or militia breakout. No army, clan, or faction in the u
       { arabic: 'مِّن رَّبِّكُمْ', transliteration: 'min Rabbikum', translationEn: 'from your Lord', translationUr: 'تمہارے رب کی طرف سے' },
       { arabic: 'عَظِيمٌ', transliteration: '\'adheem', translationEn: 'immense / great', translationUr: 'بہت بڑی' }
     ],
-    tafseerUr: `📖 اب اللہ تعالیٰ بنی اسرائیل پر اپنے سب سے بڑے تاریخی احسانات کو ایک ایک کر کے یاد دلا رہے ہیں تاکہ ان کے دلوں سے ناشکری کا زنگ اترے اور وہ شکر گزار بنیں۔ سب سے پہلا احسان فرعون کی ظالمانہ اور خونی غلامی سے آزادی دلانا ہے۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۴۹
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ نَجَّيْنَاكُم مِّنْ آلِ فِرْعَوْنَ يَسُومُونَكُمْ سُوءَ الْعَذَابِ يُذَبِّحُونَ أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ ۚ وَفِي ذَٰلِكُم بَلَاءٌ مِّن رَّبِّكُمْ عَظِيمٌ
 
-- وَإِذْ نَجَّيْنَاكُم مِّنْ آلِ فِرْعَوْنَ (اور جب ہم نے تمہیں فرعون اور اس کے درباریوں سے نجات دی):
-مصر کے ظالم بادشاہ فرعون نے بنی اسرائیل کو کمتر ذات سمجھ کر صدیوں سے اپنا غلام بنا رکھا تھا۔ اللہ تعالیٰ نے حضرت موسیٰ علیہ السلام کے ذریعے انہیں اس ذلت سے عزت اور آزادی عطا فرمائی۔
+**ترجمہ:**
+**"اور یاد کرو جب ہم نے تمہیں فرعون کے لوگوں سے نجات دی جو تمہیں بدترین عذاب دیتے تھے، تمہارے بیٹوں کو ذبح کر ڈالتے تھے اور تمہاری عورتوں (بچیوں) کو زندہ چھوڑ دیتے تھے، اور اس میں تمہارے رب کی طرف سے بڑی سخت آزمائش (اور عظیم احسان) تھا۔"**
 
-- يَسُومُونَكُمْ سُوءَ الْعَذَابِ (وہ تمہیں بدترین عذاب دیتے تھے):
-'سَوْم' کا مطلب ہے کسی پر مسلسل ظلم مسلط رکھنا۔ وہ بنی اسرائیل سے جانوروں کی طرح سخت مشقت، گارا اینٹیں اٹھوانا، اور بلا معاوضہ بیگار کرواتے تھے اور ذرا سی غلطی پر کوڑوں سے مارتے تھے۔
+---
 
-- يُذَبِّحُونَ أَبْنَاءَكُمْ (وہ تمہارے بیٹوں کو بے رحمی سے ذبح کر ڈالتے تھے):
-فرعون کے کاہنوں اور نجومیوں نے پیشین گوئی کی تھی کہ بنی اسرائیل کے ہاں ایک ایسا لڑکا پیدا ہوگا جس کے ہاتھوں تیری سلطنت تباہ ہو جائے گی (یعنی حضرت موسیٰ علیہ السلام)۔ اس خوف سے ظالم فرعون نے سرکاری حکم جاری کر دیا کہ بنی اسرائیل کے ہاں جو بھی لڑکا پیدا ہو اس کا گلا کاٹ دیا جائے! ذرا سوچیے اس ماں باپ کے دل کی حالت کیا ہوتی ہوگی جن کا نومولود بچہ ان کی آنکھوں کے سامنے چھین کر ذبح کر دیا جاتا تھا!
+## 🌷 فرعون کا پس منظر اور بنی اسرائیل کی مظلومیت
+اللہ تعالیٰ اب بنی اسرائیل پر اپنے سب سے بڑے تاریخی احسانات کو ایک ایک کر کے تفصیل سے یاد دلانا شروع فرما رہا ہے تاکہ ان کے دلوں سے ناشکری کا زنگ دور ہو۔
+سب سے پہلا اور سب سے بڑا احسان: **فرعون کے خونی اور ظالمانہ شکنجے سے آزادی!**
+مصر کا بادشاہ 'فرعون' انتہائی متکبر، جابر اور سفاک حکمران تھا جس نے تکبر میں آ کر یہاں تک دعویٰ کر دیا تھا کہ: **"أَنَا رَبُّكُمُ الْأَعْلَى"** (میں تمہارا سب سے بڑا رب ہوں!)۔ اس نے بنی اسرائیل کو کمتر ذات سمجھ کر صدیوں سے اپنا غلام بنا رکھا تھا، ان سے پتھر تڑوانے، بھاری اینٹیں اٹھوانے اور اہرامِ مصر بنوانے کی مفت بیگار جانوروں کی طرح لی جاتی تھی۔
 
-- وَيَسْتَحْيُونَ نِسَاءَكُمْ (اور تمہاری بیٹیوں کو زندہ رکھتے تھے):
-بچیوں کو ذبح نہ کرنے کی وجہ کوئی رحم دلی نہیں تھی، بلکہ انہیں قبطیوں کی خدمت گزاری، خادماؤں اور لونڈیوں کے طور پر ذلیل کرنے کے لیے زندہ چھوڑا جاتا تھا، جو کہ غیرت مند قوم کے لیے موت سے بھی بدتر عذاب تھا۔
+---
 
-- وَفِي ذَٰلِكُم بَلَاءٌ مِّن رَّبِّكُمْ عَظِيمٌ (اور اس میں تمہارے رب کی طرف سے بڑی آزمائش تھی):
-لفظ 'بَلاء' کے عربی میں دو معنی ہوتے ہیں:
-۱. مصیبت اور آزمائش: فرعون کا یہ وحشیانہ ظلم بنی اسرائیل کے صبر کا بہت بڑا اور کڑا امتحان تھا۔
-۲. احسان اور انعام: اللہ کی طرف سے اس خونی جبڑے سے بحفاظت نکل جانا اللہ کا بہت عظیم احسان اور انعام تھا جس کا شکر ادا کرنا ان پر ہمیشہ لازم تھا۔
+## 🌷 "يَسُومُونَكُمْ سُوءَ الْعَذَابِ" — مسلسل اور دردناک ظلم
+عربی میں 'سَوْم' کا مطلب ہے کسی پر مسلسل اور بلا تعطل کوئی مصیبت مسلط رکھنا۔ وہ بنی اسرائیل پر ذلت آمیز ظلم ڈھاتے، انہیں کوڑوں سے پیٹتے اور انسانی حقوق پامال کرتے تھے۔
 
-[سوال: فرعون بنی اسرائیل کے لڑکوں کو ذبح اور لڑکیوں کو زندہ کیوں رکھتا تھا؟ | جواب: اپنی سلطنت کے زوال کے خوف سے لڑکوں کو قتل کرواتا تھا تاکہ وہ بغاوت نہ کر سکیں، اور لڑکیوں کو خادماؤں کی صورت میں ذلت آمیز غلامی کے لیے زندہ رکھتا تھا!]
+### ❓ سوال:
+**فرعون کون تھا اور اس نے بنی اسرائیل پر کس قسم کا ظلم مسلط کر رکھا تھا؟**
+👉 **مصر کا متکبر بادشاہ جس نے خدائی کا دعویٰ کیا اور بنی اسرائیل کو صدیوں تک ذلیل غلام بنائے رکھا!**
 
-[سوال: لفظ 'بَلاء' کے اس آیت میں کیا دو معنی مراد لیے جا سکتے ہیں؟ | جواب: ایک تو فرعون کے ظلم کا سخت ترین امتحان، اور دوسرا اس کے بعد اللہ کی طرف سے معجزانہ آزادی کا عظیم احسان!]
+[سوال: فرعون بنی اسرائیل کے ساتھ کیا سلوک کرتا تھا؟ | جواب: اس نے بنی اسرائیل کو بدترین غلام بنا رکھا تھا، سخت مشقت کرواتا اور ان پر دردناک عذاب مسلط رکھتا تھا!]
 
-✨ دل کو چھو لینے والا سبق: آزادی، امن اور اولاد کی حفاظت اللہ کی بہت عظیم نعمتیں ہیں۔ انسان جب صدیوں کی غلامی اور اذیت سے نکل کر اللہ کے فضل سے امن پاتا ہے تو اس کا فرض ہے کہ وہ ہمیشہ اللہ کا فرمانبردار بن کر زندگی گزارے!`,
-    tafseerEn: `📖 Allah now recounts the specific miracles and historical milestones of deliverance granted to the Israelites, beginning with their emancipation from the horrific genocide of the Egyptian Pharaoh.
+---
 
-Let us explore the gentle, scholarly, and clear word-by-word meaning:
+## 🌷 "يُذَبِّحُونَ أَبْنَاءَكُمْ" — نومولود بیٹوں کا بے رحمانہ قتلِ عام
+فرعون کے نجومیوں اور کاہنوں نے اسے خواب کی تعبیر بتاتے ہوئے کہا تھا کہ بنی اسرائیل کے ہاں ایک ایسا لڑکا پیدا ہوگا جس کے ہاتھوں تیری سلطنت تباہ و برباد ہو جائے گی (یعنی حضرت موسیٰ علیہ السلام)۔
+اس خبر پر فرعون خوف اور پاگل پن میں مبتلا ہو گیا اور اس نے سرکاری قانون نافذ کر دیا کہ بنی اسرائیل کے ہر گھر پر فوجی پہرہ بٹھاؤ، اور جو بھی نومولود لڑکا پیدا ہو، اس کا گلا فوری طور پر چھری سے کاٹ دیا جائے!
+ذرا اس مظلوم ماں اور باپ کے دل کا تصور کیجیے جس کی آنکھوں کے سامنے اس کا پھول جیسا نومولود بچہ چھین کر ذبح کر دیا جاتا تھا! یہ نسل کشی کا بدترین تاریخی ظلم تھا۔
 
-- وَإِذْ نَجَّيْنَاكُم مِّنْ آلِ فِرْعَوْنَ (Wa-ith najjaynakum min Aali Fir'awn - And when We delivered you from the people of Pharaoh):
-The Israelites lived as an oppressed underclass in Egypt, reduced to state slaves. Through Prophet Musa (Moses, peace be upon him), Allah shattered the chains of dynastic tyranny and restored their dignity.
+### ❓ سوال:
+**فرعون بنی اسرائیل کے لڑکوں کو کیوں ذبح کرواتا تھا؟**
+👉 **اپنی بادشاہت کے زوال کے خوف سے، تاکہ کوئی لڑکا بڑا ہو کر اس کی حکومت کو ختم نہ کر دے!**
 
-- يَسُومُونَكُمْ سُوءَ الْعَذَابِ (Yasoomoonakum soo'al-'athab - Subjecting you to agonizing torment):
-'Sawm' denotes continual, systematic infliction. They were forced into grueling unpaid manual labor, quarrying stone, and building monument cities under the sting of overseers' whips.
+---
 
-- يُذَبِّحُونَ أَبْنَاءَكُمْ (Yuthabbihoona abna'akum - Slaughtering your newborn sons):
-Pharaoh's court astrologers warned that a Hebrew boy would rise to destroy his tyrannical empire. In psychotic panic, Pharaoh decreed state infanticide—every newborn male child born to an Israelite family was to be executed. Imagine the horror of parents watching state guards wrench their infant boys away to be butchered before their eyes!
+## 🌷 "وَيَسْتَحْيُونَ نِسَاءَكُمْ" — لڑکیوں کو زندہ چھوڑنے کی چھپی ہوئی ذلت
+لڑکیوں اور بچیوں کو زندہ چھوڑنا کسی رحم دلی کی وجہ سے نہیں تھا، بلکہ انہیں مصریوں کے گھروں میں تاحیات خادماؤں اور لونڈیوں کے طور پر ذلیل کرنے کے لیے زندہ رکھا جاتا تھا۔ غیرت مند انسان کے لیے اپنی بیٹیوں کو نسل در نسل باندی اور خادمہ دیکھنا موت سے بھی زیادہ کڑوا عذاب تھا۔
 
-- وَيَسْتَحْيُونَ نِسَاءَكُمْ (Wa yastahyoona nisa'akum - Keeping your female children alive):
-Female babies were spared not out of mercy, but for generational servitude, domestic humiliation, and maidservancy in Egyptian households—a torment often felt as more agonizing to parental honor than death itself.
+---
 
-- وَفِي ذَٰلِكُم بَلَاءٌ مِّن رَّبِّكُمْ عَظِيمٌ (Wa fee thalikum bala'un min Rabbikum 'adheem - And in that was an immense trial from your Lord):
-In classical Arabic, the word 'Bala'' carries dual significance:
-1. Tremendous Tribulation: Enduring generational slaughter and dehumanization was a grueling trial of faith and resilience.
-2. Immense Blessing: Divine intervention delivering them safely from the jaws of a superpower was a staggering grace demanding eternal gratitude.
+## 🌷 "وَفِي ذَٰلِكُم بَلَاءٌ مِّن رَّبِّكُمْ عَظِيمٌ" — لفظ 'بَلاء' کی دوہری حکمت
+عربی زبان میں لفظ 'بَلاء' کے دو عظیم معنی ہوتے ہیں:
+۱. **سخت ترین آزمائش و امتحان:** فرعون کا یہ خونی ظلم بنی اسرائیل کے صبر اور ایمان کا صدیوں پر محیط کڑا امتحان تھا۔
+۲. **عظیم احسان و نعمت:** حضرت موسیٰ علیہ السلام کے ذریعے اس بھیانک موت کے پنجے سے صحیح سلامت نجات مل جانا اللہ کا ایسا عظیم احسان تھا جس کا شکر تا قیامت واجب تھا۔
 
-[QUESTION: Why did Pharaoh order the slaughter of Israelite baby boys while sparing the girls? | ANSWER: Out of paranoia that an Israelite boy would overthrow his dynasty, while the girls were preserved for generational domestic servitude and humiliation!]
+### ❓ سوال:
+**لفظ 'بَلاء' کے اس آیت میں کیا دو گہرے معنی مراد ہیں؟**
+👉 **فرعون کے ظلم کا سخت امتحان، اور پھر اللہ تعالیٰ کی طرف سے معجزانہ آزادی کا عظیم احسان!**
 
-[QUESTION: What dual meaning does the word 'Bala'' hold in this context? | ANSWER: It signifies both the agonizing test of Pharaonic oppression and the supreme blessing of miraculous liberation from Allah!]
+[سوال: اس آیت میں لفظ 'بلاء' کن دو معانی میں آتا ہے؟ | جواب: فرعون کے ظلم کی کڑی آزمائش، اور اس سے معجزانہ خلاصی کا عظیم الشان الٰہی احسان!]
 
-✨ Life's Vital Takeaway: Freedom from oppression and the safety of one's family are precious divine gifts. Whenever Allah rescues you from helplessness, let your heart overflow with sincere devotion and practical obedience!`
+---
+
+# 🌼 چھوٹا سبق
+آیت ۴۹ ہمیں سکھاتی ہے کہ ظلم کی رات چاہے جتنی بھی لمبی اور بھیانک ہو، اللہ مظلوموں کو کبھی نہیں بھولتا اور اس کی نصرت ضرور آتی ہے۔ آزادی، امن اور بچوں کی حفاظت اللہ تعالیٰ کے بے بہا انعامات ہیں جن کا ہر لمحہ شکر ادا کرنا چاہیے۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں اپنے گھر، بچوں اور ملک کے امن و آزادی پر اللہ تعالیٰ کا دل کی گہرائیوں سے شکر ادا کرتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 49
+
+### وَإِذْ نَجَّيْنَاكُم مِّنْ آلِ فِرْعَوْنَ يَسُومُونَكُمْ سُوءَ الْعَذَابِ يُذَبِّحُونَ أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ ۚ وَفِي ذَٰلِكُم بَلَاءٌ مِّن رَّبِّكُمْ عَظِيمٌ
+
+**Meaning:**
+**“And [recall] when We delivered you from the people of Pharaoh, who were afflicting you with horrific torment, slaughtering your sons and keeping your women alive. And in that was a great trial from your Lord.”**
+
+---
+
+## 🌷 Historical Context: The Horrors of Pharaonic Tyranny
+Allah now recounts the crowning milestones of His divine deliverance to dissolve stubbornness and awaken deep gratitude in the hearts of Bani Isra'il.
+The very first and greatest miracle: **Emancipation from Pharaoh’s murderous genocide!**
+The Pharaoh (*Fir'awn*) of Egypt was a megalomaniacal tyrant who had reached such depths of arrogance that he proclaimed: **"I am your greatest lord!"** (Ana Rabbukumu al-A'la). He treated the Israelites as an inferior underclass, forcing them into generational state slavery—hewing stone, dragging colossal bricks, and constructing monuments under the sting of overseers' whips.
+
+---
+
+## 🌷 "Afflicting You with Horrific Torment" (Yasoomoonakum Soo'al-'Adhab)
+In Arabic, *Sawm* denotes relentless, systematic infliction of misery without pause. They were stripped of dignity, subjected to grueling unpaid manual labor, and beaten without mercy.
+
+### ❓ Question:
+**Who was Pharaoh and how did he treat the Children of Israel?**
+👉 **The arrogant king of Egypt who claimed divinity and kept the Israelites in brutal generational slavery!**
+
+[QUESTION: How did Pharaoh oppress the Israelites in Egypt? | ANSWER: He subjected them to grueling unpaid manual labor, horrific tortures, and state-sanctioned dehumanization!]
+
+---
+
+## 🌷 "Slaughtering Your Sons" (Yuthabbihoona Abna'akum) — State Infanticide
+Pharaoh’s court astrologers warned him that a Hebrew boy would rise within the Israelites who would bring about the utter destruction of his empire (Prophet Musa, peace be upon him).
+Seized by paranoid fury, Pharaoh issued a horrific decree: station guards at every Israelite household, and the moment a baby boy was born, immediately slit his throat!
+Imagine the unimaginable anguish of parents watching armed soldiers violently tear their newborn baby boys from their cradles to be butchered before their eyes. It remains one of the darkest atrocities in ancient history.
+
+### ❓ Question:
+**Why did Pharaoh order the slaughter of Israelite baby boys?**
+👉 **Out of paranoia that a boy would overthrow his tyrannical dynasty!**
+
+---
+
+## 🌷 "And Keeping Your Women Alive" (Wa Yastahyoona Nisa'akum) — Generational Humiliation
+Female infants were spared not out of mercy, but for permanent domestic servitude and generational humiliation in Egyptian households—a fate often felt by honorable families as more agonizing than death itself.
+
+---
+
+## 🌷 "And in That Was a Great Trial from Your Lord" (Bala'un Min Rabbikum 'Adheem)
+In classical Qur'anic Arabic, the word *Bala'* holds a dual significance:
+1. **Tremendous Tribulation:** Enduring generational slaughter and enslavement was a crushing test of patience and faith.
+2. **Immense Blessing:** Deliverance through Prophet Musa from the jaws of a superpower was an astounding divine gift demanding eternal gratitude.
+
+### ❓ Question:
+**What two profound meanings are carried by the word 'Bala'' in this verse?**
+👉 **The excruciating trial of Pharaoh’s oppression, and the miraculous blessing of liberation by Allah!**
+
+[QUESTION: What dual meaning does 'Bala'' carry in Ayah 49? | ANSWER: Both the painful test of Pharaonic cruelty and the supreme blessing of miraculous divine deliverance!]
+
+---
+
+# 🌼 Golden Lesson
+Ayah 49 teaches us that no matter how long the dark night of tyranny persists, Allah never abandons the oppressed. Deliverance always arrives at the appointed time. Freedom, the safety of our children, and peaceful homes are priceless divine gifts that demand continuous gratitude.
+
+### 🌟 Ask Yourself:
+**Do I thank Allah every day for the priceless gifts of freedom, safety, and the protection of my family?**`
   },
   50: {
     arabic: 'وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ فَأَنجَيْنَاكُمْ وَأَغْرَقْنَا آلَ فِرْعَوْنَ وَأَنتُمْ تَنظُرُونَ',
@@ -557,63 +980,157 @@ In classical Arabic, the word 'Bala'' carries dual significance:
       { arabic: 'وَأَنتُمْ', transliteration: 'wa antum', translationEn: 'while you', translationUr: 'اور تم' },
       { arabic: 'تَنظُرُونَ', transliteration: 'tanthuroon', translationEn: 'were looking on / witnessing', translationUr: 'اپنی آنکھوں سے دیکھ رہے تھے' }
     ],
-    tafseerUr: `📖 یہ تاریخِ انسانی کا وہ محیر العقول اور یادگار معجزہ ہے جس میں ظالم کی طاقت کو مٹی میں ملا دیا گیا اور مظلوموں کو غیب سے فتح عطا ہوئی۔ جب تمام اسباب ختم ہو گئے تو اللہ کا حکم نافذ ہوا!
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۰
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ فَأَنجَيْنَاكُمْ وَأَغْرَقْنَا آلَ فِرْعَوْنَ وَأَنتُمْ تَنظُرُونَ
 
-- وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ (اور جب ہم نے تمہاری خاطر سمندر کو پھاڑ ڈالا):
-جب حضرت موسیٰ علیہ السلام بنی اسرائیل کو لے کر راتوں رات مصر سے نکلے، تو صبح کے وقت وہ بحیرہ قلزم (بحیرہ احمر) کے کنارے پہنچ گئے۔ آگے بپھرا ہوا گہرا سمندر تھا اور پیچھے سے فرعون اپنے گھڑ سواروں، رتھوں اور خونی لشکر کے ساتھ آپہنچا۔ بنی اسرائیل خوف سے چیخ اٹھے: "إِنَّا لَمُدْرَكُونَ" (ہم تو پکڑے گئے، مارے گئے!)۔ لیکن حضرت موسیٰ علیہ السلام کے توحید کے ایمان نے چٹان کی طرح جواب دیا: "كَلَّا إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ" (ہرگز نہیں! میرا رب میرے ساتھ ہے، وہ مجھے ضرور راستہ دکھائے گا!)۔ اللہ نے فرمایا: اپنی لاٹھی سمندر پر مارو! لاٹھی لگتے ہی سمندر پھٹ گیا اور بارہ قبیلوں کے لیے بارہ خشک راستے بن گئے، اور پانی کی دیواریں اونچے پہاڑوں کی طرح کھڑی ہو گئیں۔
+**ترجمہ:**
+**"اور یاد کرو جب ہم نے تمہاری خاطر سمندر کو پھاڑ دیا، پس ہم نے تمہیں بچا لیا اور فرعون کے لوگوں کو غرق کر دیا اور تم اپنی آنکھوں سے دیکھ رہے تھے۔"**
 
-- فَأَنجَيْنَاكُمْ (پس ہم نے تمہیں مکمل طور پر بچا لیا):
-بنی اسرائیل سکون اور حفاظت کے ساتھ سمندر کے اس پار پہنچ گئے۔
+---
 
-- وَأَغْرَقْنَا آلَ فِرْعَوْنَ (اور ہم نے فرعون کے لشکر کو غرق کر دیا):
-فرعون نے جب راستے دیکھے تو تکبر میں اپنے لشکر کو ان راستوں میں اتار دیا۔ جب سارا لشکر عین سمندر کے بیچ میں پہنچا تو اللہ کے حکم سے سمندر کی دیواریں آپس میں ٹکرا گئیں اور چند لمحوں میں فرعون اور اس کا پورا متکبر لشکر غرقاب ہو گیا۔
+## 🌷 تاریخِ انسانی کا سب سے بڑا اور محیر العقول معجزاتی منظر
+یہ تاریخ کا وہ عظیم اور یادگار ترین دن تھا جب انسانی اسباب اور ظاہری طاقتیں بالکل ختم ہو گئیں، اور اللہ تعالیٰ کی قدرتِ کاملہ کا ایسا جلال ظاہر ہوا جس نے مظلوموں کو غیب سے فتح عطا کی اور وقت کے سب سے متکبر فرعون کو غرقاب کر کے نشانِ عبرت بنا دیا!
 
-- وَأَنتُمْ تَنظُرُونَ (اور تم اپنی آنکھوں سے یہ سب کچھ دیکھ رہے تھے):
+---
+
+## 🌷 آگے بپھرا ہوا سمندر، پیچھے خونخوار لشکر!
+حضرت موسیٰ علیہ السلام اللہ کے حکم سے بنی اسرائیل کو لے کر رات کے وقت مصر سے نکلے۔ صبح ہوتے ہی وہ بحیرہ قلزم (ریڈ سی) کے کنارے پہنچ گئے۔
+اگلا منظر لرزہ خیز تھا: آگے گہرا، بپھرا ہوا لہریں مارتا سمندر تھا جس کو پار کرنے کی کوئی کشتی نہ تھی۔ اور پیچھے مڑ کر دیکھا تو فرعون اپنے لاکھوں کے لوہے میں ڈوبے ہوئے لشکر، تیز رفتار گھوڑوں اور رتھوں کے ساتھ سر پر پہنچ چکا تھا۔
+بنی اسرائیل موت کو سامنے دیکھ کر خوف سے چیخ اٹھے: **"إِنَّا لَمُدْرَكُونَ"** (ہم تو پکڑے گئے، آگے سمندر میں ڈوبیں گے یا پیچھے سے تلواروں سے کاٹ ڈالے جائیں گے!)۔
+
+### ❓ سوال:
+**جب بنی اسرائیل سمندر کے کنارے پہنچے اور پیچھے فرعون کا لشکر دیکھا، تو وہ کیا بول اٹھے؟**
+👉 **"ہم تو پکڑے گئے اور مارے گئے!"**
+
+---
+
+## 🌷 حضرت موسیٰ علیہ السلام کا چٹان جیسا ایمان: "كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ"
+اس انتہائی نازک گھڑی میں اللہ کے سچے نبی حضرت موسیٰ علیہ السلام کے توحید کے ایمان نے چٹان کی طرح جواب دیا:
+**"كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ"**
+**(ہرگز نہیں! بے شک میرا رب میرے ساتھ ہے، وہ مجھے ضرور راستہ دکھائے گا!)**
+سبحان اللہ! یہ تھا اللہ پر وہ کامل اور سچا بھروسہ جس کے سامنے سمندر بھی راستہ دینے پر مجبور ہو گیا!
+
+### ❓ سوال:
+**قوم کی مایوسی پر حضرت موسیٰ علیہ السلام نے کیا پر اعتماد اور ایمان افروز جواب دیا؟**
+👉 **"ہرگز نہیں! بے شک میرا رب میرے ساتھ ہے، وہ مجھے ضرور راستہ دکھائے گا!"**
+
+[سوال: سمندر کے کنارے حضرت موسیٰ علیہ السلام نے کیا تاریخی جملہ فرمایا تھا؟ | جواب: "ہرگز نہیں! بے شک میرا رب میرے ساتھ ہے وہ مجھے ضرور راستہ دکھائے گا!"]
+
+---
+
+## 🌷 "وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ" — لاٹھی لگی اور سمندر پھٹ گیا!
+اللہ تعالیٰ کی وحی نازل ہوئی: **"اے موسیٰ! اپنی لاٹھی سمندر پر مارو!"**
+جیسے ہی لاٹھی پانی پر لگی، سمندر لرز اٹھا اور چشمِ زدن میں پھٹ گیا۔ بنی اسرائیل کے بارہ قبیلوں کے لیے بارہ خشک اور کشادہ راستے بن گئے! اور دونوں طرف پانی کی دیواریں فلک بوس پہاڑوں کی طرح کھڑی ہو گئیں (**كَالطَّوْدِ الْعَظِيمِ**)! بنی اسرائیل سکون اور حفاظت سے سمندر پار کر گئے۔
+
+---
+
+## 🌷 "وَأَغْرَقْنَا آلَ فِرْعَوْنَ" — متکبر فرعون کا عبرتناک انجام
+فرعون نے جب سمندر میں خشک راستے دیکھے تو اپنے تکبر میں لشکر کو ان راستوں میں اتار دیا۔ جب فرعون کا آخری سپاہی بھی سمندر کے عین بیچ پہنچ گیا اور بنی اسرائیل بخیریت دوسرے کنارے پر اتر گئے، تو اللہ تعالیٰ نے پانی کو حکم دیا: **"مل جاؤ!"**
+پانی کی دونوں فلک بوس دیواریں آپس میں ٹکرا گئیں اور چند لمحوں میں فرعون، اس کے کمانڈر، رتھ اور سارا لشکر غرقاب ہو گئے۔ مرتے وقت فرعون نے توبہ کی کوشش کی مگر اس کی جان کنی کے وقت کی توبہ مسترد کر دی گئی۔
+
+---
+
+## 🌷 "وَأَنتُمْ تَنظُرُونَ" — اپنی آنکھوں سے دیکھنے کی عظیم حکمتیں
 اللہ تعالیٰ نے بنی اسرائیل کو ساحل پر کھڑے ہو کر اپنے جانی دشمن کو غرق ہوتے اپنی آنکھوں سے دکھایا تاکہ:
-۱. ان کے دلوں سے فرعون کا صدیوں پرانا خوف اور رعب ہمیشہ کے لیے نکل جائے۔
-۲. انہیں یقین آ جائے کہ ظالم مر چکا ہے تاکہ دوبارہ خوفزدہ نہ ہوں۔
-۳. وہ اللہ کی قدرتِ کاملہ کو دیکھ کر شکر اور سجدۂ شکر میں گر جائیں۔
-(یہ عظیم واقعہ ۱۰ محرم یعنی یومِ عاشورہ کو پیش آیا تھا، جس کے شکرانے میں نبی کریم ﷺ نے خود بھی روزہ رکھا اور مسلمانوں کو بھی عاشورہ کا روزہ رکھنے کی ترغیب دی)۔
+۱. **صدیوں کا خوف نکل جائے:** صدیوں کی غلامی سے دلوں میں بیٹھا ہوا فرعون کا رعب جڑ سے اکھڑ جائے۔
+۲. **پختہ یقین ہو جائے:** کہ ظالم مر چکا ہے تاکہ دوبارہ کبھی اس کا خوف نہ رہے۔
+۳. **وہ سجدۂ شکر میں گر جائیں!**
 
-[سوال: سمندر کے کنارے بنی اسرائیل کے مایوس ہونے پر حضرت موسیٰ علیہ السلام نے کیا پر اعتماد جواب دیا تھا؟ | جواب: آپ نے فرمایا: "ہرگز نہیں! بے شک میرا رب میرے ساتھ ہے وہ مجھے راستہ دکھائے گا!"]
+### 🌟 یومِ عاشورہ (۱۰ محرم) کا شکرانہ
+یہ عظیم فتح **۱۰ محرم (یومِ عاشورہ)** کو ہوئی تھی۔ جب نبی کریم ﷺ مدینہ منورہ تشریف لائے اور دیکھا کہ یہودی اس دن شکرانے کا روزہ رکھتے ہیں، تو آپ ﷺ نے فرمایا: **"ہم موسیٰ (علیہ السلام) کے زیادہ حقدار ہیں۔"** چنانچہ آپ ﷺ نے خود بھی عاشورہ کا روزہ رکھا اور امت کو بھی شکرانے کا روزہ رکھنے کی ترغیب دی۔
 
-[سوال: اللہ تعالیٰ نے فرعون کی ہلاکت بنی اسرائیل کو آنکھوں کے سامنے کیوں دکھائی؟ | جواب: تاکہ ان کے دلوں سے فرعون کا خوف جڑ سے ختم ہو جائے، اطمینان نصیب ہو، اور وہ اللہ کی قدرت کا شکر ادا کریں!]
+### ❓ سوال:
+**اللہ نے فرعون کے غرق ہونے کا منظر بنی اسرائیل کو اپنی آنکھوں سے کیوں دکھایا؟**
+👉 **تاکہ ان کے دلوں سے فرعون کا خوف ہمیشہ کے لیے مٹ جائے اور وہ سجدۂ شکر ادا کریں!**
 
-✨ دل کو چھو لینے والا سبق: جب زندگی میں آگے سمندر ہو اور پیچھے فرعون جیسے مسائل، تب بھی مایوس مت ہونا! جس رب نے موسیٰ علیہ السلام کے لیے پانی کو راستے میں بدل دیا تھا، وہ رب آج بھی تمہارے لیے بند راستوں کو کھولنے پر قادر ہے!` ,
-    tafseerEn: `📖 This verse chronicles one of the most awe-inspiring miracles in human history—the day divine intervention overturned human military power, liberating the oppressed and drowning the arrogant tyrant.
+[سوال: سمندر پھٹنے کا تاریخی واقعہ کس دن پیش آیا اور اس دن کیا مستحب عمل ہے؟ | جواب: یہ واقعہ ۱۰ محرم (یوم عاشورہ) کو پیش آیا، اور اس کے شکرانے میں روزہ رکھنا سنتِ نبوی ہے!]
 
-Let us explore the gentle, scholarly, and clear word-by-word meaning:
+---
 
-- وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ (Wa-ith faraqna bikumu al-bahr - And when We parted the sea for you):
-Trapped at the shores of the Red Sea at dawn, the Israelites saw the surging waves ahead and Pharaoh's roaring war chariots behind. In helpless panic, they cried out: "Indeed, we are overtaken!" (Inna lamudrakoon).
-Prophet Musa stood as a beacon of crystalline certainty: "Never! Indeed, with me is my Lord; He will guide me!" (Kalla! Inna ma'iya Rabbee sayahdeen).
-Allah commanded Musa to strike the waters with his staff. The sea instantly split into twelve dry pathways flanked by towering liquid walls like massive mountains ('Kat-Tawdil-'Azeem').
+# 🌼 چھوٹا سبق
+آیت ۵۰ ہمیں سکھاتی ہے کہ جب زندگی میں آگے سمندر اور پیچھے فرعون جیسی بلائیں گھیر لیں، تب بھی ناامید مت ہونا! جس رب نے موسیٰ علیہ السلام کے لیے سمندر کے سینے سے راستے نکال دیے تھے، وہی رب آج بھی ہمارے بند راستوں کو کھولنے اور مشکلات کو آسان کرنے پر پوری قدرت رکھتا ہے۔
 
-- فَأَنجَيْنَاكُمْ (Fa-anjaynakum - So We rescued you):
-The millions of Israelites marched safely across the dry seabed to the opposite shore.
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں مشکل ترین حالات میں مایوس ہونے کے بجائے حضرت موسیٰ علیہ السلام کی طرح اپنے رب کی رحمت اور قدرت پر کامل یقین رکھتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 50
 
-- وَأَغْرَقْنَا آلَ فِرْعَوْنَ (Wa aghraqna Aala Fir'awn - And We drowned the people of Pharaoh):
-Blinded by hubris, Pharaoh drove his entire army into the parted seabed. The instant the last oppressor entered and the Israelites were safe, Allah commanded the waters to collapse, submerging Pharaoh, his elite commanders, and his cavalry beneath the waves.
+### وَإِذْ فَرَقْنَا بِكُمُ الْبَحْرَ فَأَنجَيْنَاكُمْ وَأَغْرَقْنَا آلَ فِرْعَوْنَ وَأَنتُمْ تَنظُرُونَ
 
-- وَأَنتُمْ تَنظُرُونَ (Wa antum tanthuroon - While you were looking on):
-Why did Allah have them witness this execution of justice with their own eyes?
-1. Psychological Closure: To permanently cure the trauma and fear ingrained by centuries of slavery.
-2. Absolute Certainty: To verify that the tyrant was genuinely dead so they would never again tremble in fear of his return.
-3. Spiritual Gratitude: To gaze in awe at divine omnipotence and fall prostrate in adoration.
-(This historic victory occurred on the 10th of Muharram—the Day of 'Ashura. Prophet Muhammad ﷺ fasted on this day in gratitude to Allah and recommended believers to fast it as well).
+**Meaning:**
+**“And [recall] when We parted the sea for you and saved you and drowned the people of Pharaoh while you were looking on.”**
 
-[QUESTION: What did Prophet Musa say when his people panicked at the edge of the Red Sea? | ANSWER: He proclaimed with absolute faith: "Never! Indeed, with me is my Lord; He will guide me!"]
+---
 
-[QUESTION: Why did Allah grant the Israelites the opportunity to witness the drowning of Pharaoh with their own eyes? | ANSWER: To remove all lingering psychological fear of their former master and to witness the undeniable fulfillment of divine justice!]
+## 🌷 One of the Greatest Miracles in Human History
+This verse chronicles the awe-inspiring milestone when human calculations were exhausted, and divine omnipotence intervened in the physical universe: liberating the defenseless oppressed from the jaws of extermination and permanently drowning history’s most arrogant tyrant in the depths of the sea!
 
-✨ Life's Vital Takeaway: When you face an impossible ocean ahead and overwhelming difficulties behind, hold firm to your faith. The Lord who split the Red Sea for Moses can carve a way through the impossible for you today!`
+---
+
+## 🌷 The Raging Sea Ahead, The Bloodthirsty Army Behind!
+By Allah’s divine command, Prophet Musa (Moses, peace be upon him) guided the Israelites out of Egypt under the cover of night. By dawn, they arrived at the shores of the Red Sea.
+The sight before them was terrifying: ahead lay deep, roaring oceanic waves with no ships in sight; and looking behind, Pharaoh approached at breakneck speed with an army of hundreds of thousands of iron-clad soldiers, fast cavalry, and war chariots.
+Staring directly into the face of death, the Israelites panicked and cried out: **"Indeed, we are overtaken!"** (*Inna lamudrakoon*).
+
+### ❓ Question:
+**What did the Israelites panic and cry out when trapped between the sea and Pharaoh’s army?**
+👉 **“Indeed, we are overtaken and destroyed!”**
+
+---
+
+## 🌷 Prophet Musa's Unshakeable Faith: "Never! Indeed, My Lord Is with Me!"
+At that petrifying moment of near-despair, Prophet Musa stood firm as a mountain of pure Monotheistic certainty (*Tawheed*), proclaiming:
+**"كَلَّا ۖ إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ"**
+**(“Never! Indeed, with me is my Lord; He will surely guide me!”)**
+SubhanAllah! Such was the sublime conviction that compelled the very ocean to yield a highway!
+
+### ❓ Question:
+**What unforgettable declaration of faith did Prophet Musa give when his people fell into panic?**
+👉 **“Never! Indeed, with me is my Lord; He will surely guide me!”**
+
+[QUESTION: What did Prophet Musa say at the edge of the Red Sea? | ANSWER: He proclaimed with absolute certainty: "Never! Indeed, with me is my Lord; He will surely guide me!"]
+
+---
+
+## 🌷 "We Parted the Sea for You" (Faraqna Bikumu Al-Bahr) — The Strike of the Staff
+The divine revelation descended: **“Strike the sea with your staff!”**
+The moment the wooden staff touched the water, the Red Sea split apart. Twelve completely dry, wide pathways formed for the twelve tribes of Israel! Towering liquid walls stood suspended on either side like massive mountains (*Kat-Tawdil-'Azeem*)! The millions of Israelites crossed safely to the opposite shore.
+
+---
+
+## 🌷 "And We Drowned the Host of Pharaoh" (Wa Aghraqna Aala Fir'awn)
+Blinded by haughtiness, Pharaoh drove his entire cavalry into the dry seabed. When the last oppressor entered the waters and the Israelites were completely safe on dry ground, Allah commanded the waters: **“Collapse!”**
+The mountainous walls of water crashed down, instantly submerging Pharaoh, his elite generals, and his legions. In his dying gasps, Pharaoh attempted to repent, but deathbed repentance was rejected.
+
+---
+
+## 🌷 "While You Were Looking On" (Wa Antum Tanthuroon) — The Profound Wisdom of Witnessing
+Why did Allah have them witness this execution of divine justice with their own eyes from the shore?
+1. **Psychological Healing:** To forever purge the trauma, fear, and inferiority complex ingrained by centuries of slavery.
+2. **Absolute Certainty:** To verify beyond doubt that the tyrant was genuinely dead so they would never again tremble in fear of his return.
+3. **Spontaneous Prostration of Gratitude!**
+
+### 🌟 The Day of 'Ashura (10th of Muharram)
+This miraculous liberation occurred on the **10th of Muharram (the Day of 'Ashura)**. When Prophet Muhammad ﷺ arrived in Madinah and found the Jewish community fasting in gratitude, he proclaimed: **“We have more right to Musa than you.”** The Prophet ﷺ fasted on this day and encouraged believers to fast as well in thanksgiving to Allah.
+
+### ❓ Question:
+**Why did Allah let the Israelites witness the drowning of Pharaoh with their own eyes?**
+👉 **To permanently eradicate the fear of Pharaoh from their hearts and inspire prostrations of gratitude!**
+
+[QUESTION: On which historic day did the parting of the sea take place? | ANSWER: On the 10th of Muharram (Day of 'Ashura), which is commemorated by a voluntary fast of gratitude!]
+
+---
+
+# 🌼 Golden Lesson
+Ayah 50 teaches us that when you face an impossible ocean ahead and terrifying difficulties behind, never give up hope in Allah. The Lord who split the Red Sea for Moses is capable of carving a way out of every impossible situation for you today.
+
+### 🌟 Ask Yourself:
+**In my moments of crisis, do I collapse into panic, or do I trust with my whole heart that Allah will guide and protect me?**`
   },
   51: {
     arabic: 'وَإِذْ وَاعَدْنَا مُوسَىٰ أَرْبَعِينَ لَيْلَةً ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ وَأَنتُمْ ظَالِمُونَ',
-    translationUr: 'اور یاد کرو جب ہم نے موسیٰ (علیہ السلام) سے چالیس راتوں کا وعدہ فرمایا، پھر تم نے ان کے پیچھے بچھڑے کو (معبود) بنا لیا اور تم سراسر ظالم تھے۔',
-    translationEn: 'And remember when We made a promise with Moses for forty nights. Then you made a baby cow (a calf) to worship after he left, and you were doing great wrong.',
+    translationUr: 'اور یاد کرو جب ہم نے موسیٰ (علیہ السلام) سے چالیس راتوں کا وعدہ فرمایا، پھر تم نے ان کے پیچھے بچھڑے کو (معبود) بنا لیا اور تم سخت ظالم تھے۔',
+    translationEn: 'And remember when We made a promise with Moses for forty nights. Then you made a golden calf to worship after he left, and you were doing great wrong.',
     words: [
       { arabic: 'وَإِذْ', transliteration: 'Wa-ith', translationEn: 'And remember when', translationUr: 'اور یاد کرو جب' },
       { arabic: 'وَاعَدْنَا', transliteration: 'wa\'adna', translationEn: 'We promised / made an appointment', translationUr: 'ہم نے وعدہ فرمایا' },
@@ -625,49 +1142,142 @@ Why did Allah have them witness this execution of justice with their own eyes?
       { arabic: 'الْعِجْلَ', transliteration: 'al-\'ijla', translationEn: 'the calf (baby cow)', translationUr: 'بچھڑے کو' },
       { arabic: 'مِن بَعْدِهِ', transliteration: 'min ba\'dihi', translationEn: 'after he left', translationUr: 'ان کے پیچھے (کوہِ طور جانے کے بعد)' },
       { arabic: 'وَأَنتُمْ', transliteration: 'wa antum', translationEn: 'while you', translationUr: 'اور تم' },
-      { arabic: 'ظَالِمُونَ', transliteration: 'thalimoon', translationEn: 'were doing great wrong', translationUr: 'ظالم تھے (حق تلفی کرنے والے)' }
+      { arabic: 'ظَالِمُونَ', transliteration: 'thalimoon', translationEn: 'were doing great wrong / unjust', translationUr: 'ظالم تھے (حق تلفی کرنے والے)' }
     ],
-    tafseerUr: `📖 بنی اسرائیل کو فرعون سے آزادی دلانے کے بعد اللہ تعالیٰ نے چاہا کہ ان کی زندگی کو سنوارنے کے لیے ایک مکمل ضابطۂ حیات اور آسمانی کتاب (تورات) عطا فرمائی جائے۔ اس مقصد کے لیے حضرت موسیٰ علیہ السلام کو کوہِ طور پر بلایا گیا۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۱
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ وَاعَدْنَا مُوسَىٰ أَرْبَعِينَ لَيْلَةً ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ وَأَنتُمْ ظَالِمُونَ
 
-- وَإِذْ وَاعَدْنَا مُوسَىٰ أَرْبَعِينَ لَيْلَةً (اور جب ہم نے موسیٰ علیہ السلام سے چالیس راتوں کا وعدہ فرمایا):
-اللہ تعالیٰ نے حضرت موسیٰ علیہ السلام کو کوہِ طور (Mount Sinai) پر بلایا تاکہ وہ وہاں ۴۰ دن اور رات روزے رکھیں، اللہ کی عبادت کریں اور تورات کے مقدس تختے وصول کریں۔
+**ترجمہ:**
+**"اور یاد کرو جب ہم نے موسیٰ (علیہ السلام) سے چالیس راتوں کا وعدہ فرمایا، پھر تم نے ان کے پیچھے بچھڑے کو (معبود) بنا لیا اور تم سخت ظالم تھے۔"**
 
-- ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ (پھر تم نے ان کے جانے کے بعد بچھڑے کو پوجنا شروع کر دیا):
-حضرت موسیٰؑ کی چند دن کی غیر موجودگی میں بنی اسرائیل نے ایک ہولناک غلطی کی! 'سامری' نامی منافق نے لوگوں کے سونے کے زیورات پگھلا کر ایک سونے کا بچھڑا (گائے کا چھوٹا بچہ) بنایا۔ جب ہوا اس کے اندر سے گزرتی تو وہ ایک سیٹی جیسی عجیب آواز نکالتا۔ سامری نے کہا: "یہ تمہارا اور موسیٰ کا رب ہے!" اور نادان لوگوں نے اللہ کو چھوڑ کر اس بے جان سونے کے بت کے آگے سجدے کرنا شروع کر دیے۔
+---
 
-- وَأَنتُمْ ظَالِمُونَ (اور تم کھلم کھلا ظلم کرنے والے تھے):
-'ظلم' کا اصل مطلب ہوتا ہے: کسی چیز کو اس کے صحیح مقام سے ہٹا کر غلط جگہ رکھ دینا۔ عبادت صرف اللہ کا حق تھا، لیکن انہوں نے یہ حق چھین کر ایک جانور کے بت کو دے دیا۔ شرک سب سے بڑا ظلم ہے کیونکہ جس رب نے پیدا کیا، کھلایا، پلایا اور سمندر پھاڑ کر جان بچائی، اسی کو چھوڑ کر سونے کے پتلے کے آگے جھک جانا بدترین احسان فراموشی ہے!
+## 🌷 پس منظر: سمندر کی نجات کے بعد قانونِ الٰہی کی ضرورت
+فرعون کے ظلم سے آزادی اور سمندر کے معجزانہ طور پر پھٹنے کے بعد بنی اسرائیل اب ایک آزاد قوم بن چکے تھے۔ لیکن کسی بھی قوم کو امن، انصاف اور اخلاق کے ساتھ زندگی گزارنے کے لیے ایک مکمل آسمانی دستور اور قانون کی ضرورت تھی۔
+چنانچہ اللہ تعالیٰ نے حضرت موسیٰ علیہ السلام کو حکم دیا کہ وہ کوہِ طور پر تشریف لائیں تاکہ انہیں آسمانی کتاب (تورات) عطا فرمائی جائے۔
 
-[سوال: حضرت موسیٰ علیہ السلام کوہِ طور پر کتنے عرصے کے لیے تشریف لے گئے تھے اور کیوں؟ | جواب: چالیس (۴۰) راتوں کے لیے، تاکہ عبادت کریں اور اللہ سے آسمانی کتاب (تورات) حاصل کریں!]
+---
 
-[سوال: بچھڑے کی پوجا کو 'ظلم' کیوں قرار دیا گیا؟ | جواب: کیونکہ عبادت کا حق صرف اکیلے اللہ تعالیٰ کا ہے، اس حق کو کسی بت یا مخلوق کو دینا سب سے بڑی حق تلفی اور ظلم ہے!]
+## 🌷 "وَاعَدْنَا مُوسَىٰ أَرْبَعِينَ لَيْلَةً" — چالیس راتوں کی مقدس عبادت
+اللہ تعالیٰ نے حضرت موسیٰ علیہ السلام سے ۴۰ راتوں کا وعدہ فرمایا۔ پہلے ۳۰ دن کا وعدہ تھا، پھر مزید ۱۰ دن کا اضافہ فرما کر کل ۴۰ راتیں مکمل کی گئیں (جیسا کہ سورۃ الاعراف میں بھی بیان ہوا ہے)۔
+حضرت موسیٰ علیہ السلام ان چالیس راتوں میں مسلسل روزے رکھتے، کوہِ طور پر خلوت نشیں ہو کر اللہ کی عبادت کرتے اور اللہ تعالیٰ سے ہم کلام ہونے کا شرف حاصل کرتے رہے۔
 
-✨ دل کو چھو لینے والا سبق: انسان کو جب بھی اللہ کی کوئی بڑی نعمت ملے تو اسے ہمیشہ اللہ کا شکر ادا کرتے رہنا چاہیے، کبھی اپنے سچے رب کو چھوڑ کر دولت، سونے یا دنیاوی بتوں کا غلام نہیں بننا چاہیے!`,
-    tafseerEn: `📖 After saving the Children of Israel from the cruel Pharaoh, Allah wanted to give them a holy book of rules and guidance (the Torah) so they could live peaceful, happy lives.
+### ❓ سوال:
+**حضرت موسیٰ علیہ السلام کوہِ طور پر کتنی راتوں کے لیے تشریف لے گئے تھے اور کس مقصد کے لیے؟**
+👉 **چالیس (۴۰) راتوں کے لیے، تاکہ اللہ کی خاص عبادت کریں اور تورات کے مقدس احکامات حاصل کریں!**
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+[سوال: حضرت موسیٰ علیہ السلام کوہِ طور پر کتنے عرصے کے لیے تشریف لے گئے تھے اور کیوں؟ | جواب: چالیس (۴۰) راتوں کے لیے، تاکہ اللہ کی عبادت کریں اور اپنی قوم کی رہنمائی کے لیے آسمانی کتاب (تورات) حاصل کریں!]
 
-- وَإِذْ وَاعَدْنَا مُوسَىٰ أَرْبَعِينَ لَيْلَةً (And when We promised Moses forty nights):
-Allah invited Prophet Moses (peace be upon him) to a holy mountain called Mount Sinai. Moses stayed on the mountain for 40 nights, fasting, praying, and speaking with Allah to receive the stone tablets of the holy Torah.
+---
 
-- ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ (Then you took the calf to worship after he left):
-While Moses was away on the mountain for a few days, a tricky man named Samiri melted their gold jewelry into the shape of a golden baby cow (a calf). When the wind blew into it, it made a strange lowing sound. Samiri said: "Look, this is your god!" Sadly, many people forgot Allah and began to bow down and pray to this golden statue.
+## 🌷 "ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ" — سونے کے بچھڑے کی گمراہی
+حضرت موسیٰ علیہ السلام اپنی قوم کی دیکھ بھال کی ذمہ داری اپنے بھائی حضرت ہارون علیہ السلام کے سپرد کر کے تشریف لے گئے تھے۔
+جب ۳۰ دن کے بعد حضرت موسیٰؑ واپس نہ آئے (کیونکہ اللہ نے مدت میں ۱۰ دن کا اضافہ فرما دیا تھا)، تو بنی اسرائیل میں بے صبری پھیل گئی۔
+اسی دوران **'سامری'** نامی ایک منافق شخص نے ایک خطرناک چال چلی:
+۱. اس نے لوگوں سے کہا کہ جو مصریوں کا سونا تم اپنے ساتھ لائے ہو وہ نکال کر لاؤ۔
+۲. اس نے اس سونے کو بھٹی میں پگھلا کر ایک سونے کا بچھڑا (گائے کا بچہ) ڈھال دیا۔
+۳. اس نے اس کے اندر ایسی نالیاں بنائیں کہ جب تیز ہوا اس میں سے گزرتی تو گائے کی آواز جیسی عجیب آواز پیدا ہوتی۔
+۴. سامری نے جاہل لوگوں کو بہکایا: *"یہ تمہارا بھی خدا ہے اور موسیٰ کا بھی، مگر موسیٰ اسے کوہِ طور پر بھول گیا ہے!"*
+اور نادان قوم نے اپنے خالق رب کو چھوڑ کر اس سونے کے بے جان کھلونے کے آگے سجدے کرنے شروع کر دیے!
 
-- وَأَنتُمْ ظَالِمُونَ (While you were doing great wrong):
-What does 'wrong' (Zulm) mean? It means putting something in the wrong place. Only Allah made us, loves us, and keeps us safe. Praying to a gold toy that cannot see, speak, or help is the biggest wrong of all (Shirk).
+### ❓ سوال:
+**بنی اسرائیل کو سونے کے بچھڑے کی پوجا پر کس نے اکسایا تھا اور کیسے؟**
+👉 **سامری نے، جس نے سونے کا بچھڑا بنا کر کہا کہ یہ تمہارا خدا ہے!**
 
-[QUESTION: Why did Prophet Moses go to the mountain for forty nights? | ANSWER: To pray to Allah and receive the Holy Book (the Torah) filled with wise laws for his people!]
+---
 
-[QUESTION: Why was worshiping the golden calf a great wrong? | ANSWER: Because only Allah created us and gives us life; bowing to a silent gold statue is deeply ungrateful and wrong!]
+## 🌷 "وَأَنتُمْ ظَالِمُونَ" — شرک سب سے بڑا ظلم کیوں ہے؟
+عربی زبان میں **'ظلم'** کا لغوی معنی ہوتا ہے: **کسی چیز کو اس کے اصل مقام سے ہٹا کر غلط جگہ پر رکھ دینا** (وضع الشيء في غير موضعه)۔
+- سب سے بڑی نعمتیں اللہ نے دیں: وجود دیا، سانسیں دیں، فرعون سے بچایا اور سمندر پھاڑ کر راستہ دیا۔
+- عبادت اور بندگی کا اکیلا حق صرف اور صرف اللہ تعالیٰ کا تھا۔
+- جب انہوں نے اللہ کا یہ حق چھین کر سونے کی ایک بے جان مورتی کو دے دیا، تو یہ کائنات کا سب سے بڑا ظلم اور بدترین احسان فراموشی بن گیا۔
 
-✨ Life's Vital Takeaway: Never put love of gold, toys, or money above your love for Allah! Allah is our only real Creator and Protector, and we only bow our heads to Him!`
+### ❓ سوال:
+**قرآنِ مجید میں بچھڑے کی پوجا کو 'ظلم' کیوں فرمایا گیا؟**
+👉 **کیونکہ عبادت صرف اللہ کا حق ہے، اس حق کو کسی بت یا مورتی کو دینا سب سے بڑی زیادتی اور ظلم ہے!**
+
+[سوال: بچھڑے کی پوجا کو 'ظلم' کیوں کہا گیا؟ | جواب: کیونکہ عبادت کا حق صرف اکیلے اللہ تعالیٰ کا ہے، اس حق کو کسی بے جان سونے کے بت کو دینا سب سے بڑا ظلم اور شرک ہے!]
+
+---
+
+# 🌼 چھوٹا سبق
+آیت ۵۱ ہمیں یہ سبق دیتی ہے کہ انسان کو جب بھی اللہ کی طرف سے آزادی، دولت یا کوئی بڑی نعمت ملے تو اسے شکر گزار رہنا چاہیے۔ کبھی بھی سونے، چاندی، دنیاوی چمک دمک یا مال و دولت کو اپنا خدا نہیں بنانا چاہیے، کیونکہ سچی عزت صرف ایک اللہ کی بندگی میں ہے۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں دنیا کی چمک دمک اور مال کے پیچھے بھاگنے کے بجائے ہمیشہ اپنے سچے رب کو یاد رکھتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 51
+
+### وَإِذْ وَاعَدْنَا مُوسَىٰ أَرْبَعِينَ لَيْلَةً ثُمَّ اتَّخَذْتُمُ الْعِجْلَ مِن بَعْدِهِ وَأَنتُمْ ظَالِمُونَ
+
+**Meaning:**
+**“And remember when We made a promise with Moses for forty nights. Then you made a golden calf to worship after he left, and you were doing great wrong.”**
+
+---
+
+## 🌷 A New Beginning and the Need for Good Rules
+After Allah split the deep sea and saved the Children of Israel from Pharaoh, they were finally free!
+Now that they were safe, they needed good laws and rules so they could live together in peace, honesty, and kindness.
+So Allah invited Prophet Moses (peace be upon him) to climb a special mountain called Mount Sinai to receive a holy book: the Torah.
+
+---
+
+## 🌷 "Forty Nights" on the Sacred Mountain
+Allah told Prophet Moses to stay on Mount Sinai for forty nights.
+During these 40 days and nights:
+- Prophet Moses fasted every day.
+- He prayed with all his heart.
+- He spoke with Allah and listened to Allah's holy words.
+Prophet Moses left his brother, Prophet Harun (Aaron), to look after the people while he was away.
+
+### ❓ Question:
+**How many nights did Prophet Moses spend on Mount Sinai and why?**
+👉 **Forty nights, to pray to Allah and receive the Holy Book (the Torah)!**
+
+[QUESTION: Why did Prophet Moses go to Mount Sinai for forty nights? | ANSWER: To worship Allah and receive the Holy Book, the Torah, with wise rules for his people!]
+
+---
+
+## 🌷 What Happened While Moses Was Away?
+While Moses was praying on the mountain, the people got restless and impatient.
+A clever, dishonest man named **Samiri** decided to trick them:
+1. He told the people to bring out all their gold jewelry.
+2. He melted the gold in a fire and shaped it into a golden calf (a baby cow).
+3. He made special holes in the statue so that when the wind blew through it, it made a strange "moo" sound.
+4. Samiri lied to the crowd: *"Look! This golden calf is your god, and Moses forgot it!"*
+Sadly, many people believed him. They forgot Allah who had just saved them from Pharaoh, and they began to dance and bow down to this piece of cold metal!
+
+### ❓ Question:
+**Who tricked the people into worshiping the golden calf?**
+👉 **A man named Samiri, who melted gold into a statue of a baby cow!**
+
+---
+
+## 🌷 "And You Were Doing Great Wrong" (Wa Antum Thalimoon)
+What does the word **wrong** (*Zulm*) mean?
+It means putting something in the wrong place.
+- Allah gave them their eyes, ears, hearts, and saved their lives at the Red Sea.
+- Only Allah deserves our love, praise, and prayers!
+- Worshiping a silent toy of gold that cannot see, hear, walk, or help is the biggest wrong in the world. It was deeply ungrateful.
+
+### ❓ Question:
+**Why was worshiping the calf such a big wrong?**
+👉 **Because only Allah created us and helps us; praying to a gold statue is very ungrateful and wrong!**
+
+[QUESTION: Why was worshiping the golden calf called a great wrong? | ANSWER: Because only Allah made us and keeps us safe; giving our worship to a piece of metal is the biggest injustice!]
+
+---
+
+# 🌼 Golden Lesson
+Ayah 51 teaches us that shiny gold and fancy things are not gods. We must never love money, toys, or gold more than we love Allah! Allah is our loving Creator, and we bow our heads only to Him.
+
+### 🌟 Ask Yourself:
+**Do I remember to thank Allah every day for His blessings, instead of caring only about toys, money, and shiny things?**`
   },
   52: {
     arabic: 'ثُمَّ عَفَوْنَا عَنكُم مِّن بَعْدِ ذَٰلِكَ لَعَلَّكُمْ تَشْكُرُونَ',
-    translationUr: 'پھر ہم نے اس (سنگین گناہ) کے بعد بھی تمہیں معاف کر دیا تاکہ تم شکر گزار بنو۔',
-    translationEn: 'Then We forgave you even after that big mistake, so that you would say thank you and be grateful to Allah.',
+    translationUr: 'پھر ہم نے اس (سنگین گناہ) کے بعد بھی تمہیں معاف فرما دیا تاکہ تم شکر گزار بنو۔',
+    translationEn: 'Then We forgave you even after that big mistake, so that you would be thankful to Allah.',
     words: [
       { arabic: 'ثُمَّ', transliteration: 'Thumma', translationEn: 'Then', translationUr: 'پھر' },
       { arabic: 'عَفَوْنَا', transliteration: '\'afawna', translationEn: 'We forgave', translationUr: 'ہم نے معاف کر دیا' },
@@ -675,109 +1285,230 @@ What does 'wrong' (Zulm) mean? It means putting something in the wrong place. On
       { arabic: 'مِّن بَعْدِ', transliteration: 'min ba\'di', translationEn: 'after', translationUr: 'بعد میں' },
       { arabic: 'ذَٰلِكَ', transliteration: 'thalika', translationEn: 'that (huge sin)', translationUr: 'اس (سنگین گناہ) کے' },
       { arabic: 'لَعَلَّكُمْ', transliteration: 'la\'allakum', translationEn: 'so that you may', translationUr: 'تاکہ تم' },
-      { arabic: 'تَشْكُرُونَ', transliteration: 'tashkuroon', translationEn: 'be thankful / say thank you to Allah', translationUr: 'شکر ادا کرو' }
+      { arabic: 'تَشْكُرُونَ', transliteration: 'tashkuroon', translationEn: 'be thankful / grateful to Allah', translationUr: 'شکر ادا کرو' }
     ],
-    tafseerUr: `📖 بت پرستی اور شرک اتنا ہولناک جرم تھا کہ اس کی پاداش میں پوری قوم پر فوراً آسمان سے عذاب نازل ہو جانا چاہیے تھا، لیکن اللہ تعالیٰ کی شفقت اور رحمت دیکھیے کہ اس نے معافی کا دروازہ کھول دیا!
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۲
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### ثُمَّ عَفَوْنَا عَنكُم مِّن بَعْدِ ذَٰلِكَ لَعَلَّكُمْ تَشْكُرُونَ
 
-- ثُمَّ عَفَوْنَا عَنكُم (پھر ہم نے تمہیں معاف فرما دیا):
-عربی میں 'عَفْو' کا مطلب ہوتا ہے کسی چیز کے نشانات کو اس طرح مٹا دینا جیسے وہ پہلے کبھی تھی ہی نہیں۔ جب حضرت موسیٰ علیہ السلام واپس آئے اور قوم کی اس حرکت پر سخت غمگین ہوئے، تو انہوں نے قوم کو توبہ کروائی اور خود اللہ کے حضور گڑگڑا کر دعا کی۔ اللہ تعالیٰ نے اپنے بے پایاں فضل و کرم سے ان پر اجتماعی عذاب نازل نہیں کیا بلکہ ان کی توبہ قبول فرما کر انہیں معاف کر دیا۔
+**ترجمہ:**
+**"پھر ہم نے اس (سنگین گناہ) کے بعد بھی تمہیں معاف فرما دیا تاکہ تم شکر گزار بنو۔"**
 
-- مِّن بَعْدِ ذَٰلِكَ (اس سنگین گناہ کے بعد بھی):
-یعنی شرک جیسے گھناؤنے گناہ کے باوجود بھی اللہ نے اپنی رحمت کی چادر ان پر تان دی۔
+---
 
-- لَعَلَّكُمْ تَشْكُرُونَ (تاکہ تم سچے شکر گزار بنو):
-معافی کا سب سے بڑا مقصد یہ ہوتا ہے کہ انسان کے دل میں اللہ کی بے پناہ محبت، شکر گزاری اور عاجزی پیدا ہو۔ جب ایک بچہ کوئی بڑی غلطی کرے اور اس کے شفیق والدین اسے پیار سے گلے لگا کر معاف کر دیں، تو بچے کے دل میں والدین کی قدر اور محبت اور بڑھ جاتی ہے۔ اسی طرح اللہ نے انہیں معاف کیا تاکہ وہ آئندہ کبھی ناشکری نہ کریں اور ہمیشہ فرمانبردار رہیں۔
+## 🌷 اللہ تعالیٰ کی بے پایاں رحمت اور درگزر
+سونے کے بچھڑے کی پوجا کرنا اور شرک میں پڑ جانا اتنا بڑا اور ہولناک جرم تھا کہ اگر انصاف کا تقاضا دیکھا جائے تو پوری قوم پر اسی وقت آسمان سے عذاب نازل ہو کر انہیں ہلاک کر دیا جاتا۔
+لیکن اللہ تعالیٰ کا فضل اور اس کی رحمت اس کے غضب پر غالب ہے! جب حضرت موسیٰ علیہ السلام واپس آئے اور قوم شرمندہ ہوئی، تو اللہ تعالیٰ نے عذاب کا دروازہ بند کر کے معافی کی کھڑکی کھول دی۔
 
-[سوال: عربی لفظ 'عَفْو' (معافی) کا اصل مفہوم کیا ہوتا ہے؟ | جواب: گناہ کے برے اثرات کو اس طرح مٹا دینا کہ اس کا کوئی نشان باقی نہ رہے اور انسان پر سے سزا کو ہٹا لینا!]
+---
 
-[سوال: اتنے بڑے گناہ کے بعد اللہ نے انہیں معاف کیوں فرمایا؟ | جواب: تاکہ وہ اللہ کی بے پایاں رحمت کا احساس کر کے دل سے شکر گزار اور فرمانبردار بن جائیں!]
+## 🌷 "عَفَوْنَا عَنكُم" — لفظ 'عَفْو' کا خوبصورت مفہوم
+عربی زبان میں **'عَفْو'** کا لفظ اس وقت بولا جاتا ہے جب ہوا چل کر ریت پر بنے ہوئے نقش و نگار کو اس طرح مٹا دے کہ زمین بالکل صاف ہو جائے اور پرانا کوئی نشان باقی نہ رہے۔
+اللہ تعالیٰ نے ان کے گناہ کو مٹا دیا اور ان پر سے فوری تباہی کے عذاب کو ہٹا لیا۔
+اس سے معلوم ہوا کہ اللہ تعالیٰ اپنے بندوں پر کتنا شفیق اور مہربان ہے کہ اتنی بڑی خطا کے بعد بھی توبہ اور معافی کا راستہ کھلا رکھا۔
 
-✨ دل کو چھو لینے والا سبق: ہم سے جب بھی کوئی غلطی یا گناہ ہو جائے، تو مایوس نہیں ہونا چاہیے! فوراً سچے دل سے "استغفراللہ" کہہ کر اپنے پیارے رب سے معافی مانگنی چاہیے، کیونکہ اللہ توبہ کرنے والوں کو بہت پسند فرماتا ہے!`,
-    tafseerEn: `📖 Worshiping a false gold calf was a huge and terrible sin. By divine justice, a people committing such betrayal could have been destroyed right away. But look at how kind and loving Allah is!
+### ❓ سوال:
+**عربی لفظ 'عَفْو' کا اصل معنی کیا ہوتا ہے؟**
+👉 **گناہ اور غلطی کے نشان کو اس طرح مٹا دینا کہ وہ بالکل صاف ہو جائے!**
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+[سوال: عربی لفظ 'عَفْو' کا کیا مفہوم ہے؟ | جواب: گناہ کے برے اثرات اور سزا کو اس طرح مٹا دینا کہ کوئی برا نشان باقی نہ رہے!]
 
-- ثُمَّ عَفَوْنَا عَنكُم (Then We forgave you):
-The Arabic word 'Afw' means to wipe something away so cleanly that no mark or stain is left behind. When Moses returned and saw what had happened, he felt heartbroken. The people felt deep regret and Moses prayed for them with tears. Allah showed His gentle mercy and wiped away their sin!
+---
 
-- مِّن بَعْدِ ذَٰلِكَ (Even after doing that big wrong):
-Even after making such a foolish mistake, Allah did not close the door of love and mercy upon them.
+## 🌷 "لَعَلَّكُمْ تَشْكُرُونَ" — معافی کے بعد شکر گزاری کی تلقین
+اللہ تعالیٰ نے انہیں کیوں معاف فرمایا؟
+تاکہ ان کے دلوں میں اپنے رب کے لیے محبت، قدر اور سچی شکر گزاری پیدا ہو!
+جب ایک بچہ کوئی بڑی غلطی کرتا ہے اور اس کے شفیق والدین سزا دینے کے بجائے پیار سے اسے معاف کر دیتے ہیں، تو بچے کے دل میں والدین کی قدر اور بڑھ جاتی ہے اور وہ آئندہ کبھی ایسی غلطی نہ کرنے کا پکا ارادہ کرتا ہے۔
+اسی طرح اللہ تعالیٰ نے بنی اسرائیل کو معاف فرمایا تاکہ وہ اللہ کے اس احسانِ عظیم کو یاد رکھیں اور آئندہ ہمیشہ شکر گزار بن کر زندگی گزاریں۔
 
-- لَعَلَّكُمْ تَشْكُرُونَ (So that you may be thankful):
-Why did Allah forgive them? When someone forgives us for a big mistake, our heart fills with warmth, relief, and joy. We want to say: "Thank You so much!" Allah forgave them so they would feel grateful, obey His kind rules, and live good lives.
+### ❓ سوال:
+**اتنے بڑے گناہ کے بعد اللہ تعالیٰ نے بنی اسرائیل کو معاف کیوں فرمایا؟**
+👉 **تاکہ وہ اللہ کی بے پناہ رحمت کو پہچانیں اور دل سے شکر گزار اور فرمانبردار بنیں!**
 
-[QUESTION: What does the Arabic word 'Afw' (forgiveness) mean? | ANSWER: It means wiping away a mistake so completely that it is as clean as a fresh new page!]
+---
 
-[QUESTION: Why did Allah forgive them after such a big mistake? | ANSWER: To show His infinite mercy and encourage them to be truly thankful, obedient servants!]
+# 🌼 چھوٹا سبق
+آیت ۵۲ ہمیں سکھاتی ہے کہ اگر ہم سے کبھی کوئی چھوٹی یا بڑی غلطی ہو جائے، تو ہمیں کبھی بھی اللہ کی رحمت سے مایوس نہیں ہونا چاہیے۔ فوراً سچے دل سے "استغفراللہ" کہہ کر اپنے رب سے معافی مانگنی چاہیے، اور جب اللہ معاف فرما دے تو شکرانے کے طور پر نیک کاموں میں لگ جانا چاہیے۔
 
-✨ Life's Vital Takeaway: Whenever you make a mistake, never feel sad or hide away! Run straight to Allah, say "Astaghfirullah" (I am sorry, O Allah), and ask Him to forgive you. Allah loves to forgive His children when they say sorry from the heart!`
+### 🌟 اپنے آپ سے پوچھیے:
+**جب مجھ سے کوئی غلطی ہو جائے تو کیا میں فوراً اللہ کے سامنے جھک کر معافی مانگتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 52
+
+### ثُمَّ عَفَوْنَا عَنكُم مِّن بَعْدِ ذَٰلِكَ لَعَلَّكُمْ تَشْكُرُونَ
+
+**Meaning:**
+**“Then We forgave you even after that big mistake, so that you would be thankful to Allah.”**
+
+---
+
+## 🌷 The Beautiful Mercy of Allah
+Worshiping a golden calf was a terrible mistake. It was like breaking a sacred promise to Allah right after He had saved them from the army of Pharaoh!
+Any other king would have punished them right away. But Allah is not like an earthly king—Allah is **Ar-Rahman** and **Ar-Raheem** (the Most Kind and Most Merciful).
+Instead of sending a sudden punishment, Allah opened the door of forgiveness!
+
+---
+
+## 🌷 What Does "Afw" (Forgiveness) Mean?
+In Arabic, the word **'Afw** means to wipe something away so cleanly that not even a single scratch or stain is left behind.
+Imagine drawing with a pencil on a sheet of paper, and then using a clean white eraser until the whole page looks completely fresh and new.
+That is what Allah did! When the people felt deep regret in their hearts and prayed, Allah wiped away the dark stain of their sin.
+
+### ❓ Question:
+**What does the word 'Afw' mean?**
+👉 **It means wiping away a mistake completely, like cleaning a page until it is fresh and spotless!**
+
+[QUESTION: What does the Arabic word 'Afw' mean? | ANSWER: It means erasing a mistake completely so that no bad mark or punishment remains!]
+
+---
+
+## 🌷 "So That You Would Be Thankful" (La'allakum Tashkuroon)
+Why did Allah forgive them?
+Think about how you feel when you accidentally break something at home, and your parents gently hug you and say: *"It's okay, we forgive you, just be careful next time."*
+Your heart feels warm and happy! You feel so grateful, and you want to be on your best behavior.
+Allah forgave the Children of Israel so their hearts would soften with love, and so they would say:
+**"Alhamdulillah! Thank You, Allah, for Your kind mercy!"** ❤️
+
+### ❓ Question:
+**Why did Allah forgive them after such a big mistake?**
+👉 **To show His deep love and mercy, and to help them become thankful and good!**
+
+---
+
+# 🌼 Golden Lesson
+Ayah 52 teaches us that no matter how big a mistake we make, we should never run away or feel hopeless. Run straight to Allah, say "I am sorry, Ya Allah", and ask for His forgiveness! Allah loves to forgive those who turn back to Him with a sincere heart.
+
+### 🌟 Ask Yourself:
+**Whenever I make a mistake, do I hurry to say sorry to Allah and thank Him for His endless kindness?**`
   },
   53: {
     arabic: 'وَإِذْ آتَيْنَا مُوسَى الْكِتَابَ وَالْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ',
     translationUr: 'اور یاد کرو جب ہم نے موسیٰ (علیہ السلام) کو کتاب (تورات) اور فرقان (حق و باطل میں فرق کرنے والی کسوٹی) عطا کی تاکہ تم سیدھا راستہ پا جاؤ۔',
-    translationEn: 'And remember when We gave Moses the Book (the Torah) and the Criterion (the clear guide between right and wrong) so that you could find the right way.',
+    translationEn: 'And remember when We gave Moses the Scripture and the Criterion (the guide that shows right from wrong) so that you could find the right way.',
     words: [
       { arabic: 'وَإِذْ', transliteration: 'Wa-ith', translationEn: 'And remember when', translationUr: 'اور یاد کرو جب' },
       { arabic: 'آتَيْنَا', transliteration: 'atayna', translationEn: 'We gave', translationUr: 'ہم نے عطا کی' },
       { arabic: 'مُوسَى', transliteration: 'Moosa', translationEn: 'to Moses', translationUr: 'موسیٰ (علیہ السلام) کو' },
-      { arabic: 'الْكِتَابَ', transliteration: 'al-kitaba', translationEn: 'the Book (the Torah)', translationUr: 'کتاب (تورات)' },
-      { arabic: 'وَالْفُرْقَانَ', transliteration: 'wal-furqana', translationEn: 'and the Criterion (guide between good and bad)', translationUr: 'اور فرقان (حق اور باطل کا فیصلہ کرنے والی کسوٹی)' },
+      { arabic: 'الْكِتَابَ', transliteration: 'al-kitaba', translationEn: 'the Scripture (the Torah)', translationUr: 'کتاب (تورات)' },
+      { arabic: 'وَالْفُرْقَانَ', transliteration: 'wal-furqana', translationEn: 'and the Criterion (divider between right and wrong)', translationUr: 'اور فرقان (حق اور باطل کا فیصلہ کرنے والی کسوٹی)' },
       { arabic: 'لَعَلَّكُمْ', transliteration: 'la\'allakum', translationEn: 'so that you may', translationUr: 'تاکہ تم' },
-      { arabic: 'تَهْتَدُونَ', transliteration: 'tahtadoon', translationEn: 'be guided to the good path', translationUr: 'سیدھی راہ پا جاؤ' }
+      { arabic: 'تَهْتَدُونَ', transliteration: 'tahtadoon', translationEn: 'be guided / find the right path', translationUr: 'سیدھی راہ پا جاؤ' }
     ],
-    tafseerUr: `📖 اللہ تعالیٰ نے بنی اسرائیل پر یہ احسان فرمایا کہ انہیں اندھیروں میں بھٹکنے کے لیے تنہا نہیں چھوڑا، بلکہ زندگی کی شاہراہ پر سیدھے چلنے کے لیے ایک مکمل روشن چراغ عطا فرمایا۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۳
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ آتَيْنَا مُوسَى الْكِتَابَ وَالْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ
 
-- وَإِذْ آتَيْنَا مُوسَى الْكِتَابَ (اور یاد کرو جب ہم نے موسیٰ علیہ السلام کو کتاب عطا کی):
-'کتاب' سے مراد اللہ کی طرف سے نازل کردہ مقدس کتاب "تورات" (Torah) ہے، جو تختیوں پر لکھی ہوئی تھی اور جس میں اخلاق، عقائد اور حلال و حرام کے پاکیزہ احکامات درج تھے۔
+**ترجمہ:**
+**"اور یاد کرو جب ہم نے موسیٰ (علیہ السلام) کو کتاب (تورات) اور فرقان (حق و باطل میں فرق کرنے والی کسوٹی) عطا کی تاکہ تم سیدھا راستہ پا جاؤ۔"**
 
-- وَالْفُرْقَانَ (اور فرقان یعنی حق و باطل میں فرق کرنے والی کسوٹی):
-'فرقان' کا لفظ 'فَرق' سے نکلا ہے، جس کا معنی ہے دو چیزوں کے درمیان واضح لکیر کھینچ دینا۔
-اللہ نے تورات کو 'فرقان' فرمایا کیونکہ یہ کتاب:
-۱. سچ اور جھوٹ کے درمیان فرق کرتی ہے۔
-۲. حلال اور حرام کے درمیان فرق بتاتی ہے۔
-۳. نیکی اور برائی کی راہ الگ الگ کر دیتی ہے۔
-(بعض مفسرین نے فرمایا کہ فرقان سے مراد وہ زبردست معجزات بھی ہیں جیسے عصا کا اژدہا بننا اور سمندر کا پھٹنا، جنہوں نے ثابت کر دیا کہ موسیٰؑ سچے نبی ہیں اور فرعون جھوٹا تھا)۔
+---
 
-- لَعَلَّكُمْ تَهْتَدُونَ (تاکہ تم سیدھی اور سچی راہ پا جاؤ):
-اللہ نے یہ کتاب اس لیے اتاری تاکہ لوگ دنیا کی بھول بھلیوں میں گم نہ ہوں، بلکہ روشنی کے ساتھ زندگی کی درست منزل تک پہنچ سکیں۔
+## 🌷 زندگی کے سفر میں آسمانی رہنمائی کی روشنی
+اللہ تعالیٰ نے انسان کو پیدا کرنے کے بعد دنیا میں اندھیروں میں بھٹکنے کے لیے نہیں چھوڑ دیا۔ انسان کے پاس عقل ضرور ہے، لیکن وہ ہر جگہ خود فیصلہ نہیں کر سکتی کہ کیا چیز اس کے لیے ہمیشہ کے لیے نفع بخش ہے اور کیا نقصان دہ۔
+اس لیے اللہ تعالیٰ نے اپنے انبیاء کے ذریعے آسمانی کتابیں نازل فرمائیں تاکہ وہ انسان کی زندگی کے لیے روشن چراغ بنیں۔
 
-[سوال: لفظ 'فرقان' کا کیا مطلب ہے اور تورات کو فرقان کیوں کہا گیا؟ | جواب: فرقان کا مطلب ہے فرق کرنے والی کسوٹی؛ تورات نے سچ اور جھوٹ، حلال اور حرام، اور اچھائی اور برائی میں واضح فرق کر دیا!]
+---
 
-[سوال: اللہ تعالیٰ نے انسانوں کی طرف آسمانی کتابیں کیوں نازل فرمائیں؟ | جواب: تاکہ انسان دنیا کے غلط راستوں پر بھٹکنے سے بچ جائے اور نیکی اور جنت کے سیدھے راستے پر قائم رہے!]
+## 🌷 "الْكِتَابَ" — تورات کے مقدس احکامات
+یہاں 'الکتاب' سے مراد **تورات شریف** ہے جو حضرت موسیٰ علیہ السلام کو تختیوں (الواح) کی صورت میں عطا کی گئی تھی۔
+اس کتاب میں:
+- عقائد کی درستی (صرف ایک اللہ کی عبادت کا حکم)
+- اخلاقِ حسنہ (سچ بولنا، والدین کا ادب، عدل و انصاف)
+- پاکیزہ قوانین (حلال و حرام کے احکامات) درج تھے۔
 
-✨ دل کو چھو لینے والا سبق: جیسے اندھیری رات میں سفر کرنے کے لیے ٹارچ یا موبائل کی لائٹ ضروری ہوتی ہے، بالکل اسی طرح زندگی کے سفر میں اچھے اور برے کی پہچان کے لیے اللہ کی نازل کردہ کتاب (قرآنِ مجید) سب سے روشن رہنما ہے!`,
-    tafseerEn: `📖 Allah did not leave the people wandering in the dark. Instead, He sent them a bright shining light—a divine guidebook so they would always know the right thing to do!
+### ❓ سوال:
+**اس آیت میں 'الکتاب' سے کون سی آسمانی کتاب مراد ہے؟**
+👉 **تورات شریف، جو حضرت موسیٰ علیہ السلام پر نازل کی گئی تھی!**
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+---
 
-- وَإِذْ آتَيْنَا مُوسَى الْكِتَابَ (And when We gave Moses the Book):
-'The Book' means the holy Torah, carved on tablets of stone, filled with wise laws, prayers, and lessons on how to be kind and truthful.
+## 🌷 "الْفُرْقَانَ" — حق اور باطل کے درمیان واضح لکیر
+لفظ **'فرقان'** عربی کے لفظ **'فَرق'** سے نکلا ہے، جس کا مطلب ہے دو چیزوں کے درمیان فیصلہ کن لکیر کھینچ دینا۔
+اللہ تعالیٰ نے تورات کو 'فرقان' اس لیے فرمایا کیونکہ:
+۱. یہ سچ اور جھوٹ میں فرق کر کے دکھاتی ہے۔
+۲. یہ حلال (پاکیزہ) اور حرام (ناپاک) میں تمیز سکھاتی ہے۔
+۳. یہ نیکی اور گناہ کے راستوں کو الگ الگ کر کے واضح کرتی ہے۔
+(اور بعض مفسرین کے نزدیک فرقان سے مراد وہ زبردست معجزات بھی ہیں جیسے لاٹھی کا اژدہا بننا اور سمندر کا پھٹنا، جنہوں نے حق کو باطل پر غالب کر کے دکھا دیا)۔
 
-- وَالْفُرْقَانَ (And the Criterion - Al-Furqan):
-The special word 'Furqan' comes from 'Farq', which means a divider or a clear difference. 
-Why is the Book called 'Al-Furqan'?
-Because like a bright flashlight in a dark forest, it clearly shows:
-1. The difference between truth and lies.
-2. The difference between good food (Halal) and harmful things (Haram).
-3. The difference between the path to Heaven and the path to sadness.
+### ❓ سوال:
+**لفظ 'فرقان' کا کیا مطلب ہے اور تورات کو فرقان کیوں کہا گیا؟**
+👉 **فرقان کا مطلب ہے فرق کرنے والی کسوٹی؛ اس نے سچ اور جھوٹ، حلال اور حرام میں واضح فرق بتا دیا!**
 
-- لَعَلَّكُمْ تَهْتَدُونَ (So that you may be guided to the right way):
-Just like a school student needs a textbook to learn how to read and do math, human beings need Allah's Book so they do not get lost in life.
+[سوال: لفظ 'فرقان' کا کیا مفہوم ہے؟ | جواب: فرقان کا مطلب ہے حق اور باطل میں فرق کرنے والی کسوٹی، جو سچ اور جھوٹ کو الگ الگ واضح کر دے!]
 
-[QUESTION: What does the word 'Al-Furqan' mean? | ANSWER: It means the clear guide that separates right from wrong, truth from falsehood, and good from bad!]
+---
 
-[QUESTION: Why does Allah give us Holy Books like the Torah and the Quran? | ANSWER: To guide us like a map or compass so we can live safe, happy lives and reach Paradise!]
+## 🌷 "لَعَلَّكُمْ تَهْتَدُونَ" — سیدھی راہ پانے کا مقصد
+جیسے ایک مسافر اندھیری رات میں اگر جنگل سے گزر رہا ہو تو اسے ایک روشن ٹارچ یا رہبر کی ضرورت ہوتی ہے تاکہ وہ گڑھے میں گرنے سے بچ سکے، اسی طرح اللہ نے یہ کتاب اس لیے اتاری تاکہ بنی اسرائیل دنیا کی الجھنوں اور برائیوں سے بچ کر جنت کی سیدھی راہ پر چل سکیں۔
 
-✨ Life's Vital Takeaway: The Holy Quran is our Furqan today! Whenever you wonder: "Is this action right or wrong?", turn to the Quran and the teachings of the Prophet ﷺ—they will always show you the pure and beautiful path!`
+---
+
+# 🌼 چھوٹا سبق
+آیت ۵۳ ہمیں سکھاتی ہے کہ اللہ کی کتابیں انسان کی سب سے بڑی رہنما ہیں۔ آج ہمارے پاس اللہ کی آخری اور محفوظ کتاب **قرآنِ مجید** موجود ہے۔ جو انسان قرآن کو روزانہ سمجھ کر پڑھتا ہے، وہ کبھی نیکی اور برائی کے راستے میں دھوکہ نہیں کھاتا اور ہمیشہ سیدھی راہ پر قائم رہتا ہے۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں اچھے اور برے کی پہچان کے لیے روزانہ قرآنِ مجید کی رہنمائی حاصل کرتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 53
+
+### وَإِذْ آتَيْنَا مُوسَى الْكِتَابَ وَالْفُرْقَانَ لَعَلَّكُمْ تَهْتَدُونَ
+
+**Meaning:**
+**“And remember when We gave Moses the Scripture and the Criterion (the guide that shows right from wrong) so that you could find the right way.”**
+
+---
+
+## 🌷 A Bright Light for the Road of Life
+Allah did not leave people alone in the dark to guess what is good and what is bad.
+Even though we have our brains to think, we still need a guide to teach us how to be kind, honest, and pleasing to Allah.
+So Allah sent holy books with His noble messengers to be a bright lamp for our path!
+
+---
+
+## 🌷 "The Scripture" (Al-Kitab)
+Here, 'The Scripture' means the holy **Torah** that was given to Prophet Moses (peace be upon him) written on stone tablets.
+This blessed book taught:
+- To love and worship only Allah.
+- To honor your parents and be fair to everyone.
+- What food is clean and good, and what things are bad to touch.
+
+### ❓ Question:
+**What holy book is meant by "The Scripture" in this verse?**
+👉 **The holy Torah, given to Prophet Moses!**
+
+---
+
+## 🌷 "The Criterion" (Al-Furqan) — The Guide Between Right and Wrong
+The word **Al-Furqan** comes from *Farq*, which means a clear divider or line.
+Why is the Book called *Al-Furqan*?
+Because, like a flashlight shining in a dark room, it clearly shows:
+1. The difference between **truth** and **lies**.
+2. The difference between **good deeds** and **bad deeds**.
+3. The difference between **clean things (Halal)** and **harmful things (Haram)**.
+It shows you which road leads to safety and Jannah, and which road leads to trouble!
+
+### ❓ Question:
+**What does the word "Al-Furqan" mean?**
+👉 **It means the clear guide that shows the difference between right and wrong, and truth and falsehood!**
+
+[QUESTION: What does 'Al-Furqan' mean? | ANSWER: It means the Criterion that clearly separates truth from lies and good from bad!]
+
+---
+
+## 🌷 "So That You Would Find the Right Way" (La'allakum Tahtadoon)
+Just like you look at a map or a compass when you go on a hike so you do not get lost in the woods, human beings need Allah's book so they do not get lost in life.
+Allah gave them the Torah so they would walk safely on the straight path of goodness and joy.
+
+---
+
+# 🌼 Golden Lesson
+Ayah 53 teaches us that Allah's books are the greatest guides in life. Today, our bright guide is the **Holy Quran**! Whenever you wonder: *"Is this action right or wrong?"*, open the Quran and look at the life of Prophet Muhammad ﷺ—it will always show you the safe, beautiful way to live.
+
+### 🌟 Ask Yourself:
+**Do I read and listen to the Holy Quran so that I always know the difference between right and wrong?**`
   },
   54: {
     arabic: 'وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ يَا قَوْمِ إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم بِاتِّخَاذِكُمُ الْعِجْلَ فَتُوبُوا إِلَىٰ بَارِئِكُمْ فَاقْتُلُوا أَنفُسَكُمْ ذَٰلِكُمْ خَيْرٌ لَّكُمْ عِندَ بَارِئِكُمْ فَتَابَ عَلَيْكُمْ ۚ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ',
     translationUr: 'اور جب موسیٰ (علیہ السلام) نے اپنی قوم سے کہا: اے میری قوم! تم نے بچھڑے کو پوج کر اپنی جانوں پر بڑا ظلم کیا ہے، پس اپنے پیدا کرنے والے کے حضور سچی توبہ کرو اور اپنی جانوں کو قتل کرو (مجرموں کو سزا دو)، یہ تمہارے پیدا کرنے والے کے نزدیک تمہارے حق میں بہتر ہے، پھر اللہ نے تمہاری توبہ قبول فرما لی، بے شک وہی بہت توبہ قبول کرنے والا، نہایت رحم فرمانے والا ہے۔',
-    translationEn: 'And remember when Moses said to his people: "O my people, you have hurt your own souls by worshiping the calf! So turn back in repentance to your Maker, and put to death those among you who did this evil. That is much better for you with your Maker." Then Allah accepted your repentance; truly, He is the One Who always forgives, the Most Merciful.',
+    translationEn: 'And remember when Moses said to his people: "O my people, you have hurt your own souls by worshiping the calf! So turn back in repentance to your Maker and execute the guilty ones among you. That is much better for you with your Maker." Then He accepted your repentance; truly, He is the One Who always forgives, the Most Merciful.',
     words: [
       { arabic: 'وَإِذْ قَالَ', transliteration: 'Wa-ith qala', translationEn: 'And remember when said', translationUr: 'اور یاد کرو جب کہا' },
       { arabic: 'مُوسَىٰ', transliteration: 'Moosa', translationEn: 'Moses', translationUr: 'موسیٰ (علیہ السلام) نے' },
@@ -790,7 +1521,7 @@ Just like a school student needs a textbook to learn how to read and do math, hu
       { arabic: 'الْعِجْلَ', transliteration: 'al-\'ijla', translationEn: 'the calf (baby cow)', translationUr: 'بچھڑے کو (معبود)' },
       { arabic: 'فَتُوبُوا', transliteration: 'fatooboo', translationEn: 'so turn back in repentance', translationUr: 'پس توبہ کرو' },
       { arabic: 'إِلَىٰ بَارِئِكُمْ', transliteration: 'ila Bari\'ikum', translationEn: 'to your Maker / Creator', translationUr: 'اپنے پیدا کرنے والے کی بارگاہ میں' },
-      { arabic: 'فَاقْتُلُوا أَنفُسَكُمْ', transliteration: 'faqtuloo anfusakum', translationEn: 'and put to death your guilty ones', translationUr: 'پس قتل کرو اپنے آپ کو (مجرموں کو سزا دو)' },
+      { arabic: 'فَاقْتُلُوا أَنفُسَكُمْ', transliteration: 'faqtuloo anfusakum', translationEn: 'and execute the guilty among you', translationUr: 'پس قتل کرو اپنی جانوں کو (مجرموں کو سزا دو)' },
       { arabic: 'ذَٰلِكُمْ خَيْرٌ لَّكُمْ', transliteration: 'thalikum khayrun lakum', translationEn: 'that is much better for you', translationUr: 'یہ تمہارے لیے بہتر ہے' },
       { arabic: 'عِندَ بَارِئِكُمْ', transliteration: '\'inda Bari\'ikum', translationEn: 'in the sight of your Maker', translationUr: 'تمہارے پیدا کرنے والے کے نزدیک' },
       { arabic: 'فَتَابَ عَلَيْكُمْ', transliteration: 'fataba \'alaykum', translationEn: 'then He accepted your repentance', translationUr: 'پھر اس نے تمہاری توبہ قبول فرما لی' },
@@ -798,65 +1529,146 @@ Just like a school student needs a textbook to learn how to read and do math, hu
       { arabic: 'التَّوَّابُ', transliteration: 'at-Tawwabu', translationEn: 'the One Who accepts repentance', translationUr: 'بہت توبہ قبول کرنے والا' },
       { arabic: 'الرَّحِيمُ', transliteration: 'ar-Raheem', translationEn: 'the Most Merciful', translationUr: 'نہایت رحم فرمانے والا' }
     ],
-    tafseerUr: `📖 جب حضرت موسیٰ علیہ السلام کوہِ طور سے واپس تشریف لائے اور دیکھا کہ قوم اللہ کو چھوڑ کر سونے کے بچھڑے کی پوجا میں مگن ہے، تو آپ کو شدید رنج پہنچا۔ آپ نے غصے اور ہمدردی کے ساتھ قوم کو جگایا۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۴
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ يَا قَوْمِ إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم بِاتِّخَاذِكُمُ الْعِجْلَ فَتُوبُوا إِلَىٰ بَارِئِكُمْ فَاقْتُلُوا أَنفُسَكُمْ ذَٰلِكُمْ خَيْرٌ لَّكُمْ عِندَ بَارِئِكُمْ فَتَابَ عَلَيْكُمْ ۚ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ
 
-- يَا قَوْمِ إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم بِاتِّخَاذِكُمُ الْعِجْلَ (اے میری قوم! تم نے بچھڑے کو پوج کر اپنی ہی جانوں پر ظلم کیا ہے):
-گناہ سے اللہ کا کوئی نقصان نہیں ہوتا، بلکہ انسان کا اپنا ہی نقصان ہوتا ہے؛ انسان اپنی ہی روح کو داغدار کر کے اپنے آپ کو دوزخ کی آگ کے خطرے میں ڈال دیتا ہے۔
+**ترجمہ:**
+**"اور جب موسیٰ (علیہ السلام) نے اپنی قوم سے کہا: اے میری قوم! تم نے بچھڑے کو پوج کر اپنی جانوں پر بڑا ظلم کیا ہے، پس اپنے پیدا کرنے والے کے حضور سچی توبہ کرو اور اپنی جانوں کو قتل کرو (مجرموں کو سزا دو)، یہ تمہارے پیدا کرنے والے کے نزدیک تمہارے حق میں بہتر ہے، پھر اللہ نے تمہاری توبہ قبول فرما لی، بے شک وہی بہت توبہ قبول کرنے والا، نہایت رحم فرمانے والا ہے۔"**
 
-- فَتُوبُوا إِلَىٰ بَارِئِكُمْ (پس اپنے پیدا کرنے والے کے آگے توبہ کرو):
-یہاں اللہ کے صفاتی نام 'الْبَارِی' (The Maker) کا ذکر فرمایا۔ باری کا مطلب ہے وہ ذات جس نے تمہارے جسم اور روح کو عدم سے نہایت خوبصورت اور مکمل پیدا کیا۔ کتنا بڑا ستم ہے کہ جس باری تعالیٰ نے تمہیں بولنے والی زبان، دھڑکتا دل اور سوچنے والا دماغ دیا، تم نے اسے چھوڑ کر ایک بے جان گائے کے بت کے آگے سر جھکا دیا!
+---
 
-- فَاقْتُلُوا أَنفُسَكُمْ (پس اپنی جانوں کو قتل کرو):
-بنی اسرائیل کی سخت شریعت میں کھلے عام شرک اور بغاوت کی سزا یہ مقرر کی گئی کہ جن پاک لوگوں نے بچھڑے کی پوجا نہیں کی تھی، وہ تلواریں نکال کر ان لوگوں کو سزا دیں جنہوں نے کھلم کھلا بت پرستی کی تھی۔ اسے 'اپنے آپ کو قتل کرنا' اس لیے فرمایا کیونکہ ایک ہی قوم کے افراد ایک جسم کے اعضاء کی مانند ہوتے ہیں۔
+## 🌷 حضرت موسیٰ علیہ السلام کا قوم سے دردمندانہ خطاب
+جب حضرت موسیٰ علیہ السلام تورات کی تختیاں لے کر کوہِ طور سے نیچے تشریف لائے اور دیکھا کہ قوم ایک سونے کے بچھڑے کے گرد ناچ رہی ہے اور اللہ کے سوا اس کی پوجا کر رہی ہے، تو آپ کو شدید رنج اور صدمہ پہنچا۔
+آپ نے محبت، ہمدردی اور جلال کے ساتھ اپنی قوم کو جھنجھوڑا تاکہ وہ خوابِ غفلت سے بیدار ہوں۔
 
-- ذَٰلِكُمْ خَيْرٌ لَّكُمْ عِندَ بَارِئِكُمْ (یہ تمہارے پیدا کرنے والے کے نزدیک تمہارے حق میں بہتر ہے):
-دنیا کی عارضی سزا بھگت لینا آخرت کے دائمی جہنم کے عذاب میں جلنے سے لاکھ گنا بہتر اور آسان ہے۔
+---
 
-- فَتَابَ عَلَيْكُمْ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ (پھر اس نے تمہاری توبہ قبول فرمائی، بے شک وہی توبہ قبول کرنے والا رحم والا ہے):
-جب لوگوں نے سچے دل سے توبہ کی اور آنسو بہائے، تو اللہ نے سزا کو موقوف فرما دیا اور ان کی توبہ کو قبول کر لیا۔
+## 🌷 "إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم" — گناہ سے انسان کا اپنا ہی نقصان ہوتا ہے!
+حضرت موسیٰ علیہ السلام نے فرمایا: "اے میری قوم! تم نے بچھڑے کی پوجا کر کے اپنی ہی جانوں پر ظلم کیا ہے۔"
+انسان جب بھی کوئی گناہ یا نافرمانی کرتا ہے تو اس سے اللہ کا ذرہ برابر بھی کوئی نقصان نہیں ہوتا! اللہ تمام جہانوں سے بے نیاز ہے۔ گناہ کر کے انسان اپنی ہی روح کو داغدار کرتا ہے، اپنے دل کا سکون برباد کرتا ہے اور اپنے آپ کو آخرت کے عذاب کے خطرے میں ڈال دیتا ہے۔
 
-❤️ امتِ محمدیہ ﷺ پر عظیم احسان:
-پچھلی امتوں میں گناہ دھونے کے لیے ایسی سخت سزائیں تھیں، لیکن نبی رحمت حضرت محمد مصطفیٰ ﷺ کی برکت سے اللہ نے ہمارے لیے توبہ کو کتنا آسان بنا دیا! ایک مسلمان اگر گناہ کے بعد اپنے کمرے میں تنہا بیٹھ کر دل سے شرمندہ ہو جائے، آنکھوں سے ندامت کا ایک آنسو ٹپک پڑے اور آئندہ نہ کرنے کا سچا ارادہ کرے، تو اللہ اس کے بڑے سے بڑے گناہ کو نیکیوں میں بدل دیتا ہے!
+### ❓ سوال:
+**حضرت موسیٰ علیہ السلام نے یہ کیوں فرمایا کہ تم نے اپنی ہی جانوں پر ظلم کیا؟**
+👉 **کیونکہ گناہ سے اللہ کا کوئی نقصان نہیں ہوتا، بلکہ انسان خود اپنا ہی نقصان کرتا ہے!**
 
-[سوال: اللہ تعالیٰ نے یہاں اپنے کس پیارے نام 'الْبَارِي' کا ذکر فرمایا اور کیوں؟ | جواب: الباری یعنی عدم سے خوبصورت تخلیق کرنے والا؛ تاکہ انہیں یاد آئے کہ تمہارے پیدا کرنے والے نے تمہیں کامل بنایا اور تم نے ایک بے عقل بچھڑے کو پوجا!]
+---
 
-[سوال: امتِ محمدیہ ﷺ کے لیے توبہ کا طریقہ پچھلی امتوں سے کتنا آسان ہے؟ | جواب: پہلے جان دینی پڑتی تھی مگر ہمارے لیے صرف سچے دل کا پچھتاوا، گناہ کو چھوڑنا اور آئندہ نہ کرنے کا پکا عزم ہی کافی ہوتا ہے!]
+## 🌷 "إِلَىٰ بَارِئِكُمْ" — لفظ 'الْبَارِئ' کی گہری حکمت
+یہاں اللہ تعالیٰ نے اپنے صفاتی نام **'الْبَارِئ'** (عدم سے بہترین بنانے والا) کا ذکر فرمایا۔
+البارئ وہ ذات ہے جس نے انسان کو بغیر کسی پہلے نمونے کے، مٹی اور نطفے سے نہایت خوبصورت اور متناسب بنایا، اسے آنکھیں، کان، عقل اور بولتی زبان دی۔
+کتنی بڑی ناشکری اور حماقت تھی کہ جس پیارے باری تعالیٰ نے تمہیں اتنا خوبصورت پیدا کیا، تم نے اسے چھوڑ کر ایک گائے کے بے عقل سونے کے پتلے کے آگے سر جھکا دیا!
 
-✨ دل کو چھو لینے والا سبق: گناہ کرنے کے بعد کبھی ضد پر مت اڑو! جتنی جلدی ہو سکے اللہ سے معافی مانگ لو۔ اللہ اپنے بندے کی سچی توبہ سے اس سے بھی زیادہ خوش ہوتا ہے جیسے کسی مسافر کی کھوئی ہوئی سواری اور کھانا صحرا میں واپس مل جائے!`,
-    tafseerEn: `📖 When Prophet Moses came down from Mount Sinai and saw the people dancing around a golden calf, he felt deeply sorrowful. He addressed them with strong love and truth.
+### ❓ سوال:
+**اس آیت میں اللہ کے کس صفاتی نام کا ذکر آیا ہے اور اس کا کیا مطلب ہے؟**
+👉 **'الْبَارِئ'، یعنی وہ خالق جس نے تمہیں عدم سے نہایت خوبصورت اور کامل پیدا کیا!**
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+---
 
-- يَا قَوْمِ إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم (O my people, you have hurt your own souls):
-When someone disobeys Allah, they cannot hurt Allah at all. They only hurt themselves! Just like touching fire burns your own finger, committing sins hurts your own heart and soul.
+## 🌷 "فَاقْتُلُوا أَنفُسَكُمْ" — کڑی آزمائش اور شریعتِ موسوی کا حکم
+بنی اسرائیل کی سخت شریعت میں کھلم کھلا ارتداد اور شرک کی سزا یہ مقرر کی گئی کہ جن لوگوں نے بچھڑے کی پوجا میں حصہ نہیں لیا تھا، وہ تلواریں نکال کر ان مجرموں پر حد جاری کریں جنہوں نے بت پرستی کی تھی۔
+اسے 'اپنی جانوں کو قتل کرنا' اس لیے فرمایا گیا کیونکہ:
+۱. ایک ہی قوم اور برادری کے افراد ایک جسم کے اعضاء کی مانند ہوتے ہیں۔
+۲. جو اپنے بھائی کو قتل کرتا ہے گویا وہ اپنے ہی ایک حصے کو ختم کر رہا ہوتا ہے۔
+اور فرمایا: **"ذَٰلِكُمْ خَيْرٌ لَّكُمْ"** — دنیا میں یہ سخت سزا بھگت لینا آخرت کے دائمی جہنم کے عذاب میں جلنے سے کروڑوں گنا بہتر اور آسان ہے!
 
-- فَتُوبُوا إِلَىٰ بَارِئِكُمْ (So repent and turn back to your Maker):
-Why does Allah use His name 'Al-Bari' (The Maker) here? 'Al-Bari' is the Creator Who crafted your body, hands, eyes, and beating heart so beautifully. How sad to leave this loving Maker and bow to a piece of metal!
+---
 
-- فَاقْتُلُوا أَنفُسَكُمْ (And put to death the guilty ones among you):
-In the ancient law of Moses, betraying Allah for an idol was the highest crime. The pure people who had refused to worship the calf were commanded to carry out justice against the stubborn idolaters. It is called "killing yourselves" because all members of a family or community are connected like one single body.
+## 🌷 "فَتَابَ عَلَيْكُمْ" — توبہ کی قبولیت اور امتِ محمدیہ ﷺ پر احسان
+جب لوگوں نے سچے دل سے توبہ کی، آنسو بہائے اور سزا کو قبول کیا، تو اللہ تعالیٰ نے اپنی خاص رحمت سے اس سزا کو روک دیا اور ان کی توبہ کو قبول فرما لیا، کیونکہ وہ **التَّوَّابُ الرَّحِيمُ** (بہت توبہ قبول کرنے والا، نہایت رحم والا) ہے۔
 
-- ذَٰلِكُمْ خَيْرٌ لَّكُمْ عِندَ بَارِئِكُمْ (That is much better for you with your Maker):
-Facing a temporary punishment in this short world is a million times better than facing the hot fire of the next world forever.
+### ❤️ ہمارے پیارے نبی ﷺ کی امت کے لیے کتنی آسانی ہے!
+پچھلی امتوں میں توبہ کے لیے ایسی سخت سزائیں تھیں، لیکن نبی رحمت حضرت محمد مصطفیٰ ﷺ کی برکت سے اللہ نے ہمارے لیے توبہ کو کتنا آسان اور میٹھا بنا دیا!
+ایک مسلمان اگر تنہائی میں بیٹھ کر اپنے رب کے سامنے سچے دل سے پچھتا جائے، آنکھ سے ندامت کا ایک آنسو ٹپک پڑے اور آئندہ گناہ نہ کرنے کا ارادہ کر لے، تو اللہ تعالیٰ اس کے تمام گناہ فوری طور پر معاف فرما دیتا ہے! سبحان اللہ!
 
-- فَتَابَ عَلَيْكُمْ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ (Then He accepted your repentance; truly He is the One Who forgives, the Most Merciful):
-When the people cried, repented, and accepted the justice, Allah in His great mercy stopped the punishment and welcomed their repentance!
+### ❓ سوال:
+**امتِ محمدیہ ﷺ کے لیے توبہ کا طریقہ پچھلی امتوں کے مقابلے میں کتنا آسان ہے؟**
+👉 **بہت آسان! صرف سچے دل کی شرمندگی، پچھتاوا اور آئندہ نہ کرنے کا وعدہ ہی کافی ہوتا ہے!**
 
-❤️ A Special Gift for the Followers of Prophet Muhammad ﷺ:
-In past times, people had to face very hard punishments to clean away sins. But for us, Allah made repentance so easy and sweet! All you have to do is feel sorry in your heart, say "O Allah, please forgive me", and promise to be a good person—and Allah forgives you right away!
+[سوال: شریعتِ موسوی میں بچھڑے کی پوجا کرنے والوں کی توبہ کیسے ہوئی تھی؟ | جواب: ان پر سخت سزا جاری ہوئی تھی، مگر امتِ محمدیہ ﷺ پر اللہ کا فضل ہے کہ سچے دل کا پچھتاوا اور آنسو ہی توبہ کے لیے کافی ہوتے ہیں!]
 
-[QUESTION: Why did Moses say "you have wronged your own souls"? | ANSWER: Because sins never harm Allah; they only harm the person who does them by bringing sadness and punishment!]
+---
 
-[QUESTION: How is repentance much easier for Muslims today? | ANSWER: In Islam, you do not face physical punishment for personal mistakes; you only need a sincere heart, true regret, and a prayer for forgiveness!]
+# 🌼 چھوٹا سبق
+آیت ۵۴ ہمیں سکھاتی ہے کہ گناہ کے بعد کبھی اکڑنا یا ضد نہیں کرنی چاہیے۔ جتنا جلدی ہو سکے اللہ تعالیٰ کے حضور سچی توبہ کر لینی چاہیے۔ اللہ تعالیٰ اپنے گناہگار بندے کی توبہ سے اس سے بھی زیادہ خوش ہوتا ہے جیسے کسی مسافر کو صحرا میں اس کی کھوئی ہوئی سواری اور کھانا دوبارہ مل جائے!
 
-✨ Life's Vital Takeaway: Whenever you make a mistake, don't be stubborn or make excuses. Run straight to Allah, say sorry, and do a good deed—Allah's mercy is bigger than the whole universe!`
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں روزانہ سوتے وقت اپنے گناہوں پر اللہ سے سچے دل سے معافی اور توبہ مانگتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 54
+
+### وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ يَا قَوْمِ إِنَّكُمْ ظَلَمْتُمْ أَنفُسَكُم بِاتِّخَاذِكُمُ الْعِجْلَ فَتُوبُوا إِلَىٰ بَارِئِكُمْ فَاقْتُلُوا أَنفُسَكُمْ ذَٰلِكُمْ خَيْرٌ لَّكُمْ عِندَ بَارِئِكُمْ فَتَابَ عَلَيْكُمْ ۚ إِنَّهُ هُوَ التَّوَّابُ الرَّحِيمُ
+
+**Meaning:**
+**“And remember when Moses said to his people: "O my people, you have hurt your own souls by worshiping the calf! So turn back in repentance to your Maker and execute the guilty ones among you. That is much better for you with your Maker." Then He accepted your repentance; truly, He is the One Who always forgives, the Most Merciful.”**
+
+---
+
+## 🌷 Moses Speaks to His People with Love and Truth
+When Prophet Moses came down from Mount Sinai carrying the tablets of the Torah and saw the people dancing around a golden calf, his heart ached with sadness.
+He loved his people and did not want them to be ruined. He spoke to them with honest, caring words to wake up their sleepy hearts!
+
+---
+
+## 🌷 "You Have Hurt Your Own Selves" (Zalamtum Anfusakum)
+Moses told them: *"O my people! By bowing to this calf, you did not hurt Allah at all. You only hurt yourselves!"*
+Think about touching a hot stove:
+- Does touching the hot stove hurt the stove? No!
+- It only burns your own fingers!
+In the exact same way, whenever a person does a bad deed or forgets Allah, they cannot hurt Allah at all. They only hurt their own clean heart, bring sadness to their life, and put themselves in danger of the Fire.
+
+### ❓ Question:
+**Why did Moses tell them they only hurt their own souls?**
+👉 **Because our sins can never harm Allah; they only bring harm and sadness to our own selves!**
+
+---
+
+## 🌷 "To Your Maker" (Ila Bari'ikum) — The Beauty of Al-Bari
+Why did Moses use this special name of Allah: **Al-Bari** (The Maker)?
+*Al-Bari* is the One Who made your body, gave you two sparkling eyes, two ears to hear music and voices, hands to hold things, and a heart that pumps blood every second.
+How silly and sad it was to turn away from this loving Maker and bow down to an empty gold statue that could not even swat a fly!
+
+### ❓ Question:
+**What does the special name of Allah "Al-Bari" mean?**
+👉 **The Maker, Who created our bodies and souls with perfection and care!**
+
+---
+
+## 🌷 The Hard Test of the Past and Moses' Law
+In the ancient law given to Moses, worshiping a false idol after witnessing the parting of the sea was the highest crime of betrayal.
+To wash away this enormous sin, the innocent people who had stayed loyal to Allah were commanded to carry out justice against the leaders who had started the idol worship.
+Moses told them: *"Facing this hard punishment in this short world is a million times better than facing the punishment of Hellfire forever!"*
+When the people truly cried, felt deep regret, and accepted justice, Allah stopped the trial and forgave them!
+
+---
+
+## 🌷 A Very Sweet Gift for Us Today!
+In ancient times, cleaning away big sins was very hard.
+**Look at how kind Allah is to the followers of Prophet Muhammad ﷺ!**
+Today, if a Muslim makes a mistake, they do not have to face any physical punishment to be forgiven.
+All you have to do is:
+1. Feel truly sorry in your heart.
+2. Stop doing the bad thing.
+3. Raise your hands and say: *"Ya Allah, please forgive me!"*
+And Allah—**At-Tawwabu Ar-Raheem**—forgives you right away, smiles upon your repentance, and turns your bad deed into a good deed! SubhanAllah! ❤️
+
+### ❓ Question:
+**How did Allah make repentance so easy and sweet for Muslims today?**
+👉 **All we need is sincere regret in our heart, asking Allah for forgiveness, and promising to be good!**
+
+[QUESTION: How has Allah made repentance easier for the Ummah of Prophet Muhammad ﷺ? | ANSWER: In Islam, you do not face physical execution; you only need sincere tears, regret, and asking Allah for forgiveness!]
+
+---
+
+# 🌼 Golden Lesson
+Ayah 54 teaches us never to be stubborn when we make a mistake. Run straight to Allah, say sorry with a sincere heart, and start doing good deeds right away. Allah is always waiting with open arms to forgive His servants!
+
+### 🌟 Ask Yourself:
+**Before going to sleep every night, do I take a quiet moment to say "Astaghfirullah" and ask Allah to forgive my mistakes?**`
   },
   55: {
     arabic: 'وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً فَأَخَذَتْكُمُ الصَّاعِقَةُ وَأَنتُمْ تَنظُرُونَ',
     translationUr: 'اور یاد کرو جب تم نے کہا تھا: اے موسیٰ! ہم تمہارا ہرگز یقین نہیں کریں گے جب تک کہ ہم اللہ کو اپنی آنکھوں سے کھلم کھلا نہ دیکھ لیں، پس تمہیں ایک کڑک دار بجلی نے آ لیا اور تم اپنی آنکھوں سے دیکھ رہے تھے۔',
-    translationEn: 'And remember when you said: "O Moses, we will never believe you until we see Allah with our own eyes in broad daylight!" So a loud flash of lightning struck you while you were watching.',
+    translationEn: 'And remember when you said: "O Moses, we will never believe you until we see Allah with our own eyes openly!" So a loud flash of lightning struck you while you were watching.',
     words: [
       { arabic: 'وَإِذْ قُلْتُمْ', transliteration: 'Wa-ith qultum', translationEn: 'And remember when you said', translationUr: 'اور یاد کرو جب تم نے کہا تھا' },
       { arabic: 'يَا مُوسَىٰ', transliteration: 'ya Moosa', translationEn: 'O Moses', translationUr: 'اے موسیٰ!' },
@@ -870,43 +1682,116 @@ In past times, people had to face very hard punishments to clean away sins. But 
       { arabic: 'وَأَنتُمْ', transliteration: 'wa antum', translationEn: 'while you', translationUr: 'اور تم' },
       { arabic: 'تَنظُرُونَ', transliteration: 'tanthuroon', translationEn: 'were watching / looking on', translationUr: 'اپنی آنکھوں سے دیکھ رہے تھے' }
     ],
-    tafseerUr: `📖 بنی اسرائیل کی ہٹ دھرمی اور بے جا سوالات کا ایک اور شرمناک واقعہ اس آیت میں بیان ہو رہا ہے، جہاں انہوں نے اللہ کو کھلم کھلا دیکھنے کی گستاخانہ ضد کی۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۵
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً فَأَخَذَتْكُمُ الصَّاعِقَةُ وَأَنتُمْ تَنظُرُونَ
 
-- وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً (اور جب تم نے کہا: اے موسیٰ! ہم تمہاری بات کا ہرگز یقین نہیں کریں گے جب تک اللہ کو کھلم کھلا نہ دیکھ لیں):
-حضرت موسیٰ علیہ السلام بنی اسرائیل کے ستر (70) چیدہ چیدہ سرداروں اور بزرگوں کو کوہِ طور پر ساتھ لے کر گئے تاکہ وہ توبہ کریں اور اللہ کا کلام سن کر تصدیق کریں۔ جب انہوں نے بادل میں سے اللہ تعالیٰ کے کلام کی ہیبت ناک آواز سنی، تو بجائے اس کے کہ سجدے میں گر جاتے، تکبر سے کہنے لگے: "ہمیں کیا معلوم یہ واقعی اللہ کی آواز ہے؟ جب تک اللہ خود سامنے آ کر ہمارے روبرو کھڑا ہو کر نہ کہے ہم تم پر ایمان نہیں لائیں گے!"
+**ترجمہ:**
+**"اور یاد کرو جب تم نے کہا تھا: اے موسیٰ! ہم تمہارا ہرگز یقین نہیں کریں گے جب تک کہ ہم اللہ کو اپنی آنکھوں سے کھلم کھلا نہ دیکھ لیں، پس تمہیں ایک کڑک دار بجلی نے آ لیا اور تم اپنی آنکھوں سے دیکھ رہے تھے۔"**
 
-- کیا دنیا میں انسان کی آنکھیں اللہ کو دیکھ سکتی ہیں؟
-ہماری انسانی آنکھیں دنیا میں بہت محدود ہیں۔ ہم دوپہر کے چمکتے ہوئے سورج کو صرف چند سیکنڈ نہیں دیکھ سکتے ورنہ آنکھیں اندھی ہو جائیں۔ تو وہ پروردگار جو اربوں سورجوں کا خالق اور نور السموات والارض ہے، اس فانی دنیا کی کمزور آنکھیں اس کے نور کی تاب کیسے لا سکتی تھیں! اللہ کا دیدار صرف اور صرف جنت میں مؤمنین کو بطور سب سے بڑا انعام نصیب ہوگا۔
+---
 
-- فَأَخَذَتْكُمُ الصَّاعِقَةُ وَأَنتُمْ تَنظُرُونَ (پس تمہیں کڑک دار بجلی نے آ لیا اور تم اپنی آنکھوں سے دیکھ رہے تھے):
-ان کی اس ڈھٹائی، گستاخی اور تکبر پر آسمان سے بجلی کی ایک خوفناک کڑک نازل ہوئی جس نے لمحوں میں ان ستر کے ستر سرداروں کو بے جان لاش بنا دیا، اور وہ ایک دوسرے کو گرتا ہوا اپنی آنکھوں سے دیکھ رہے تھے۔
+## 🌷 ستر (70) سرداروں کا گستاخانہ اور متکبرانہ مطالبہ
+جب بنی اسرائیل نے بچھڑے کی پوجا سے توبہ کی، تو حضرت موسیٰ علیہ السلام نے اپنی قوم کے ستر (70) سب سے بہترین اور باوقار سرداروں اور بزرگوں کا انتخاب فرمایا تاکہ وہ کوہِ طور پر جا کر اللہ کے حضور عاجزی سے توبہ کریں اور اللہ کا کلام سن کر اپنی قوم کے سامنے گواہی دیں۔
+جب وہ کوہِ طور پر پہنچے تو اللہ تعالیٰ نے ایک سفید بادل اتارا جس نے پورے پہاڑ کو ڈھانپ لیا، اور حضرت موسیٰ علیہ السلام کے ذریعے اللہ کا کلام سنائی دیا۔
+لیکن بجائے اس کے کہ وہ سجدۂ شکر میں گر جاتے، ان کی پرانی ہٹ دھرمی پھر جاگ اٹھی!
+وہ تکبر سے کہنے لگے: *"اے موسیٰ! ہم تمہاری بات کا ہرگز یقین نہیں کریں گے جب تک کہ ہم اللہ کو اپنی آنکھوں سے سامنے کھلم کھلا نہ دیکھ لیں!"*
 
-[سوال: بنی اسرائیل کے ستر سرداروں نے کوہِ طور پر کیا گستاخانہ مطالبہ کیا تھا؟ | جواب: انہوں نے ضد کی کہ جب تک ہم اللہ کو اپنی آنکھوں سے کھلم کھلا سامنے نہ دیکھ لیں ہم ایمان نہیں لائیں گے!]
+### ❓ سوال:
+**بنی اسرائیل کے ستر سرداروں نے کوہِ طور پر کیا گستاخانہ ضد کی تھی؟**
+👉 **کہ جب تک ہم اللہ کو اپنی آنکھوں سے کھلم کھلا سامنے نہ دیکھ لیں، ہم ایمان نہیں لائیں گے!**
 
-[سوال: انسان دنیا میں اللہ کو کیوں نہیں دیکھ سکتا؟ | جواب: کیونکہ دنیا میں انسان کی آنکھیں اتنی کمزور ہیں کہ وہ ایک سورج کی تپش نہیں سہہ سکتیں، اللہ کے لامحدود نور کو دیکھنا صرف جنت میں ممکن ہوگا!]
+[سوال: بنی اسرائیل کے ستر سرداروں نے کوہِ طور پر کیا مطالبہ کیا تھا؟ | جواب: انہوں نے ضد کی کہ جب تک ہم اللہ تعالیٰ کو کھلم کھلا اپنی آنکھوں سے نہ دیکھ لیں ہم ایمان نہیں لائیں گے!]
 
-✨ دل کو چھو لینے والا سبق: سچا ایمان یہ ہے کہ انسان اللہ کی نشانیوں، اس کی بنائی ہوئی خوبصورت کائنات اور سچے نبی کی باتوں پر بنا دیکھے ایمان لائے (ایمان بالغیب)۔ ضد، ہٹ دھرمی اور بے جا بحث انسان کو تباہی کے راستے پر لے جاتی ہے!`,
-    tafseerEn: `📖 This verse tells the story of how stubborn and demanding some people were, asking to see Allah with their bare eyes before they would agree to believe.
+---
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+## 🌷 کیا انسان اس فانی دنیا میں اللہ کو اپنی آنکھوں سے دیکھ سکتا ہے؟
+ہماری انسانی آنکھیں دنیا میں بہت کمزور اور محدود ہیں۔
+ذرا سوچیے:
+- کیا آپ دوپہر کے چمکتے ہوئے سورج کی طرف صرف دو منٹ بھی سیدھی آنکھ کر کے دیکھ سکتے ہیں؟
+- ہرگز نہیں! چند ہی سیکنڈ میں آنکھیں چندھیا جائیں گی اور بینائی جانے کا خطرہ ہو جائے گا۔
+جب ہماری کمزور آنکھیں سورج جیسی ایک چھوٹی سی مخلوق کی چمک برداشت نہیں کر سکتیں، تو وہ پروردگار جو اربوں کھربوں کہکشاؤں کا خالق اور آسمانوں و زمین کا نور ہے (**نُورُ السَّمَاوَاتِ وَالْأَرْضِ**)، یہ فانی دنیا اور اس کی مٹی سے بنی آنکھیں اس کے نور کی تاب کیسے لا سکتی تھیں!
+اسی لیے اللہ تعالیٰ نے قرآن میں فرمایا: **"لَّا تُدْرِكُهُ الْأَبْصَارُ"** (آنکھیں اس کا احاطہ نہیں کر سکتیں)۔
+اللہ کا روبرو دیدار قیامت کے بعد جنت میں مؤمنین کے لیے سب سے بڑا انعام اور نعمت ہو گی!
 
-- وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً (And when you said: "O Moses, we will never believe you until we see Allah openly!"):
-Prophet Moses chose 70 wise leaders from among his people to climb Mount Sinai with him. On the mountain, they heard the amazing voice of Allah speaking through the clouds. But instead of falling down in prayer, they acted proud and stubborn! They said: "How do we know it's really Allah? We will not believe you until Allah comes right in front of our eyes in broad daylight!"
+### ❓ سوال:
+**انسان اس فانی دنیا میں اللہ کو اپنی آنکھوں سے کیوں نہیں دیکھ سکتا؟**
+👉 **کیونکہ دنیا میں انسان کی آنکھیں اتنی کمزور ہیں کہ وہ ایک سورج کی تپش نہیں سہہ سکتیں، اللہ کا دیدار صرف جنت میں ہوگا!**
 
-- Can human eyes see Allah in this world?
-Think about this: On a sunny day, can you stare straight into the bright sun? No! Your eyes will hurt and you have to look away. If our little eyes cannot even look at the sun, which is just one tiny creation of Allah, how could our eyes look upon Allah, the Creator of billions of bright stars? 
-In this world, we see Allah through His beautiful signs: the green trees, the ocean, the moon, and our own beating hearts. Seeing Allah's glorious face is the greatest prize saved for the good people in Paradise (Jannah)!
+---
 
-- فَأَخَذَتْكُمُ الصَّاعِقَةُ وَأَنتُمْ تَنظُرُونَ (So the lightning bolt struck you while you were watching):
-Because of their rude and arrogant challenge, a tremendous blast of lightning and thunder ('As-Sa'iqah') flashed from the sky! It knocked all 70 men down lifeless in an instant, while they watched each other fall.
+## 🌷 "فَأَخَذَتْكُمُ الصَّاعِقَةُ" — آسمانی بجلی کی کڑک اور ہلاکت
+ان کے اس گستاخانہ مطالبے، ہٹ دھرمی اور تکبر کی سزا کے طور پر آسمان سے بجلی کی ایک ہیبت ناک کڑک اور جھٹکا نازل ہوا جس نے پلک جھپکتے ہی ان ستر کے ستر سرداروں کو بے جان لاش بنا کر زمین پر پٹخ دیا۔
+اور فرمایا: **"وَأَنتُمْ تَنظُرُونَ"** — وہ ایک دوسرے کو بجلی کی زد میں آ کر گرتے ہوئے اپنی آنکھوں سے دیکھ رہے تھے تاکہ ان پر اللہ کی قدرت کا خوف چھا جائے اور کوئی یہ نہ کہہ سکے کہ یہ کوئی اتفاقی حادثہ تھا۔
 
-[QUESTION: What rude demand did the 70 leaders make on the mountain? | ANSWER: They refused to believe until they could see Allah openly with their own physical eyes!]
+### ❓ سوال:
+**ستر سرداروں کی اس گستاخی پر ان کے ساتھ کیا ہوا؟**
+👉 **آسمان سے ایک کڑک دار بجلی نے آ لیا جس سے وہ سب کے سب ایک لمحے میں بے جان ہو کر گر پڑے!**
 
-[QUESTION: Why can't we see Allah with our physical eyes in this world? | ANSWER: Because our eyes are too weak in this world to bear the magnificent divine light; Allah saves that glorious vision as the greatest gift for the believers in Paradise!]
+---
 
-✨ Life's Vital Takeaway: Real faith means trusting Allah with your heart even when you cannot see Him with your eyes! When you look at the stars, the trees, and the beauty of nature, you can feel how powerful and kind Allah is!`
+# 🌼 چھوٹا سبق
+آیت ۵۵ ہمیں سکھاتی ہے کہ سچے مؤمن کی نشانی **"ایمان بالغیب"** ہے—یعنی اللہ کو، فرشتوں کو اور آخرت کو بنا دیکھے دل سے ماننا۔ کائنات کی ہر ہر چیز، چاند، سورج، پھول اور ہمارے اپنے جسم کا نظام اللہ کے موجود ہونے کی سچی گواہی دے رہے ہیں۔ غیر ضروری بحثیں، ہٹ دھرمی اور شک و شبہ انسان کو تباہی کی طرف لے جاتے ہیں۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میرا دل اللہ کی بنائی ہوئی پیاری نشانیاں دیکھ کر بغیر دیکھے اپنے رب پر کامل ایمان رکھتا ہے؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 55
+
+### وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً فَأَخَذَتْكُمُ الصَّاعِقَةُ وَأَنتُمْ تَنظُرُونَ
+
+**Meaning:**
+**“And remember when you said: "O Moses, we will never believe you until we see Allah with our own eyes openly!" So a loud flash of lightning struck you while you were watching.”**
+
+---
+
+## 🌷 The 70 Leaders and Their Stubborn Demand
+After the people asked for forgiveness from the calf mistake, Prophet Moses chose **70 wise leaders and elders** to go up Mount Sinai with him.
+They were supposed to say sorry to Allah and hear Allah's words so they could go back and tell the rest of the people: *"Moses is truly speaking the truth!"*
+When they reached the mountain, a thick, white cloud covered them, and they heard the majestic voice of Allah speaking to Moses.
+Instead of falling down on their knees to pray with humility, their old stubbornness returned!
+They proudly crossed their arms and said:
+*"O Moses! We will never believe you unless we see Allah right here in front of our eyes in broad daylight!"*
+
+### ❓ Question:
+**What stubborn demand did the 70 leaders make on the mountain?**
+👉 **They refused to believe until they could see Allah openly with their own physical eyes!**
+
+[QUESTION: What rude demand did the 70 elders make to Moses? | ANSWER: They said they would never believe him until they saw Allah openly with their own bare eyes!]
+
+---
+
+## 🌷 Can Our Physical Eyes See Allah in This World?
+Let us think about this simple question:
+On a hot summer afternoon, can you look straight at the bright sun for even one minute?
+**No! You cannot!** Your eyes will hurt and tear up, and if you keep staring, you could lose your eyesight!
+Now think: The sun is just one tiny creation of Allah.
+If our little, gentle eyes cannot even look at a single star in space, how could our physical eyes look upon Allah, Who created billions and billions of blazing stars?
+In this world, we are made of earth, and our physical eyes are too weak to bear the glorious light of Allah.
+**The greatest gift in Paradise (Jannah):**
+Seeing the beautiful face of Allah is saved as the grandest, most wonderful surprise for the believers when they enter Paradise!
+
+### ❓ Question:
+**Why can't we see Allah with our eyes in this world?**
+👉 **Because our eyes are too weak to look at such glorious light; Allah saved that special prize for Paradise!**
+
+---
+
+## 🌷 "A Flash of Lightning Struck You" (Fa-akhathatkumu As-Sa'iqah)
+Because of their rude demand and arrogant hearts, a tremendous flash of lightning and thunder roared from the sky!
+In one single second, the lightning blast knocked all 70 men down lifeless onto the ground!
+And Allah says: **"While you were watching"** — they saw the bright lightning flashing and saw each other falling down, realizing in their final moment how powerful Allah is!
+
+### ❓ Question:
+**What happened to the 70 leaders when they demanded to see Allah?**
+👉 **A bright flash of lightning struck them and they all fell lifeless!**
+
+---
+
+# 🌼 Golden Lesson
+Ayah 55 teaches us that true faith is **faith from the heart** (*Iman bil-Ghayb*). You don't need to see the wind to know it is blowing—you feel the cool breeze and see the leaves dancing! In the same way, we don't need to see Allah with our physical eyes today to know He is real—we see His stars, His green trees, His cute animals, and our own breathing bodies every single day.
+
+### 🌟 Ask Yourself:
+**When I look at the blue sky, the stars, and the flowers, does my heart feel full of love and faith in Allah?**`
   },
   56: {
     arabic: 'ثُمَّ بَعَثْنَاكُم مِّن بَعْدِ مَوْتِكُمْ لَعَلَّكُمْ تَشْكُرُونَ',
@@ -920,42 +1805,121 @@ Because of their rude and arrogant challenge, a tremendous blast of lightning an
       { arabic: 'لَعَلَّكُمْ', transliteration: 'la\'allakum', translationEn: 'so that you may', translationUr: 'تاکہ تم' },
       { arabic: 'تَشْكُرُونَ', transliteration: 'tashkuroon', translationEn: 'say thank you to Allah / be grateful', translationUr: 'شکر ادا کرو' }
     ],
-    tafseerUr: `📖 جب ستر (70) سردار بجلی کی کڑک سے مر کر گر پڑے، تو حضرت موسیٰ علیہ السلام بہت غمگین ہوئے اور اللہ کے حضور گڑگڑا کر دعا کی: "اے میرے مالک! اگر میں اکیلا واپس گیا تو میری قوم کہے گی کہ موسیٰ نے ہمارے سرداروں کو مار دیا!" اللہ نے اپنے پیارے نبی کی دعا قبول فرمائی اور ان سب کو دوبارہ زندہ کر دیا۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۶
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### ثُمَّ بَعَثْنَاكُم مِّن بَعْدِ مَوْتِكُمْ لَعَلَّكُمْ تَشْكُرُونَ
 
-- ثُمَّ بَعَثْنَاكُم مِّن بَعْدِ مَوْتِكُمْ (پھر ہم نے تمہاری موت کے بعد تمہیں دوبارہ زندہ کر کے اٹھایا):
-عربی میں 'بَعْث' کا مطلب ہوتا ہے کسی سوئے ہوئے یا بے جان کو جگا کر کھڑا کر دینا۔ وہ تمام سردار بجلی کے جھٹکے سے بالکل بے جان ہو چکے تھے۔ حضرت موسیٰؑ کے رو رو کر دعا مانگنے پر اللہ نے ایک ایک کر کے سب کو دوبارہ زندگی عطا فرمائی، اور وہ ایک دوسرے کو زندہ ہوتا دیکھ رہے تھے! 
+**ترجمہ:**
+**"پھر ہم نے تمہاری موت کے بعد تمہیں دوبارہ زندہ کر کے اٹھایا تاکہ تم شکر ادا کرو۔"**
 
-- قیامت کے دن دوبارہ جی اٹھنے کی روشن دلیل:
-جو رب ان ستر انسانوں کو ان کی موت کے بعد ایک لمحے میں دوبارہ زندہ کر سکتا ہے، وہی پروردگار قیامت کے دن تمام انسانوں کو ان کی قبروں سے پلک جھپکتے ہی دوبارہ زندہ فرمائے گا۔
+---
 
-- لَعَلَّكُمْ تَشْكُرُونَ (تاکہ تم شکر ادا کرو):
-زندگی کا دوبارہ ملنا اللہ کا کتنا عظیم تحفہ ہے! اللہ نے انہیں دوبارہ سانسیں اور نئی زندگی اس لیے دی تاکہ وہ اپنی پچھلی گستاخی سے توبہ کریں، اللہ کی قدرت کو مانیں اور شکر گزار بن کر زندگی گزاریں۔
+## 🌷 ستر (70) سرداروں کی موت اور حضرت موسیٰ علیہ السلام کی دردمندانہ دعا
+جب ستر سردار بجلی کی کڑک دار آواز اور جھٹکے سے زمین پر بے جان لاش بن کر گر پڑے، تو حضرت موسیٰ علیہ السلام کے دل پر غم کا پہاڑ ٹوٹ پڑا۔
+آپ رو پڑے اور اللہ کے حضور گڑگڑا کر التجا کی:
+*"اے میرے پروردگار! اگر تو چاہتا تو انہیں اور مجھے پہلے ہی ہلاک کر دیتا۔ کیا تو چند بے وقوفوں کی حماقت کی وجہ سے ہم سب کو ہلاک کر دے گا؟ اگر میں اپنی قوم کے پاس تنہا واپس گیا تو وہ کہیں گے کہ موسیٰ ہمارے چیدہ چیدہ ستر سرداروں کو اپنے ساتھ لے گیا اور انہیں جان سے مار ڈالا!"*
+اللہ تعالیٰ نے اپنے سچے اور پیارے نبی کی اس محبت بھری فریاد کو شرفِ قبولیت بخشا۔
 
-[سوال: اللہ تعالیٰ نے ستر سرداروں کو موت کے بعد دوبارہ زندہ کیوں فرمایا؟ | جواب: حضرت موسیٰ علیہ السلام کی عاجزانہ دعا کی برکت سے، اور تاکہ وہ اللہ کی بے پایاں قدرت اور احسان کا شکر ادا کریں!]
+---
 
-[سوال: اس واقعے سے ہمیں قیامت کے بارے میں کیا سبق ملتا ہے؟ | جواب: جیسے اللہ نے ان ستر انسانوں کو دوبارہ زندہ کیا، ویسے ہی قیامت کے دن تمام انسانوں کو زندہ کرنا اللہ کے لیے بالکل آسان ہے!]
+## 🌷 "ثُمَّ بَعَثْنَاكُم مِّن بَعْدِ مَوْتِكُمْ" — معجزۂ حیاتِ نو
+عربی زبان میں **'بَعْث'** کا مطلب ہوتا ہے کسی سوئے ہوئے یا بالکل بے جان وجود کو جگا کر کھڑا کر دینا۔
+وہ ستر سردار واقعی مر چکے تھے، ان کی سانسیں رک چکی تھیں اور دل دھڑکنا بند ہو چکے تھے۔
+اللہ تعالیٰ نے حضرت موسیٰ علیہ السلام کی دعا کی برکت سے ان کی روحوں کو واپس جسموں میں لوٹا دیا۔ وہ ایک ایک کر کے آنکھیں کھولنے لگے، اٹھ کر بیٹھ گئے اور ایک دوسرے کو زندہ ہوتا دیکھ کر دنگ رہ گئے!
 
-✨ دل کو چھو لینے والا سبق: زندگی اللہ کی سب سے قیمتی امانت ہے۔ ہر نئی صبح جب ہماری آنکھ کھلتی ہے تو ہمیں اللہ کا شکر ادا کرنا چاہیے کہ اس نے ہمیں نیکی کرنے کے لیے ایک اور نیا دن عطا فرمایا!`,
-    tafseerEn: `📖 When the 70 leaders fell down lifeless after being struck by lightning on the mountain, Prophet Moses felt heartbroken. He wept and prayed to Allah: "O my Lord! If I return home alone, the people will think I harmed their leaders!" Allah heard Moses' loving prayer and gave them all their lives back!
+### ❓ سوال:
+**اللہ تعالیٰ نے ستر سرداروں کو موت کے بعد دوبارہ زندہ کیوں فرمایا؟**
+👉 **حضرت موسیٰ علیہ السلام کی عاجزانہ دعا کی برکت سے اور تاکہ وہ اللہ کے اس عظیم احسان کا شکر ادا کریں!**
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+[سوال: ستر سرداروں کو دوبارہ زندگی کس کی دعا سے نصیب ہوئی؟ | جواب: حضرت موسیٰ علیہ السلام کی گریہ و زاری اور پرخلوص دعا کی برکت سے اللہ نے انہیں دوبارہ زندہ فرمایا!]
 
-- ثُمَّ بَعَثْنَاكُم مِّن بَعْدِ مَوْتِكُمْ (Then We brought you back to life after your death):
-The word 'Ba'ath' means to wake someone up or bring them back to life. Those 70 men had no breath and could not move. But when Moses prayed with sincere tears, Allah breathed life back into their bodies one by one! They opened their eyes, sat up, and saw each other waking up alive and healthy.
+---
 
-- A clear proof of the Day of Judgment (Resurrection):
-Just as Allah easily brought these 70 men back to life in a single second, Allah will easily wake up all human beings from their graves on the Day of Judgment. Nothing is hard for Allah!
+## 🌷 قیامت کے دن دوبارہ زندہ ہونے کی کھلی نشانی
+جو لوگ یہ شک کرتے ہیں کہ مرنے کے بعد جب انسان کی ہڈیاں مٹی میں مل جائیں گی تو وہ دوبارہ کیسے اٹھے گا؟
+اللہ تعالیٰ نے اس آیت میں واضح کر دیا کہ جس رب نے ان ستر انسانوں کو ان کی موت کے بعد ایک لمحے میں مکمل صحت کے ساتھ دوبارہ زندہ کر دیا، وہی قادرِ مطلق رب قیامت کے دن تمام انسانوں کو ان کی قبروں سے چشم زدن میں اٹھا کھڑا کرے گا۔ اللہ کے لیے کچھ بھی ناممکن نہیں!
 
-- لَعَلَّكُمْ تَشْكُرُونَ (So that you may say thank you and be grateful):
-Getting a second chance at life is a wonderful gift! Allah gave them back their breath and heartbeat so they could say sorry for their proud mistake and spend their lives saying "Alhamdulillah" (Thank You, Allah!).
+### ❓ سوال:
+**ستر سرداروں کے دوبارہ زندہ ہونے کے واقعے میں قیامت کی کیا دلیل موجود ہے؟**
+👉 **یہ کہ اللہ تعالیٰ مردوں کو پلک جھپکتے میں دوبارہ زندہ کرنے پر مکمل قدرت رکھتا ہے!**
 
-[QUESTION: Why did Allah bring the 70 leaders back to life after they died? | ANSWER: Because Prophet Moses prayed for them with deep love, and Allah wanted to give them a second chance to be grateful believers!]
+---
 
-[QUESTION: What does this miracle teach us about the Day of Judgment? | ANSWER: It proves that Allah has the power to bring every single person back to life after death without any difficulty!]
+## 🌷 "لَعَلَّكُمْ تَشْكُرُونَ" — دوسری زندگی اور شکر گزاری
+موت کے منہ سے نکل کر دوبارہ زندگی ملنا کتنا بڑا معجزہ اور انعام تھا!
+اللہ نے انہیں نئی سانسیں اس لیے عطا فرمائیں تاکہ:
+۱. وہ اپنی پچھلی گستاخی اور ہٹ دھرمی سے سچے دل سے توبہ کریں۔
+۲. وہ اللہ کے بے پایاں احسان پر دل کی گہرائیوں سے شکر ادا کریں۔
+۳. وہ اپنی قوم کے پاس جا کر گواہی دیں کہ اللہ ہی اکیلا معبود اور سچا پروردگار ہے۔
 
-✨ Life's Vital Takeaway: Every morning when you wake up, your breath is a fresh gift from Allah! Always smile and say: "Alhamdulillahillathee ahyana ba'da ma amatana wa ilayhin-nushoor" (All praise is for Allah Who gave us life after sleep)!`
+---
+
+# 🌼 چھوٹا سبق
+آیت ۵۶ ہمیں سکھاتی ہے کہ زندگی اللہ کی سب سے قیمتی اور نایاب نعمت ہے۔ ہر صبح جب ہماری آنکھ کھلتی ہے تو درحقیقت اللہ ہمیں نیند کی چھوٹی موت کے بعد نئی زندگی کا تحفہ عطا فرماتا ہے۔ اس لیے بیدار ہوتے ہی پیاری سنت دعا پڑھنی چاہیے:
+**"اَلْحَمْدُ لِلّٰهِ الَّذِيْ أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُوْرُ"** (تمام تعریفیں اس اللہ کے لیے ہیں جس نے ہمیں مارنے کے بعد دوبارہ زندہ کیا اور اسی کی طرف لوٹ کر جانا ہے)۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں ہر صبح آنکھ کھلتے ہی اپنے پیارے رب کا شکر ادا کرتا ہوں کہ اس نے مجھے نیکی کرنے کے لیے ایک اور نیا دن عطا فرمایا؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 56
+
+### ثُمَّ بَعَثْنَاكُم مِّن بَعْدِ مَوْتِكُمْ لَعَلَّكُمْ تَشْكُرُونَ
+
+**Meaning:**
+**“Then We brought you back to life after your death, so that you would say thank you and be grateful to Allah.”**
+
+---
+
+## 🌷 The Heartfelt Prayer of Prophet Moses
+When the 70 proud leaders fell lifeless onto the ground after the loud lightning blast, Prophet Moses felt deep sadness in his heart.
+Tears filled his eyes, and he prayed to Allah with gentle humility:
+*"O my Lord! If I return to my people alone without their leaders, they will think I harmed them! Please forgive their foolish mistake and show them Your gentle mercy."*
+Allah heard Moses’ loving prayer, because Moses was a caring prophet who wanted safety for his people.
+
+---
+
+## 🌷 Waking Up to a Brand-New Life!
+The Arabic word **'Ba'ath'** means to awaken someone from sleep or to breathe life back into a lifeless body.
+Those 70 men had no breath and their hearts had stopped beating.
+Then, by Allah’s amazing power:
+- Fresh air filled their lungs!
+- Their hearts began to thump happily again!
+- One by one, they opened their eyes, rubbed their faces, and sat up!
+They looked around in wonder, seeing each other wake up alive, smiling, and completely healthy!
+
+### ❓ Question:
+**Why did Allah bring the 70 leaders back to life?**
+👉 **Because Prophet Moses prayed for them with tears, and Allah wanted to give them a second chance!**
+
+[QUESTION: How did the 70 elders come back to life? | ANSWER: Prophet Moses prayed to Allah with deep love and tears, and Allah breathed life back into them!]
+
+---
+
+## 🌷 Proof of the Day of Judgment (Resurrection)
+Have you ever wondered: *"How will Allah wake up all the people on the Day of Judgment after they have passed away?"*
+This miracle gives us the answer!
+Just as Allah easily brought 70 men back to life in a single second, Allah can wake up all of humanity from their graves with ease.
+Nothing is too hard for Allah! He made us the first time, and making us alive again is completely easy for Him.
+
+### ❓ Question:
+**What does this miracle teach us about Allah’s power?**
+👉 **It proves that Allah can bring anyone back to life in a single second!**
+
+---
+
+## 🌷 "So That You Would Be Grateful" (La'allakum Tashkuroon)
+Getting a second chance at life is the greatest gift anyone could ever receive!
+Allah gave them back their lives so they would:
+1. Say sorry for being stubborn.
+2. Tell their children and friends how kind and forgiving Allah is.
+3. Spend every single day saying: **"Alhamdulillah! Thank You, Allah!"** ❤️
+
+---
+
+# 🌼 Golden Lesson
+Ayah 56 teaches us that every morning when we wake up, Allah is giving us a fresh new gift of life! Sleep is like a little death, and waking up is a new chance to do good deeds, be kind to our parents, and smile at others.
+
+### 🌟 Ask Yourself:
+**When I open my eyes every morning, do I remember to say "Alhamdulillah" for the gift of a brand-new day?**`
   },
   57: {
     arabic: 'وَظَلَّلْنَا عَلَيْكُمُ الْغَمَامَ وَأَنزَلْنَا عَلَيْكُمُ الْمَنَّ وَالسَّلْوَىٰ ۖ كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ ۖ وَمَا ظَلَمُونَا وَلَٰكِن كَانُوا أَنفُسَهُمْ يَظْلِمُونَ',
@@ -964,12 +1928,12 @@ Getting a second chance at life is a wonderful gift! Allah gave them back their 
     words: [
       { arabic: 'وَظَلَّلْنَا', transliteration: 'Wa-thallalna', translationEn: 'And We shaded / made a cool shadow', translationUr: 'اور ہم نے سایہ کیا' },
       { arabic: 'عَلَيْكُمُ', transliteration: '\'alaykumu', translationEn: 'over you', translationUr: 'تم پر' },
-      { arabic: 'الْغَمَامَ', transliteration: 'al-ghamama', translationEn: 'with white fluffy clouds', translationUr: 'بادلوں کا' },
+      { arabic: 'الْغَمَامَ', transliteration: 'al-ghamama', translationEn: 'with white fluffy clouds', translationUr: 'سفید بادلوں کا' },
       { arabic: 'وَأَنزَلْنَا', transliteration: 'wa-anzalna', translationEn: 'and We sent down', translationUr: 'اور ہم نے اتارا' },
       { arabic: 'عَلَيْكُمُ', transliteration: '\'alaykumu', translationEn: 'upon you', translationUr: 'تم پر' },
-      { arabic: 'الْمَنَّ', transliteration: 'al-manna', translationEn: 'Manna (sweet dew like honey)', translationUr: 'من (شہد جیسی میٹھی خوراک)' },
+      { arabic: 'الْمَنَّ', transliteration: 'al-manna', translationEn: 'Manna (sweet heavenly dew like honey)', translationUr: 'من (شہد جیسی میٹھی خوراک)' },
       { arabic: 'وَالسَّلْوَىٰ', transliteration: 'was-salwa', translationEn: 'and Salwa (delicious quail birds)', translationUr: 'اور سلویٰ (بٹیر پرندے)' },
-      { arabic: 'كُلُوا', transliteration: 'kuloo', translationEn: 'Eat', translationUr: 'کھاؤ' },
+      { arabic: 'كُلُوا', transliteration: 'kuloo', translationEn: 'Eat', translationUr: 'خوب کھاؤ' },
       { arabic: 'مِن طَيِّبَاتِ', transliteration: 'min tayyibati', translationEn: 'from the good and pure things', translationUr: 'پاکیزہ اور اچھی چیزوں میں سے' },
       { arabic: 'مَا رَزَقْنَاكُمْ', transliteration: 'ma razaqnakum', translationEn: 'which We provided for you', translationUr: 'جو ہم نے تمہیں رزق دیا' },
       { arabic: 'وَمَا ظَلَمُونَا', transliteration: 'wa ma thalamoona', translationEn: 'And they did not hurt Us at all', translationUr: 'اور انہوں نے ہمارا کوئی نقصان نہیں کیا' },
@@ -978,54 +1942,145 @@ Getting a second chance at life is a wonderful gift! Allah gave them back their 
       { arabic: 'أَنفُسَهُمْ', transliteration: 'anfusahum', translationEn: 'their own souls / themselves', translationUr: 'اپنی ہی جانوں کا' },
       { arabic: 'يَظْلِمُونَ', transliteration: 'yathlimoon', translationEn: 'hurting / doing wrong to', translationUr: 'نقصان کرتے ہوئے' }
     ],
-    tafseerUr: `📖 جب بنی اسرائیل نے صحرا (میدانِ تیہ) میں سفر کیا، تو وہاں نہ کوئی درخت تھا، نہ گھر اور نہ کوئی دکان۔ چلچلاتی دھوپ اور بھوک پیاس میں اللہ تعالیٰ نے ان پر اپنی شفقت و عنایت سے تین حیرت انگیز معجزات فرمائے:
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۷
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَظَلَّلْنَا عَلَيْكُمُ الْغَمَامَ وَأَنزَلْنَا عَلَيْكُمُ الْمَنَّ وَالسَّلْوَىٰ ۖ كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ ۖ وَمَا ظَلَمُونَا وَلَٰكِن كَانُوا أَنفُسَهُمْ يَظْلِمُونَ
 
-۱. وَظَلَّلْنَا عَلَيْكُمُ الْغَمَامَ (اور ہم نے تم پر سفید بادلوں کا سایہ کیا):
-صحرا کی تیز اور جھلسا دینے والی دھوپ سے بچانے کے لیے اللہ نے سفید بادلوں کا ایک بڑا چھتر (چھتری) ان کے سروں پر تان دیا، جو سارا دن ان کے ساتھ ساتھ چلتا تھا تاکہ انہیں گرمی نہ لگے۔
+**ترجمہ:**
+**"اور ہم نے تم پر بادلوں کا سایہ کیا اور تم پر مَن اور سلویٰ اتارا، (اور فرمایا:) جو پاکیزہ رزق ہم نے تمہیں دیا ہے اس میں سے کھاؤ، اور انہوں نے ہمارا کچھ نہیں بگاڑا بلکہ وہ اپنی ہی جانوں پر ظلم کر رہے تھے۔"**
 
-۲. وَأَنزَلْنَا عَلَيْكُمُ الْمَنَّ (اور ہم نے تم پر 'مَن' نازل کیا):
-'مَن' ایک خاص آسمانی میٹھا تحفہ تھا جو رات کو شبنم کے قطروں کی طرح درختوں اور پتوں پر گرتا تھا۔ یہ برف سے زیادہ سفید اور شہد سے زیادہ میٹھا اور لذیذ تھا! لوگ صبح اٹھ کر اسے آسانی سے پلیٹوں میں چن لیتے تھے۔
+---
 
-۳. وَالسَّلْوَىٰ (اور ہم نے سلویٰ نازل کیا):
-'سلویٰ' بٹیر جیسے خوبصورت اور نرم پرندے تھے۔ شام کے وقت ان پرندوں کے جھنڈ کے جھنڈ خودبخود ان کے خیموں کے قریب آ کر اتر جاتے، اور لوگ انہیں بغیر کسی محنت اور شکار کے آسانی سے پکڑ کر بھون کر کھا لیتے تھے۔
+## 🌷 صحرائے سینا (میدانِ تیہ) اور الٰہی مہمان نوازی
+جب بنی اسرائیل مصر سے نکل کر صحرائے سینا (میدانِ تیہ) میں پہنچے تو چاروں طرف دور دور تک صرف تپتی ہوئی ریت اور چٹانیں تھیں۔ وہاں:
+- نہ کوئی سایہ دار درخت تھا
+- نہ پکے مکانات تھے
+- اور نہ کھانا خریدنے کے لیے کوئی بازار تھا!
+چلچلاتی دھوپ، گرم ہوا اور بھوک پیاس میں وہ بلبلا اٹھے۔ تب اللہ تعالیٰ نے اپنی خاص رحمت اور فضل سے ان پر تین عظیم الشان معجزات اور نعمتیں نازل فرمائیں:
 
-- كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ (جو پاکیزہ رزق ہم نے دیا ہے اس میں سے کھاؤ):
-اللہ نے فرمایا کہ جتنا کھانا روزانہ چاہیے اتنا کھاؤ، کل کے لیے چھپا کر یا لالچ کر کے ذخیرہ مت کرو کیونکہ تمہارا رب تمہیں کل بھی تازہ کھلائے گا۔ لیکن کچھ لالچی لوگوں نے شک کیا اور کھانا ذخیرہ کرنا شروع کر دیا، جس سے گوشت سڑ گیا اور بدبو پیدا ہو گئی۔
+---
 
-- وَمَا ظَلَمُونَا وَلَٰكِن كَانُوا أَنفُسَهُمْ يَظْلِمُونَ (اور انہوں نے ہمارا کوئی نقصان نہیں کیا بلکہ اپنی ہی جانوں کا نقصان کر رہے تھے):
-جب کوئی انسان اللہ کی نافرمانی کرتا ہے تو اللہ کی بادشاہت کا ذرہ برابر بھی نقصان نہیں ہوتا؛ انسان اپنے ہی کیے پر پچھتاتا ہے اور اپنی ہی برکتیں گنوا بیٹھتا ہے۔
+## 🌷 ۱. "وَظَلَّلْنَا عَلَيْكُمُ الْغَمَامَ" — سفید بادلوں کی الٰہی چھتری
+صحرا کی جھلساتی ہوئی دھوپ سے بچانے کے لیے اللہ تعالیٰ نے سفید اور ٹھنڈے بادلوں کا ایک بڑا چھتر ان کے سروں پر تان دیا۔
+یہ بادل کوئی عام بادل نہیں تھے؛ یہ ایک دیو ہیکل چھتری کی طرح دن بھر ان کے ساتھ ساتھ چلتے تھے، جہاں قافلہ رکتا بادل وہیں رک جاتے، تاکہ بچے، بوڑھے اور خواتین تپش سے محفوظ رہیں۔
 
-[سوال: اللہ تعالیٰ نے صحرا میں بنی اسرائیل کو بھوک اور گرمی سے بچانے کے لیے کیا تین انعامات دیے؟ | جواب: ۱. سروں پر بادلوں کا ٹھنڈا سایہ، ۲. شہد جیسی میٹھی خوراک (مَن)، اور ۳. لذیذ پرندے (سلویٰ)!]
+---
 
-[سوال: بنی اسرائیل کے ناشکرے پن کا کیا نتیجہ نکلا؟ | جواب: انہوں نے اللہ پر بھروسا کرنے کے بجائے کھانا چھپا کر ذخیرہ کیا، جس سے وہ سڑ گیا اور انہوں نے اپنی برکتیں ضائع کر دیں!]
+## 🌷 ۲. "الْمَنَّ" — آسمان سے نازل ہونے والی شہد جیسی میٹھی خوراک
+**'مَن'** ایک خاص جنتی اور میٹھی غذا تھی جو فجر سے طلوعِ آفتاب کے درمیان شبنم کے قطروں کی طرح درختوں اور پتھروں پر برستی تھی۔
+یہ برف سے زیادہ سفید، دودھ سے زیادہ لذیذ اور خالص شہد سے زیادہ میٹھی تھی۔ لوگ صبح اٹھتے اور بغیر کسی مشقت، ہل چلانے یا پیسنے کے، اسے برتنوں میں بھر لیتے اور مزے سے کھاتے۔
 
-✨ دل کو چھو لینے والا سبق: اللہ اپنے بندوں کو بنا مانگے بھی رزق عطا فرماتا ہے۔ ہمیشہ اللہ کے دیے ہوئے رزق پر "الحمد للہ" کہو، کبھی کھانے کی بے قدری مت کرو اور اللہ کی رحمت پر بھروسا رکھو!`,
-    tafseerEn: `📖 When the Israelites wandered through the hot, dry desert of Sinai, there were no houses, no trees for shade, and no grocery stores to buy food. But Allah looked after them like a loving Guardian and gave them three wondrous miracles!
+---
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+## 🌷 ۳. "وَالسَّلْوَىٰ" — بھنے ہوئے لذیذ بٹیر پرندے
+**'سلویٰ'** بٹیر کی قسم کے چھوٹے، موٹے تازے اور انتہائی نرم و لذیذ پرندے تھے۔
+شام کے وقت اللہ کے حکم سے جنوبی ہوا چلتی اور ان پرندوں کے غول کے غول خودبخود بنی اسرائیل کے خیموں کے سامنے آ کر بیٹھ جاتے۔ لوگ انہیں ہاتھ سے پکڑتے اور اپنی مرضی سے بھون کر تازہ گوشت کھاتے۔
 
-1. وَظَلَّلْنَا عَلَيْكُمُ الْغَمَامَ (And We shaded you with clouds):
-In the blazing desert, the sun is boiling hot. So Allah sent big, soft, white clouds to hover over them like a giant sky umbrella! Wherever they walked, the cloud moved with them to keep them cool.
+### ❓ سوال:
+**اللہ تعالیٰ نے صحرا میں بنی اسرائیل کو دھوپ اور بھوک سے بچانے کے لیے کیا تین عظیم نعمتیں عطا فرمائیں؟**
+👉 **۱. سفید بادلوں کا ٹھنڈا سایہ، ۲. شہد جیسی میٹھی خوراک (مَن)، اور ۳. لذیذ پرندے (سلویٰ)!**
 
-2. وَأَنزَلْنَا عَلَيْكُمُ الْمَنَّ (And We sent down Manna):
-'Manna' was a sweet, magical food that fell from the sky every morning like fresh white dew. It was whiter than snow and sweeter than pure honey! The people would simply gather it up and enjoy a delicious, sweet breakfast.
+[سوال: میدانِ تیہ میں اللہ نے بنی اسرائیل پر کیا تین انعامات فرمائے؟ | جواب: سروں پر بادلوں کا ٹھنڈا سایہ، صبح کے وقت شہد جیسی میٹھی غذا 'من'، اور شام کے وقت لذیذ پرندے 'سلویٰ'!]
 
-3. وَالسَّلْوَىٰ (And We sent down Salwa):
-'Salwa' were plump, gentle quail birds. Every evening, thousands of these birds flew right into their camp without being afraid. The people caught them easily with their hands and cooked warm, yummy meals.
+---
 
-- كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ (Eat from the good and pure things We gave you):
-Allah told them: "Eat happily and share with your family, but do not be greedy and do not store food for tomorrow. Allah will give you fresh food every single day!" But some anxious people did not trust Allah's promise; they hid extra food in their tents, and it spoiled and smelled bad.
+## 🌷 "كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ" — حرص اور لالچ کی ممانعت
+اللہ تعالیٰ نے انہیں پیار سے حکم دیا تھا:
+*"روزانہ تازہ کھاؤ اور اللہ کا شکر ادا کرو، کل کے لیے چھپا کر ذخیرہ مت کرنا کیونکہ تمہارا رب کل بھی تمہیں تازہ رزق دے گا۔"*
+لیکن کچھ بے صبرے اور لالچی لوگوں نے اللہ کے وعدے پر پورا بھروسا نہ کیا؛ انہوں نے گوشت اور مَن کو اپنے خیموں میں چھپانا شروع کر دیا!
+نتیجہ یہ نکلا کہ وہ گوشت سڑ گیا، اس میں کیڑے پڑ گئے اور بدبو پھیل گئی۔
 
-- وَمَا ظَلَمُونَا وَلَٰكِن كَانُوا أَنفُسَهُمْ يَظْلِمُونَ (They did not hurt Us at all, but only hurt themselves):
-When people disobey Allah, they cannot take anything away from Allah. They only hurt their own peace, lose their blessings, and feel unhappy.
+---
 
-[QUESTION: What three special gifts did Allah send to help them in the hot desert? | ANSWER: 1. Cool clouds for shade, 2. Sweet honey dew called Manna, and 3. Gentle little birds called Salwa!]
+## 🌷 "وَمَا ظَلَمُونَا وَلَٰكِن كَانُوا أَنفُسَهُمْ يَظْلِمُونَ"
+اللہ تعالیٰ فرماتا ہے کہ ان کی ناشکری اور لالچ سے ہمارا کچھ نہیں بگڑا؛ اللہ کی بے نیاز بادشاہت کو کسی کے ذخیرہ اندوزی سے کوئی فرق نہیں پڑتا۔
+انہوں نے اپنے خیموں میں بدبو پیدا کر کے اور برکت کھو کر اپنی ہی جانوں کا نقصان کیا۔
 
-[QUESTION: Why did Allah tell them not to hoard food for tomorrow? | ANSWER: To teach them to trust Allah, knowing that Allah will provide fresh food for them every day without fail!]
+### ❓ سوال:
+**بنی اسرائیل کے لالچ اور ذخیرہ اندوزی کا کیا نقصان دہ نتیجہ نکلا؟**
+👉 **کھانا سڑ گیا، بدبو پھیل گئی اور انہوں نے اللہ کے فضل پر شک کر کے اپنی برکتیں گنوا دیں!**
 
-✨ Life's Vital Takeaway: Every bite of food you eat and every sip of cool water you drink is a gift from Allah! Always say "Bismillah" before eating and "Alhamdulillah" when you finish!`
+---
+
+# 🌼 چھوٹا سبق
+آیت ۵۷ ہمیں سکھاتی ہے کہ رزق دینے والا اکیلا اللہ ہے جو صحراؤں اور بنجر زمینوں میں بھی اپنے بندوں کو کھلا سکتا ہے۔ ہمیں جو بھی صاف اور حلال کھانا ملے، اس پر دل سے اللہ کا شکر ادا کرنا چاہیے اور لالچ، حرص اور ناشکری سے ہمیشہ بچنا چاہیے۔
+
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں دسترخوان پر رکھے ہوئے رزق کی قدر کرتا ہوں اور کبھی کھانا ضائع یا اس کی ناقدری تو نہیں کرتا؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 57
+
+### وَظَلَّلْنَا عَلَيْكُمُ الْغَمَامَ وَأَنزَلْنَا عَلَيْكُمُ الْمَنَّ وَالسَّلْوَىٰ ۖ كُلُوا مِن طَيِّبَاتِ مَا رَزَقْنَاكُمْ ۖ وَمَا ظَلَمُونَا وَلَٰكِن كَانُوا أَنفُسَهُمْ يَظْلِمُونَ
+
+**Meaning:**
+**“And We shaded you with cool clouds and sent down to you sweet Manna and delicious birds (Salwa), saying: "Eat from the good and pure things We gave you." And they did not hurt Us at all, but they were only hurting their own selves.”**
+
+---
+
+## 🌷 Lost in the Hot Desert of Sinai
+After escaping from Egypt, the Children of Israel traveled through the dry, rocky desert of Sinai.
+The desert was very hot!
+- There were no big trees for shade.
+- There were no houses or air-conditioned rooms.
+- There were no shops or grocery stores to buy lunch!
+The sun was scorching hot, and the sand was like burning coals.
+The people felt tired, thirsty, and hungry.
+Look at how caring Allah is: He sent down **three incredible gifts** right from the sky!
+
+---
+
+## 🌷 1. Cool Clouds Like a Giant Umbrella
+To protect them from the boiling sun, Allah sent big, soft, white clouds (*Al-Ghamam*) over their heads.
+Whenever the people walked, the clouds gently floated above them like a giant sky umbrella to keep them cool and comfortable all day long!
+
+---
+
+## 🌷 2. "Manna" — Sweet Heavenly Dew
+Every morning before sunrise, a magical, sweet food called **Manna** fell from the sky onto the desert plants like drops of white dew.
+It was whiter than snow and sweeter than honey!
+The people just took their bowls, collected it easily, and ate a delicious, sweet breakfast without cooking or baking!
+
+---
+
+## 🌷 3. "Salwa" — Tender, Gentle Birds
+Every evening, Allah sent flocks of gentle, plump little birds called **Salwa** (quail birds).
+These birds flew right into their camp without being scared.
+The people picked them up with their hands, roasted them over campfires, and ate warm, juicy, yummy meat!
+
+### ❓ Question:
+**What three wonderful gifts did Allah give them in the desert?**
+👉 **1. Cool clouds for shade, 2. Sweet honey dew called Manna, and 3. Gentle little birds called Salwa!**
+
+[QUESTION: What three miracles did Allah provide in the Sinai desert? | ANSWER: Cool protective clouds for shade, sweet Manna from the sky, and delicious Salwa birds for meat!]
+
+---
+
+## 🌷 A Simple Rule: Trust Allah and Don't Be Greedy
+Allah told them:
+*"Eat as much fresh, tasty food as you want today, and share happily with your family. But do not hide extra food for tomorrow—your Lord will give you fresh food every single day!"*
+Most people listened, but a few greedy and anxious people worried: *"What if no food falls tomorrow?"*
+So they secretly hid extra meat and sweet Manna under their pillows!
+What happened next?
+The hidden food spoiled, smelled awful, and went bad!
+
+---
+
+## 🌷 "They Did Not Hurt Us at All"
+Allah says:
+When those people were greedy and doubted Allah, they did not hurt Allah at all.
+Allah is completely rich and doesn't need anything from anyone.
+They only made their own tents smelly and brought trouble onto their own selves!
+
+### ❓ Question:
+**Why did the extra food rot when some people hid it?**
+👉 **Because they doubted Allah’s promise and were greedy instead of being grateful!**
+
+---
+
+# 🌼 Golden Lesson
+Ayah 57 teaches us that Allah is the One Who feeds all birds, animals, and humans every single day. When we sit down to eat breakfast, lunch, or dinner, always say: **"Bismillah"** before your first bite, and **"Alhamdulillah"** when you are full! Never waste food and never be greedy.
+
+### 🌟 Ask Yourself:
+**Do I thank Allah with a happy heart whenever my parents serve me a warm meal?**`
   },
   58: {
     arabic: 'وَإِذْ قُلْنَا ادْخُلُوا هَٰذِهِ الْقَرْيَةَ فَكُلُوا مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا وَادْخُلُوا الْبَابَ سُجَّدًا وَقُولُوا حِطَّةٌ نَّغْفِرْ لَكُمْ خَطَايَاكُمْ ۚ وَسَنَزِيدُ الْمُحْسِنِينَ',
@@ -1040,58 +2095,128 @@ When people disobey Allah, they cannot take anything away from Allah. They only 
       { arabic: 'حَيْثُ شِئْتُمْ', transliteration: 'haythu shi\'tum', translationEn: 'wherever you wish', translationUr: 'جہاں سے چاہو' },
       { arabic: 'رَغَدًا', transliteration: 'raghadan', translationEn: 'freely and happily', translationUr: 'بافراغت، جی بھر کر' },
       { arabic: 'وَادْخُلُوا', transliteration: 'wadkhuloo', translationEn: 'and enter', translationUr: 'اور داخل ہونا' },
-      { arabic: 'الْبَابَ', transliteration: 'al-baba', translationEn: 'the gate', translationUr: 'شہر کے دروازے میں' },
+      { arabic: 'الْبَابَ', transliteration: 'al-baba', translationEn: 'the city gate', translationUr: 'شہر کے دروازے میں' },
       { arabic: 'سُجَّدًا', transliteration: 'sujjadan', translationEn: 'bowing down humbly to Allah', translationUr: 'عاجزی سے جھکتے ہوئے' },
       { arabic: 'وَقُولُوا', transliteration: 'wa qooloo', translationEn: 'and say with your tongue', translationUr: 'اور زبان سے کہو' },
-      { arabic: 'حِطَّةٌ', transliteration: 'hittatun', translationEn: '\'Hittah\' (O Allah, forgive and shed our sins!)', translationUr: '\'حِطَّةٌ\' (اے اللہ! ہمارے گناہ جھاڑ دے)' },
+      { arabic: 'حِطَّةٌ', transliteration: 'hittatun', translationEn: '\'Hittah\' (O Allah, forgive and shed our sins!)', translationUr: '\'حِطَّةٌ\' (اے اللہ! ہمارے گناہ معاف فرما)' },
       { arabic: 'نَّغْفِرْ لَكُمْ', transliteration: 'naghfir lakum', translationEn: 'We will forgive you', translationUr: 'ہم معاف کر دیں گے تمہاری' },
       { arabic: 'خَطَايَاكُمْ', transliteration: 'khatayakum', translationEn: 'your mistakes and sins', translationUr: 'خطائیں اور گناہ' },
       { arabic: 'وَسَنَزِيدُ', transliteration: 'wa sanazeedu', translationEn: 'and We will give more rewards', translationUr: 'اور ہم اور زیادہ نوازیں گے' },
       { arabic: 'الْمُحْسِنِينَ', transliteration: 'al-muhsineen', translationEn: 'to those who do good deeds', translationUr: 'نیکی کرنے والوں کو' }
     ],
-    tafseerUr: `📖 جب صحرا کے سفر کے بعد اللہ تعالیٰ نے بنی اسرائیل کو مقدس شہر (بیت المقدس) میں عزت اور فتح کے ساتھ داخل ہونے کا حکم دیا، تو اللہ نے سکھایا کہ ایک سچے مؤمن کو کامیابی ملنے پر کیسا رویہ اختیار کرنا چاہیے۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۸
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ قُلْنَا ادْخُلُوا هَٰذِهِ الْقَرْيَةَ فَكُلُوا مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا وَادْخُلُوا الْبَابَ سُجَّدًا وَقُولُوا حِطَّةٌ نَّغْفِرْ لَكُمْ خَطَايَاكُمْ ۚ وَسَنَزِيدُ الْمُحْسِنِينَ
 
-- فَكُلُوا مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا (پس اس میں سے جہاں سے چاہو خوب جی بھر کر بافراغت کھاؤ):
-اس پاک بستی میں میٹھے پانی کے چشمے، کھجور اور زیتون کے سرسبز باغات اور خوشبودار پھل تھے۔ اللہ نے فرمایا کہ یہاں امن و سکون کے ساتھ رہو اور اپنی پسند کے اچھے پھل کھاؤ۔
+**ترجمہ:**
+**"اور یاد کرو جب ہم نے فرمایا: اس بستی (بیت المقدس) میں داخل ہو جاؤ، پھر اس میں سے جہاں سے چاہو جی بھر کر بافراغت کھاؤ، اور دروازے میں عاجزی سے سجدہ کرتے ہوئے داخل ہونا اور زبان سے "حِطَّةٌ" (اے رب! ہمارے گناہ معاف فرما) کہنا، ہم تمہاری خطائیں معاف کر دیں گے، اور نیکی کرنے والوں کو مزید زیادہ دیں گے۔"**
 
-- وَادْخُلُوا الْبَابَ سُجَّدًا (اور شہر کے بڑے دروازے میں عاجزی سے سر جھکاتے ہوئے داخل ہونا):
-دنیا کے متکبر بادشاہ جب کوئی شہر فتح کرتے ہیں تو سینہ تان کر اور غریبوں کو کچلتے ہوئے داخل ہوتے ہیں۔ لیکن اللہ نے فرمایا کہ تم فخر اور غرور نہ کرنا؛ بلکہ اپنے سر کو اللہ کے سامنے عاجزی سے جھکاتے ہوئے اور شکر کرتے ہوئے شہر میں قدم رکھنا۔
+---
 
-- وَقُولُوا حِطَّةٌ (اور زبان سے کہو: "حِطَّةٌ"):
-'حِطَّة' کا لفظ 'حَطَّ' سے نکلا ہے جس کا مطلب ہے کسی بھاری بوجھ کو نیچے اتار دینا یا درخت سے پتوں کو جھاڑ دینا۔ اس پیاری دعا کا مطلب تھا: "اے اللہ! جیسے درخت سے سوکھے پتے جھڑتے ہیں، ویسے ہی اپنی رحمت سے ہمارے تمام گناہوں کو معاف فرما دے اور مٹا دے!"
+## 🌷 صحرا کے بعد زرخیز بستی (بیت المقدس) میں داخلہ
+چالیس سال صحرا میں رہنے کے بعد اللہ تعالیٰ نے بنی اسرائیل پر کرم فرمایا اور انہیں ایک سرسبز و شاداب، پھلوں سے بھرپور مقدس شہر (بیت المقدس یا اریحا) میں باوقار داخلے کی اجازت فرمائی۔
+یہاں میٹھے پانی کی نہریں، زیتون اور کھجور کے گھنے باغات اور خوشنما پھل کثرت سے موجود تھے۔ اللہ نے فرمایا: "جہاں سے چاہو خوب جی بھر کر کھاؤ!"
 
-- نَّغْفِرْ لَكُمْ خَطَايَاكُمْ وَسَنَزِيدُ الْمُحْسِنِينَ (ہم تمہاری خطائیں معاف کر دیں گے اور نیکوکاروں کو اور زیادہ دیں گے):
-اللہ نے وعدہ فرمایا کہ اگر تم سچے دل سے عاجزی کرو گے تو پچھلے سارے گناہ معاف ہو جائیں گے، اور جو اچھے کام کرے گا اللہ اسے دنیا اور جنت دونوں میں ڈھیروں انعامات دے گا۔
+---
 
-[سوال: اللہ تعالیٰ نے شہر میں داخل ہوتے وقت کن دو چیزوں کا حکم فرمایا؟ | جواب: ۱. سر کو عاجزی سے جھکانا (سُجَّداً)، اور ۲. زبان سے استغفار کی دعا یعنی 'حِطَّة' کہنا!]
+## 🌷 "وَادْخُلُوا الْبَابَ سُجَّدًا" — فتح و کامیابی کے وقت عاجزی کا درس
+دنیا کے متکبر اور جابر بادشاہ جب کسی شہر کو فتح کرتے ہیں، تو وہ سینہ تان کر، غرور و تکبر کی گردنیں اٹھا کر، اور کمزوروں کو کچلتے ہوئے داخل ہوتے ہیں۔
+لیکن کائنات کے خالق اللہ تعالیٰ نے ایک سچے مؤمن کے لیے یہ طریقہ مقرر فرمایا کہ فتح کے وقت سر غرور سے اونچا نہیں ہونا چاہیے، بلکہ شکر اور عاجزی سے سجدے میں جھکا ہونا چاہیے!
+(جیسے ہمارے پیارے نبی حضرت محمد مصطفیٰ ﷺ جب فتح مکہ کے دن مکہ مکرمہ میں داخل ہوئے تو آپ کا مبارک سر اونٹنی کے کجاوے پر عاجزی سے اس قدر جھکا ہوا تھا کہ داڑھی مبارک کجاوے کی لکڑی سے چھو رہی تھی!)
 
-[سوال: لفظ 'حِطَّة' کا خوبصورت مفہوم کیا ہے؟ | جواب: اے اللہ! ہمارے سروں سے گناہوں کا بوجھ اتار دے اور اپنی رحمت سے ہمارے گناہوں کو معاف فرما دے!]
+### ❓ سوال:
+**اللہ تعالیٰ نے شہر کے دروازے میں کس انداز میں داخل ہونے کا حکم فرمایا اور کیوں؟**
+👉 **عاجزی سے سر جھکاتے ہوئے (سُجَّداً)، تاکہ دل میں کوئی غرور اور تکبر نہ آئے!**
 
-✨ دل کو چھو لینے والا سبق: جب بھی آپ امتحان میں اول آئیں، کوئی کھیل جیتیں یا کوئی انعام پائیں، تو کبھی فخر یا شیخی مت بگھارو؛ بلکہ سر جھکا کر کہو: "الحمد للہ! یہ سب میرے اللہ کا فضل ہے!" عاجزی انسان کو بلندیوں پر پہنچاتی ہے۔`,
-    tafseerEn: `📖 After the long desert journey, Allah guided the Israelites to enter a beautiful, peaceful town (Jerusalem). Allah taught them the best manners on how to enter a city after victory.
+---
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+## 🌷 "وَقُولُوا حِطَّةٌ" — لفظ 'حِطَّة' کا خوبصورت روحانی مفہوم
+عربی زبان میں **'حِطَّة'** کا لفظ **'حَطَّ'** سے ماخوذ ہے، جس کا معنی ہوتا ہے:
+- کسی بھاری بوجھ کو نیچے اتار دینا
+- یا درخت سے سوکھے پتوں کو جھاڑ کر نیچے گرا دینا!
+اس پیاری اور مختصر دعا کا مفہوم تھا:
+**"اے ہمارے پیارے پروردگار! ہماری گردنوں سے گناہوں کا بھاری بوجھ اتار دے اور اپنی رحمت سے ہمارے گناہوں کو ایسے جھاڑ دے جیسے درخت سے پتے جھڑتے ہیں!"**
 
-- فَكُلُوا مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا (And eat from it freely wherever you wish):
-The town had green gardens, sweet grapes, figs, and fresh water. Allah invited them to eat happily and enjoy all the healthy fruits of the earth.
+### ❓ سوال:
+**لفظ 'حِطَّة' کا کیا مطلب ہے؟**
+👉 **اے اللہ! ہمارے گناہوں کا بوجھ ہم سے اتار دے اور ہمیں معاف فرما دے!**
 
-- وَادْخُلُوا الْبَابَ سُجَّدًا (And enter through the gate bowing humbly):
-When proud kings win a war, they march in with their noses high in the air, showing off their power. But Allah loves humble people! Allah said: "Do not be proud. Bow your heads softly to Allah and enter with humility and thankfulness."
+[سوال: اللہ تعالیٰ نے شہر میں داخل ہوتے وقت زبان سے کیا بولنے کا حکم دیا؟ | جواب: لفظ 'حِطَّة'، یعنی اے اللہ! ہمارے سروں سے گناہوں کا بوجھ اتار دے اور ہمیں معاف فرما دے!]
 
-- وَقُولُوا حِطَّةٌ (And say: "Hittah"):
-What does the Arabic word 'Hittah' mean? It comes from a word that means "to drop off a heavy load" or "to shake leaves off a tree."
-This sweet prayer means: "O Allah, please drop away our heavy sins and make us pure and clean again!"
+---
 
-- نَّغْفِرْ لَكُمْ خَطَايَاكُمْ وَسَنَزِيدُ الْمُحْسِنِينَ (We will forgive your sins and give even more to those who do good):
-Allah made a wonderful promise: "If you enter with humble hearts and say this prayer, I will wipe away your past mistakes, and I will give extra happy prizes to everyone who does kind deeds!"
+## 🌷 "نَّغْفِرْ لَكُمْ خَطَايَاكُمْ ۚ وَسَنَزِيدُ الْمُحْسِنِينَ" — اللہ کا سنہری وعدہ
+اللہ تعالیٰ نے فرمایا:
+۱. جو انسان عاجزی اور سچے دل سے توبہ کرے گا، ہم اس کی ساری پچھلی خطائیں معاف فرما دیں گے۔
+۲. اور جو لوگ اچھے کردار والے، احسان کرنے والے اور متقی ہوں گے (**الْمُحْسِنِينَ**)، ہم انہیں دنیا اور آخرت میں توقع سے کہیں بڑھ کر انعامات سے نوازیں گے!
 
-[QUESTION: What two things did Allah ask them to do when entering the city gate? | ANSWER: 1. Bow their heads humbly to Allah (Sujjadan), and 2. Say the prayer for forgiveness: "Hittah"!]
+---
 
-[QUESTION: What does the special word "Hittah" mean? | ANSWER: It means: "O Allah, drop away our sins and forgive us cleanly!"]
+# 🌼 چھوٹا سبق
+آیت ۵۸ ہمیں سکھاتی ہے کہ جب بھی آپ کو زندگی میں کوئی بڑی کامیابی ملے—امتحان میں اچھے نمبر آئیں، کوئی کھیل جیتیں یا کوئی انعام پائیں—تو کبھی شیخی مت بگھارو اور دوسروں کو نیچا مت دکھاؤ۔ ہمیشہ عاجزی کے ساتھ اپنا سر جھکاؤ اور کہو: "الحمد للہ! یہ سب اللہ کی عطا ہے!"۔ عاجزی انسان کو اللہ کے ہاں محبوب بنا دیتی ہے۔
 
-✨ Life's Vital Takeaway: Whenever you win a prize or do really well in school, never show off or say: "Look how smart I am!" Instead, bow your head and say: "Alhamdulillah! Allah helped me win!" Allah loves children who are humble and kind.`
+### 🌟 اپنے آپ سے پوچھیے:
+**جب مجھے کوئی کامیابی ملتی ہے تو کیا میں غرور کرنے کے بجائے عاجزی سے اللہ کا شکر ادا کرتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 58
+
+### وَإِذْ قُلْنَا ادْخُلُوا هَٰذِهِ الْقَرْيَةَ فَكُلُوا مِنْهَا حَيْثُ شِئْتُمْ رَغَدًا وَادْخُلُوا الْبَابَ سُجَّدًا وَقُولُوا حِطَّةٌ نَّغْفِرْ لَكُمْ خَطَايَاكُمْ ۚ وَسَنَزِيدُ الْمُحْسِنِينَ
+
+**Meaning:**
+**“And remember when We said: "Enter this town (Jerusalem) and eat freely and happily wherever you wish, and enter through the gate bowing humbly to Allah and say: 'Hittah' (O Allah, forgive our sins!). We will forgive your mistakes, and We will give even more to those who do good deeds."”**
+
+---
+
+## 🌷 Entering the Green City After the Desert
+After wandering in the desert for many years, Allah guided the Israelites to a beautiful, green city (the holy land of Jerusalem / Jericho).
+This city had sweet water springs, tall date palms, grapes, and green fields.
+Allah invited them:
+*"Enter this safe town and enjoy the fresh, yummy fruits wherever you like!"*
+
+---
+
+## 🌷 Entering with Humility, Not with Pride
+When proud kings conquer a city, how do they enter?
+They march in with their chests puffed out, their noses high in the air, shouting loudly to show off their power!
+**But Allah loves humility.**
+Allah told them:
+*"Do not enter like proud bullies! Bow your heads down humbly to Allah, remembering that it was Allah Who gave you this victory, not your own power!"*
+(This is just like our beloved Prophet Muhammad ﷺ: on the day he entered Makkah victorious, he bowed his head so low on his camel that his blessed beard was touching the saddle out of humble gratitude to Allah!)
+
+### ❓ Question:
+**How did Allah tell the people to enter the city gate?**
+👉 **Bowing their heads down humbly to Allah, without any pride!**
+
+---
+
+## 🌷 What Does "Hittah" Mean?
+Allah gave them a very special, easy word to say with their lips: **"Hittah"**.
+What does this word mean?
+In Arabic, *Hittah* means:
+- To take off a heavy backpack.
+- Or to shake dead leaves off a tree!
+It was a sweet, short prayer meaning:
+**"O Allah! Please drop the heavy weight of our sins from our backs, and make us clean and pure again!"**
+
+### ❓ Question:
+**What does the special prayer word "Hittah" mean?**
+👉 **"O Allah, take away our sins and forgive us!"**
+
+[QUESTION: What does the word 'Hittah' mean? | ANSWER: It means: "O Allah, drop away our heavy sins and forgive us completely!"]
+
+---
+
+## 🌷 Allah's Wonderful Promise
+Allah promised them two sweet gifts:
+1. **Total Forgiveness:** *"I will erase your past mistakes."*
+2. **Extra Prizes for the Good Doers:** *"For everyone who does kind deeds and obeys My rules (Al-Muhsineen), I will give them even more blessings in this world and in Jannah!"*
+
+---
+
+# 🌼 Golden Lesson
+Ayah 58 teaches us how to behave when we win! Whenever you win a race, score a goal in soccer, or get an A+ on your test, never boast or make fun of others. Bow your head softly, smile, and say: **"Alhamdulillah! Allah helped me win!"** Allah loves boys and girls who stay humble.
+
+### 🌟 Ask Yourself:
+**Whenever I do something great or win a prize, do I remember to stay humble and say "Alhamdulillah"?**`
   },
   59: {
     arabic: 'فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ فَأَنزَلْنَا عَلَى الَّذِينَ ظَلَمُوا رِجْزًا مِّنَ السَّمَاءِ بِمَا كَانُوا يَفْسُقُونَ',
@@ -1100,7 +2225,7 @@ Allah made a wonderful promise: "If you enter with humble hearts and say this pr
     words: [
       { arabic: 'فَبَدَّلَ', transliteration: 'Fabaddala', translationEn: 'Then changed / altered', translationUr: 'پھر بدل ڈالا' },
       { arabic: 'الَّذِينَ ظَلَمُوا', transliteration: 'allatheena thalamoo', translationEn: 'those who did wrong', translationUr: 'ان ظالموں نے' },
-      { arabic: 'قَوْلًا', transliteration: 'qawlan', translationEn: 'the words / statement', translationUr: 'اس بات کو' },
+      { arabic: 'قَوْلًا', transliteration: 'qawlan', translationEn: 'the words / instruction', translationUr: 'اس بات کو' },
       { arabic: 'غَيْرَ الَّذِي', transliteration: 'ghayral-lathee', translationEn: 'into other than what', translationUr: 'اس کے علاوہ جو' },
       { arabic: 'قِيلَ لَهُمْ', transliteration: 'qeela lahum', translationEn: 'was said to them', translationUr: 'کہی گئی تھی ان سے' },
       { arabic: 'فَأَنزَلْنَا', transliteration: 'fa-anzalna', translationEn: 'so We sent down', translationUr: 'پس ہم نے نازل کیا' },
@@ -1108,45 +2233,101 @@ Allah made a wonderful promise: "If you enter with humble hearts and say this pr
       { arabic: 'رِجْزًا', transliteration: 'rijzan', translationEn: 'a punishment / plague (sickness)', translationUr: 'سخت عذاب (طاعون کی وبا)' },
       { arabic: 'مِّنَ السَّمَاءِ', transliteration: 'minas-sama\'i', translationEn: 'from the sky', translationUr: 'آسمان سے' },
       { arabic: 'بِمَا كَانُوا', transliteration: 'bima kanoo', translationEn: 'because they used to', translationUr: 'اس وجہ سے کہ وہ تھے' },
-      { arabic: 'يَفْسُقُونَ', transliteration: 'yafsuqoon', translationEn: 'disobey and break rules', translationUr: 'نافرمانی اور سرکشی کرتے' }
+      { arabic: 'يَفْسُقُونَ', transliteration: 'yafsuqoon', translationEn: 'disobey and break limits', translationUr: 'نافرمانی اور سرکشی کرتے' }
     ],
-    tafseerUr: `📖 اس آیت میں بنی اسرائیل کے کچھ سرکش اور گستاخ لوگوں کی بدترین نافرمانی اور مذاق اڑانے کی ہٹ دھرمی کا تذکرہ ہے، اور یہ کہ اس کا کتنا برا انجام نکلا۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۵۹
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ فَأَنزَلْنَا عَلَى الَّذِينَ ظَلَمُوا رِجْزًا مِّنَ السَّمَاءِ بِمَا كَانُوا يَفْسُقُونَ
 
-- فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ (پھر ان ظالموں نے اس بات کو بدل دیا جو ان سے کہی گئی تھی):
-اللہ نے انہیں دو آسان اور خوبصورت حکم دیے تھے: سجدہ کرتے ہوئے داخل ہونا اور زبان سے "حِطَّةٌ" (اے اللہ! ہمارے گناہ معاف فرما) کہنا۔ لیکن سرکش لوگوں نے ان دونوں احکام کا تمسخر اڑایا! وہ سر جھکانے کے بجائے ہنستے ہوئے اپنی پیٹھ کے بل گھسٹتے ہوئے داخل ہوئے، اور 'حِطَّةٌ' (بخشش) کے لفظ کو بدل کر مذاق اڑاتے ہوئے 'حِنْطَةٌ' (ہمیں گندم اور گیہوں کا دانہ چاہیے) کہنے لگے۔
+**ترجمہ:**
+**"پھر ان ظالموں نے اس بات کو جو ان سے کہی گئی تھی بدل کر دوسری بات کر دی، پس ہم نے ان ظالموں پر ان کی نافرمانی کی وجہ سے آسمان سے ایک سخت عذاب (طاعون) نازل کیا۔"**
 
-- دین کی باتوں اور دعاؤں کا مذاق اڑانا خطرناک گناہ ہے:
-کسی نیک بات، نماز یا دعا کا مذاق اڑانا انتہائی خطرناک رویہ ہے کیونکہ یہ دل کی سختی اور اللہ کے حکم سے بغاوت کی علامت ہے۔
+---
 
-- فَأَنزَلْنَا عَلَى الَّذِينَ ظَلَمُوا رِجْزًا مِّنَ السَّمَاءِ بِمَا كَانُوا يَفْسُقُونَ (پس ہم نے ان ظالموں پر آسمان سے طاعون کا عذاب نازل کیا ان کی نافرمانی کی وجہ سے):
-ان کی اس ڈھٹائی اور مذاق پر اللہ تعالیٰ نے ان پر طاعون (Plague) کی ایک خطرناک بیماری مسلط فرما دی جس سے چند ہی گھنٹوں میں ہزاروں سرکش لوگ ہلاک ہو گئے، تاکہ سب کو معلوم ہو جائے کہ اللہ کی کتاب اور اس کے احکامات کے ساتھ مذاق کرنا بربادی کا سبب بنتا ہے۔
+## 🌷 حکمِ الٰہی کا مذاق اڑانا اور گستاخی کی انتہا
+پچھلی آیت میں اللہ تعالیٰ نے بنی اسرائیل کو دو انتہائی آسان اور پربرکت احکامات دیے تھے:
+۱. شہر کے دروازے میں سجدہ اور عاجزی کرتے ہوئے داخل ہونا۔
+۲. زبان سے معافی اور مغفرت کی دعا یعنی **"حِطَّةٌ"** کہنا۔
+لیکن ان میں سے جو سرکش، بدباطن اور متکبر لوگ تھے، انہوں نے ان دونوں احکامات کی کھلم کھلا توہین کی اور مذاق اڑایا!
 
-[سوال: سرکش لوگوں نے اللہ کے حکم کو کیسے بدلا؟ | جواب: انہوں نے سجدہ کرنے کے بجائے پیٹھ کے بل چل کر اور 'حِطَّة' (بخشش) کے بجائے مذاق میں 'حِنْطَة' (گیہوں) کہہ کر حکم کا تمسخر اڑایا!]
+---
 
-[سوال: اللہ تعالیٰ نے ان سرکشوں پر کیا سزا بھیجی؟ | جواب: آسمان سے ایک سخت بیماری اور عذاب (طاعون) نازل فرمایا جس سے سرکش لوگ ہلاک ہو گئے!]
+## 🌷 انہوں نے حکم کو کیسے بدلا؟
+۱. **عمل کا مذاق:** اللہ نے عاجزی سے سر جھکا کر داخل ہونے کا حکم دیا تھا، لیکن وہ ڈھٹائی اور بے حیائی کے ساتھ اپنی سرین اور پیٹھ کے بل گھسٹتے ہوئے قہقہے لگاتے ہوئے داخل ہوئے!
+۲. **الفاظ کا مذاق:** اللہ نے زبان سے **'حِطَّةٌ'** (اے اللہ! ہمارے گناہ معاف کر دے) کہنے کا حکم دیا تھا، لیکن انہوں نے اس لفظ کے حروف بدل کر مذاق اڑاتے ہوئے **'حِنْطَةٌ فِي شَعْرَةٍ'** کہنا شروع کر دیا، یعنی: *"ہمیں گناہوں کی معافی نہیں چاہیے، ہمیں تو بالی میں گندم اور گیہوں کا دانہ چاہیے!"*
 
-✨ دل کو چھو لینے والا سبق: اللہ کے احکامات، قرآن کی آیات، مساجد اور دعاؤں کا ہمیشہ دل و جان سے ادب کرو۔ دین کی کسی بھی بات کا مذاق اڑانا دل کے نور کو چھین لیتا ہے!`,
-    tafseerEn: `📖 This verse warns us about what happens when people treat Allah's kind rules as a joke and act silly or disrespectful.
+### ❓ سوال:
+**سرکش لوگوں نے اللہ کے حکم کو کیسے بدلا؟**
+👉 **انہوں نے عاجزی سے سر جھکانے کے بجائے پیٹھ کے بل چل کر اور 'حِطَّة' (بخشش) کے بجائے 'حِنْطَة' (گیہوں) کہہ کر مذاق اڑایا!**
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+[سوال: بنی اسرائیل کے سرکشوں نے 'حِطَّة' کے لفظ کو کس لفظ سے بدلا؟ | جواب: انہوں نے استہزاء کرتے ہوئے 'حِنْطَة' (گندم کا دانہ) کہا اور احکامِ الٰہی کا مذاق اڑایا!]
 
-- فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ (But the wrongdoers changed the words they were told):
-Allah gave them two easy, beautiful instructions: bow your head politely, and say "Hittah" (Please forgive our mistakes, O Allah).
-Instead of doing this, the stubborn people made fun of the holy words! They crawled through the gate on their backs while giggling, and changed the holy prayer "Hittah" (forgiveness) into "Hintah" (which means wheat grain), shouting silly jokes: "We don't want forgiveness, give us wheat to eat!"
+---
 
-- Making fun of good things is wrong:
-It is never funny to make fun of prayers, the Quran, or good manners. Making fun of Allah's orders shows that a heart is cold and ungrateful.
+## 🌷 "رِجْزًا مِّنَ السَّمَاءِ" — آسمانی عذاب (طاعون کی وبا)
+کسی نیک حکم، دعا یا دین کی بات کا مذاق اڑانا دل کی سخت ترین بیماری اور تباہی کا پیش خیمہ ہوتا ہے۔
+چنانچہ اللہ تعالیٰ نے ان گستاخوں اور مذاق اڑانے والوں پر آسمان سے ایک ہلاکت خیز بیماری یعنی **طاعون (Plague)** کی وبا مسلط فرما دی!
+چند ہی گھنٹوں کے اندر اندر ہزاروں سرکش لوگ تڑپ تڑپ کر ہلاک ہو گئے، تاکہ پوری قوم کو معلوم ہو جائے کہ اللہ تعالیٰ کی آیات اور احکامات کھلواڑ نہیں ہیں!
 
-- فَأَنزَلْنَا عَلَى الَّذِينَ ظَلَمُوا رِجْزًا مِّنَ السَّمَاءِ (So We sent down a punishment from the sky upon the wrongdoers):
-Because of their deliberate mockery and bad behavior, a sudden plague and illness came down upon those who laughed at Allah's rules, and they were stopped in their tracks.
+### ❓ سوال:
+**اللہ تعالیٰ نے احکامات کا مذاق اڑانے پر کیا سزا نازل فرمائی؟**
+👉 **آسمان سے طاعون کی خطرناک وبا نازل فرمائی جس نے سرکشوں کو ہلاک کر دیا!**
 
-[QUESTION: How did the rebellious people change Allah's command? | ANSWER: They crawled backwards instead of bowing down, and they made fun of the prayer by saying "grain" instead of "forgive us"!]
+---
 
-[QUESTION: What happened to them because of their mockery? | ANSWER: Allah sent a sickness from the sky that punished the wrongdoers for making fun of divine rules!]
+# 🌼 چھوٹا سبق
+آیت ۵۹ ہمیں سخت تنبیہ کرتی ہے کہ دین کی باتوں، نماز، اذان، قرآنِ مجید اور مسنون دعاؤں کا کبھی بھول کر بھی مذاق نہیں اڑانا چاہیے۔ جو انسان اللہ کے احکامات کا ادب کرتا ہے اللہ اسے دونوں جہانوں میں عزت دیتا ہے، اور جو دین کا تمسخر اڑاتا ہے وہ اپنی ہی عاقبت برباد کر لیتا ہے۔
 
-✨ Life's Vital Takeaway: Always respect Allah's words, the Quran, and our prayers! When we pray or make Dua, we should do it with a pure, polite, and respectful heart, and never make jokes about religion.`
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں قرآنِ مجید کی تلاوت، نماز اور اذان کے وقت ادب اور احترام کا پورا خیال رکھتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 59
+
+### فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ فَأَنزَلْنَا عَلَى الَّذِينَ ظَلَمُوا رِجْزًا مِّنَ السَّمَاءِ بِمَا كَانُوا يَفْسُقُونَ
+
+**Meaning:**
+**“But the wrongdoers changed the words they were told into something else. So We sent down upon those wrongdoers a painful punishment from the sky because they kept disobeying.”**
+
+---
+
+## 🌷 Turning Good Manners into a Silly Joke
+In the previous verse, Allah gave the people two very easy and beautiful instructions:
+1. Walk through the gate politely with your head bowed down.
+2. Say the sweet prayer: **"Hittah"** (*"O Allah, forgive our mistakes!"*).
+How simple was that? It required no heavy lifting, no payment, and no hard work!
+Yet, the rude and stubborn troublemakers among them decided to turn this holy moment into a silly joke!
+
+---
+
+## 🌷 How Did They Disobey?
+1. **The Silly Crawl:** Instead of walking in politely with bowed heads, they dragged themselves through the gate backwards on their backs, laughing loudly to mock the rule!
+2. **Twisting the Words:** Instead of saying the beautiful prayer **"Hittah"** (forgiveness), they changed the letters and started chanting **"Hintah"** (which means wheat grain), giggling: *"We don't want your forgiveness, give us bread and wheat to eat!"*
+
+### ❓ Question:
+**How did the wrongdoers make fun of Allah’s command?**
+👉 **They crawled backwards instead of bowing, and they said "wheat grain" (Hintah) instead of "forgive us" (Hittah)!**
+
+[QUESTION: How did the rebellious people change the words? | ANSWER: They said 'Hintah' (wheat) instead of 'Hittah' (forgiveness) to mock the sacred prayer!]
+
+---
+
+## 🌷 "A Punishment from the Sky" (Rijzan Minas-Sama'i)
+Is it ever okay to make fun of Allah's words, the Quran, or prayers?
+**Never!**
+Mocking religion is a sign of a dark, disrespectful heart.
+Because of their deliberate rudeness and silly mockery, Allah sent down a sudden illness (a plague) from the sky upon those who laughed at His rules.
+In just a few hours, the troublemakers who mocked the holy words were stopped and punished, showing everyone that Allah’s guidance is sacred and must be respected with love and dignity.
+
+### ❓ Question:
+**What happened to the people who mocked the prayer?**
+👉 **Allah sent down a sudden plague and illness from the sky that punished the wrongdoers!**
+
+---
+
+# 🌼 Golden Lesson
+Ayah 59 teaches us that we should never make jokes about our prayers, the Quran, or the Prophet’s sunnah. When we pray or learn about Allah, we should do it with a clean, polite, and happy heart. Respecting Allah's words brings peace, safety, and light into our homes!
+
+### 🌟 Ask Yourself:
+**Do I always show deep respect and good manners when I hear the Adhan, pray Salah, or listen to the Holy Quran?**`
   },
   60: {
     arabic: 'وَإِذِ اسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِ فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ ۖ فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا ۖ قَدْ عَلِمَ كُلُّ أُنَاسٍ مَّشْرَبَهُمْ ۖ كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ',
@@ -1160,7 +2341,7 @@ Because of their deliberate mockery and bad behavior, a sudden plague and illnes
       { arabic: 'اضْرِب', transliteration: 'idrib', translationEn: 'strike / tap', translationUr: 'مارو' },
       { arabic: 'بِّعَصَاكَ', transliteration: 'bi-\'asaka', translationEn: 'with your staff (wooden stick)', translationUr: 'اپنی لاٹھی سے' },
       { arabic: 'الْحَجَرَ', transliteration: 'al-hajara', translationEn: 'the stone / rock', translationUr: 'اس پتھر پر' },
-      { arabic: 'فَانفَجَرَتْ', transliteration: 'fanfajarat', translationEn: 'so gushed out / bubbled forth', translationUr: 'پس پھوٹ نکلے / ابل پڑے' },
+      { arabic: 'فَانفَجَرَتْ', transliteration: 'fanfajarat', translationEn: 'so gushed out / burst forth', translationUr: 'پس پھوٹ نکلے / ابل پڑے' },
       { arabic: 'مِنْهُ', transliteration: 'minhu', translationEn: 'from it', translationUr: 'اس پتھر سے' },
       { arabic: 'اثْنَتَا عَشْرَةَ', transliteration: 'ithnata \'ashrata', translationEn: 'twelve (12)', translationUr: 'بارہ (12)' },
       { arabic: 'عَيْنًا', transliteration: '\'aynan', translationEn: 'fresh water springs', translationUr: 'چشمے' },
@@ -1174,51 +2355,128 @@ Because of their deliberate mockery and bad behavior, a sudden plague and illnes
       { arabic: 'فِي الْأَرْضِ', transliteration: 'fil-ardi', translationEn: 'on the earth', translationUr: 'زمین میں' },
       { arabic: 'مُفْسِدِينَ', transliteration: 'mufsideen', translationEn: 'causing trouble or fighting', translationUr: 'فساد اور لڑائی مچانے والے بن کر' }
     ],
-    tafseerUr: `📖 صحرا کے گرم اور ریتلے میدان میں جب پانی کا ایک قطرہ بھی نہ بچا اور لوگ، بچے اور جانور پیاس سے نڈھال ہو گئے، تو حضرت موسیٰ علیہ السلام نے کمالِ شفقت سے اپنے رب کے حضور ہاتھ اٹھا کر دعا کی۔
+    tafseerUr: `# 🌸 تفسیر — سورۃ البقرہ، آیت ۶۰
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذِ اسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِ فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ ۖ فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا ۖ قَدْ عَلِمَ كُلُّ أُنَاسٍ مَّشْرَبَهُمْ ۖ كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ
 
-- فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ (تو ہم نے فرمایا: اپنی لاٹھی اس پتھر پر مارو):
-سوچیے! پانی کنویں سے نکلتا ہے یا زمین کھودنے سے، لیکن اللہ تعالیٰ نے اپنی قدرتِ کاملہ دکھانے کے لیے ایک ٹھوس اور خشک پتھر کا انتخاب فرمایا۔ جب حضرت موسیٰؑ نے اپنی عام سی لکڑی کی لاٹھی اس پتھر پر ماری تو معجزہ رونما ہو گیا!
+**ترجمہ:**
+**"اور یاد کرو جب موسیٰ نے اپنی قوم کے لیے پانی کی دعا مانگی، تو ہم نے فرمایا: اپنی لاٹھی اس پتھر پر مارو، پس اس پتھر سے بارہ چشمے پھوٹ نکلے، ہر قبیلے نے اپنا اپنا گھاٹ معلوم کر لیا، (ہم نے فرمایا:) اللہ کے دیے ہوئے رزق میں سے کھاؤ اور پیو اور زمین میں فساد مچاتے نہ پھرو۔"**
 
-- فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا (پس اس سے بارہ (12) چشمے پھوٹ نکلے):
-اس ٹھوس چٹان سے میٹھے اور ٹھنڈے پانی کے بارہ جھرنے فواروں کی طرح ابل پڑے! 
-بارہ چشمے ہی کیوں نکلے؟ کیونکہ بنی اسرائیل حضرت یعقوب علیہ السلام کے بارہ بیٹوں کی اولاد پر مشتمل بارہ قبائل تھے۔ اگر ایک چشمہ ہوتا تو لوگ پانی پینے کے لیے آپس میں جھگڑتے اور دھکے دیتے۔ اللہ تعالیٰ نے ہر قبیلے کو اس کا الگ چشمہ دیا تاکہ سب آرام اور سکون سے پانی پی سکیں۔
+---
 
-- كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ (اللہ کے دیے ہوئے رزق میں سے کھاؤ اور پیو):
-کھانے کے لیے من و سلویٰ اتارا اور پینے کے لیے پتھر سے میٹھا پانی ابلوا دیا۔ اللہ نے فرمایا: میرے انعامات کا لطف اٹھاؤ اور خوش رہو۔
+## 🌷 صحرا میں پیاس کی شدت اور حضرت موسیٰ علیہ السلام کا سجدۂ دعا
+صحرا کے ریگستان میں جب پانی کا ایک گھونٹ بھی نہ بچا، سورج کی تپش سے ریت تندور کی طرح دہک رہی تھی، اور بچے اور جانور پیاس کے مارے نڈھال ہو کر زبانیں باہر نکالنے لگے، تو قوم حضرت موسیٰ علیہ السلام کے پاس روتی ہوئی آئی:
+*"اے موسیٰ! پانی کے بغیر ہم اور ہمارے بچے مر جائیں گے!"*
+حضرت موسیٰ علیہ السلام نے کمالِ شفقت کے ساتھ فوراً ہاتھ اٹھا دیے اور اپنے رب کے حضور فریاد کی (**اسْتَسْقَىٰ** کا مطلب ہے پیاس کے وقت بارش یا پینے کا پانی طلب کرنا)۔
 
-- وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ (اور زمین میں فساد اور جھگڑا مچاتے نہ پھرو):
-اللہ نے فرمایا کہ مل جل کر محبت سے رہو، لڑائی جھگڑے، حسد اور نفرت سے بچو اور زمین پر امن و سلامتی پھیلاؤ۔
+---
 
-[سوال: حضرت موسیٰ علیہ السلام کی لاٹھی مارنے سے پتھر سے کتنے چشمے ابلے اور کیوں؟ | جواب: بارہ (۱۲) چشمے ابلے، کیونکہ بنی اسرائیل کے ۱۲ قبائل تھے تاکہ ہر قبیلہ بغیر لڑائی کے اپنے الگ چشمے سے پانی پی سکے!]
+## 🌷 "اضْرِب بِّعَصَاكَ الْحَجَرَ" — خشک چٹان اور لکڑی کی لاٹھی کا معجزہ
+اللہ تعالیٰ نے اپنی قدرتِ کاملہ کا شاہکار دکھانے کے لیے فرمایا:
+*"اے موسیٰ! اپنی لاٹھی اس پتھر پر مارو!"*
+سوچیے! پانی کنویں کھودنے سے نکلتا ہے یا بادلوں کی بارش سے، لیکن اللہ نے ایک بے جان، خشک اور ٹھوس چٹان کا انتخاب فرمایا تاکہ سب جان لیں کہ پانی دینے والا کوئی قدرتی ذریعہ نہیں بلکہ اکیلا پروردگار ہے!
+جیسے ہی حضرت موسیٰ علیہ السلام کی لکڑی کی لاٹھی پتھر پر لگی، چشمِ زدن میں پتھر پھٹ گیا اور اس میں سے جھرنے ابل پڑے!
 
-[سوال: اللہ تعالیٰ نے پانی پینے کے بعد کیا سنہری نصیحت فرمائی؟ | جواب: اللہ کے رزق پر شکر کرو اور زمین میں جھگڑے اور فساد مت پھیلاؤ!]
+---
 
-✨ دل کو چھو لینے والا سبق: جو رب خشک پتھر میں سے میٹھے پانی کے جھرنے نکال سکتا ہے، وہ ہماری زندگی کی ہر مشکل کو دور کرنے پر پوری طرح قادر ہے! ہمیشہ مصیبت میں اللہ سے دعا مانگو اور سب کے ساتھ محبت اور امن سے رہو!`,
-    tafseerEn: `📖 In the scorching desert, there was not a single drop of water left. The children were crying of thirst and the animals were tired. Prophet Moses, who cared for his people deeply, raised his hands to the sky and asked Allah for water.
+## 🌷 "فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا" — بارہ چشموں کی خوبصورت حکمت
+اس ایک ہی پتھر سے میٹھے، ٹھنڈے اور شفا بخش پانی کے **بارہ (12) چشمے** فواروں کی طرح بہنے لگے!
+بارہ چشمے ہی کیوں ابلے؟
+کیونکہ بنی اسرائیل حضرت یعقوب علیہ السلام کے بارہ بیٹوں کی اولاد پر مشتمل بارہ قبائل تھے۔ اگر ایک یا دو چشمے ہوتے تو پانی بھرتے وقت لاکھوں لوگ ایک دوسرے پر گرتے، دھکم پیل ہوتی اور روزانہ خون خرابہ ہوتا۔
+اللہ تعالیٰ نے اپنی کمالِ رحمت سے ہر قبیلے کو اس کا الگ چشمہ عطا فرمایا، تاکہ ہر قبیلہ اپنے مخصوص گھاٹ پر اطمینان اور سکون سے پانی پی سکے!
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+### ❓ سوال:
+**پتھر سے بارہ (12) چشمے ابلنے کی کیا خاص حکمت تھی؟**
+👉 **کیونکہ بنی اسرائیل کے بارہ قبائل تھے، تاکہ ہر قبیلہ بغیر کسی دھکم پیل اور لڑائی کے اپنے الگ چشمے سے پانی پی سکے!**
 
-- فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ (So We said: "Strike the rock with your staff"):
-Normally, water comes from rivers or deep wells. But Allah wanted to show His incredible power! Allah told Moses to take his simple wooden walking stick and tap a hard, dry rock with it.
+[سوال: پتھر سے کتنے چشمے ابلے اور اس کی کیا وجہ تھی؟ | جواب: بارہ (۱۲) چشمے ابلے، تاکہ بنی اسرائیل کے بارہ قبیلوں میں سے ہر قبیلے کا الگ چشمہ ہو اور لڑائی نہ ہو!]
 
-- فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا (And there gushed forth from it twelve fresh springs):
-As soon as Moses tapped the stone, WHOOSH! Twelve sparkling, cool, sweet springs of fresh water burst out of the solid rock like beautiful fountains!
-Why were there twelve springs?
-Because the Israelites were divided into twelve big family groups (tribes). If there was only one spring, thousands of people would push, crowd, and argue about who drinks first. But Allah is so thoughtful and kind: He gave each family tribe their very own spring!
+---
 
-- كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ (Eat and drink from the gifts of Allah):
-Allah gave them Manna and Salwa to eat, and sweet water from the rock to drink—all without paying money or doing hard farm work. Allah invited them to enjoy these yummy gifts with gratitude.
+## 🌷 "كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ"
+اللہ تعالیٰ نے فرمایا:
+- کھانے کے لیے آسمان سے من و سلویٰ اتارا۔
+- پینے کے لیے پتھر کے سینے سے بارہ چشمے جاری فرما دیے۔
+- اب اللہ کے اس پاکیزہ رزق کو کھاؤ، پیو، شکر کرو اور خبردار! زمین میں آپس میں لڑائی جھگڑے، بدامنی، فساد اور ظلم برپا نہ کرو!
 
-- وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ (And do not cause trouble or fight on the earth):
-Allah asked them to be good neighbors: do not fight, do not push, do not spread anger, and always share with love and smiles.
+### ❓ سوال:
+**پانی کی نعمت دینے کے بعد اللہ تعالیٰ نے انسانوں کو کیا سنہری نصیحت فرمائی؟**
+👉 **کہ اللہ کے دیے ہوئے رزق پر شکر کرو اور زمین میں فساد، جھگڑا اور فتنہ مت پھیلاؤ!**
 
-[QUESTION: How many water springs gushed out of the stone when Moses tapped it? | ANSWER: Twelve (12) cool springs, one for each family tribe so no one would fight over water!]
+---
 
-[QUESTION: What lesson does this teach us about Allah's power? | ANSWER: Allah can make sweet drinking water come out of a dry hard stone! Nothing is impossible for Allah!]
+# 🌼 چھوٹا سبق
+آیت ۶۰ ہمیں سکھاتی ہے کہ جو رب ایک بے جان، سخت اور خشک پتھر کے سینے سے میٹھے پانی کے بارہ جھرنے جاری کر سکتا ہے، وہ ہماری زندگی کی ہر بند گلی کو کھولنے اور ہر مشکل کو دور کرنے پر پوری قدرت رکھتا ہے۔ جب بھی زندگی میں کوئی تنگی یا مشکل آئے، مایوس ہونے کے بجائے اپنے رب کے سامنے ہاتھ اٹھاؤ، اور جب نعمت ملے تو سب کے ساتھ امن اور محبت سے رہو۔
 
-✨ Life's Vital Takeaway: Whenever you are thirsty, tired, or facing a tough day, pray to Allah! The same loving Lord Who made water gush from a rock will help you through any difficulty and take care of you.`
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں مشکل وقت میں مایوس ہونے کے بجائے اپنے رب سے دعا مانگتا ہوں، اور دوسروں کے ساتھ امن و پیار سے پیش آتا ہوں؟**`,
+    tafseerEn: `# 🌸 Tafseer — Surah Al-Baqarah, Ayah 60
+
+### وَإِذِ اسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِ فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ ۖ فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا ۖ قَدْ عَلِمَ كُلُّ أُنَاسٍ مَّشْرَبَهُمْ ۖ كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ
+
+**Meaning:**
+**“And remember when Moses prayed for water for his thirsty people, so We said: "Strike the rock with your staff." And there gushed forth from it twelve fresh springs, and every tribe knew its own drinking place. "Eat and drink from the gifts of Allah, and do not spread trouble on the earth."”**
+
+---
+
+## 🌷 Thirst in the Burning Desert
+Imagine standing in the middle of a hot desert with not a single bottle of water, not a well, and not a puddle anywhere in sight!
+The sun was scorching hot.
+Little children were crying of thirst, and the animals were too tired to stand up.
+The people rushed to Prophet Moses:
+*"O Moses! Please help us! We need water to drink!"*
+Prophet Moses loved his people like a caring shepherd. He immediately turned his face to the sky, raised his hands, and prayed to Allah for clean drinking water (*Istisqa*).
+
+---
+
+## 🌷 The Wooden Stick and the Hard Dry Stone
+Normally, where do we get water from?
+From deep wells, rain clouds, or flowing rivers.
+Nobody expects water to come out of a solid, dry rock!
+**Look at Allah's amazing power:**
+Allah told Moses:
+*"Take your wooden walking stick, and tap that rock!"*
+Moses gently tapped the hard stone with his staff.
+And suddenly... **WHOOSH! SPLASH!**
+Cool, crystal-clear, delicious water burst out of the rock like sparkling fountains!
+
+### ❓ Question:
+**How did fresh water come out of the rock?**
+👉 **Prophet Moses tapped the hard stone with his wooden staff by Allah’s command, and water burst out!**
+
+---
+
+## 🌷 Why Were There 12 Fresh Springs?
+Out of that one single rock, **twelve (12) separate springs** gushed forth!
+Why twelve?
+Because the Children of Israel were divided into **twelve big family groups (tribes)**.
+If there was only one spring, thousands of thirsty people would push each other, crowd around, and argue about who drinks first.
+Allah is so thoughtful and loving:
+He gave each family tribe their very own spring!
+Every tribe happily walked to their own fountain, drank cool fresh water, filled their water skins, and gave water to their camels and sheep without any pushing or arguing!
+
+### ❓ Question:
+**Why did Allah make twelve springs instead of just one?**
+👉 **Because there were twelve family tribes, so each tribe had their own spring to drink peacefully without fighting!**
+
+[QUESTION: Why did twelve springs burst from the rock? | ANSWER: Because there were 12 tribes of Israel, and Allah gave each tribe its own spring so everyone could drink in peace!]
+
+---
+
+## 🌷 "Eat and Drink from the Gifts of Allah"
+Allah said to them:
+- You have sweet Manna and Salwa to eat.
+- You have twelve cool springs of water to drink.
+- Everything is free, pure, and blessed!
+Now, enjoy these wonderful gifts, say thank you to Allah, and **be good friends on earth**—do not fight, do not spread anger, and do not cause trouble!
+
+---
+
+# 🌼 Golden Lesson
+Ayah 60 teaches us that nothing is impossible for Allah! The Lord Who can make sweet drinking water burst out of a dry hard stone can solve any problem in your life. Whenever you feel worried, sad, or tired, make Dua to Allah. And whenever Allah gives you blessings, share them happily and be a peacemaker!
+
+### 🌟 Ask Yourself:
+**Whenever I drink a cool glass of water, do I remember to thank Allah Who created this delicious blessing for me?**`
   },
   61: {
     arabic: 'وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَاحِدٍ فَادْعُ لَنَا رَبَّكَ يُخْرِجْ لَنَا مِمَّا تُنبِتُ الْأَرْضُ مِن بَقْلِهَا وَقِثَّائِهَا وَفُومِهَا وَعَدَسِهَا وَبَصَلِهَا ۖ قَالَ أَتَسْتَبْدِلُونَ الَّذِي هُوَ أَدْنَىٰ بِالَّذِي هُوَ خَيْرٌ ۚ اهْبِطُوا مِصْرًا فَإِنَّ لَكُم مَّا سَأَلْتُمْ ۗ وَضُرِبَتْ عَلَيْهِمُ الذِّلَّةُ وَالْمَسْكَنَةُ وَبَاءُوا بِغَضَبٍ مِّنَ اللَّهِ ۗ ذَٰلِكَ بِأَنَّهُمْ كَانُوا يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ الْحَقِّ ۗ ذَٰلِكَ بِمَا عَصَوا وَّكَانُوا يَعْتَدُونَ',

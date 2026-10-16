@@ -457,13 +457,16 @@ Addressing Bani Israel (descendants of Prophet Ya'qub A.S.): Reminding them of t
   },
   45: {
     arabic: 'وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ وَإِنَّهَا لَكَبِيرَةٌ إِلَّا عَلَى الْخَاشِعِينَ',
-    translationUr: 'اور صبر اور نماز کے ذریعے مدد طلب کرو، اور بے شک یہ نماز بہت بھاری ہے مگر ان عاجزی کرنے والوں پر نہیں (جن کے دلوں میں خشوع ہے)۔',
+    translationUr: 'اور صبر اور نماز کے ذریعے (اللہ سے) مدد طلب کرو، اور بے شک یہ نماز بہت بھاری ہے سوائے عاجزی اور خشوع کرنے والوں کے۔',
     translationEn: 'And seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive [to Allah].',
     words: [
-      { arabic: 'وَاسْتَعِينُوا', transliteration: 'Wasta\'eenoo', translationEn: 'And seek help', translationUr: 'اور مدد چاہو' },
-      { arabic: 'بِالصَّبْرِ وَالصَّلَاةِ', transliteration: 'bis-sabri was-salah', translationEn: 'through patience and prayer', translationUr: 'صبر اور نماز کے ساتھ' },
-      { arabic: 'وَإِنَّهَا لَكَبِيرَةٌ', transliteration: 'wa innaha lakabeeratun', translationEn: 'and indeed it is difficult', translationUr: 'اور بے شک یہ بڑی بھاری ہے' },
-      { arabic: 'إِلَّا عَلَى الْخَاشِعِينَ', transliteration: 'illa ala al-khashi\'een', translationEn: 'except for the humble', translationUr: 'مگر عاجزی کرنے والوں پر' }
+      { arabic: 'وَاسْتَعِينُوا', transliteration: 'Wasta\'eenoo', translationEn: 'And seek help', translationUr: 'اور تم مدد طلب کرو' },
+      { arabic: 'بِالصَّبْرِ', transliteration: 'bis-sabr', translationEn: 'through patience', translationUr: 'صبر کے ذریعے' },
+      { arabic: 'وَالصَّلَاةِ', transliteration: 'was-salah', translationEn: 'and prayer', translationUr: 'اور نماز کے ذریعے' },
+      { arabic: 'وَإِنَّهَا', transliteration: 'wa-innaha', translationEn: 'and indeed it', translationUr: 'اور بے شک وہ' },
+      { arabic: 'لَكَبِيرَةٌ', transliteration: 'lakabeeratun', translationEn: 'is surely heavy / difficult', translationUr: 'بہت بھاری ہے' },
+      { arabic: 'إِلَّا', transliteration: 'illa', translationEn: 'except', translationUr: 'سوائے' },
+      { arabic: 'عَلَى الْخَاشِعِينَ', transliteration: '\'alal-khashi\'een', translationEn: 'for the humble', translationUr: 'عاجزی کرنے والوں کے' }
     ]
   },
   83: {
