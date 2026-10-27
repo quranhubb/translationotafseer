@@ -2516,48 +2516,149 @@ Ayah 60 teaches us that nothing is impossible for Allah! The Lord Who can make s
       { arabic: 'ذَٰلِكَ بِمَا عَصَوا', transliteration: 'thalika bima \'asaw', translationEn: 'that was because of their disobedience', translationUr: 'یہ اس لیے کہ انہوں نے نافرمانی کی' },
       { arabic: 'وَّكَانُوا يَعْتَدُونَ', transliteration: 'wa kanoo ya\'tadoon', translationEn: 'and they kept crossing all good boundaries', translationUr: 'اور وہ حد سے بڑھتے رہتے تھے' }
     ],
-    tafseerUr: `📖 بنی اسرائیل پر صحرا میں من و سلویٰ جیسی لذیذ، میٹھی اور پاکیزہ غذا بغیر کسی محنت، کھیتی باڑی اور پسینہ بہائے آسمان سے نازل ہو رہی تھی۔ لیکن ان کی بے صبری اور ناشکری دیکھیے کہ وہ اس جنتی تحفے سے اکتا گئے اور زمین کی معمولی سبزیاں مانگنے لگے۔
+    tafseerUr: `# 📖 تفسیر — سورۃ البقرہ، آیت ۶۱
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَاحِدٍ فَادْعُ لَنَا رَبَّكَ يُخْرِجْ لَنَا مِمَّا تُنبِتُ الْأَرْضُ مِن بَقْلِهَا وَقِثَّائِهَا وَفُومِهَا وَعَدَسِهَا وَبَصَلِهَا ۖ قَالَ أَتَسْتَبْدِلُونَ الَّذِي هُوَ أَدْنَىٰ بِالَّذِي هُوَ خَيْرٌ ۚ اهْبِطُوا مِصْرًا فَإِنَّ لَكُم مَّا سَأَلْتُمْ ۗ وَضُرِبَتْ عَلَيْهِمُ الذِّلَّةُ وَالْمَسْكَنَةُ وَبَاءُوا بِغَضَبٍ مِّنَ اللَّهِ ۗ ذَٰلِكَ بِأَنَّهُمْ كَانُوا يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ الْحَقِّ ۗ ذَٰلِكَ بِمَا عَصَوا وَّكَانُوا يَعْتَدُونَ
 
-- لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَاحِدٍ (ہم ایک ہی کھانے پر ہرگز صبر نہیں کر سکتے):
-اگرچہ من اور سلویٰ دو بہترین اور مختلف ذائقے کی نعمتیں تھیں، لیکن چونکہ وہ روزانہ ایک ہی انداز میں بغیر مشقت کے ملتی تھیں، اس لیے انہوں نے بے قدری کی اور کہا کہ ہم اس سے بیزار ہو چکے ہیں۔
+**ترجمہ:**
+**“اور یاد کرو جب تم نے کہا تھا: اے موسیٰ! ہم ایک ہی کھانے پر ہرگز صبر نہیں کر سکتے، پس اپنے رب سے دعا کیجیے کہ وہ ہمارے لیے زمین کی اگائی ہوئی چیزیں نکالے یعنی ساگ، ککڑی، لہسن، مسور اور پیاز۔ موسیٰ نے فرمایا: کیا تم اس چیز کو جو بہتر ہے ادنیٰ چیز سے بدلنا چاہتے ہو؟ کسی شہر میں اتر جاؤ وہاں تمہیں وہ سب مل جائے گا جو تم نے مانگا ہے، اور ان پر ذلت اور محتاجی مسلط کر دی گئی اور وہ اللہ کے غضب کے مستحق ہو گئے، یہ اس لیے ہوا کہ وہ اللہ کی آیتوں کا انکار کرتے تھے اور انبیاء کو ناحق قتل کرتے تھے، یہ ان کی نافرمانی اور حد سے بڑھنے کی سزا تھی۔”**
 
-- زمین کی چیزوں کی فرمائش (ساگ، ککڑی، لہسن، مسور، پیاز):
-انہوں نے کہا کہ ہمیں کھیتوں کی سبزیاں، ککڑیاں، لہسن، مسور کی دال اور پیاز چاہیے! 
+---
 
-- أَتَسْتَبْدِلُونَ الَّذِي هُوَ أَدْنَىٰ بِالَّذِي هُوَ خَيْرٌ (کیا تم بہترین چیز کے بدلے ادنیٰ چیز لینا چاہتے ہو؟):
-حضرت موسیٰ علیہ السلام نے تعجب سے فرمایا: کیا تم اس پاکیزہ آسمانی کھانے کو چھوڑ کر زمین کا وہ عام کھانا چاہتے ہو جس کے لیے کڑی دھوپ میں ہل چلانا، گوبر اٹھانا اور پسینہ بہانا پڑتا ہے؟ اگر تمہیں یہی چاہیے تو کسی بھی عام شہر میں چلے جاؤ، وہاں بازاروں میں یہ سب عام چیزیں بکتی مل جائیں گی!
+## 🌟 آسمانی دسترخوان اور انسان کی بے صبری
+تصور کیجیے کہ آپ ایک گرم اور خشک صحرا میں ہیں۔ نہ کوئی دکان ہے، نہ کھیت اور نہ کوئی بازار۔
+ایسے ویرانے میں اللہ تعالیٰ نے بنی اسرائیل پر کتنا بڑا احسان فرمایا:
+آسمان سے روزانہ میٹھا، پاکیزہ 'من' (جیسے میٹھی شبنم یا قدرتی مٹھائی) اور تلی ہوئی لذیذ بٹیریں 'سلویٰ' بالکل مفت، بنا کسی محنت اور بغیر پسینہ بہائے نازل ہوتی تھیں!
+لیکن ان لوگوں نے شکر ادا کرنے کے بجائے نخرے دکھانا شروع کر دیے:
+"اے موسیٰ! ہم روز روز ایک ہی جیسا میٹھا کھانا کھا کھا کر تنگ آ چکے ہیں، ہم اب اس پر صبر نہیں کر سکتے!"
 
-- ذلت و مسکنت اور اللہ کا غضب:
-جب کسی قوم میں اللہ کی نعمتوں کی بے قدری، احکام کی مسلسل نافرمانی اور اللہ کے نیک بندوں اور نبیوں (جیسے زکریا اور یحییٰ علیہم السلام) کو ستانے اور قتل کرنے کی سرکشی آ جائے، تو وہ دل کے سکون سے محروم ہو جاتی ہے۔ ان پر محتاجی اور رسوائی مسلط ہو گئی۔
+### ❓ سوال:
+**بنی اسرائیل کو صحرا میں بغیر کسی محنت کے کون سا آسمانی کھانا ملتا تھا؟**
+👉 **من و سلویٰ (شہد جیسی میٹھی نعمت اور بھنی ہوئی لذیذ بٹیریں)!**
 
-[سوال: بنی اسرائیل نے من و سلویٰ کی جگہ کیا مانگا؟ | جواب: کھیتوں کی عام سبزیاں، ککڑی، لہسن، دال اور پیاز مانگے!]
+---
 
+## 🌟 زمین کی سبزیوں کی ضد
+انہوں نے حضرت موسیٰ علیہ السلام سے عجیب فرمائش کی:
+"اپنے رب سے دعا کیجیے کہ وہ ہمارے لیے زمین سے اگنے والی عام چیزیں پیدا کرے:
+۱. ساگ اور ہری ترکاریاں (بقل)
+۲. ٹھنڈی اور خستہ ککڑیاں (قِثَّاء)
+۳. لہسن اور اناج (فوم)
+۴. دال مسور (عدس)
+۵. اور پیاز (بصل)!"
+
+وہ آسمانی، پاکیزہ اور شاہی کھانے کو چھوڑ کر مٹی اور گندے پانی میں اگنے والی معمولی سبزیاں مانگنے لگے۔
+
+### ❓ سوال:
+**بنی اسرائیل نے آسمانی نعمت چھوڑ کر کن چیزوں کی فرمائش کی؟**
+👉 **ساگ، ککڑی، لہسن، مسور کی دال اور پیاز کی!**
+
+---
+
+## 🌟 حضرت موسیٰ علیہ السلام کی فہمائش
+حضرت موسیٰ علیہ السلام کو ان کی اس نادانی اور ناشکری پر بڑا تعجب ہوا۔
+آپ نے فرمایا:
+"کیا تم اتنی پاکیزہ، جنتی اور بہترین نعمت کو چھوڑ کر زمین کی گھٹیا اور ادنیٰ چیز لینا چاہتے ہو؟
+زمین کی سبزیاں اگانے کے لیے کڑی دھوپ میں ہل چلانا پڑتا ہے، گوبر اور کھاد ڈالنی پڑتی ہے، اور پسینہ بہانا پڑتا ہے۔
+اگر تمہیں وہی عام کھانا چاہیے تو اس پاکیزہ صحرا کو چھوڑو اور کسی بھی عام بستی یا شہر کے بازار میں چلے جاؤ، وہاں تمہیں یہ سستی پیاز اور دالیں مل جائیں گی!"
+
+### ❓ سوال:
+**حضرت موسیٰ علیہ السلام نے ان کی بے جا فرمائش پر کیا نصیحت فرمائی؟**
+👉 **کہ کیا تم اللہ کے دیے ہوئے بہترین اور پاکیزہ رزق کے بدلے معمولی اور مشقت والا کھانا لینا چاہتے ہو؟**
+
+---
+
+## 🌟 ناشکری اور نافرمانی کا بھیانک انجام
+اللہ کی نعمتوں کی مسلسل ناشکری، بار بار بہانے بنانا، اور بعد میں اللہ کے برگزیدہ انبیاء (جیسے حضرت زکریا اور حضرت یحییٰ علیہم السلام) کی گستاخی اور انہیں شہید کرنے کی سرکشی نے انہیں تباہ کر دیا۔
+اس کے نتیجے میں:
+۱. ان پر دل کی محتاجی اور غربت مسلط کر دی گئی۔
+۲. ان کے سروں پر ذلت اور رسوائی کی مہر لگ گئی۔
+۳. اور وہ اللہ کے سخت غضب اور ناراضی کے مستحق ٹھہرے۔
+
+[سوال: بنی اسرائیل نے من و سلویٰ کی جگہ کیا مانگا تھا؟ | جواب: کھیتوں کی عام سبزیاں، ککڑی، لہسن، دال اور پیاز مانگے!]
 [سوال: حضرت موسیٰ علیہ السلام نے ان کے اس مطالبے پر کیا فرمایا؟ | جواب: فرمایا کہ کیا تم اللہ کے دیے ہوئے پاکیزہ اور بہترین رزق کے بدلے معمولی اور ادنیٰ چیزیں لینا چاہتے ہو؟]
 
-✨ دل کو چھو لینے والا سبق: جو کھانا امی ابو پیار سے دسترخوان پر پیش کریں، اس پر کبھی منہ مت بناؤ اور نہ نخرے دکھاؤ! ہمیشہ مسکرا کر کہو: "الحمد للہ! اللہ کا شکر ہے جس نے ہمیں یہ لذیذ کھانا عطا فرمایا۔" شکر گزاری سے رزق میں برکت بڑھتی ہے۔`,
-    tafseerEn: `📖 In the desert, Allah sent delicious, sweet Manna and roasted quail birds straight from the sky. The people did not have to dig the soil, pull weeds, or stand in the hot sun cooking over fires. But instead of saying thank you, some began complaining and asked for ordinary garden vegetables!
+---
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+# 💡 چھوٹا سبق
+آیت ۶۱ ہمیں سکھاتی ہے کہ جو کھانا بھی اللہ تعالیٰ ہمیں عطا فرمائے، خواہ وہ سادہ ہو یا لذیذ، اس کی دل سے قدر کرنی چاہیے۔ کبھی کھانے میں نخرے مت دکھاؤ اور نہ امی ابو کے سامنے منہ بناؤ۔ جو انسان اللہ کے دیے پر راضی رہتا ہے، اللہ اس کے رزق اور زندگی میں برکت ڈال دیتا ہے!
 
-- لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَاحِدٍ (We are tired of eating only one kind of food):
-Even though Manna and Salwa tasted heavenly, the ungrateful people whined: "We are bored! We want something different!"
+### 🌟 اپنے آپ سے پوچھیے:
+**جب امی ابو دسترخوان پر کھانا لاتے ہیں، تو کیا میں مسکرا کر 'الحمد للہ' کہتا ہوں یا نخرے دکھاتا ہوں؟**`,
+    tafseerEn: `# 📖 Tafseer — Surah Al-Baqarah, Ayah 61
 
-- Wanting earthly vegetables (cucumbers, garlic, lentils, onions):
-They begged Moses to ask Allah for farm greens, crunchy cucumbers, garlic, brown lentils, and pungent onions so they could make spicy stews.
+### وَإِذْ قُلْتُمْ يَا مُوسَىٰ لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَاحِدٍ فَادْعُ لَنَا رَبَّكَ يُخْرِجْ لَنَا مِمَّا تُنبِتُ الْأَرْضُ مِن بَقْلِهَا وَقِثَّائِهَا وَفُومِهَا وَعَدَسِهَا وَبَصَلِهَا ۖ قَالَ أَتَسْتَبْدِلُونَ الَّذِي هُوَ أَدْنَىٰ بِالَّذِي هُوَ خَيْرٌ ۚ اهْبِطُوا مِصْرًا فَإِنَّ لَكُم مَّا سَأَلْتُمْ ۗ وَضُرِبَتْ عَلَيْهِمُ الذِّلَّةُ وَالْمَسْكَنَةُ وَبَاءُوا بِغَضَبٍ مِّنَ اللَّهِ ۗ ذَٰلِكَ بِأَنَّهُمْ كَانُوا يَكْفُرُونَ بِآيَاتِ اللَّهِ وَيَقْتُلُونَ النَّبِيِّينَ بِغَيْرِ الْحَقِّ ۗ ذَٰلِكَ بِمَا عَصَوا وَّكَانُوا يَعْتَدُونَ
 
-- أَتَسْتَبْدِلُونَ الَّذِي هُوَ أَدْنَىٰ بِالَّذِي هُوَ خَيْرٌ (Would you exchange what is better for what is ordinary?):
-Moses was surprised and said: "Are you really asking to trade pure, effortless gifts from heaven for dirty farm vegetables that require back-breaking labor in the muddy fields? If you really want that, leave this blessed place and go into any crowded city—you will find ordinary onions in every market!"
+**Meaning:**
+**“And remember when you said: "O Moses, we cannot keep eating only one kind of food! Pray to your Lord to grow farm food for us from the ground—vegetables, cucumbers, garlic, lentils, and onions." Moses said: "Do you want to trade something pure and special for ordinary farm food? Go down to any town and you will find what you want!" And shame and poverty came upon them, and they earned the anger of Allah. That was because they rejected Allah's signs and hurt the prophets, because they disobeyed and kept breaking the rules.”**
 
-- The serious consequences of disobedience:
-Later on, when they continued being ungrateful, disobeying divine commands, and even being cruel to holy prophets like Zakariyya and Yahya (John the Baptist), they lost their spiritual light and honor.
+---
 
-[QUESTION: Why did the people complain about Manna and Salwa? | ANSWER: They were ungrateful and bored of the sweet food; they craved garden vegetables, lentils, and onions instead!]
+## 🌟 Free Heavenly Food in the Desert
+Imagine being in a hot, dry desert with no grocery stores, no kitchens, and no farms.
+Allah was so kind to the Children of Israel:
+Every single morning, Allah sent down sweet, honey-like food called **Manna** and tender, roasted quail birds called **Salwa** right from the sky!
+It was completely free.
+Nobody had to dig dirt, pull weeds, or cook over hot fires.
+It was clean, delicious, and healthy.
+But instead of being happy and saying thank you, some people started complaining:
+*"O Moses! We are tired of this sweet food! We cannot eat the same thing every day!"*
 
+### ❓ Question:
+**What special food did Allah send down from the sky for free?**
+👉 **Manna (sweet like honey) and Salwa (tasty quail birds)!**
+
+---
+
+## 🌟 Asking for Ordinary Vegetables
+The complainers said to Prophet Moses:
+*"Ask your Lord to grow food out of the dirt for us:
+- Green leafy vegetables
+- Crunchy cucumbers
+- Garlic
+- Brown lentils (beans)
+- Strong onions!"*
+
+Think about that!
+They were getting royal food sent straight from heaven, but they wanted to trade it for smelly onions and lentils from the mud!
+
+### ❓ Question:
+**What did the ungrateful people ask for instead of heavenly food?**
+👉 **Vegetables, cucumbers, garlic, lentils, and onions!**
+
+---
+
+## 🌟 What Did Prophet Moses Say?
+Prophet Moses was shocked by how ungrateful they were.
+He said to them:
+*"Are you really asking to trade pure, easy gifts from Allah for ordinary farm vegetables that take hard work, sweat, and dirty soil?
+If you really want onions and beans, leave this holy desert and go into any ordinary city!
+You can work in the muddy fields and buy onions in any street market!"*
+
+### ❓ Question:
+**What did Prophet Moses tell them?**
+👉 **He asked them why they wanted to trade a pure, blessed gift from Allah for ordinary farm food!**
+
+---
+
+## 🌟 The Danger of Disobedience
+When people stop saying thank you to Allah, their hearts become greedy and grumpy.
+Later in history, some of their people did very bad things:
+- They ignored Allah's guidance.
+- They broke good promises.
+- Some evil leaders even harmed and killed noble prophets sent to guide them.
+Because of their disobedience and disrespect, they lost their honor and felt poor and restless inside, and Allah was angry with them.
+
+[QUESTION: Why did the people complain about Manna and Salwa? | ANSWER: They were ungrateful and bored of sweet heavenly food, and craved ordinary farm vegetables, lentils, and onions instead!]
 [QUESTION: What did Prophet Moses reply to them? | ANSWER: He reminded them that heavenly food without hard labor is far better than ordinary vegetables that require hard farming!]
 
-✨ Life's Vital Takeaway: Whenever your parents cook dinner for you, never complain or make a grumpy face! Always eat happily and say: "Alhamdulillah! Thank You Allah for this delicious food!" Being thankful makes every meal taste sweeter.`
+---
+
+# 💡 Small Lesson
+Ayat 61 teaches us to be truly grateful for whatever food we have. When mom or dad prepares dinner, never make an angry face or say "I don't like this!" Always smile, say *Bismillah*, and say *Alhamdulillah*. When you thank Allah for your food, Allah puts peace and blessing in your heart!
+
+### 🌟 Ask Yourself:
+**When food is served to me today, will I say Alhamdulillah with a happy smile?**`
   },
   62: {
     arabic: 'إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالنَّصَارَىٰ وَالصَّابِئِينَ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَعَمِلَ صَالِحًا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ',
@@ -2577,50 +2678,114 @@ Later on, when they continued being ungrateful, disobeying divine commands, and 
       { arabic: 'وَلَا خَوْفٌ عَلَيْهِمْ', transliteration: 'wa la khawfun \'alayhim', translationEn: 'and no fear shall be upon them', translationUr: 'اور نہ ان پر کوئی خوف ہوگا' },
       { arabic: 'وَلَا هُمْ يَحْزَنُونَ', transliteration: 'wa la hum yahzanoon', translationEn: 'nor will they be sad or grieve', translationUr: 'اور نہ وہ غمگین ہوں گے' }
     ],
-    tafseerUr: `📖 اس آیت میں اللہ تعالیٰ نے نجات اور کامیابی کا ایک عالمگیر اور سچا اصول سمجھایا ہے کہ صرف کسی خاص خاندان، قبیلے یا نسل میں پیدا ہو جانے سے کوئی انسان جنتی نہیں بن جاتا۔
+    tafseerUr: `# 📖 تفسیر — سورۃ البقرہ، آیت ۶۲
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالنَّصَارَىٰ وَالصَّابِئِينَ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَعَمِلَ صَالِحًا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ
 
-- نام اور نسل پر فخر کرنے کی نفی:
-یہود کہتے تھے کہ ہم چونکہ حضرت یعقوبؑ کی اولاد ہیں اس لیے ہم ہی نجات پائیں گے، چاہے ہم اچھے کام کریں یا برے۔ قرآن نے اس غلط فہمی کو دور فرمایا کہ اللہ کے ہاں خاندان یا نام نہیں دیکھا جاتا، بلکہ دل کا سچا ایمان اور اچھے اخلاق دیکھے جاتے ہیں۔
+**ترجمہ:**
+**“بے شک جو لوگ ایمان لائے (مسلمان) اور جو یہودی ہوئے اور عیسائی اور صابی، ان میں سے جو بھی اللہ پر اور قیامت کے دن پر سچا ایمان لائے اور نیک عمل کرے، تو ان کے لیے ان کا اجر ان کے رب کے پاس محفوظ ہے، اور نہ ان پر کوئی خوف ہوگا اور نہ وہ غمگین ہوں گے۔”**
 
-- نجات کے دو بنیادی ستون:
-۱. سچا ایمان (ایمان باللہ اور آخرت پر یقین): اللہ کو اکیلا معبود ماننا اور اس بات پر یقین رکھنا کہ ایک دن اللہ کے سامنے کھڑے ہو کر اپنے ہر عمل کا حساب دینا ہے۔
-۲. عملِ صالح (نیک کام): سچ بولنا، غریبوں کی مدد کرنا، والدین کا ادب کرنا اور برائیوں سے بچنا۔
+---
 
-- تاریخی تناظر:
-جو لوگ رسول اللہ ﷺ کی تشریف آوری سے پہلے اپنے سچے نبیوں (جیسے حضرت موسیٰؑ یا حضرت عیسیٰؑ) پر ان کے دور میں سچا ایمان لائے اور نیک رہے، وہ کامیاب ہوئے۔ اور اب آخری نبی حضرت محمد مصطفیٰ ﷺ کے تشریف لانے کے بعد پوری دنیا کے لیے کامیابی کا راستہ قرآن اور نبی کریم ﷺ کی غلامی اور پیروی میں ہے۔
+## 🌟 کامیابی کا سچا اور سنہری اصول
+اس آیتِ مبارکہ میں اللہ تعالیٰ نے کامیابی، نجات اور جنت کا ایک خوبصورت اور آفاقی اصول بیان فرمایا ہے۔
+کچھ لوگ یہ سمجھتے تھے کہ صرف کسی خاص خاندان، نسل یا قبیلے میں پیدا ہو جانے سے انسان جنتی بن جاتا ہے۔
+مثلاً بنی اسرائیل کا دعویٰ تھا: "ہم چونکہ انبیاء کی اولاد ہیں، اس لیے ہم ہی نجات پائیں گے، چاہے ہم اچھے کام کریں یا نہ کریں!"
+اللہ تعالیٰ نے اس غلط خیال کو رد فرما دیا کہ اللہ کے ہاں خاندانی نام یا نسلی بیج نہیں دیکھے جاتے، بلکہ دل کا سچا ایمان اور نیک اعمال دیکھے جاتے ہیں۔
 
-- لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ (نہ ان پر کوئی خوف ہوگا اور نہ وہ غمگین ہوں گے):
-قیامت کے دن جب سب لوگ گھبرائے ہوئے ہوں گے، نیک مؤمنوں کو نہ آگے آنے والی باتوں کا کوئی ڈر ہوگا اور نہ گزری ہوئی زندگی کا کوئی افسوس۔
+### ❓ سوال:
+**کیا صرف کسی بڑے خاندان میں پیدا ہونے سے انسان جنتی بن جاتا ہے؟**
+👉 **ہرگز نہیں! اللہ کے ہاں سچا ایمان اور نیک اعمال ہی کامیابی کا اصل راستہ ہیں۔**
+
+---
+
+## 🌟 کامیابی کے دو مضبوط ستون
+اللہ تعالیٰ نے اس آیت میں واضح فرمایا کہ چاہے کوئی بھی ہو:
+۱. **سچا ایمان (ایمان باللہ اور آخرت):** دل کی گہرائی سے یہ ماننا کہ اللہ ایک ہے، اس کا کوئی شریک نہیں، اور ایک دن ہم سب کو اللہ کے سامنے کھڑے ہو کر اپنے ہر عمل کا حساب دینا ہے۔ اور ہر زمانے کے سچے نبی (اور اب آخری نبی حضرت محمد ﷺ) کی سچی پیروی کرنا۔
+۲. **نیک اعمال (عملِ صالح):** نماز پڑھنا، سچ بولنا، والدین کا ادب کرنا، غریبوں اور یتیموں کی مدد کرنا، اور ہر قسم کے ظلم اور برائی سے بچنا۔
+
+### ❓ سوال:
+**اللہ کی بارگاہ میں کامیابی پانے کے لیے کن دو چیزوں کی ضرورت ہے؟**
+👉 **۱. اللہ اور آخرت پر سچا ایمان، اور ۲. نیک اعمال!**
+
+---
+
+## 🌟 بے خوفی اور سچی خوشی کی بشارت
+آیت کے آخر میں اللہ تعالیٰ نے نیک مؤمنوں کو کتنا پیارا انعام سنایا ہے:
+**"وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ"**
+یعنی:
+- نہ ان پر مستقبل کا کوئی خوف اور ڈر ہوگا!
+- اور نہ وہ کبھی ماضی پر پچھتائیں گے اور غمگین ہوں گے!
+قیامت کے دن جب نافرمان لوگ گھبرا رہے ہوں گے، اللہ کے نیک اور پیارے بندے مسکرا رہے ہوں گے اور اللہ کی رحمت کے سائے میں پرسکون ہوں گے۔
 
 [سوال: اللہ تعالیٰ کے ہاں انسان کی قدر کس بنیاد پر ہوتی ہے؟ | جواب: خاندانی نام یا نسل پر نہیں، بلکہ سچے ایمان اور اچھے نیک اعمال پر!]
-
 [سوال: قیامت کے دن نیک مؤمنوں کے لیے کیا بشارت ہے؟ | جواب: نہ ان کے دل میں کوئی ڈر اور خوف ہوگا اور نہ وہ کبھی اداس یا غمگین ہوں گے!]
 
-✨ دل کو چھو لینے والا سبق: کبھی اپنے کپڑوں، کھلونوں یا خاندانی نام پر گھمنڈ مت کرو۔ اللہ کے سب سے پیارے وہ بچے ہیں جن کے دل صاف ہوں، جو سچ بولتے ہیں اور سب کے ساتھ محبت اور اچھائی کا برتاؤ کرتے ہیں!` ,
-    tafseerEn: `📖 In this verse, Allah explains a golden rule of success: being born into a certain family, wearing certain labels, or carrying a proud tribal name does not guarantee Paradise. What truly matters to Allah is what is inside our hearts and the good things we do!
+---
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+# 💡 چھوٹا سبق
+آیت ۶۲ ہمیں سکھاتی ہے کہ کبھی اپنے اچھے کپڑوں، کھلونوں، یا بڑے خاندان پر غرور مت کرو۔ اللہ کی نظر میں سب سے اچھا اور پیارا وہ ہے جس کا دل صاف ہو، جو سچ بولتا ہو اور سب کے ساتھ محبت اور اچھائی سے پیش آتا ہو۔
 
-- Labels do not save anyone:
-Some people used to brag: "We are from an ancient special family, so we will enter Paradise no matter what we do!" Allah corrected them: titles and family names do not earn Paradise.
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں آج کسی کے ساتھ بھلائی اور نیکی کر کے اللہ کی رضا اور پیار جیت سکتا ہوں؟**`,
+    tafseerEn: `# 📖 Tafseer — Surah Al-Baqarah, Ayah 62
 
-- The two keys to true happiness:
-1. True Faith (Iman): Believing with all your heart in One Allah, and knowing that on the Day of Judgment, we will meet Allah and show Him our good deeds.
-2. Good Actions (Amal Saleh): Being honest, praying with focus, obeying parents, being kind to animals, and helping anyone who needs a hand.
+### إِنَّ الَّذِينَ آمَنُوا وَالَّذِينَ هَادُوا وَالنَّصَارَىٰ وَالصَّابِئِينَ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ وَعَمِلَ صَالِحًا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ
 
-- Historical and timeless message:
-Before Prophet Muhammad ﷺ arrived, anyone who sincerely followed Prophet Moses during his time, or followed Prophet Jesus during his time, was rewarded by Allah. And today, since Prophet Muhammad ﷺ is Allah's final messenger for everyone, whoever believes in him and the Holy Quran will find safety and endless peace.
+**Meaning:**
+**“Indeed, those who believed, and those who were Jews, Christians, and Sabians—whoever truly believes in Allah and the Last Day and does good deeds—they will have their reward with their Lord, and they will have no fear, nor will they be sad.”**
 
-- لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ (No fear will be upon them, nor will they be sad):
-On the Day of Judgment, while bad people will be nervous and worried, believers will be smiling, safe, and happy under Allah's special protection.
+---
+
+## 🌟 What Really Matters to Allah?
+Some people used to think:
+*"I was born into a famous family, so I will go to Jannah no matter what I do!"*
+Allah teaches us that this is not true.
+Family names, fancy clothes, and labels cannot buy a ticket to Paradise.
+Allah does not look at your skin, your money, or your tribe.
+Allah looks at two very important things:
+1. What is inside your heart (Faith).
+2. What you do with your hands and words (Good Deeds).
+
+### ❓ Question:
+**Does having a famous family name automatically take someone to Paradise?**
+👉 **No! What matters to Allah is true faith and good deeds.**
+
+---
+
+## 🌟 The Two Keys to Happiness
+Allah tells us the two golden keys to true success:
+1. **True Faith in Allah and the Last Day:**
+Believing with all your heart that Allah is the One and Only Creator, trusting His messengers, and remembering that on the Day of Judgment, Allah will reward all goodness.
+2. **Doing Good Actions (Amal Saleh):**
+Speaking the truth, praying with love, helping your friends, being kind to animals, and listening to your parents.
+
+When Prophet Moses was alive, those who followed him sincerely were rewarded.
+When Prophet Jesus was alive, those who followed him sincerely were rewarded.
+And today, since Prophet Muhammad ﷺ is the final messenger for everyone, whoever follows him and the Holy Quran will find safety, endless peace, and Jannah.
+
+### ❓ Question:
+**What are the two golden keys to Jannah?**
+👉 **1. True faith in One Allah, and 2. Doing kind and good deeds!**
+
+---
+
+## 🌟 No Fear and No Sadness!
+Look at the wonderful gift Allah promises to good believers:
+**"There will be no fear for them, nor will they be sad."**
+On the Day of Judgment, when bad people are worried and shaking with fear, good believers will be happy and smiling under Allah's loving care.
+They will never have to cry again!
 
 [QUESTION: What does Allah care about most when rewarding people? | ANSWER: Sincere faith in Allah and doing kind, righteous deeds every day!]
-
 [QUESTION: What special promise did Allah give to righteous believers? | ANSWER: They will have no fear of the future and will never feel sad or lonely!]
 
-✨ Life's Vital Takeaway: Good manners, kindness, and praying from your heart are the most valuable treasures in the world! Always try to be a person who brings peace, smiles, and help to everyone around you.`
+---
+
+# 💡 Small Lesson
+Ayat 62 teaches us that true beauty is having a clean heart and good manners. Never brag about what you have. Instead, try to do at least one kind deed every day to make Allah happy!
+
+### 🌟 Ask Yourself:
+**What is one good deed I can do today to put a smile on someone's face?**`
   },
   63: {
     arabic: 'وَإِذْ أَخَذْنَا مِيثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّورَ خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ وَاذْكُرُوا مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ',
@@ -2640,43 +2805,116 @@ On the Day of Judgment, while bad people will be nervous and worried, believers 
       { arabic: 'لَعَلَّكُمْ', transliteration: 'la\'allakum', translationEn: 'so that you may', translationUr: 'تاکہ تم' },
       { arabic: 'تَتَّقُونَ', transliteration: 'tattaqoon', translationEn: 'become righteous and God-fearing', translationUr: 'پرہیزگار اور متقی بن جاؤ' }
     ],
-    tafseerUr: `📖 جب حضرت موسیٰ علیہ السلام اللہ کی طرف سے تورات کی تختیاں لے کر آئے جس میں حلال و حرام کے احکامات درج تھے، تو بنی اسرائیل نے سستی دکھائی اور بہانے بنانے لگے کہ یہ احکام بہت سخت ہیں اور ہم پر عمل کرنا مشکل ہے۔
+    tafseerUr: `# 📖 تفسیر — سورۃ البقرہ، آیت ۶۳
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَإِذْ أَخَذْنَا مِيثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّورَ خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ وَاذْكُرُوا مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ
 
-- وَرَفَعْنَا فَوْقَكُمُ الطُّورَ (اور ہم نے تمہارے سروں پر طور کا پہاڑ اٹھا کھڑا کیا):
-اللہ تعالیٰ نے اپنی عظیم قدرت کا مظاہرہ فرمایا اور کوہِ طور (Mount Sinai) کو زمین سے اکھاڑ کر ایک بڑے سائبان یا سیاہ چھتری کی طرح ان کے سروں پر معلق فرما دیا! پہاڑ کو اپنے سروں پر ہوا میں لٹکتے دیکھ کر وہ کانپ اٹھے اور زمین پر سجدے میں گر پڑے؛ ان کی ایک آنکھ زمین پر تھی اور دوسری آنکھ ڈر کے مارے پہاڑ کی طرف دیکھ رہی تھی کہ کہیں وہ گر نہ پڑے۔
+**ترجمہ:**
+**“اور یاد کرو جب ہم نے تم سے پختہ عہد لیا اور تمہارے اوپر طور کے پہاڑ کو اٹھا کر معلق کر دیا، (اور فرمایا:) جو کتاب ہم نے تمہیں دی ہے اسے مضبوطی کے ساتھ تھام لو اور جو کچھ اس میں ہے اسے یاد رکھو تاکہ تم پرہیزگار بن جاؤ۔”**
 
-- خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ (جو ہم نے دیا ہے اسے پوری قوت اور عزم سے تھام لو):
-دین پر عمل کرنا کوئی کھیل یا سستی کی بات نہیں ہے۔ اس کے لیے دل میں ہمت، سچی لگن اور مستقل مزاجی چاہیے۔ جیسے کوئی بچہ اپنی اسکول کی کتاب کو سمیٹ کر اور دل لگا کر پڑھتا ہے، ویسے ہی اللہ کی کتاب کے احکامات کو پوری سنجیدگی اور محبت سے اپنی زندگی میں نافذ کرنا چاہیے۔
+---
 
-- وَاذْكُرُوا مَا فِيهِ (اور جو اس میں ہے اسے یاد رکھو):
-یعنی تورات کی تعلیمات کو پڑھو، سمجھو، بار بار دہراؤ اور اپنے روزمرہ کے کاموں میں یاد رکھو تاکہ بھول نہ جاؤ۔
+## 🌟 کوہِ طور کا حیرت انگیز معجزہ
+جب حضرت موسیٰ علیہ السلام اللہ کی طرف سے تورات کی پاک تختیاں لے کر آئے جس میں زندگی گزارنے کے اچھے اصول اور حلال و حرام کے احکامات لکھے تھے، تو بنی اسرائیل سستی دکھانے لگے۔
+وہ کہنے لگے:
+"یہ احکام تو بہت مشکل ہیں، روز روز نماز پڑھنا، سچ بولنا اور برائیوں سے رکنا ہمارے بس کی بات نہیں!"
+تب اللہ تعالیٰ نے اپنی عظیم قدرت کا ایک ایسا حیرت انگیز معجزہ دکھایا جسے دیکھ کر ان کی آنکھیں کھلی کی کھلی رہ گئیں:
+اللہ کے حکم سے **طور کا پورا پہاڑ** زمین سے اوپر اٹھ گیا اور ایک بہت بڑی کالی چھتری یا سائبان کی طرح ان کے سروں پر ہوا میں لٹکنے لگا!
+
+### ❓ سوال:
+**اللہ تعالیٰ نے بنی اسرائیل کے سروں پر کون سا پہاڑ معلق فرما دیا تھا؟**
+👉 **طور کا پہاڑ (Mount Sinai) کو اللہ نے سائبان کی طرح ان کے سروں پر ہوا میں لٹکا دیا!**
+
+---
+
+## 🌟 سجدے میں کانپتے ہوئے لوگ
+تصور کیجیے کہ ایک بہت بڑا پتھریلا پہاڑ آپ کے سر کے اوپر ہوا میں معلق ہو!
+بنی اسرائیل خوف کے مارے لرز اٹھے اور زمین پر گر کر سجدہ کرنے لگے۔
+ان کا سجدہ بھی کیسا عجیب تھا:
+ان کی ایک آنکھ زمین پر تھی، اور دوسری آنکھ خوف کے مارے اوپر لٹکتے ہوئے پہاڑ کو دیکھ رہی تھی کہ کہیں وہ ان کے اوپر گر کر انہیں کچل نہ دے!
+تب انہوں نے سچے دل سے وعدہ کیا کہ ہم اللہ کے تمام احکامات مانیں گے۔
+
+### ❓ سوال:
+**پہاڑ کو ہوا میں لٹکتے دیکھ کر لوگوں نے کیا کیا؟**
+👉 **وہ خوف کے مارے زمین پر سجدے میں گر پڑے اور اللہ کی اطاعت کا وعدہ کیا!**
+
+---
+
+## 🌟 "کتاب کو قوت کے ساتھ تھام لو"
+اللہ تعالیٰ نے فرمایا:
+**"خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ"**
+یعنی جو کتاب (ہدایت) ہم نے تمہیں دی ہے، اسے پوری ہمت، سنجیدگی اور قوت سے تھام لو!
+اللہ کے احکامات پر عمل کرنا کوئی کھیل یا سستی کی بات نہیں ہے۔
+نماز پڑھنا ہو، سچ بولنا ہو یا برائی سے بچنا ہو، اس کے لیے دل میں سچی لگن اور چستی ہونی چاہیے۔
+اور فرمایا: جو کچھ اس کتاب میں لکھا ہے اسے بار بار پڑھو، یاد رکھو اور اس پر عمل کرو تاکہ تم برائیوں سے بچ کر نیک بن جاؤ۔
 
 [سوال: اللہ تعالیٰ نے بنی اسرائیل کے سروں پر کون سا پہاڑ معلق فرمایا تھا؟ | جواب: کوہِ طور (Mount Sinai) کو اللہ نے ان کے سروں پر سائبان کی طرح کھڑا فرما دیا!]
-
 [سوال: 'خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ' کا کیا مطلب ہے؟ | جواب: اللہ کے احکامات اور کتاب کو سستی کے بجائے پوری ہمت، قوت اور سچے عزم کے ساتھ اپنانا!]
 
-✨ دل کو چھو لینے والا سبق: جب بھی قرآن پڑھیں یا نماز کا وقت ہو، تو سستی مت کریں! بلکہ مسکرا کر اور چاق و چوبند ہو کر اللہ کی عبادت کے لیے کھڑے ہوں۔ جو اللہ کے دین کو مضبوطی سے تھامتا ہے، اللہ اسے ہر میدان میں مضبوط اور کامیاب بناتا ہے!`,
-    tafseerEn: `📖 When Prophet Moses brought down the sacred stone tablets of the Torah filled with Allah's good rules, the people felt lazy. They made excuses: "These rules are too hard! We don't know if we can follow them." So Allah showed them an unforgettable miracle of His power!
+---
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+# 💡 چھوٹا سبق
+آیت ۶۳ ہمیں سکھاتی ہے کہ جب بھی نیکی اور عبادت کی بات آئے تو سستی اور کاہلی مت دکھاؤ۔ جب اذان کی آواز آئے تو مسکرا کر چستی سے وضو کرو اور نماز کے لیے کھڑے ہو جاؤ۔ جو بچہ اللہ کے دین کو مضبوطی سے تھامتا ہے، اللہ تعالیٰ اسے زندگی کے ہر امتحان میں کامیاب اور مضبوط بناتا ہے!
 
-- وَرَفَعْنَا فَوْقَكُمُ الطُّورَ (And We raised the Mount high above you):
-By Allah's mighty command, the huge, rocky mountain of Sinai was lifted off the earth and suspended right above their heads like a gigantic dark umbrella!
-The people were terrified. They dropped to the ground in prostration, with one cheek on the soil and one eye nervously looking up at the floating mountain, fearing it might tumble on them.
+### 🌟 اپنے آپ سے پوچھیے:
+**کیا میں قرآن پڑھتے وقت اور نماز کے وقت چاق و چوبند اور پرجوش رہتا ہوں؟**`,
+    tafseerEn: `# 📖 Tafseer — Surah Al-Baqarah, Ayah 63
 
-- خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ (Hold firmly to what We gave you with strength):
-Following Allah's rules is not a half-hearted game. You cannot say: "I will only obey when I feel like it." Allah told them to hold onto the holy guidance with courage, energy, and strong dedication.
+### وَإِذْ أَخَذْنَا مِيثَاقَكُمْ وَرَفَعْنَا فَوْقَكُمُ الطُّورَ خُذُوا مَا آتَيْنَاكُم بِقُوَّةٍ وَاذْكُرُوا مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ
 
-- وَاذْكُرُوا مَا فِيهِ (And remember what is inside it):
-Read the good book, memorize its beautiful wisdom, and practice its lessons every day in your speech, kindness, and prayers.
+**Meaning:**
+**“And remember when We took your firm promise and We raised Mount Sinai high above you like a cloud, saying: "Hold tightly to what We have given you with strength, and remember what is inside it, so that you may stay safe and do what is right."”**
+
+---
+
+## 🌟 The Miracle of the Floating Mountain
+When Prophet Moses brought down the holy book of Torah with Allah's good rules, some people felt lazy.
+They made excuses:
+*"These rules are too hard! Praying and obeying every day is difficult!"*
+So Allah showed them a giant miracle of His power that they would never forget:
+By Allah's command, the entire rocky **Mount Sinai** was lifted up into the air!
+It hovered right over their heads like a giant, dark floating umbrella!
+
+### ❓ Question:
+**What giant miracle did Allah show them over Mount Sinai?**
+👉 **Allah lifted the huge mountain up in the sky right above their heads like a floating umbrella!**
+
+---
+
+## 🌟 Prostrating in Fear and Awe
+Imagine looking up at the sky and seeing a huge, heavy mountain hanging right above your head!
+The people were terrified.
+They dropped to the ground in Sajdah (prostration).
+Their prostration was very famous:
+They put one cheek on the dirt, while keeping one eye looking up at the floating mountain, worried that it might fall down on them!
+Right there, they promised:
+*"O Allah, we will obey! We promise to follow Your book!"*
+
+### ❓ Question:
+**What did the people do when they saw the mountain floating above them?**
+👉 **They fell to the ground in prostration and promised to obey Allah!**
+
+---
+
+## 🌟 "Hold Onto It with Strength"
+Allah told them:
+*"Hold tightly to what We have given you with all your strength!"*
+This means:
+- Do not be lazy about prayer.
+- Do not make silly excuses when it is time to do good.
+- Learn the words of the holy book, remember them, and practice them every single day.
+When you hold onto Allah's words with energy and love, it protects you from bad choices and helps you become a kind, righteous person.
 
 [QUESTION: What miracle did Allah show them over Mount Sinai? | ANSWER: Allah lifted the huge mountain into the air above their heads like a giant hovering canopy!]
-
 [QUESTION: What does "Hold it with strength" mean for us today? | ANSWER: It means practicing our prayers and good deeds with energy, enthusiasm, and focus, without feeling lazy!]
 
-✨ Life's Vital Takeaway: When the Adhan calls for prayer, do not delay or drag your feet! Stand up cheerfully, make fresh Wudu, and pray with focus. Strong believers do good things with energy and joy!`
+---
+
+# 💡 Small Lesson
+Ayat 63 teaches us to practice our religion with joy and energy. When it is time to pray or read the Quran, don't drag your feet or complain. Jump up happily, wash up cleanly, and pray with love. Allah loves strong, energetic believers!
+
+### 🌟 Ask Yourself:
+**When it is time for Salah or learning the Quran, do I get up cheerfully and quickly?**`
   },
   64: {
     arabic: 'ثُمَّ تَوَلَّيْتُم مِّن بَعْدِ ذَٰلِكَ ۖ فَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ لَكُنتُم مِّنَ الْخَاسِرِينَ',
@@ -2692,42 +2930,108 @@ Read the good book, memorize its beautiful wisdom, and practice its lessons ever
       { arabic: 'لَكُنتُم', transliteration: 'lakuntum', translationEn: 'you definitely would have been', translationUr: 'تو یقیناً تم ہو جاتے' },
       { arabic: 'مِّنَ الْخَاسِرِينَ', transliteration: 'minal-khasireen', translationEn: 'among the total losers / ruined', translationUr: 'خسارہ اور بربادی پانے والوں میں سے' }
     ],
-    tafseerUr: `📖 جب پہاڑ کا خوف ٹل گیا اور وہ اپنے گھروں کو واپس آ گئے، تو کچھ ہی عرصے بعد وہ اپنے کیے ہوئے وعدوں کو بھولنے لگے اور پھر سے نافرمانیوں کے راستے پر چل پڑے۔
+    tafseerUr: `# 📖 تفسیر — سورۃ البقرہ، آیت ۶۴
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### ثُمَّ تَوَلَّيْتُم مِّن بَعْدِ ذَٰلِكَ ۖ فَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ لَكُنتُم مِّنَ الْخَاسِرِينَ
 
-- ثُمَّ تَوَلَّيْتُم مِّن بَعْدِ ذَٰلِكَ (پھر تم اس کے بعد بھی اپنے عہد سے پھر گئے):
-انسان جب مصیبت میں ہوتا ہے تو اللہ سے بڑے بڑے وعدے کرتا ہے کہ: "یا اللہ! بس اس بار بچا لے، میں روز نماز پڑھوں گا اور بہت اچھا بنوں گا!" لیکن جیسے ہی مصیبت دور ہوتی ہے تو نادان لوگ اکثر اپنے وعدے بھول جاتے ہیں۔ بنی اسرائیل نے بھی ایسا ہی کیا۔
+**ترجمہ:**
+**“پھر تم اس کے بعد بھی (اپنے پختہ عہد سے) منہ پھیر گئے، پس اگر تم پر اللہ کا فضل اور اس کی رحمت نہ ہوتی تو تم یقیناً بالکل برباد اور خسارہ پانے والوں میں سے ہو جاتے۔”**
 
-- فَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ (پس اگر تم پر اللہ کا فضل اور اس کی رحمت نہ ہوتی):
-اگر اللہ تعالیٰ انسان کے ہر گناہ اور عہد شکنی پر فوراً پکڑ فرماتا تو روئے زمین پر کوئی انسان زندہ نہ بچتا! لیکن اللہ بہت مہربان، حلیم اور بردبار ہے۔ وہ گناہگاروں کو فوراً سزا نہیں دیتا بلکہ توبہ کرنے کی مہلت اور ڈھیل دیتا ہے۔
+---
 
-- لَكُنتُم مِّنَ الْخَاسِرِينَ (تو تم ضرور برباد ہو جانے والوں میں سے ہو جاتے):
-خسارہ اور نقصان یہ ہے کہ انسان دنیا اور آخرت دونوں میں اللہ کی رحمت اور جنت کی دائمی خوشیوں کو گنوا بیٹھے۔ اللہ کی رحمت ہی ہے جو انسان کو گناہوں کی تباہ کاریوں سے محفوظ رکھتی ہے۔
+## 🌟 وعدہ کر کے بھول جانا
+جب سر پر معلق پہاڑ کا خوف دور ہو گیا اور وہ خیریت سے اپنے گھروں کو لوٹ آئے، تو کچھ عرصے بعد نادان لوگ اپنے کیے ہوئے وعدوں کو بھولنے لگے۔
+وہ پھر سے سستی کرنے لگے اور اللہ کے احکامات سے روگردانی شروع کر دی۔
+انسان کی یہ ایک بڑی کمزوری ہے کہ جب کوئی مصیبت آتی ہے—جیسے کوئی بیمار ہو جائے، یا امتحان میں ڈر لگ رہا ہو—تو وہ اللہ سے خوب وعدے کرتا ہے:
+"یا اللہ! بس اس بار مجھے بچا لے، میں کبھی جھوٹ نہیں بولوں گا، روز پانچوں نمازیں پڑھوں گا!"
+لیکن جیسے ہی مصیبت ٹل جاتی ہے اور سب ٹھیک ہو جاتا ہے، تو انسان اپنے وعدے بھول جاتا ہے۔
+
+### ❓ سوال:
+**پہاڑ کا خطرہ ٹل جانے کے بعد لوگوں نے کیا کیا؟**
+👉 **وہ کچھ عرصے بعد اپنے پختہ وعدے کو بھول گئے اور پھر سے نافرمانی کرنے لگے!**
+
+---
+
+## 🌟 اللہ کا بے پایاں فضل اور رحمت
+سوچیے کہ اگر اللہ تعالیٰ ہر بار وعدہ توڑنے اور گناہ کرنے پر فوراً سخت عذاب نازل فرما دیتا، تو کیا زمین پر کوئی انسان بچ پاتا؟
+ہرگز نہیں!
+مگر اللہ تعالیٰ کتنا مہربان، حلیم اور شفیق ہے:
+اللہ تعالیٰ انسان کو فوراً نہیں پکڑتا، بلکہ اسے توبہ کرنے، سنبھلنے اور اچھے بننے کے لیے بار بار مہلت دیتا ہے۔
+اسی لیے اللہ نے فرمایا: اگر تم پر اللہ کا فضل اور اس کی رحمت کا سایہ نہ ہوتا، تو تم کب کے برباد اور ہلاک ہو چکے ہوتے!
+
+### ❓ سوال:
+**اللہ تعالیٰ گناہگاروں کو فوری عذاب کیوں نہیں دیتا؟**
+👉 **کیونکہ اللہ بہت مہربان اور صبر فرمانے والا ہے، وہ انسان کو توبہ کرنے اور سدھرنے کی مہلت دیتا ہے!**
+
+---
+
+## 🌟 اصل نقصان اور خسارہ کیا ہے؟
+خسارہ اور نقصان یہ نہیں ہے کہ انسان کا کوئی کھلونا ٹوٹ جائے یا پیسے کھو جائیں۔
+حقیقی خسارہ یہ ہے کہ انسان دنیا کی عارضی چمک دمک میں کھو کر اللہ کی محبت، دل کا سکون اور آخرت کی ہمیشہ رہنے والی خوبصورت جنت کو گنوا بیٹھے!
+اللہ کی رحمت ہی وہ مضبوط ڈھال ہے جو انسان کو دنیا اور آخرت کے حقیقی نقصان سے بچاتی ہے۔
 
 [سوال: اللہ تعالیٰ گناہگاروں کو فوری عذاب کیوں نہیں دیتا؟ | جواب: کیونکہ اللہ رحمن اور رحیم ہے، وہ اپنے فضل سے انسان کو سچی توبہ اور اصلاح کی مہلت دیتا ہے!]
-
 [سوال: اس آیت میں 'خاسرین' سے کیا مراد ہے؟ | جواب: وہ لوگ جو اللہ کی نافرمانی کر کے دنیا اور آخرت کے حقیقی سکون اور جنت کے انعام کو کھو دیں!]
 
-✨ دل کو چھو لینے والا سبق: جب آپ اللہ سے یا اپنے والدین سے کوئی اچھا وعدہ کریں، تو اسے ہمیشہ نبھائیں۔ اور اگر کبھی کوئی بھول چوک ہو جائے تو فوراً توبہ کر کے اچھے بن جائیں، کیونکہ اللہ کی رحمت توبہ کرنے والوں کا انتظار کرتی ہے۔`,
-    tafseerEn: `📖 As soon as the scary mountain was back in its place and the danger was gone, people slowly forgot their big promise. They started slacking off and slipping back into bad habits!
+---
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+# 💡 چھوٹا سبق
+آیت ۶۴ ہمیں سکھاتی ہے کہ جب بھی آپ اللہ سے یا اپنے امی ابو سے کوئی وعدہ کریں تو اسے پورا کریں۔ اور اگر کبھی آپ سے کوئی غلطی ہو جائے تو مایوس ہونے کے بجائے فوراً اللہ کے سامنے ہاتھ اٹھا کر کہیے: "یا اللہ! مجھ سے غلطی ہو گئی، مجھے معاف فرما دیجیے اور مجھے اچھا انسان بنا دیجیے۔" اللہ سچے دل سے مانگی گئی دعا کو ضرور قبول فرماتا ہے!
 
-- ثُمَّ تَوَلَّيْتُم (Then you turned away):
-Sometimes people make big promises when they are scared: "O Allah, if You help me pass this exam, I will never skip a prayer!" But once the test is over, some people forget what they promised. That is what the Israelites did back then.
+### 🌟 اپنے آپ سے پوچھیے:
+**اگر مجھ سے کبھی کوئی غلطی ہو جائے، تو کیا میں فوراً اللہ سے معافی مانگتا ہوں؟**`,
+    tafseerEn: `# 📖 Tafseer — Surah Al-Baqarah, Ayah 64
 
-- فَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ (Were it not for Allah's grace and mercy):
-If Allah punished us every single time we made a mistake, no one on earth could survive! But Allah is so patient, kind, and forgiving. Instead of sending instant punishment, Allah gave them time to think, feel sorry, and turn back to Him.
+### ثُمَّ تَوَلَّيْتُم مِّن بَعْدِ ذَٰلِكَ ۖ فَلَوْلَا فَضْلُ اللَّهِ عَلَيْكُمْ وَرَحْمَتُهُ لَكُنتُم مِّنَ الْخَاسِرِينَ
 
-- لَكُنتُم مِّنَ الْخَاسِرِينَ (You would surely have been among the losers):
-A real loser is not someone who loses a game; a real loser is someone who misses out on Allah's friendship, love, and the beautiful gardens of Jannah. Allah's mercy is the safe shield that rescues us every day.
+**Meaning:**
+**“Then after that, you turned away again. And if it were not for the grace of Allah and His mercy upon you, you surely would have been completely ruined.”**
+
+---
+
+## 🌟 Forgetting Big Promises
+As soon as the scary floating mountain went back to its place and everyone was safe at home, people slowly forgot their big promise.
+They started slacking off and slipping back into bad habits!
+This is a common human mistake:
+When someone is scared or having a hard test, they pray:
+*"O Allah! If You help me pass this test, I will always pray on time and be super good!"*
+But once the test is over and everything is fine, some people forget what they promised.
+That is what the Israelites did back then.
+
+### ❓ Question:
+**What did the people do after the danger was gone?**
+👉 **They forgot their promise and started disobeying again!**
+
+---
+
+## 🌟 Allah's Wonderful Mercy
+If Allah punished people right away every single time they broke a rule, no one could survive on earth!
+Think about how patient and loving Allah is:
+Instead of sending instant punishment, Allah gives us time to think, feel sorry, and say:
+*"Ya Allah, please forgive me!"*
+Allah's mercy is like a warm, safe blanket that protects us every day.
+
+### ❓ Question:
+**Why didn't Allah punish them right away?**
+👉 **Because Allah is so patient, kind, and merciful, giving everyone another chance to say sorry and do good!**
+
+---
+
+## 🌟 Who Is a Real Loser?
+A real loser is not someone who loses a video game or misses a goal in soccer.
+A real loser is someone who forgets Allah, does bad things, and misses out on Allah's love and the wonderful gardens of Jannah.
+Allah's loving mercy is the only thing that saves us from true loss.
 
 [QUESTION: Why did Allah not punish them immediately when they broke their promise? | ANSWER: Because Allah is Most Merciful and Patient, giving everyone time and opportunities to repent and do better!]
-
 [QUESTION: What makes someone a true loser according to the Quran? | ANSWER: Losing Allah's love and missing out on the joy of Paradise in the Hereafter!]
 
-✨ Life's Vital Takeaway: Whenever you make a promise to Allah or to your parents, keep it with honor! And if you ever slip up, don't give up—turn to Allah right away and say: "O Allah, forgive me and help me be good!" Allah loves to forgive.`
+---
+
+# 💡 Small Lesson
+Ayat 64 teaches us to always keep our promises to Allah and to our parents. And if you ever make a mistake or slip up, do not run away! Run straight to Allah, raise your hands, and say: *"O Allah, forgive me and help me be good!"* Allah always listens and loves to forgive.
+
+### 🌟 Ask Yourself:
+**Did I make a promise to Allah or to my parents that I need to remember and keep today?**`
   },
   65: {
     arabic: 'وَلَقَدْ عَلِمْتُمُ الَّذِينَ اعْتَدَوْا مِنكُمْ فِي السَّبْتِ فَقُلْنَا لَهُمْ كُونُوا قِرَدَةً خَاسِئِينَ',
@@ -2743,44 +3047,144 @@ A real loser is not someone who loses a game; a real loser is someone who misses
       { arabic: 'قِرَدَةً', transliteration: 'qiradatan', translationEn: 'apes / monkeys', translationUr: 'بندر' },
       { arabic: 'خَاسِئِينَ', transliteration: 'khasi\'een', translationEn: 'rejected, humiliated, and despised', translationUr: 'ذلیل و خوار اور دھتکارے ہوئے' }
     ],
-    tafseerUr: `📖 اس آیت میں قرآنِ مجید کے ایک مشہور اور لرزہ خیز تاریخی واقعے کا ذکر ہے جسے 'اصحابِ سبت' (ہفتے والے) کہا جاتا ہے۔ یہ واقعہ سمندر کے کنارے ایک بستی 'ایلہ' میں پیش آیا تھا۔
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۶۵
 
-آئیے اس آیت مبارکہ کے ہر ہر لفظ کی آسان اور دلنشین وضاحت سمجھتے ہیں:
+### وَلَقَدْ عَلِمْتُمُ الَّذِينَ اعْتَدَوْا مِنكُمْ فِي السَّبْتِ فَقُلْنَا لَهُمْ كُونُوا قِرَدَةً خَاسِئِينَ
 
-- ہفتے کے دن کا امتحان:
-بنی اسرائیل کو حکم تھا کہ ہفتے (Saturday) کے دن کوئی دنیاوی کاروبار یا مچھلی کا شکار نہ کریں، بلکہ پورا دن صرف اللہ کی عبادت کے لیے مخصوص رکھیں۔
-اللہ تعالیٰ نے ان کے صبر اور سچائی کو پرکھنے کے لیے امتحان لیا: ہفتے کے دن سمندر کی خوبصورت اور موٹی مچھلیاں پانی کی سطح پر اچھلتی کودتی نظر آتیں، اور باقی چھ دن پانی کی گہرائی میں غائب رہتیں۔
+**ترجمہ:**
+**“اور بے شک تم اپنے ان لوگوں کو خوب جانتے ہو جنہوں نے تم میں سے ہفتے (سبت) کے دن حد توڑی تھی، تو ہم نے ان سے فرمایا: تم ذلیل اور دھتکارے ہوئے بندر بن جاؤ۔”**
 
-- مکارانہ حیلہ سازی (دھوکہ بازی):
-کچھ نافرمان اور لالچی لوگوں نے اللہ کے حکم کو دھوکہ دینے کی چال چلی: انہوں نے جمعہ کی شام سمندر کے کنارے گڑھے اور نالیاں کھود دیں اور جال لگا دیے، تاکہ ہفتے کے دن مچھلیاں لہروں کے ساتھ گڑھوں میں آ کر پھنس جائیں اور اتوار کی صبح وہ جا کر انہیں پکڑ لیں۔ اور کہنے لگے کہ: "ہم نے ہفتے کو شکار نہیں کیا، ہم نے تو اتوار کو پکڑا ہے!"
+---
 
-- احکامِ الٰہی کے ساتھ مکاری کا عبرتناک انجام:
-اللہ دلوں کے راز جانتا ہے اور کوئی انسان اللہ کو دھوکہ نہیں دے سکتا! انہوں نے اللہ کے قانون کو ایک چالاکی سمجھ کر توڑ دیا۔ اس گستاخی پر اللہ نے ان کی صورتوں کو مسخ فرما دیا اور وہ سب ذلیل بندر بن گئے! وہ ایک دوسرے کو پہچان کر روتے تھے اور تین دن بعد ہلاک ہو گئے۔
+## اصحابِ سبت (ہفتے والوں) کا سچا واقعہ
+یہ واقعہ قرآنِ پاک کا ایک بہت مشہور اور لرزہ خیز تاریخی واقعہ ہے، جو سمندر کے کنارے بسی ہوئی ایک بستی 'ایلہ' میں پیش آیا تھا۔
+اللہ تعالیٰ نے بنی اسرائیل کو حکم دیا تھا کہ:
+ہفتے (Saturday) کے دن کوئی دنیاوی کام یا مچھلی کا شکار مت کرو، بلکہ پورا دن صرف اور صرف اللہ کی عبادت، تسبیح اور نماز کے لیے مخصوص رکھو۔
+باقی چھ دن تم سمندر سے جتنا چاہو مچھلیوں کا شکار کر سکتے ہو۔
+
+### سوال:
+**بنی اسرائیل کو ہفتے کے دن کیا کرنے کا حکم تھا؟**
+**جواب:** وہ مچھلی کا شکار چھوڑ کر پورا دن صرف اللہ کی عبادت کے لیے مخصوص رکھیں۔
+
+---
+
+## صبر اور سچائی کا امتحان
+اللہ تعالیٰ نے ان کے صبر اور ایمان کو پرکھنے کے لیے ایک امتحان لیا:
+ہفتے کے دن سمندر کی موٹی، چمکدار اور خوبصورت مچھلیاں پانی کی سطح پر اچھلتی کودتی کناروں تک آ جاتیں، جیسے بالکل ہاتھ کی گرفت میں ہوں!
+لیکن باقی چھ دنوں میں وہ مچھلیاں پانی کی اتھاہ گہرائیوں میں غائب رہتیں اور بڑی محنت سے بھی ہاتھ نہ آتیں۔
+اب جو نیک لوگ تھے وہ اللہ کے حکم پر قائم رہے اور شکار نہیں کیا۔
+لیکن کچھ لالچی اور نافرمان لوگوں کے دل میں چور آ گیا۔
+
+### سوال:
+**ہفتے کے دن مچھلیوں کے ساتھ کیا انوکھا معاملہ ہوتا تھا؟**
+**جواب:** ہفتے کے دن مچھلیاں پانی کے اوپر اچھلتی کودتی کنارے تک آ جاتیں، اور باقی دن گہرائی میں چلی جاتیں!
+
+---
+
+## دھوکہ بازی اور مکاری کی چال
+ان لالچی لوگوں نے اللہ کے حکم سے بچنے کے لیے ایک مکروہ چال چلی:
+انہوں نے جمعہ کی شام سمندر کے کنارے گڑھے اور نالیاں کھود دیں اور جال لگا دیے۔
+ہفتے کے دن جب لہریں آئیں تو مچھلیاں ان گڑھوں میں آ کر پھنس گئیں۔
+پھر اتوار کی صبح وہ ٹوکریاں لے کر گئے اور مچھلیاں نکال لیں، اور فخر سے کہنے لگے:
+"دیکھا! ہم نے تو ہفتے کو شکار ہی نہیں کیا، ہم نے تو اتوار کو پکڑا ہے!"
+وہ سمجھے کہ انہوں نے بڑی ہوشیاری سے اللہ کے قانون کو چکمہ دے دیا ہے۔
+لیکن کیا کوئی انسان اللہ کو دھوکہ دے سکتا ہے؟ ہرگز نہیں! اللہ تو دلوں کے چھپے ہوئے ارادوں کو بھی خوب جانتا ہے۔
+
+### سوال:
+**نافرمانوں نے اللہ کے حکم سے بچنے کے لیے کیا بہانہ اور چال چلی؟**
+**جواب:** جمعہ کو جال بچھائے، مچھلیاں ہفتے کو پھنسیں، اور اتوار کو نکال کر کہا کہ ہم نے ہفتے کو شکار نہیں کیا!
+
+---
+
+## عبرتناک سزا: "ذلیل بندر بن جاؤ!"
+دین کے احکامات کے ساتھ یہ مکاری اور گستاخی اللہ کو سخت ناپسند آئی۔
+اللہ تعالیٰ نے ان پر اپنا عذاب نازل فرمایا:
+**"كُونُوا قِرَدَةً خَاسِئِينَ"**
+یعنی: "تم ذلیل اور دھتکارے ہوئے بندر بن جاؤ!"
+راتوں رات ان کی صورتیں اور جسم حقیقی طور پر بندروں میں تبدیل ہو گئے۔
+جب صبح بستی کے لوگ اٹھے تو انہوں نے دیکھا کہ وہ نافرمان لوگ بندروں کی طرح چیخ رہے تھے، ایک دوسرے کو پہچان کر رو رہے تھے اور شرمندہ ہو رہے تھے۔
+تین دن تک وہ اسی حالت میں روتے رہے اور پھر ہلاک ہو گئے۔
 
 [سوال: اصحابِ سبت نے اللہ کے حکم سے بچنے کے لیے کیا دھوکہ دیا تھا؟ | جواب: ہفتے کو شکار کی ممانعت تھی، انہوں نے گڑھے کھود کر مچھلیوں کو پھنسایا اور اتوار کو نکال کر کہا کہ ہم نے ہفتے کو شکار نہیں کیا!]
-
 [سوال: اللہ کو دھوکہ دینے کی کوشش پر ان نافرمانوں پر کیا عذاب آیا؟ | جواب: اللہ کے حکم سے ان کے جسم اور چہرے حقیقی طور پر بندروں میں تبدیل ہو گئے اور وہ ذلیل و خوار ہو کر ہلاک ہو گئے!]
 
-✨ دل کو چھو لینے والا سبق: اللہ سے کوئی بات چھپی نہیں رہ سکتی! کبھی کسی غلط کام کو صحیح ثابت کرنے کے لیے بہانے اور حیلے مت بناؤ۔ ہمیشہ سیدھے، سچے اور کھڑے بنو، کیونکہ سچائی ہی انسان کو عزت اور اللہ کا پیار دلاتی ہے۔`,
-    tafseerEn: `📖 This verse tells the famous historical story of the "People of the Sabbath" who lived in a seaside village called Aylah. It teaches us that trying to trick Allah with sneaky excuses never works!
+---
 
-Let us learn the clear, word-by-word meaning using simple and friendly words:
+# چھوٹا سبق
+آیت ۶۵ ہمیں سکھاتی ہے کہ کبھی کسی غلط کام کو صحیح ثابت کرنے کے لیے جھوٹے بہانے اور چالاکیاں مت بناؤ۔ اللہ تعالیٰ ہمارے دل کی ہر بات اور ہر ارادے کو دیکھتا ہے۔ ہمیشہ سچے، کھڑے اور سیدھے بنو، کیونکہ سچائی انسان کو عزت دلاتی ہے اور دھوکہ بازی انسان کو ذلیل کر دیتی ہے۔
 
-- The Saturday Test:
-The Israelites were commanded to keep Saturday (the Sabbath) purely for prayer and worship, with no fishing or business.
-To test who was truly obedient, Allah caused schools of glittering, plump fish to swim playfully right near the surface of the water on Saturdays! But during the rest of the week, the fish swam far away in deep water.
+### اپنے آپ سے پوچھیے:
+**کیا میں ہمیشہ سچ بولتا ہوں اور غلطیوں کو چھپانے کے لیے بہانے بنانے سے بچتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 65
 
-- The sneaky trick:
-Some greedy villagers thought they were very clever. On Friday afternoon, they dug trenches and laid nets by the beach. On Saturday, the fish swam into the nets and got trapped in the puddles. Then on Sunday morning, the villagers came with baskets and collected the fish, laughing: "See? We didn't catch fish on Saturday, we caught them on Sunday!"
+### وَلَقَدْ عَلِمْتُمُ الَّذِينَ اعْتَدَوْا مِنكُمْ فِي السَّبْتِ فَقُلْنَا لَهُمْ كُونُوا قِرَدَةً خَاسِئِينَ
 
-- كُونُوا قِرَدَةً خَاسِئِينَ ("Be despised apes!"):
-Can anyone fool Allah? Never! Allah knows our secrets, our thoughts, and our tricks. Because they mocked Allah's sacred command and played tricky games with religion, Allah punished them by transforming their physical bodies into despised, screeching apes! They wept and recognized one another in shame, and died after three days as a solemn warning to the world.
+**Meaning:**
+**“And you certainly already know about those among you who broke the rules about the Sabbath (Saturday), so We said to them: 'Be despised, humiliated apes!'”**
 
-[QUESTION: How did the people of the Sabbath try to trick Allah? | ANSWER: They trapped fish on Saturday using nets laid on Friday and collected them on Sunday, pretending they hadn't fished on Saturday!]
+---
 
-[QUESTION: What happened to them because of their sneaky trick? | ANSWER: Allah turned their bodies into despised apes as a clear punishment for disrespecting divine rules!]
+## The Story of the Saturday Test
+This is a famous true story in the Quran about people who lived in a village by the sea called Aylah.
+Allah gave the Children of Israel a clear rule:
+Saturday was a special day for prayer, worship, and remembering Allah.
+On Saturdays, they were not allowed to catch fish or work for money.
+On the other six days of the week, they could fish as much as they wanted.
 
-✨ Life's Vital Takeaway: Never make sneaky excuses or play tricks to do something you know is wrong! Allah sees everything we do, even in secret. Always be totally honest, straightforward, and sincere in everything you do.`
+### Question:
+**What were the people told to do on Saturdays?**
+**Answer:** To stop fishing and spend the whole day worshipping Allah!
+
+---
+
+## The Test of the Shiny Fish
+Allah tested their patience and honesty:
+Every Saturday, many fat, shiny fish swam close to the beach, jumping and splashing in the water!
+They were so close that anyone could reach out and grab them.
+But on the other six days of the week, the fish swam far out into the deep water where they were hard to catch!
+Good people were patient and said:
+"We will obey Allah and leave the fish alone on Saturday."
+However, some greedy people wanted the easy fish and began thinking of tricks.
+
+### Question:
+**What happened with the fish on Saturdays?**
+**Answer:** Big schools of shiny fish swam right to the shore on Saturdays, but went away on other days!
+
+---
+
+## The Sneaky Trick
+Those greedy people thought they could trick Allah with a sneaky plan:
+On Friday evening, they dug holes in the sand and laid out fishing nets.
+On Saturday, the waves pushed the fish into the nets and holes, trapping them.
+Then on Sunday morning, the villagers took buckets, picked up the fish, and said:
+"We did not catch any fish on Saturday! We picked them up on Sunday!"
+Can anyone trick Allah? Never!
+Allah knows what is inside every heart, and Allah saw their dishonest trick.
+
+### Question:
+**What sneaky trick did the greedy people play?**
+**Answer:** They set traps on Friday, the fish got stuck on Saturday, and they collected them on Sunday!
+
+---
+
+## The Punishment: "Become Despised Apes!"
+Making fun of Allah's rules and trying to cheat religion is a very big sin.
+Allah sent a sudden punishment upon the cheaters:
+**"Be despised apes!"**
+Overnight, their bodies changed into apes!
+When neighbors woke up, they saw these people crying and ashamed of what they had become.
+After three days, they died, leaving a strong warning for all people that cheating Allah never works.
+
+[QUESTION: How did the people of the Sabbath try to trick Allah? | ANSWER: They set traps on Friday to catch fish on Saturday, then collected them on Sunday pretending they had not fished on Saturday!]
+[QUESTION: What happened to them because of their sneaky trick? | ANSWER: Allah turned their bodies into despised apes as a punishment for cheating and disobeying divine rules!]
+
+---
+
+# Small Lesson
+Ayah 65 teaches us that we should never use sneaky excuses or tricks to do something we know is wrong. Allah sees everything we do, even when we are alone. Always be honest, pure, and truthful. Honesty brings honor, while cheating brings shame.
+
+### Ask Yourself:
+**Do I always choose to be honest, even when nobody is watching me?**`
   },
   66: {
     arabic: 'فَجَعَلْنَاهَا نَكَالًا لِّمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا وَمَوْعِظَةً لِّلْمُتَّقِينَ',
@@ -2792,17 +3196,120 @@ Can anyone fool Allah? Never! Allah knows our secrets, our thoughts, and our tri
       { arabic: 'وَمَا خَلْفَهَا', transliteration: 'wa ma khalfaha', translationEn: 'and those after them', translationUr: 'اور جو ان کے بعد آئے' },
       { arabic: 'وَمَوْعِظَةً لِّلْمُتَّقِينَ', transliteration: 'wa maw\'idatan lil-muttaqeen', translationEn: 'and an admonition for the righteous', translationUr: 'اور نصیحت متقیوں کے لیے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-تاریخی عبرت اور حیلہ سازی سے اجتناب:
-اللہ تعالیٰ نے اصحابِ سبت کے اس عبرتناک انجام کو تمام انسانیت کے لیے ہمیشہ کی یادگار بنا دیا تاکہ کوئی انسان اللہ کے احکام سے بچنے کے لیے حیلے بہانے، دھوکہ بازی اور نام بدلنے کی جسارت نہ کرے۔ پرہیزگار اس سے نصیحت حاصل کرتے ہیں کہ احکامِ الٰہی کی روح پر عمل کرنا ضروری ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Commentary:
-An Eternal Admonition against Legal Hypocrisy:
-The transformation served as an enduring warning across generations: never attempt to circumvent divine prohibitions through semantic loopholes or disingenuous legal subterfuge. The God-fearing draw lasting lessons from this tragic historical episode.`
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۶۶
+
+### فَجَعَلْنَاهَا نَكَالًا لِّمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا وَمَوْعِظَةً لِّلْمُتَّقِينَ
+
+**ترجمہ:**
+**“پس ہم نے اس (عذاب) کو اس وقت کے لوگوں کے لیے اور ان کے بعد آنے والوں کے لیے عبرت اور پرہیزگاروں کے لیے نصیحت بنا دیا۔”**
+
+---
+
+## عبرتناک سزا کا مقصد: 'نَکَالًا' کا مفہوم
+عربی زبان میں 'نکال' ایسی سخت اور واضح سزا کو کہتے ہیں جسے دیکھ کر باقی لوگ ڈر جائیں اور برے راستے سے رک جائیں۔
+جب اصحابِ سبت پر بندروں کی صورت کا عذاب آیا تو آس پاس کی تمام بستیوں اور شہروں کے لوگوں نے اپنی آنکھوں سے یہ ہولناک منظر دیکھا۔
+اللہ تعالیٰ نے اس واقعے کو ایک کھلی کھلی نشانی بنا دیا تاکہ کوئی بھی انسان اللہ کے احکامات کے ساتھ کھیل تماشا نہ کرے۔
+
+### سوال:
+**قرآن میں 'نکال' کا کیا مطلب ہے؟**
+**جواب:** ایسی کھلی اور سخت سزا جس سے دوسرے لوگ عبرت پکڑیں اور برے کاموں سے رک جائیں!
+
+---
+
+## زمانے کے لوگوں اور آنے والی نسلوں کے لیے عبرت
+قرآن فرماتا ہے:
+**"لِّمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا"**
+یعنی:
+۱. اس وقت کے زندہ لوگوں کے لیے عبرت، تاکہ وہ گناہوں اور دھوکہ بازی سے توبہ کر لیں۔
+۲. اور ان کے بعد قیامت تک آنے والی نسلوں کے لیے عبرت، تاکہ وہ تاریخ سے سبق سیکھیں اور اپنے رب کی نافرمانی نہ کریں۔
+ہم آج چودہ سو سال بعد بھی قرآن میں یہ واقعہ پڑھ کر سوچتے ہیں کہ اللہ تعالیٰ کو دھوکہ دینے کی کبھی کوشش نہیں کرنی چاہیے۔
+
+### سوال:
+**یہ واقعہ کن کن لوگوں کے لیے عبرت بنایا گیا؟**
+**جواب:** اس وقت کے تمام لوگوں کے لیے اور ان کے بعد آنے والی تمام نسلوں کے لیے!
+
+---
+
+## متقیوں کے لیے دل کی نصیحت: 'وَمَوْعِظَةً لِّلْمُتَّقِينَ'
+عذاب کو دیکھ کر ہر انسان ڈرتا ہے، لیکن حقیقی اور گہرا فائدہ صرف وہ لوگ اٹھاتے ہیں جو متقی یعنی اللہ سے محبت اور اس کا ڈر رکھنے والے ہوں۔
+'موعظہ' کا مطلب ہے ایسی پیاری اور نرم نصیحت جو سیدھی دل پر اثر کرے۔
+نیک انسان جب نافرمانوں کا برا انجام سنتا ہے تو اس کا دل اللہ کے شکر اور اطاعت سے بھر جاتا ہے، اور وہ فورا اپنے اعمال کو درست کر لیتا ہے۔
+
+### سوال:
+**اس تاریخی واقعے سے سب سے زیادہ فائدہ اور نصیحت کون حاصل کرتا ہے؟**
+**جواب:** متقی اور پرہیزگار لوگ، جو اللہ سے ڈرتے ہیں اور اس کی باتوں کو دل سے قبول کرتے ہیں!
+
+[سوال: اللہ تعالیٰ نے اصحابِ سبت کی سزا کو تمام لوگوں کے لیے کیا بنا دیا؟ | جواب: اس وقت کے لوگوں اور آنے والی تمام نسلوں کے لیے عبرت اور متقیوں کے لیے دل کی نصیحت!]
+[سوال: لفظ 'موعظہ' سے کیا مراد ہے؟ | جواب: ایسی دل نشین اور گہری نصیحت جو انسان کے دل کو نرم کر دے اور نیکی کی طرف موڑ دے!]
+
+---
+
+# چھوٹا سبق
+آیت ۶۶ ہمیں سکھاتی ہے کہ عقل مند انسان وہ ہے جو دوسروں کی غلطیوں اور برے انجام سے خود سبق سیکھ لے، اور خود ویسی غلطی نہ کرے۔ جب ہم قرآن میں پچھلی قوموں کے واقعات پڑھتے ہیں تو ہمیں اپنے دل کا جائزہ لینا چاہیے کہ کیا ہم سچے دل سے اللہ کے احکام پر عمل کر رہے ہیں؟
+
+### اپنے آپ سے پوچھیے:
+**جب میں کسی کو غلط کام کے برے انجام سے دوچار دیکھتا ہوں، تو کیا میں فورا اپنی اصلاح کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 66
+
+### فَجَعَلْنَاهَا نَكَالًا لِّمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا وَمَوْعِظَةً لِّلْمُتَّقِينَ
+
+**Meaning:**
+**“So We made it a clear lesson and punishment for those who were present and for those who came after them, and a reminder for those who fear Allah.”**
+
+---
+
+## A Warning for Everyone: What Does 'Nakal' Mean?
+In the Arabic language, the word 'Nakal' means a public punishment that stops others from doing bad things.
+When those people were turned into apes, the towns and villages nearby saw what happened with their own eyes.
+Everyone felt great awe and realized that nobody can ever play tricks with Allah's rules.
+
+### Question:
+**Why did Allah make their punishment so clear for everyone to see?**
+**Answer:** So everyone around them would learn a lesson and stop doing bad deeds!
+
+---
+
+## For Their Time and Future Generations
+The Quran says:
+**"For those of their time and those after them."**
+This means two things:
+1. For the people living right then, so they would stop sinning and be good.
+2. For all the generations coming in the future, including us today!
+Even today, when we read this story in the Quran, our hearts learn that cheating and lying never bring success.
+
+### Question:
+**Who was this story meant to warn?**
+**Answer:** The people of that time and all the generations who came after them!
+
+---
+
+## A Soft Reminder for Good People
+The verse ends with:
+**"And a reminder for the God-fearing."**
+Bad people may only feel scared for a moment, but good and pious people take this story into their hearts.
+They say:
+"We love Allah and we fear disappointing Him. We will always obey His commands honestly."
+A true believer always learns good lessons from the past.
+
+### Question:
+**Who benefits the most from these Quranic reminders?**
+**Answer:** The God-fearing people who truly love and obey Allah!
+
+[QUESTION: Why did Allah make the punishment of the Sabbath-breakers a lesson? | ANSWER: To warn the people of that time and future generations never to disobey or cheat Allah's rules!]
+[QUESTION: Who truly takes advice and softens their heart from this reminder? | ANSWER: The God-fearing believers who love and respect Allah!]
+
+---
+
+# Small Lesson
+Ayah 66 teaches us that wise people learn from the mistakes of others. When we see someone get into trouble for doing bad things, we should make sure we never make that same mistake. Always follow what is right.
+
+### Ask Yourself:
+**Do I learn good lessons from stories of the past so I can be a better person today?**`
   },
   67: {
     arabic: 'وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا بَقَرَةً ۖ قَالُوا أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ',
     translationUr: 'اور یاد کرو جب موسیٰ نے اپنی قوم سے فرمایا: بے شک اللہ تمہیں حکم دیتا ہے کہ تم ایک گائے ذبح کرو، انہوں نے کہا: کیا آپ ہم سے مذاق کرتے ہیں؟ موسیٰ نے فرمایا: میں اللہ کی پناہ مانگتا ہوں اس سے کہ میں جاہلوں میں سے ہو جاؤں۔',
-    translationEn: 'And [recall] when Moses said to his people, "Indeed, Allah commands you to slaughter a cow." They said, "Do you take us in ridicule?" He said, "I seek refuge in Allah from being among the ignorant."',
+    translationEn: 'And [recall] when Moses said to his people, "Indeed, Allah commands you to slaughter a cow." They said, "Do you make fun of us?" He said, "I seek refuge in Allah from being among the ignorant."',
     words: [
       { arabic: 'وَإِذْ قَالَ مُوسَىٰ', transliteration: 'Wa-ith qala Moosa', translationEn: 'And when Moses said', translationUr: 'اور جب کہا موسیٰ نے' },
       { arabic: 'إِنَّ اللَّهَ يَأْمُرُكُمْ', transliteration: 'Inna Allaha ya\'murukum', translationEn: 'Indeed Allah commands you', translationUr: 'بے شک اللہ حکم دیتا ہے تمہیں' },
@@ -2811,23 +3318,122 @@ The transformation served as an enduring warning across generations: never attem
       { arabic: 'قَالَ أَعُوذُ بِاللَّهِ', transliteration: 'qala a\'oothu billahi', translationEn: 'He said: I seek refuge in Allah', translationUr: 'فرمایا: میں پناہ مانگتا ہوں اللہ کی' },
       { arabic: 'أَنْ أَكُونَ مِنَ الْجَاهِلِينَ', transliteration: 'an akoona minal-jahileen', translationEn: 'from being among the ignorant', translationUr: 'اس سے کہ میں جاہلوں میں سے ہو جاؤں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ کا نام اور گائے ذبح کرنے کا حکم:
-اس سورت کا نام 'البقرہ' (گائے) اسی تاریخی واقعے کی مناسبت سے رکھا گیا ہے۔
-۱. واقعے کا پس منظر:
-بنی اسرائیل کے ایک مالدار شخص عامیل کو اس کے بھتیجے نے مال ہڑپنے کی خاطر رات کے اندھیرے میں قتل کر کے لاش دوسرے محلے میں پھینک دی اور خود دعویدار بن کر خون بہا مانگنے لگا۔ قاتل کا پتا نہ چل سکا اور قبائل میں جنگ چھڑنے لگی۔ وہ حضرت موسیٰ علیہ السلام کے پاس فیصلہ کروانے آئے۔
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۶۷
 
-۲. گائے کا حکم سن کر تمسخر کا گمان:
-موسیٰ علیہ السلام نے وحی پا کر فرمایا کہ قتل کا راز جاننے کے لیے اللہ کا حکم ہے کہ ایک گائے ذبح کرو۔ انہوں نے احمقانہ اعتراض کیا کہ قتل کی تفتیش اور گائے ذبح کرنے کا آپس میں کیا تعلق؟ کیا آپ ہمارا مذاق اڑا رہے ہیں؟
-حضرت موسیٰ علیہ السلام نے فرمایا کہ دین اور احکامِ الٰہی میں مذاق اڑانا جاہلوں کا کام ہے، نبی کبھی جھوٹ یا مذاق میں الٰہی حکم نہیں دیتا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Commentary:
-The Central Narrative: The Command to Slaughter a Cow (Al-Baqarah):
-Surah Al-Baqarah takes its name from this profound historical occurrence.
-1. Historical Background:
-A wealthy childless Israelite was murdered by his nephew to inherit his fortune. The murderer secretly dumped the corpse at the doorstep of a neighboring clan and theatrically demanded blood money, instigating severe inter-tribal tensions. To prevent bloodshed, they sought Musa's adjudication.
+### وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا بَقَرَةً ۖ قَالُوا أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ
 
-2. Prophetic Command Met with Skepticism:
-Under divine inspiration, Musa instructed them to slaughter a cow. Baffled by what seemed an unrelated ritual, they cynically asked: "Are you mocking us?" Musa sternly replied that delivering divine instructions in jest is the hallmark of the ignorant ('Jahileen'); a Prophet speaks only immutable truth.`
+**ترجمہ:**
+**“اور یاد کرو جب موسیٰ نے اپنی قوم سے فرمایا: بے شک اللہ تمہیں حکم دیتا ہے کہ تم ایک گائے ذبح کرو، انہوں نے کہا: کیا آپ ہم سے مذاق کرتے ہیں؟ موسیٰ نے فرمایا: میں اللہ کی پناہ مانگتا ہوں اس سے کہ میں جاہلوں میں سے ہو جاؤں۔”**
+
+---
+
+## سورۃ البقرہ کا پس منظر: گائے کا مشہور واقعہ
+اس سورت کا مبارک نام 'البقرہ' (گائے) اسی حیرت انگیز اور سبق آموز واقعے کی وجہ سے رکھا گیا ہے۔
+بنی اسرائیل میں ایک بہت امیر اور نیک بوڑھا آدمی تھا، جس کی کوئی اولاد نہیں تھی۔ اس کا ایک لالچی بھتیجا تھا جس نے اس کی دولت ہتھیانے کے لیے رات کے اندھیرے میں اپنے چچا کو قتل کر دیا۔
+پھر اس نے لاش اٹھا کر دوسرے محلے کے دروازے پر ڈال دی اور صبح سویرے خود ہی واویلا مچانے لگا کہ میرے چچا کے قاتلوں کو ڈھونڈو اور خون بہا ادا کرو!
+لوگوں میں جھگڑا شروع ہو گیا اور تلواریں نکلنے لگیں۔ بالاخر سب نے کہا کہ چلو اللہ کے نبی حضرت موسیٰ علیہ السلام کے پاس چلتے ہیں، وہ فیصلہ کریں گے۔
+
+### سوال:
+**بنی اسرائیل میں قتل کا واقعہ کیوں پیش آیا تھا؟**
+**جواب:** ایک لالچی بھتیجے نے مال و دولت ہڑپنے کی خاطر اپنے امیر چچا کو چھپ کر قتل کر دیا تھا!
+
+---
+
+## اللہ تعالیٰ کا آسان حکم اور قوم کا اعتراض
+حضرت موسیٰ علیہ السلام نے اللہ تعالیٰ سے دعا کی۔
+اللہ تعالیٰ نے وحی کے ذریعے حکم فرمایا:
+**"إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا بَقَرَةً"**
+یعنی: "بے شک اللہ تمہیں حکم دیتا ہے کہ تم ایک گائے ذبح کرو۔"
+اللہ کا ارادہ یہ تھا کہ اس گائے کا ایک ٹکڑا مقتول کی لاش سے چھوئیں گے، تو وہ مردہ انسان اللہ کے حکم سے زندہ ہو کر خود اپنے قاتل کا نام بتائے گا!
+مگر بنی اسرائیل نے فورا تعمیل کرنے کی بجائے بدتمیزی اور گستاخی کرتے ہوئے کہا:
+"کیا آپ ہم سے مذاق کر رہے ہیں؟ ہم تو قتل کا سراغ لگانے آئے ہیں اور آپ ہمیں گائے کاٹنے کا کہہ رہے ہیں!"
+
+### سوال:
+**قتل کا راز معلوم کرنے کے لیے اللہ نے بنی اسرائیل کو کیا حکم دیا؟**
+**جواب:** اللہ تعالیٰ نے ایک گائے ذبح کرنے کا حکم دیا!
+
+---
+
+## حضرت موسیٰ علیہ السلام کا باوقار جواب
+حضرت موسیٰ علیہ السلام نے ان کی نادانی اور بے ادبی پر نہایت سنجیدگی اور وقار سے فرمایا:
+**"أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ"**
+یعنی: "میں اللہ کی پناہ مانگتا ہوں اس سے کہ میں جاہلوں میں سے ہو جاؤں!"
+دین کے معاملے میں، یا اللہ کی طرف سے بات پہنچاتے وقت مذاق اڑانا، جھوٹ بولنا یا کسی کو بہکانا بے وقوف اور جاہل لوگوں کی خصلت ہے۔
+اللہ کا نبی سچا ہوتا ہے اور وہ صرف اور صرف اللہ کا سچا پیغام پہنچاتا ہے۔
+
+### سوال:
+**حضرت موسیٰ علیہ السلام نے ان کے اعتراض پر کیا جواب دیا؟**
+**جواب:** فرمایا کہ میں اللہ کی پناہ مانگتا ہوں کہ دین اور احکام میں مذاق اڑانے والے جاہلوں میں شامل ہوں!
+
+[سوال: سورۃ البقرہ کا نام 'البقرہ' کیوں رکھا گیا؟ | جواب: اس واقعے کی مناسبت سے جس میں اللہ نے بنی اسرائیل کو قتل کی حقیقت جاننے کے لیے گائے ذبح کرنے کا حکم دیا تھا!]
+[سوال: حضرت موسیٰ علیہ السلام نے دین کے معاملے میں جھوٹ اور مذاق کو کس کی خصلت قرار دیا؟ | جواب: جاہلوں اور بے وقوفوں کی خصلت قرار دیا اور اس سے اللہ کی پناہ مانگی!]
+
+---
+
+# چھوٹا سبق
+آیت ۶۷ ہمیں سکھاتی ہے کہ جب اللہ یا اس کے رسول کا کوئی حکم سامنے آئے تو کبھی اس پر شک مت کرو اور نہ اس کا مذاق اڑاؤ۔ بعض اوقات ہمیں کسی بات کی پوری حکمت فورا سمجھ نہیں آتی، لیکن اللہ کا ہر حکم انسان کے فائدے اور خیر کے لیے ہی ہوتا ہے۔
+
+### اپنے آپ سے پوچھیے:
+**جب مجھے کوئی سچی اور اچھی بات بتائی جائے تو کیا میں ادب سے سنتا ہوں اور مذاق اڑانے سے بچتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 67
+
+### وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِ إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا بَقَرَةً ۖ قَالُوا أَتَتَّخِذُنَا هُزُوًا ۖ قَالَ أَعُوذُ بِاللَّهِ أَنْ أَكُونَ مِنَ الْجَاهِلِينَ
+
+**Meaning:**
+**“And remember when Moses said to his people: 'Indeed, Allah commands you to slaughter a cow.' They said: 'Are you making fun of us?' He said: 'I seek protection in Allah from being among the ignorant.'”**
+
+---
+
+## The Story Behind the Name 'Al-Baqarah'
+Surah Al-Baqarah gets its name from this famous story about a cow ('Baqarah').
+Among the Children of Israel, there was a rich, kind old man who had no children.
+His greedy nephew wanted to take all his money right away, so he secretly murdered his uncle in the dark of night.
+Then he threw the body near another family's home and ran around crying:
+"Someone killed my uncle! Pay me money for his death!"
+People began arguing and shouting. They almost started fighting each other.
+Finally they decided to take the problem to Prophet Musa (Moses) so he could help them find the truth.
+
+### Question:
+**Why did the nephew kill his uncle?**
+**Answer:** Because he was greedy and wanted to steal all his uncle's money!
+
+---
+
+## Allah's Command and the People's Rude Reply
+Prophet Musa prayed to Allah for guidance.
+Allah revealed the answer:
+**"Indeed, Allah commands you to slaughter a cow."**
+Allah's plan was simple and miraculous: they would touch the dead man with a piece of the cow, and by Allah's power, the dead man would sit up and say who killed him!
+Instead of listening politely, the people said rudely:
+"Are you joking with us? We came to find a killer, and you tell us to kill a cow?"
+
+### Question:
+**What simple command did Allah give to solve the mystery?**
+**Answer:** Allah commanded them to slaughter a cow!
+
+---
+
+## Prophet Musa's Noble Response
+Prophet Musa spoke with great calmness and respect:
+**"I seek refuge in Allah from being among the ignorant!"**
+A prophet of Allah never makes jokes about divine rules.
+Making fun of serious matters, laughing at religion, or lying about Allah's message is what foolish and ignorant people do.
+A messenger of Allah speaks only the pure truth.
+
+### Question:
+**What did Prophet Musa say when they accused him of making a joke?**
+**Answer:** He said he seeks protection in Allah from acting like foolish, ignorant people!
+
+[QUESTION: Why is this chapter called Surah Al-Baqarah (The Cow)? | ANSWER: Because of the story where Allah commanded the people to slaughter a cow to solve a mysterious murder!]
+[QUESTION: What did Prophet Musa explain about joking in religion? | ANSWER: Joking about sacred matters and divine commands is foolishness, and prophets only speak the serious truth!]
+
+---
+
+# Small Lesson
+Ayah 67 teaches us to always respect Allah's words and never make fun of things we do not understand right away. Even if something sounds surprising, if Allah commands it, there is always great wisdom and goodness inside it.
+
+### Ask Yourself:
+**Do I listen with respect when someone teaches me a rule of Allah, without laughing or doubting?**`
   },
   68: {
     arabic: 'قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِيَ ۚ قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ لَّا فَارِضٌ وَلَا بِكْرٌ عَوَانٌ بَيْنَ ذَٰلِكَ ۖ فَافْعَلُوا مَا تُؤْمَرُونَ',
@@ -2842,14 +3448,116 @@ Under divine inspiration, Musa instructed them to slaughter a cow. Baffled by wh
       { arabic: 'عَوَانٌ بَيْنَ ذَٰلِكَ', transliteration: '\'awanun bayna thalik', translationEn: 'middle-aged between that', translationUr: 'درمیانی عمر کی ہو اس کے درمیان' },
       { arabic: 'فَافْعَلُوا مَا تُؤْمَرُونَ', transliteration: 'faf\'aloo ma tu\'maroon', translationEn: 'so do what you are commanded', translationUr: 'پس کر ڈالو جو تمہیں حکم دیا گیا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-بال کی کھال نکالنا اور غیر ضروری سوالات:
-اگر بنی اسرائیل اسی وقت بغیر کسی حیل و حجت کے کوئی سی بھی عام گائے پکڑ کر ذبح کر دیتے تو حکم پورا ہو جاتا۔ مگر انہوں نے سوالات کی بوچھاڑ شروع کر دی: عمر کیسی ہو؟
-فرمایا: نہ بوڑھی اور بیکار ہو نہ چھوٹی، بلکہ جوان اور طاقتور ہو۔ اور فرمایا اب مزید سوال مت کرو اور حکم بجا لاؤ، مگر وہ باز نہ آئے۔ حدیث میں آتا ہے کہ دین میں بے جا سوالات اور بال کی کھال نکالنے سے بچو، پچھلی قومیں کثرتِ سوالات ہی کی وجہ سے ہلاک ہوئیں۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Commentary:
-Pedantic Interrogations and Constricting Divine Law:
-Had the Israelites immediately slaughtered any ordinary cow from their herds, the divine command would have been satisfied. Instead, their pedantic spirit led them to question its exact age.
-Musa clarified: a vigorous middle-aged cow. He concluded: "Execute what you are commanded!" The Prophet Muhammad ﷺ warned: "Refrain from excessive questioning; those before you were destroyed by their incessant disputation with their Prophets."`
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۶۸
+
+### قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِيَ ۚ قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ لَّا فَارِضٌ وَلَا بِكْرٌ عَوَانٌ بَيْنَ ذَٰلِكَ ۖ فَافْعَلُوا مَا تُؤْمَرُونَ
+
+**ترجمہ:**
+**“انہوں نے کہا: ہمارے لیے اپنے رب سے دعا کیجیے کہ وہ ہمیں واضح کر دے کہ وہ گائے کیسی ہو؟ موسیٰ نے فرمایا: اللہ فرماتا ہے کہ وہ ایسی گائے ہو جو نہ بوڑھی ہو اور نہ بالکل بچھیا، بلکہ ان دونوں کے درمیان درمیانی عمر کی ہو، پس جو تمہیں حکم دیا گیا ہے اسے کر ڈالو۔”**
+
+---
+
+## آسان کام کو خود اپنے لیے مشکل بنانا
+اگر بنی اسرائیل اسی وقت بغیر کسی سوال اور ہچکچاہٹ کے اپنی بستی سے کوئی سی بھی عام گائے پکڑ کر ذبح کر دیتے، تو اللہ کا حکم فورا پورا ہو جاتا۔
+اللہ نے شروع میں کوئی شرط نہیں لگائی تھی، بس فرمایا تھا کہ: "ایک گائے ذبح کرو۔"
+مگر ان کے دل میں سچی فرمانبرداری کی کمی تھی، اس لیے انہوں نے غیر ضروری سوالات کی بوچھاڑ شروع کر دی:
+"اپنے رب سے پوچھیں کہ وہ گائے کیسی ہو؟"
+دیکھیے ان کی بے رخی کہ انہوں نے یہ نہیں کہا کہ "ہمارے رب سے پوچھیں"، بلکہ کہا: "اپنے رب سے پوچھیں!"
+
+### سوال:
+**اگر بنی اسرائیل شروع میں ہی کوئی سی بھی عام گائے ذبح کر دیتے تو کیا ہوتا؟**
+**جواب:** اللہ کا حکم فورا پورا ہو جاتا اور ان کے لیے سب کچھ آسان رہتا!
+
+---
+
+## گائے کی عمر کی وضاحت: 'عَوَانٌ بَيْنَ ذَٰلِكَ'
+ان کے سوال پر حضرت موسیٰ علیہ السلام نے اللہ کا فرمان بتایا:
+۱. **لَّا فَارِضٌ:** نہ تو وہ بہت بوڑھی، لاغر اور کمزور ہو جس کی ہڈیاں نکل آئی ہوں۔
+۲. **وَلَا بِكْرٌ:** اور نہ ہی وہ بالکل چھوٹی ناسمجھ بچھیا ہو۔
+۳. **عَوَانٌ بَيْنَ ذَٰلِكَ:** بلکہ وہ ان دونوں عمروں کے بیچ کی ہو—یعنی بالکل جوان، تندرست، طاقتور اور بھرپور صحت والی گائے ہو۔
+
+### سوال:
+**اللہ تعالیٰ نے گائے کی عمر کے بارے میں کیا شرط بتائی؟**
+**جواب:** نہ بہت بوڑھی اور نہ بالکل چھوٹی، بلکہ درمیانی عمر کی بالکل تندرست گائے ہو!
+
+---
+
+## آخری نصیحت: "اب حکم پورا کر ڈالو!"
+آیت کے آخر میں حضرت موسیٰ علیہ السلام نے بڑی محبت اور فہمائش سے فرمایا:
+**"فَافْعَلُوا مَا تُؤْمَرُونَ"**
+یعنی: "پس جو تمہیں حکم دیا گیا ہے، بس اب خاموشی سے اسے پورا کر ڈالو اور مزید سوالات مت کرو!"
+رسول اللہ ﷺ نے فرمایا ہے کہ دین میں بال کی کھال نکالنے اور بلاوجہ مشکل سوالات پوچھنے سے بچو، کیونکہ پچھلی امتیں اپنے نبیوں سے بے جا سوالات اور بحثیں کر کے ہی ہلاکت میں پڑیں۔
+
+### سوال:
+**حضرت موسیٰ علیہ السلام نے جواب دینے کے بعد اپنی قوم کو کیا ہدایت فرمائی؟**
+**جواب:** کہ اب مزید بحث مت کرو اور جو حکم دیا گیا ہے اسے فورا پورا کر ڈالو!
+
+[سوال: بنی اسرائیل نے گائے کے بارے میں سب سے پہلا سوال کیا پوچھا؟ | جواب: انہوں نے پوچھا کہ اپنے رب سے دعا کریں کہ وہ ہمیں بتائے کہ وہ گائے کیسی ہو!]
+[سوال: بے جا سوالات پوچھنے سے بچنے کے بارے میں حدیث میں کیا نصیحت آئی ہے؟ | جواب: پچھلی قومیں اپنے نبیوں سے بے جا بحث اور ضرورت سے زیادہ سوالات کر کے ہی مشکل میں پڑیں، اس لیے آسان باتوں کو مشکل نہیں بنانا چاہیے!]
+
+---
+
+# چھوٹا سبق
+آیت ۶۸ ہمیں سکھاتی ہے کہ جب کوئی نیک کام یا ذمہ داری ملے تو اسے فورا خوشی سے پورا کر لو۔ بہانے مت بناؤ اور چھوٹی چھوٹی باتوں میں الجھ کر اچھے کام کو دیر مت کرو۔ آسان باتوں کو اپنی ضد سے مشکل نہیں بنانا چاہیے۔
+
+### اپنے آپ سے پوچھیے:
+**جب مجھے کوئی اچھا کام کرنے کو کہا جاتا ہے، تو کیا میں فورا کر دیتا ہوں یا بہانے تلاش کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 68
+
+### قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِيَ ۚ قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ لَّا فَارِضٌ وَلَا بِكْرٌ عَوَانٌ بَيْنَ ذَٰلِكَ ۖ فَافْعَلُوا مَا تُؤْمَرُونَ
+
+**Meaning:**
+**“They said: 'Call upon your Lord to make clear to us what it is.' Moses said: 'He says, it is a cow neither old nor young, but middle-aged between them; so do what you are commanded.'”**
+
+---
+
+## Making Easy Things Hard
+If the people had just found any normal cow and slaughtered it right away, the task would have been finished in five minutes!
+Allah had not placed any hard conditions. He simply said: "Slaughter a cow."
+Any healthy cow would have been enough.
+But instead of simply obeying, they started asking unnecessary questions:
+"Ask your Lord to explain what kind of cow it is!"
+Notice how they said: "Ask YOUR Lord" instead of "Our Lord". This showed their lack of respect.
+
+### Question:
+**What would have happened if they had just picked any ordinary cow?**
+**Answer:** Allah's command would have been fulfilled easily and right away!
+
+---
+
+## The Age of the Cow
+Because they asked for details, Allah gave them strict details:
+1. **Not too old:** It must not be weak, sick, or ancient.
+2. **Not too young:** It must not be a tiny baby calf.
+3. **Just right:** A healthy, strong, middle-aged cow in the prime of its life!
+
+### Question:
+**What age did Allah specify for the cow?**
+**Answer:** Neither too old nor too young, but strong, healthy, and middle-aged!
+
+---
+
+## "So Do What You Are Commanded!"
+Prophet Musa told them at the end of the verse:
+**"So do what you are told!"**
+He wanted them to stop asking excuses and just obey.
+Prophet Muhammad (peace be upon him) told us:
+"Do not ask too many unnecessary questions that make things harder for you. People before you got into trouble because they argued with their prophets instead of obeying simple rules."
+
+### Question:
+**What advice did Prophet Musa give them after answering their question?**
+**Answer:** He told them to stop questioning and quickly do what they were told!
+
+[QUESTION: Why did the cow's description become more specific? | ANSWER: Because the people kept delaying and asking unnecessary questions instead of simply obeying Allah's command!]
+[QUESTION: What did Prophet Muhammad teach about asking too many tricky questions? | ANSWER: He warned against making religion harder for ourselves by endless arguing and unnecessary questioning!]
+
+---
+
+# Small Lesson
+Ayah 68 teaches us that when our parents or teachers ask us to do a good thing, we should do it happily and quickly. Do not make easy chores hard by whining, arguing, or asking endless excuses. Simple obedience brings peace and blessings.
+
+### Ask Yourself:
+**When I am given a chore or a task, do I do it right away with a smile?**`
   },
   69: {
     arabic: 'قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا لَوْنُهَا ۚ قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَّوْنُهَا تَسُرُّ النَّاظِرِينَ',
@@ -2863,12 +3571,118 @@ Musa clarified: a vigorous middle-aged cow. He concluded: "Execute what you are 
       { arabic: 'فَاقِعٌ لَّوْنُهَا', transliteration: 'faqi\'un lawnuha', translationEn: 'bright in its color', translationUr: 'خوب گہرا چمکدار رنگ ہو اس کا' },
       { arabic: 'تَسُرُّ النَّاظِرِينَ', transliteration: 'tasurru an-nathireen', translationEn: 'pleasing to observers', translationUr: 'جو خوش کر دے دیکھنے والوں کو' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-رنگ کی قید اور گائے کا انوکھا پن:
-بنی اسرائیل نے اب رنگ کے بارے میں الجھن پیدا کی تو اللہ نے ان پر پابندی مزید سخت فرما دی کہ اس کا رنگ ایسا گہرا زرد اور چمکدار ہو کہ جو بھی دیکھے اس کی آنکھیں خیرہ ہو جائیں اور دل خوش ہو جائے۔ جتنا انسان شریعت میں خود ساختہ باریکیاں نکالتا ہے اتنی ہی اس پر تنگی بڑھتی جاتی ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Commentary:
-The Specificity of Color: Deep Lustrous Yellow:
-Persisting in their stubborn reluctance, they next demanded the precise color. Divine decree added yet another restriction: pure radiant golden-yellow ('Safra'u Faqi'un'), dazzling and delightful to behold. By persistently probing, they progressively narrowed their own options.`
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۶۹
+
+### قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا لَوْنُهَا ۚ قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَّوْنُهَا تَسُرُّ النَّاظِرِينَ
+
+**ترجمہ:**
+**“انہوں نے کہا: ہمارے لیے اپنے رب سے دعا کیجیے کہ وہ ہمیں بتائے اس کا رنگ کیسا ہو؟ موسیٰ نے فرمایا: وہ فرماتا ہے کہ وہ زرد رنگ کی گائے ہو، جس کی زردی خوب گہری اور چمکدار ہو جو دیکھنے والوں کے دل کو خوش کر دے۔”**
+
+---
+
+## مزید حیلے بہانے: رنگ کا سوال
+عمر واضح ہو جانے کے بعد بھی بنی اسرائیل کا دل گائے ذبح کرنے پر راضی نہ ہوا، کیونکہ ان کے دلوں میں ابھی تک سچی نیت نہیں تھی۔
+انہوں نے پھر نیا بہانہ بنایا اور کہا:
+"اپنے رب سے پوچھیں کہ اس گائے کا رنگ کیسا ہونا چاہیے؟"
+انسان جتنا احکام کو ٹالنے کی کوشش کرتا ہے، اللہ کی طرف سے شرائط اتنی ہی کڑی اور مشکل ہوتی چلی جاتی ہیں۔
+
+### سوال:
+**عمر معلوم ہونے کے بعد بنی اسرائیل نے گائے کے بارے میں کیا نیا سوال پوچھا؟**
+**جواب:** انہوں نے پوچھا کہ اپنے رب سے دعا کریں کہ وہ ہمیں بتائے اس گائے کا رنگ کیسا ہو!
+
+---
+
+## گائے کا انوکھا اور نایاب رنگ
+اللہ تعالیٰ نے ان کے اس سوال کے جواب میں ایک ایسی نایاب صفت بیان فرمائی:
+**"بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَّوْنُهَا تَسُرُّ النَّاظِرِينَ"**
+۱. **صَفْرَاءُ:** وہ گہری زرد یعنی چمکدار سنہری رنگ کی گائے ہو۔
+۲. **فَاقِعٌ لَّوْنُهَا:** اس کا زرد رنگ اتنا خالص، شوخ اور چمکتا ہوا ہو کہ اس میں کوئی دوسرا دھبہ یا داغ نہ ہو۔
+۳. **تَسُرُّ النَّاظِرِينَ:** وہ اتنی خوبصورت، صاف ستھری اور پرکشش ہو کہ جو بھی انسان اسے دیکھے، اس کی آنکھیں ٹھنڈی ہو جائیں اور اس کا دل خوشی سے کھل اٹھے!
+اب سوچیے کہ ایسی نایاب اور سنہری گائے پوری بستی میں ڈھونڈنا کتنا مشکل کام بن چکا تھا!
+
+### سوال:
+**اللہ تعالیٰ نے گائے کے رنگ کی کیا خوبیاں بیان فرمائیں؟**
+**جواب:** وہ خوب گہری چمکدار سنہری زرد ہو اور اتنی خوبصورت ہو کہ دیکھنے والوں کا دل خوش ہو جائے!
+
+---
+
+## سوالات کا انجام: اپنے اوپر تنگی لانا
+شروع میں وہ کوئی سی بھی گائے ذبح کر سکتے تھے جو سستے داموں آسانی سے مل جاتی۔
+لیکن اب انہیں ایسی سنہری، خالص اور بے عیب گائے کی تلاش میں در در کی خاک چھاننی پڑی۔
+جب انہوں نے اس گائے کو تلاش کیا تو وہ ایک یتیم اور نیک لڑکے کے پاس ملی، جس نے اپنی ماں کی خدمت کی برکت سے وہ گائے پالی تھی۔ بنی اسرائیل کو اس گائے کو خریدنے کے لیے اس کی کھال بھر کر سونا دینا پڑا!
+یہ سب کچھ ان کے اپنے بے جا سوالات اور تاخیر کا نتیجہ تھا۔
+
+### سوال:
+**غیر ضروری سوالات کی وجہ سے بنی اسرائیل کو کیا نقصان اٹھانا پڑا؟**
+**جواب:** ایک آسان کام بہت مشکل اور مہنگا ہو گیا اور انہیں اس نایاب گائے کے لیے بہت زیادہ سونا خرچ کرنا پڑا!
+
+[سوال: اللہ تعالیٰ نے گائے کے رنگ کے بارے میں کیا فرمایا؟ | جواب: فرمایا کہ وہ خوب چمکدار سنہری زرد ہو جس کا رنگ دیکھنے والوں کے دل کو مسرور کر دے!]
+[سوال: بے جا سوالات اور ٹال مٹول کا انسان کی زندگی پر کیا اثر پڑتا ہے؟ | جواب: آسان کام بھی انتہائی مشکل بن جاتا ہے اور انسان اپنے ہی بنائے ہوئے پھندوں میں الجھ جاتا ہے!]
+
+---
+
+# چھوٹا سبق
+آیت ۶۹ ہمیں سکھاتی ہے کہ اللہ کے احکام اور نیکی کے کاموں میں تاخیر مت کرو۔ جتنا تم نیکی کو ٹالو گے، شیطان تمہارے دل میں اتنے ہی وسوسے اور مشکلیں ڈالے گا۔ سیدھے دل سے نیکی پر عمل کرو، زندگی میں آسانی اور برکت آئے گی۔
+
+### اپنے آپ سے پوچھیے:
+**کیا میں اللہ کی بنائی ہوئی خوبصورت چیزوں کو دیکھ کر خوش ہوتا ہوں اور فورا نیکی کرنے کی کوشش کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 69
+
+### قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا لَوْنُهَا ۚ قَالَ إِنَّهُ يَقُولُ إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَّوْنُهَا تَسُرُّ النَّاظِرِينَ
+
+**Meaning:**
+**“They said: 'Call upon your Lord to show us what color it is.' Moses said: 'He says, it is a yellow cow, bright in color, pleasing to everyone who looks at it.'”**
+
+---
+
+## Yet Another Excuse: Asking About the Color
+Even after knowing the age, the people still did not want to do the job.
+Their hearts were looking for another excuse to delay.
+So they asked:
+"Ask your Lord what color this cow should be!"
+When people try to avoid doing their duty, things become harder and harder for them.
+
+### Question:
+**What new question did the people ask about the cow?**
+**Answer:** They asked what color the cow should be!
+
+---
+
+## The Bright Golden-Yellow Cow
+Because they kept asking, Allah gave them a very rare description:
+**"A yellow cow, bright in color, pleasing to the observers."**
+1. **Golden-Yellow:** It had to be a pure golden-yellow cow.
+2. **Bright and Shining:** The color was deep, rich, and shiny, with no spots or mixed patches.
+3. **Pleasing to the eyes:** It looked so beautiful, clean, and radiant that anyone who walked past could not stop smiling and admiring it!
+Now think: how hard is it to find a cow that is completely golden and shiny with no other color anywhere on its body?
+
+### Question:
+**How did Allah describe the cow's color and appearance?**
+**Answer:** Pure bright golden-yellow, without any spots, looking so beautiful that everyone loved looking at it!
+
+---
+
+## Making Their Own Lives Difficult
+At first, they could have bought any cheap, brown, black, or white cow from the market.
+Now, they had to search every farm and hill to find this one special golden cow!
+History tells us that this cow belonged to a good, honest young orphan boy who loved and served his mother.
+To buy this rare cow from him, the people had to pay him the cow's weight in pure gold!
+All this trouble happened because they refused to obey the simple command from the start.
+
+### Question:
+**What happened because the people asked too many picky questions?**
+**Answer:** The cow became super rare and expensive, and they had to pay lots of gold to buy it!
+
+[QUESTION: What color was the cow that Allah commanded the Children of Israel to slaughter? | ANSWER: A bright, pure golden-yellow cow that was delightful to behold!]
+[QUESTION: What lesson do we learn about delaying good deeds? | ANSWER: Delaying and making excuses only makes life harder and more difficult for ourselves!]
+
+---
+
+# Small Lesson
+Ayah 69 teaches us that making excuses only makes simple things very difficult. When Allah or our parents ask us to do something good, doing it early saves time, money, and worry. Be eager to do good with a willing, happy heart.
+
+### Ask Yourself:
+**Do I do good deeds right away, before excuses make them hard to do?**`
   },
   70: {
     arabic: 'قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِيَ إِنَّ الْبَقَرَ تَشَابَهَ عَلَيْنَا وَإِنَّا إِن شَاءَ اللَّهُ لَمُهْتَدُونَ',
@@ -2877,16 +3691,119 @@ Persisting in their stubborn reluctance, they next demanded the precise color. D
     words: [
       { arabic: 'قَالُوا ادْعُ لَنَا رَبَّكَ', transliteration: 'Qaloo od\'u lana Rabbaka', translationEn: 'They said: Call on your Lord for us', translationUr: 'انہوں نے کہا دعا کیجیے ہمارے لیے اپنے رب سے' },
       { arabic: 'يُبَيِّن لَّنَا مَا هِيَ', transliteration: 'yubayyin lana ma hiya', translationEn: 'to clarify to us what it is', translationUr: 'کہ وہ واضح کرے ہمارے لیے وہ کیسی ہے' },
-      { arabic: 'إِنَّ الْبَقَرَ تَشَابَهَ عَلَيْنَا', transliteration: 'innal-baqara tashabaha \'alayna', translationEn: 'indeed cows look alike to us', translationUr: 'بے شک گائیں مشتبہ ہو گئی ہیں ہم پر' },
+      { arabic: 'إِنَّ الْبَقَرَ تَشَابَہَ عَلَيْنَا', transliteration: 'innal-baqara tashabaha \'alayna', translationEn: 'indeed cows look alike to us', translationUr: 'بے شک گائیں مشتبہ ہو گئی ہیں ہم پر' },
       { arabic: 'وَإِنَّا إِن شَاءَ اللَّهُ', transliteration: 'wa-inna in sha\'a Allahu', translationEn: 'and indeed we, if Allah wills', translationUr: 'اور بے شک ہم اگر اللہ نے چاہا' },
       { arabic: 'لَمُهْتَدُونَ', transliteration: 'lamuhtadoon', translationEn: 'will be guided', translationUr: 'تو ضرور ہدایت پا لیں گے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-ان شاء اللہ کہنے کی برکت:
-تیسری مرتبہ پھر انہوں نے سوال دہرایا کہ گائے کیسی ہو، لیکن اس بار انہوں نے 'وَإِنَّا إِن شَاءَ اللَّهُ لَمُهْتَدُونَ' (اگر اللہ نے چاہا تو ہم ضرور راہ پا لیں گے) کہا۔ حدیث شریف میں رسول اللہ ﷺ نے فرمایا کہ اگر وہ اس موقع پر 'ان شاء اللہ' نہ کہتے تو قیامت تک کبھی اس مطلوبہ گائے تک نہ پہنچ پاتے۔ کسی بھی کام کے عزم میں 'ان شاء اللہ' کہنا برکت اور کامیابی کی کنجی ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Commentary:
-The Blessings of Uttering "In Sha Allah":
-For the third time, they procrastinated, claiming cows appeared indistinguishable to them. However, they included a critical phrase: "Wa Inna In Sha Allahu Lamuhtadoon" (And indeed we, if Allah wills, shall be guided).
-The Prophet Muhammad ﷺ noted that had they not uttered "In Sha Allah," they would never have located the designated cow until the end of time. Subordinating future plans to the divine will unlocks divine assistance in navigating impasse.`
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۷۰
+
+### قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِيَ إِنَّ الْبَقَرَ تَشَابَهَ عَلَيْنَا وَإِنَّا إِن شَاءَ اللَّهُ لَمُهْتَدُونَ
+
+**ترجمہ:**
+**“انہوں نے کہا: ہمارے لیے اپنے رب سے دعا کیجیے کہ وہ ہمیں کھول کر بتائے کہ وہ کیسی ہے، کیوں کہ گائیں ہم پر مشتبہ ہو گئی ہیں، اور اگر اللہ نے چاہا تو ہم ضرور ٹھیک راستے پر پہنچ جائیں گے۔”**
+
+---
+
+## تیسری بار تاخیر اور الجھن کا بہانہ
+بنی اسرائیل نے تیسری بار پھر وہی بات کہی:
+"اپنے رب سے دعا کیجیے کہ وہ ہمیں مزید کھول کر بتائے، کیونکہ ساری گائیں ہمیں ایک جیسی لگ رہی ہیں!"
+حالانکہ عمر اور رنگ واضح ہو جانے کے بعد کوئی شک باقی نہیں رہا تھا۔ لیکن جب انسان کا دل کسی کام کو کرنے پر راضی نہ ہو تو وہ جان بوجھ کر الجھنیں کھڑی کرتا رہتا ہے۔
+
+### سوال:
+**بنی اسرائیل نے تیسری بار گائے کے بارے میں کیا بہانہ بنایا؟**
+**جواب:** انہوں نے کہا کہ ساری گائیں ہمیں ایک جیسی لگ رہی ہیں، لہٰذا مزید وضاحت مانگیے!
+
+---
+
+## 'ان شاء اللہ' کہنے کی عظیم برکت
+اس آیت کا سب سے پیارا اور اہم حصہ یہ مبارک الفاظ ہیں:
+**"وَإِنَّا إِن شَاءَ اللَّهُ لَمُهْتَدُونَ"**
+یعنی: "اور بے شک ہم، اگر اللہ نے چاہا (ان شاء اللہ)، تو ضرور ٹھیک نشانے تک پہنچ جائیں گے!"
+رسول اللہ ﷺ نے اس واقعے کے بارے میں ایک بڑی اہم بات ارشاد فرمائی:
+"اگر بنی اسرائیل اس موقع پر 'ان شاء اللہ' نہ کہتے، تو وہ قیامت تک کبھی اس گائے تک نہ پہنچ پاتے!"
+'ان شاء اللہ' کہنے کی برکت نے ان کے سارے بند راستے کھول دیے اور اللہ تعالیٰ نے ان پر رحم فرما کر مطلوبہ گائے تک پہنچنے میں ان کی مدد فرمائی۔
+
+### سوال:
+**بنی اسرائیل نے تیسری بار وہ کون سے بابرکت الفاظ کہے جس سے ان کی رہنمائی ہوئی؟**
+**جواب:** انہوں نے کہا: "وَإِنَّا إِن شَاءَ اللَّهُ لَمُهْتَدُونَ" (اور اگر اللہ نے چاہا تو ہم ضرور رہنمائی پا لیں گے)!
+
+---
+
+## روزمرہ زندگی میں 'ان شاء اللہ' کی اہمیت
+یہ آیت ہمیں سکھاتی ہے کہ انسان اپنی طاقت یا عقل سے کوئی کام نہیں کر سکتا، جب تک اللہ کی مرضی اور مدد شامل نہ ہو۔
+اسی لیے جب بھی ہم مستقبل میں کوئی کام کرنے کا ارادہ کریں، چاہے وہ پڑھائی ہو، کہیں جانا ہو، یا کوئی وعدہ ہو، ہمیشہ اپنی زبان سے کہنا چاہیے:
+**"ان شاء اللہ" (اگر اللہ نے چاہا)**
+اس سے کاموں میں آسانی، خیر اور برکت پیدا ہوتی ہے۔
+
+### سوال:
+**رسول اللہ ﷺ نے بنی اسرائیل کے 'ان شاء اللہ' کہنے کے بارے میں کیا فرمایا؟**
+**جواب:** آپ ﷺ نے فرمایا کہ اگر وہ 'ان شاء اللہ' نہ کہتے تو کبھی اس گائے کو تلاش نہ کر پاتے!
+
+[سوال: بنی اسرائیل کے کس جملے کی وجہ سے اللہ نے ان کی مدد فرمائی؟ | جواب: ان کے اس قول کی وجہ سے: 'وَإِنَّا إِن شَاءَ اللَّهُ لَمُهْتَدُونَ' (اور اگر اللہ نے چاہا تو ہم ضرور ٹھیک راستے پر پہنچ جائیں گے)!]
+[سوال: ہمیں مستقبل کا کوئی بھی کام کرنے سے پہلے کیا کہنا چاہیے؟ | جواب: ہمیشہ 'ان شاء اللہ' کہنا چاہیے تاکہ اس میں اللہ کی مدد اور برکت شامل ہو جائے!]
+
+---
+
+# چھوٹا سبق
+آیت ۷۰ ہمیں سکھاتی ہے کہ اپنی کسی بھی کامیابی یا ارادے پر گھمنڈ مت کرو۔ ہمیشہ اپنے رب پر بھروسہ رکھو اور جب بھی کوئی نیا کام شروع کرنے کا سوچو تو پیار سے کہو: "ان شاء اللہ"۔ اللہ کی مرضی کے آگے سر جھکانے سے بڑی سے بڑی مشکل بھی آسان ہو جاتی ہے۔
+
+### اپنے آپ سے پوچھیے:
+**جب میں کل کے لیے کوئی منصوبہ بناتا ہوں، تو کیا میں اللہ پر بھروسہ کرتے ہوئے 'ان شاء اللہ' کہتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 70
+
+### قَالُوا ادْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِيَ إِنَّ الْبَقَرَ تَشَابَهَ عَلَيْنَا وَإِنَّا إِن شَاءَ اللَّهُ لَمُهْتَدُونَ
+
+**Meaning:**
+**“They said: 'Call upon your Lord to make clear to us what it is. Indeed, cows look alike to us. And indeed we, if Allah wills, will be guided.'”**
+
+---
+
+## The Third Delay and Excuse
+For the third time, the people hesitated.
+They said:
+"Ask your Lord to explain more! All cows look the same to us!"
+Even though the age and the bright golden color had already been explained, they were still hesitating.
+When someone is lazy or reluctant to obey, they keep finding small doubts in their head.
+
+### Question:
+**What excuse did the people make for the third time?**
+**Answer:** They said all cows looked alike to them and asked for even more details!
+
+---
+
+## The Great Blessing of Saying 'In Sha Allah'
+In this verse, they said something very important and beautiful:
+**"And indeed we, if Allah wills (In Sha Allah), will be guided."**
+Prophet Muhammad (peace be upon him) explained this verse to us:
+"If they had not said 'In Sha Allah', they would never, ever have found that cow until the Day of Judgment!"
+Because they admitted that they needed Allah's will and said "In Sha Allah", Allah showed them mercy and made a way for them to find the cow.
+
+### Question:
+**What special phrase did the people say that helped them find the cow?**
+**Answer:** They said: "If Allah wills (In Sha Allah), we will be guided!"
+
+---
+
+## Why We Always Say 'In Sha Allah'
+Nothing in the whole universe happens unless Allah wills it.
+We cannot walk, talk, learn, or succeed without Allah's help.
+That is why whenever we plan to do something tomorrow, next week, or in the future, we should always say:
+**"In Sha Allah" (If Allah wills).**
+Saying "In Sha Allah" brings Allah's blessing, opens closed doors, and helps us finish our work with success.
+
+### Question:
+**What did Prophet Muhammad say would have happened if they hadn't said 'In Sha Allah'?**
+**Answer:** He said they would never have been able to find the cow!
+
+[QUESTION: What special words in Ayah 70 unlocked Allah's help for the people? | ANSWER: The phrase 'In Sha Allah' (If Allah wills), which showed their reliance on Allah!]
+[QUESTION: Why should a believer always say 'In Sha Allah' when planning for the future? | ANSWER: Because nothing happens without Allah's permission, and saying it brings divine help and blessings!]
+
+---
+
+# Small Lesson
+Ayah 70 teaches us to never rely only on our own power. Whenever you make a plan, a promise, or talk about what you will do tomorrow, always say with love: "In Sha Allah". Trust in Allah's help, and He will guide you to success in everything you do.
+
+### Ask Yourself:
+**Whenever I talk about my plans for tomorrow, do I remember to say "In Sha Allah"?**`
   }
 };

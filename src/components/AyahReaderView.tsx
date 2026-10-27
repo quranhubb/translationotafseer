@@ -8,14 +8,8 @@ import {
   Pause,
   ChevronLeft,
   ChevronRight,
-  ChevronDown,
-  ChevronUp,
   Volume2,
-  Copy,
-  Check,
-  Bookmark as BookmarkIcon,
   Sparkles,
-  Pen,
   PenTool,
   Sliders
 } from 'lucide-react';
@@ -56,10 +50,9 @@ export const AyahReaderView: React.FC<AyahReaderViewProps> = ({
     ) || ALL_AVAILABLE_AYAHS[0];
 
   const [isPlaying, setIsPlaying] = useState(false);
-  const [copied, setCopied] = useState(false);
   const [isAnnotating, setIsAnnotating] = useState(false);
   const [hasSavedAnnotations, setHasSavedAnnotations] = useState(false);
-  const [showNextAyahPrompt, setShowNextAyahPrompt] = useState(true);
+  const [showNextAyahPrompt, setShowNextAyahPrompt] = useState(false);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const tabsScrollRef = useRef<HTMLDivElement | null>(null);
@@ -164,12 +157,6 @@ export const AyahReaderView: React.FC<AyahReaderViewProps> = ({
     }
   }, [currentAyah.ayahNumber]);
 
-  const handleCopyText = () => {
-    const text = `${currentAyah.arabic}\n\n${currentAyah.translationEn}\n\n[Maarif-ul-Quran - ${currentAyah.surahNameEnglish} ${currentAyah.surahNumber}:${currentAyah.ayahNumber}]`;
-    navigator.clipboard.writeText(text);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
 
   return (
     <div
@@ -322,50 +309,8 @@ export const AyahReaderView: React.FC<AyahReaderViewProps> = ({
             onClose={() => setIsAnnotating(false)}
           />
 
-          {/* Quick Ayah Actions bar */}
-          <div className="flex items-center justify-between pb-3 border-b border-[#E5DFCE] text-xs text-[#8C7D63] font-sans relative z-10">
-            <span className="font-semibold text-[#7D6B4B] flex items-center gap-1">
-              <span>Para 1</span> • <span>Ruku {currentAyah.rukuNumber}</span> • <span>Page {currentAyah.pageNumber}</span>
-            </span>
-            <div className="flex items-center gap-1.5" onClick={(e) => e.stopPropagation()}>
-              {/* Annotation Toggle Pill */}
-              <button
-                id="btn-card-annotate-toggle"
-                onClick={() => setIsAnnotating(!isAnnotating)}
-                className={`px-2.5 py-1 rounded-lg text-xs font-medium flex items-center gap-1.5 transition-all cursor-pointer ${
-                  isAnnotating
-                    ? 'bg-[#7D6B4B] text-white shadow-2xs'
-                    : hasSavedAnnotations
-                    ? 'bg-amber-100 text-amber-900 border border-amber-300 font-semibold'
-                    : 'bg-[#F5EFE2] hover:bg-[#ECE4D0] text-[#7D6B4B] border border-[#E5DFCE]'
-                }`}
-                title="Pencil, Highlighter & Eraser"
-              >
-                <Pen className="w-3.5 h-3.5" />
-                <span className="font-sans text-[11px] font-semibold">
-                  {isAnnotating ? 'Close Draw' : hasSavedAnnotations ? 'Notes Active' : 'Pen & Highlight'}
-                </span>
-              </button>
-
-              <button
-                onClick={handleCopyText}
-                className="p-1 text-[#8C7D63] hover:text-[#7D6B4B] transition-colors cursor-pointer"
-                title="Copy Ayah"
-              >
-                {copied ? <Check className="w-4 h-4 text-[#7D6B4B]" /> : <Copy className="w-4 h-4 text-[#7D6B4B]" />}
-              </button>
-              <button
-                onClick={() => onSaveBookmark(currentAyah)}
-                className="p-1 text-[#8C7D63] hover:text-[#7D6B4B] transition-colors cursor-pointer"
-                title="Bookmark Ayah"
-              >
-                <BookmarkIcon className="w-4 h-4" />
-              </button>
-            </div>
-          </div>
-
           {/* 1. Large Arabic Text */}
-          <div className="my-5 text-center px-1">
+          <div className="mb-4 text-center px-1">
             <p
               id="ayah-arabic-text"
               className="font-quran leading-[2.4] text-[#2D2D2D] font-bold dir-rtl select-text"
@@ -376,14 +321,6 @@ export const AyahReaderView: React.FC<AyahReaderViewProps> = ({
             >
               {currentAyah.arabic}
             </p>
-          </div>
-
-          {/* 2. Ayah Number Divider line */}
-          <div className="relative flex items-center justify-center my-4">
-            <div className="border-t border-[#E5DFCE] w-full" />
-            <div className="absolute bg-[#7D6B4B] text-white px-3.5 py-0.5 text-xs font-bold rounded-full font-sans tracking-widest uppercase shadow-2xs border border-[#63553C]">
-              Verse {currentAyah.ayahNumber}
-            </div>
           </div>
 
           {/* 3. Word-by-Word Translation Section */}
