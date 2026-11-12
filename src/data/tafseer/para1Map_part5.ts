@@ -24,62 +24,118 @@ export const PARA1_VERSES_PART5: Record<number, Para1AyahDetail> = {
       { arabic: 'عَلَىٰ كُلِّ شَيْءٍ', transliteration: '\'ala kulli shay\'in', translationEn: 'over all things', translationUr: 'ہر چیز پر' },
       { arabic: 'قَدِيرٌ', transliteration: 'Qadeer', translationEn: 'is All-Powerful / Competent', translationUr: 'پوری قدرت رکھنے والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۰۶ — مسئلہ نسخ، حکمتِ تشریع اور اعتراضاتِ یہود کا دندان شکن جواب
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۰۶
 
-۱. شانِ نزول اور پس منظر:
-جب رسول اللہ ﷺ اور صحابہ کرام کا قبلہ بیت المقدس سے کعبہ کی طرف تبدیل کیا گیا، یا شریعت کے بعض ابتدائی احکام میں سہولت و تدریج کے تحت ترامیم ہوئیں، تو یہودِ مدینہ نے عام مسلمانوں اور نو مسلموں کے دلوں میں وسوسے ڈالنے شروع کر دیے۔ وہ کہتے تھے: "محمد (ﷺ) اپنے اصحاب کو ایک دن ایک حکم دیتے ہیں اور دوسرے دن اس سے منع کر دیتے ہیں، اگر یہ سچا دین اور خدا کا کلام ہوتا تو اس میں تبدیلیاں کیوں آتیں؟"
-اللہ تعالیٰ نے اس آیتِ کریمہ میں یہود کے اس مغالطے کو پاش پاش کر دیا اور نسخ کا قطعی قرآنی اصول بیان فرمایا۔
+### مَا نَنسَخْ مِنْ آيَةٍ أَوْ نُنسِهَا نَأْتِ بِخَيْرٍ مِّنْهَا أَوْ مِثْلِهَا ۗ أَلَمْ تَعْلَمْ أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
 
-۲. 'نسخ' کی لغوی و شرعی حقیقت:
-عربی لغت میں 'نسخ' کے معنی ایک چیز کو زائل کر کے اس کی جگہ دوسری چیز لے آنے، یا کسی کتاب کو نقل کرنے کے ہیں۔
-اصطلاحِ شریعت میں 'نسخ' کا مفہوم یہ ہے کہ: اللہ تعالیٰ کسی شرعی حکم کے نفاذ کی مدت اپنے علم میں پہلے سے مقرر فرماتا ہے، جب وہ مدت پوری ہو جاتی ہے تو سابقہ حکم کی جگہ نیا حکم نافذ فرما دیتا ہے۔
-مفتی محمد شفیعؒ فرماتے ہیں: انسان کے حق میں رائے بدلنا جہل یا غلطی کی وجہ سے ہوتا ہے (جسے 'بداء' کہتے ہیں)، لیکن اللہ تعالیٰ علیم و حکیم ہے، اس کا کوئی حکم جہل پر مبنی نہیں ہوتا۔ اللہ تعالیٰ شروع ہی سے جانتا تھا کہ فلاں حکم اتنی مدت کے لیے مصلحت تھا اور اس کے بعد دوسرا حکم زیادہ مفید ہوگا۔
+**ترجمہ:**
+**“ہم جس کسی آیت کو منسوخ کرتے ہیں یا اسے بھلا دیتے ہیں تو اس سے بہتر یا اس جیسی اور آیت لے آتے ہیں؛ کیا تم نہیں جانتے کہ اللہ ہر چیز پر پوری قدرت رکھنے والا ہے؟”**
 
-۳. الٰہی مثال — حاذق طبیب اور پرورشِ انسانی:
-اس کی نظیر ایک حاذق اور شفیق طبیب کی ہے جو مریض کی بیماری کی نوعیت اور موسم کے تقاضوں کے مطابق نسخہ بدلتا رہتا ہے۔ بچہ جب پیدا ہوتا ہے تو اسے دودھ پلایا جاتا ہے، پھر نرم غذا اور پھر ٹھوس کھانا دیا جاتا ہے۔ اگر کوئی نادان معالج سے کہے کہ تم نے پہلا نسخہ کیوں بدلا تو یہ اس کی اپنی حماقت ہے۔
-اسی طرح جب انسانیت فکری و عملی ارتقاء کے مختلف ادوار سے گزر رہی تھی تو اللہ تعالیٰ نے سابقہ شریعتوں (تورات، زبور، انجیل) کے بعض جزوی احکام منسوخ کر کے شریعتِ محمدی ﷺ کو مکمل اور ابدی دستور بنا کر نازل فرمایا۔
+---
 
-۴. "نَأْتِ بِخَيْرٍ مِّنْهَا أَوْ مِثْلِهَا" کی لطافت:
-اللہ تعالیٰ نے فرمایا کہ جب بھی کوئی آیت یا حکم منسوخ کیا جاتا ہے تو اللہ اس سے 'بہتر' یا 'اس جیسی' لے آتا ہے۔
-- 'بہتر' سے مراد یہ ہے کہ وہ حکم بندوں کے لیے زیادہ آسان اور قابلِ عمل ہو (جیسے نمازِ تہجد پہلے فرض تھی پھر اسے نفل کر کے تخفیف فرمائی گئی)، یا اس پر عمل کرنے کا ثواب اور اخروی اجر زیادہ ہو۔
-- 'اس جیسی' سے مراد یہ ہے کہ بندوں کے لیے مشقت اور اجر کے لحاظ سے برابر ہو لیکن مصلحتِ وقت کا تقاضا وہ نیا حکم ہو (جیسے تحویلِ قبلہ میں بیت المقدس سے کعبہ کی طرف رخ کرنا)۔
+## دشمنوں کا اعتراض اور "حکیم ڈاکٹر" کی دلچسپ مثال!
+جب شروع شروع میں مسلمانوں کا قبلہ بیت المقدس کی طرف تھا اور پھر اللہ کے حکم سے کعبہ شریف کی طرف بدل دیا گیا—یا کچھ احکام میں وقت کے ساتھ آسانی پیدا کی گئی—تو مدینہ کے شرارتی لوگوں نے عام مسلمانوں کے دلوں میں شک ڈالنے کی کوشش کی:
+"دیکھو بھلا! محمد ﷺ آج ایک حکم دیتے ہیں اور کل اسے بدل کر دوسرا حکم لے آتے ہیں! اگر یہ اللہ کی کتاب ہوتی تو اس میں تبدیلیاں کیوں آتیں؟"
 
-۵. "أَوْ نُنسِهَا" (بھلا دینا):
-اس سے مراد یہ ہے کہ بعض آیات کے الفاظ اور احکام کو اللہ تعالیٰ حکمت کے تحت نبی کریم ﷺ اور صحابہ کے حافظے سے محو فرما دیتا تھا۔ اس طرح نسخ کی تین صورتیں سامنے آتی ہیں:
-الف) حکم اور تلاوت دونوں منسوخ ہو جائیں۔
-ب) حکم باقی رہے مگر تلاوت منسوخ ہو جائے (جیسے رجم کا حکم)۔
-ج) تلاوت باقی رہے مگر حکم منسوخ ہو جائے (جیسے عدتِ وفات ایک سال سے بدل کر چار ماہ دس دن کی گئی، لیکن پرانی آیت تلاوت کے لیے تاحال قرآن میں موجود ہے)۔
+اللہ تعالیٰ نے ان کے اس بے تکے اعتراض کا اتنا پیارا اور عقل میں آنے والا جواب دیا!
+ذرا ایک **ذہین ڈاکٹر اور چھوٹے بچے** کی مثال سوچیے:
+- جب ایک پیارا سا بچہ پیدا ہوتا ہے، تو ڈاکٹر اور ماں اسے صرف **دودھ** پلاتے ہیں۔
+- چند ماہ بعد جب وہ بڑا ہوتا ہے، تو دودھ کے ساتھ نرم **کھچڑی اور پھل** دیے جاتے ہیں۔
+- اور جب وہ خوب بڑا ہو جاتا ہے، تو اسے مضبوط **روٹی اور گوشت** دیا جاتا ہے!
+اب اگر کوئی نادان شخص ڈاکٹر سے لڑنے لگے کہ "ارے! تم نے بچے کا کھانا کیوں بدل دیا؟ کیا تم پہلے غلطی پر تھے؟"—تو سب اس نادان پر ہنسیں گے! کیونکہ ڈاکٹر نے پہلے ہی طے کر رکھا تھا کہ کس عمر میں کون سی غذا فائدہ مند ہوگی!
 
-۶. "أَلَمْ تَعْلَمْ أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ":
-آیت کے اختتام پر اللہ کی قدرتِ مطلقہ کی یاد دہانی کرائی گئی کہ کائنات کا شہنشاہِ حقیقی وہی ہے، اسے اپنے بندوں کے لیے قانون سازی اور اس میں تبدیلی کا پورا اختیار حاصل ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 106 - The Doctrine of Naskh (Abrogation), Divine Wisdom in Legislation, & Refutation of Jewish Doubts
+بالکل اسی طرح، اللہ تعالیٰ پہلے ہی سے جانتا ہے کہ انسانوں کے لیے کس وقت کون سا قانون سب سے بہترین ہے—جب ایک حکم کا وقت پورا ہو جاتا ہے، تو اللہ اس کی جگہ نیا حکم لے آتا ہے، جسے شریعت میں **"نسخ" (Naskh)** کہتے ہیں!
 
-1. Occasion of Revelation (Shan-e-Nuzul):
-When the directive arrived to shift the Qiblah from Jerusalem to the Holy Ka'bah in Makkah, and as certain initial rulings in early Islam were superseded by progressive legislation, the Jewish clergy in Madinah launched a whisper campaign. They argued: "Muhammad (pbuh) commands his followers one thing today and forbids it tomorrow; if this were truly Divine revelation, why would it alter?"
-This ayah was revealed to dismantle this skepticism, instituting the definitive Qur'anic doctrine of Abrogation (Naskh).
+### سوال:
+**دشمنوں نے قرآن کے احکام میں تبدیلی (نسخ) پر کیا اعتراض کیا تھا اور اس کا بہترین جواب کیا ہے؟**
+**جواب:** وہ کہتے تھے کہ اللہ کے احکام بدلتے کیوں ہیں؛ اس کا جواب یہ ہے کہ جیسے ایک ماہر ڈاکٹر مریض یا بچے کی حالت کے مطابق خوراک اور دوا بدلتا ہے، ویسے ہی اللہ اپنی حکمت سے ہر دور کے مطابق بہترین حکم نازل فرماتا ہے!
 
-2. Linguistic and Theological Nature of Naskh:
-Linguistically, 'Naskh' signifies removal, replacement, or transcription.
-Theologically, Naskh does not imply a change of mind due to previous ignorance (known in theology as 'Bada'', which is strictly impossible for Allah). Rather, it means that the Almighty in His eternal omniscience decreed an ordinance for a determined duration; once that societal or spiritual objective was fulfilled, He replaced it with a subsequent decree better suited for humanity's ongoing guidance.
+---
 
-3. The Parable of the Wise Physician:
-Grand Mufti Muhammad Shafi illustrates this through the example of a compassionate master physician. When treating a patient, the physician alters the prescription as the patient's illness progresses through different recovery stages. An infant is sustained on milk, progresses to soft nourishment, and eventually consumes solid meals. Only an ignorant person would accuse the doctor of contradiction for adjusting the medicine to match the changing condition of the patient.
-Similarly, across the spiritual infancy and maturity of humanity, divine laws progressed through past dispensations, culminating in the complete, universal, and finalized code of Islam.
+## بدلے میں ہمیشہ "بہتر" یا "اس جیسی" نعمت ملتی ہے!
+اللہ کا وعدہ دیکھیے:
+**"نَأْتِ بِخَيْرٍ مِّنْهَا أَوْ مِثْلِهَا"**
+یعنی جب بھی اللہ کوئی حکم تبدیل فرماتا ہے، تو اس کے بدلے یا تو **اس سے زیادہ آسان اور زیادہ ثواب والا حکم** آتا ہے (جیسے شروع میں تہجد کی نماز فرض تھی، پھر اللہ نے مہربانی کر کے اسے نفل بنا دیا تاکہ لوگوں کو آسانی ہو)، یا پھر **اس جیسا بہترین حکم** آتا ہے (جیسے قبلہ کا بیت المقدس سے خانہ کعبہ کی طرف پھرنا)!
 
-4. "We bring [one] better than it or similar to it":
-Allah declares that an abrogated ruling is invariably replaced by that which is:
-- "Better" (Khayr): Bringing greater ease, compassion, or spiritual reward for the believers (such as when the initial obligation of Tahajjud was lightened to an optional supererogatory prayer).
-- "Similar" (Mithliha): Equal in spiritual merit and effort, but necessitated by changing circumstances and divine wisdom (such as the reorientation of the Qiblah).
+### سوال:
+**اللہ تعالیٰ جب کوئی حکم بدلتا ہے تو اس کی جگہ کیسا حکم لاتا ہے؟**
+**جواب:** یا تو پہلے سے زیادہ بہتر (زیادہ آسان اور زیادہ اجر والا)، یا اس جیسا حکمت سے بھرا ہوا حکم!
 
-5. Categories of Naskh in Islamic Jurisprudence:
-- Abrogation of both text and legal ruling.
-- Abrogation of the legal ruling while retaining the recitation of the text in the Qur'an (e.g., the initial waiting period of one year for widows was abrogated to four months and ten days, yet the earlier verse remains in the Qur'anic text for recitation and devotional contemplation).
-- Abrogation of the recitation while retaining the binding legal ruling.
+---
 
-6. Absolute Sovereignty: "Indeed, Allah is over all things Competent":
-The verse seals with a reminder of Allah's unchallengeable power and sovereignty. As the absolute Creator and Ruler of existence, He holds the sole authority to legislate, adjust, and finalize commands for His servants without question.`
+## کائنات کا مالک ہر چیز پر قادر ہے!
+آیت کے آخر میں فرمایا:
+**"أَلَمْ تَعْلَمْ أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ"**
+یعنی: **"کیا تم نہیں جانتے کہ اللہ ہر چیز پر پوری قدرت رکھتا ہے؟"**
+کائنات اللہ کی ہے، بندے اللہ کے ہیں، اور قانون بھی اللہ کا ہے—اسے پورا اختیار ہے کہ جب چاہے اپنی رحمت اور حکمت سے اپنے بندوں کے لیے بہترین قانون نافذ فرمائے!
+
+[سوال: شریعت میں "نسخ" (Abrogation) سے کیا مراد ہے؟ | جواب: اللہ کا اپنی کامل حکمت کے تحت کسی پچھلے حکم کی مقررہ مدت پوری ہونے پر اس کی جگہ نیا اور موزوں حکم نازل فرمانا!]
+[سوال: کیا اللہ کے حکم بدلنے کا مطلب کوئی پچھلی غلطی ہوتی ہے؟ | جواب: ہرگز نہیں! اللہ ہر چیز کو شروع ہی سے جانتا ہے اور وقت کی ضرورت کے مطابق اپنے بندوں پر رحمت و آسانی کے لیے نیا حکم بھیجتا ہے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۰۶ ہمیں سکھاتی ہے کہ اللہ کی حکمت اور رحمت پر پورا بھروسہ رکھو! اللہ جو بھی حکم دیتا ہے—چاہے وہ مشکل لگے یا آسان—اس میں ہماری اپنی بھلائی اور بہتری چھپی ہوتی ہے!
+
+### اپنے آپ سے پوچھیے:
+**کیا میں اللہ کے ہر حکم اور فیصلے کے پیچھے اس کی حکمت اور پیار پر پورا یقین رکھتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 106
+
+### مَا نَنسَخْ مِنْ آيَةٍ أَوْ نُنسِهَا نَأْتِ بِخَيْرٍ مِّنْهَا أَوْ مِثْلِهَا ۗ أَلَمْ تَعْلَمْ أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
+
+**Meaning:**
+**“Whenever We replace (abrogate) a verse or cause it to be forgotten, We bring something better than it or similar to it. Do you not know that Allah has full power over everything?”**
+
+---
+
+## A Smart Answer Using "The Wise Doctor" Example!
+In early Islam, when the direction of prayer (Qiblah) changed from Jerusalem to the Ka'bah in Makkah—or when certain rules were made gentler step by step—opponents tried to confuse new Muslims! They whispered:
+*"Look! Muhammad tells his friends one rule today, and changes it tomorrow! If this were really from God, why would rules change?"*
+
+Look how easy it is to understand Allah's wisdom with a simple example:
+Imagine a loving **doctor and a newborn baby**:
+- When the baby is born, the doctor says: *"Give ONLY milk!"*
+- Six months later, the doctor says: *"Now stop just milk—give soft mashed fruit too!"*
+- A few years later, the doctor says: *"Now eat solid bread, rice, and healthy meals!"*
+Would anyone shout at the doctor: *"Hey! Why did you change the menu? Did you make a mistake before?!"*
+Of course not! The wise doctor ALWAYS knew the baby would grow!
+
+In the same way, Allah knows everything from the start! Replacing an earlier rule when its time finishes—called **Naskh**—never means Allah changed His mind out of confusion; it means Allah lovingly guides people stage by stage!
+
+### Question:
+**Why did Allah sometimes replace an earlier ruling with a new one ('Naskh')?**
+**Answer:** Just like a wise doctor adjusts food as a child grows, Allah brings the best, wisest rule for each stage of His servants' journey!
+
+---
+
+## Always Replaced With "Better" or "Similar"!
+Look at Allah's comforting promise:
+**"We bring one better than it or similar to it!"**
+Whenever Allah updated a rule, it was always replaced with:
+- **Something Better:** Easier for people or filled with even bigger rewards (for example, praying Tahajjud at night used to be required, then Allah kindly made it optional so life would be easier for believers!).
+- **Something Similar:** Equal in blessing and purpose (like turning from Jerusalem toward the Ka'bah in Makkah!).
+
+### Question:
+**What does Allah always give in place of an abrogated verse or rule?**
+**Answer:** Either something even better (more ease or greater reward) or something equally wise and fitting!
+
+---
+
+## Allah Has Power Over Everything
+The verse finishes with a strong reminder:
+**"Do you not know that Allah has power over all things?"**
+Allah created the universe and knows every secret of our hearts—so He alone has complete right and wisdom to guide us step by step!
+
+[QUESTION: What does the Islamic term "Naskh" mean? | ANSWER: Allah replacing an earlier rule whose set time has finished with a new, wise ruling suited for the believers!]
+[QUESTION: Does replacing a rule mean Allah didn't know earlier? | ANSWER: Never! Allah knows the past, present, and future completely, and always guides humanity with perfect wisdom!]
+
+---
+
+# Small Lesson
+Ayah 106 teaches us to trust Allah's wisdom completely! Every rule Allah gives—and every change He makes in our lives—is planned with perfect knowledge and loving care for our own good!
+
+### Ask Yourself:
+**Do I trust Allah's wisdom completely even when things in life change?**`
   },
   107: {
     arabic: 'أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۗ وَمَا لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ',
@@ -97,42 +153,110 @@ The verse seals with a reminder of Allah's unchallengeable power and sovereignty
       { arabic: 'مِن وَلِيٍّ', transliteration: 'min waliyyin', translationEn: 'any protector / guardian', translationUr: 'کوئی کارساز / حمایتی' },
       { arabic: 'وَلَا نَصِيرٍ', transliteration: 'wala naseer', translationEn: 'nor any helper', translationUr: 'اور نہ کوئی مددگار' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۰۷ — کائنات کی مطلق حاکمیتِ الٰہیہ اور 'ولی' و 'نصیر' کا فرق
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۰۷
 
-۱. آیت ۱۰۶ سے معنوی تسلسل:
-پچھلی آیت میں 'نسخِ احکام' پر یہود کے اعتراضات کا اصولی جواب دیا گیا تھا۔ اس آیت میں ایک مزید عقلی اور قطعی دلیل پیش کی گئی ہے: "أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ"۔
-یعنی جب پوری کائنات، زمین و آسمان اور ان کے تمام باسی اکیلے اللہ کی ملکیت ہیں، تو مالک کو اپنی ملکیت میں تصرف کرنے، قانون نافذ کرنے اور جب چاہے اپنی مصلحت کے مطابق ترمیم و تنسیخ کرنے کا پورا اختیار حاصل ہے۔ رعایا اور غلاموں کو مالک کے فیصلوں پر چوں چرا کرنے کا کوئی استحقاق نہیں۔
+### أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۗ وَمَا لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ
 
-۲. بظاہر نبی ﷺ سے اور درحقیقت منکرین سے خطاب:
-مفتی محمد شفیعؒ فرماتے ہیں: آیت میں بظاہر صیغۂ خطاب نبی کریم ﷺ کی طرف ہے ("أَلَمْ تَعْلَمْ" — کیا آپ نہیں جانتے؟) لیکن درحقیقت اس سے امت اور بالخصوص معترضین (یہود و مشرکین) کو سنانا مقصود ہے کہ تمہارے اعتراضات حقیقت سے یکسر بے خبر ہونے کی دلیل ہیں۔
+**ترجمہ:**
+**“کیا تمہیں معلوم نہیں کہ آسمانوں اور زمین کی بادشاہت اکیلے اللہ ہی کے لیے ہے؟ اور اللہ کے سوا تمہارا نہ کوئی کارساز و حمایتی ہے اور نہ کوئی مددگار۔”**
 
-۳. 'وَلِي' اور 'نَصِير' کا عمیق تفسیری فرق:
-قرآن مجید نے فرمایا: "وَمَا لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ":
-- 'ولی' (Wali): عربی میں اس سرپرست، مربی اور خیر خواہ کو کہتے ہیں جو انسان کی مصلحتوں، نفع نقصان اور ضروریات کی کفالت کرے، جیسے باپ بچے کا ولی ہوتا ہے۔
-- 'نصیر' (Naseer): اس طاقتور مددگار کو کہتے ہیں جو کسی مصیبت، حملے یا دشمن کے غلبے کے وقت دفاع کرے اور خطرات کو دور کرے۔
-اللہ تعالیٰ نے واضح فرما دیا کہ انسان کا کوئی کام بھی اللہ کی توفیق اور حفاظت کے بغیر نہیں بن سکتا۔ نہ تو کوئی ایسا سرپرست ہے جو اللہ کی مرضی کے بغیر نفع پہنچا سکے اور نہ کوئی ایسا مددگار ہے جو اللہ کی پکڑ سے بچا سکے۔
+---
 
-۴. توحیدِ حاکمیت کا پیغام:
-اس آیت سے یہ عظیم درس ملتا ہے کہ انسان کو ہر دکھ، سکھ، پریشانی اور قانون کی پابندی میں صرف اللہ تعالیٰ پر بھروسہ رکھنا چاہیے۔ جب وہی آسمان و زمین کا تنہا فرماں روا ہے تو انسانوں کو چاہیے کہ وہ اس کی شریعت کے آگے مکمل طور پر سرتسلیم خم کر دیں۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 107 - Cosmic Sovereignty of the Creator & The Precise Distinction Between "Wali" and "Naseer"
+## ساری کائنات کا اصلی بادشاہ کون؟
+آیت ۱۰۶ میں اللہ نے بتایا کہ وہ جس حکم کو چاہے بدل کر بہتر حکم دے سکتا ہے۔ اب آیت ۱۰۷ میں اس کی سب سے بڑی اور صاف وجہ بتائی جا رہی ہے:
+**"أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ"**
+یعنی: **"کیا تم نہیں جانتے کہ سارے آسمانوں اور پوری زمین کی بادشاہت صرف اور صرف اللہ کی ہے!"**
 
-1. Logical Nexus with Ayah 106:
-Having established the wisdom behind the abrogation of specific legal injunctions in verse 106, this verse furnishes an irrefutable ontological proof: "Do you not know that to Allah alone belongs the kingdom of the heavens and the earth?"
-If the entirety of the heavens, the earth, and everything contained within them belong exclusively to Allah as their Creator and Master, then the absolute Sovereign retains the uninhibited right to govern His dominion, enact laws, and modify regulations in accordance with His supreme wisdom. Subjects and created beings have zero grounds to challenge the Monarch's divine will.
+ذرا ایک چھوٹی سی مثال سے سوچیے!
+اگر کسی عظیم الشان محل، اس کے تمام باغات، روشنیوں اور کھانے پینے کی ساری چیزوں کا مالک ایک ہی بادشاہ ہو، تو کیا مہمانوں یا نوکروں کو حق ہے کہ وہ بادشاہ سے لڑیں کہ "آپ نے یہ قاعدہ کیوں بنایا؟"
+ہرگز نہیں! ساری کائنات—سورج، چاند، ستارے، پہاڑ، سمندر اور ہم سب—اللہ ہی کے بنائے ہوئے اور اسی کی ملکیت ہیں! تو اپنے ملک میں قانون بنانے اور بدلنے کا حق صرف اسی عظیم مالک کو ہے!
 
-2. Rhetorical Structure of Address:
-Although the verse is outwardly phrased in the singular address to the Prophet ﷺ ("Do you not know?"), the actual target is the broader audience, particularly the contentious skeptics and disbelievers. It exposes the utter groundlessness of their theological objections.
+### سوال:
+**آیت ۱۰۷ میں اللہ کی بادشاہت (ملک السماوات والارض) کا ذکر پچھلی آیت کے بعد کیوں کیا گیا؟**
+**جواب:** یہ سمجھانے کے لیے کہ جب سارے آسمان اور زمین اللہ کی ملکیت ہیں، تو اسے پورا اختیار حاصل ہے کہ اپنے بندوں کے لیے جو چاہے قانون بنائے اور جب چاہے بدل دے!
 
-3. The Delicate Distinction: "Wali" vs. "Naseer":
-"And other than Allah you have neither a Wali nor a Naseer":
-- 'Wali': Signifies an intimate guardian, patron, and benefactor who lovingly manages one's affairs, provides sustenance, and procures benefits (comparable to a parent acting as guardian for a dependent child).
-- 'Naseer': Denotes a powerful champion, protector, or ally who defends an individual against hostile attacks and dispels calamities during moments of peril.
-The verse decisively declares that humanity possesses neither an independent patron to generate welfare nor a defensive champion to ward off divine judgment outside of Allah's mercy.
+---
 
-4. The Principle of Divine Sovereignty (Tawhid al-Hakimiyyah):
-This verse solidifies the believer's psychological independence from created dependencies. Trust must be placed unconditionally in the Lord of the heavens and earth, whose legislative commands must be embraced with absolute surrender and gratitude.`
+## "ولی" اور "نصیر" میں پیارا سا فرق!
+آگے اللہ تعالیٰ نے ایک بہت ہی دل کو چھو لینے والی حقیقت بیان فرمائی:
+**"وَمَا لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ"**
+یعنی: **"اور اللہ کے سوا تمہارا نہ کوئی ولی (کارساز) ہے اور نہ کوئی نصیر (مددگار)!"**
+
+ان دو خوبصورت الفاظ کا فرق جانیے:
+- **ولی (Wali):** وہ پیار کرنے والا سرپرست جو آپ کی روزمرہ کی ضرورتیں پوری کرے، آپ کا خیال رکھے اور آپ کو بھلائی پہنچائے—جیسے ماں باپ بچے کا خیال رکھتے ہیں!
+- **نصیر (Naseer):** وہ طاقتور مددگار جو مصیبت، خطرے یا دشمن کے حملے کے وقت دوڑ کر آپ کو بچانے آئے!
+
+دنیا میں ہمارے والدین، دوست اور رشتہ دار تو صرف اللہ کی دی ہوئی طاقت سے ہماری تھوڑی سی مدد کرتے ہیں، مگر حقیقی **ولی** اور حقیقی **نصیر** صرف **اللہ تعالیٰ** ہے! اگر اللہ مدد نہ کرے تو دنیا کا کوئی انسان یا فرشتہ ہمیں کوئی فائدہ نہیں پہنچا سکتا!
+
+### سوال:
+**آیت میں استعمال ہونے والے دو الفاظ "ولی" اور "نصیر" میں کیا فرق ہے؟**
+**جواب:** "ولی" وہ سرپرست ہے جو ضروریات پوری کر کے بھلائی پہنچائے، اور "نصیر" وہ مددگار ہے جو مشکل اور خطرے کے وقت دفاع کر کے بچائے—اور حقیقت میں یہ دونوں صرف اللہ ہی ہے!
+
+---
+
+## ہر مشکل میں سب سے پہلے کس کو پکاریں؟
+اس آیت کو پڑھ کر دل میں کتنا اطمینان آتا ہے نا! جب آپ کو پتا ہو کہ ساری کائنات کا بادشاہ میرا **ولی** بھی ہے اور میرا **نصیر** بھی، تو انسان کسی سے نہیں ڈرتا، اور ہر خوشی و غم میں سب سے پہلے ہاتھ اٹھا کر اپنے رب ہی سے مانگتا ہے!
+
+[سوال: آسمانوں اور زمین کا تنہا مالک کون ہے؟ | جواب: صرف اور صرف اللہ تعالیٰ!]
+[سوال: اگر اللہ کسی کو سزا دینا یا بچانا چاہے تو کیا کوئی دوسرا "ولی" یا "نصیر" اسے روک سکتا ہے؟ | جواب: ہرگز نہیں! اللہ کے مقابلے میں کوئی سرپرست یا مددگار کام نہیں آ سکتا!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۰۷ ہمیں سکھاتی ہے کہ انسانوں سے زیادہ صرف اللہ پر بھروسہ رکھو! جب صبح گھر سے نکلو، امتحان دو یا کسی مشکل میں پھنس جاؤ، تو دل سے کہو: "یا اللہ! آپ ہی میرے ولی اور آپ ہی میرے نصیر ہیں، میری مدد فرمائیے!"
+
+### اپنے آپ سے پوچھیے:
+**جب مجھے کوئی خوشی یا مشکل آتی ہے، تو کیا میں سب سے پہلے اپنے رب کو اپنا اصل مددگار سمجھ کر اس سے دعا کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 107
+
+### أَلَمْ تَعْلَمْ أَنَّ اللَّهَ لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ ۗ وَمَا لَكُم مِّن دُونِ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ
+
+**Meaning:**
+**“Do you not know that to Allah alone belongs the kingdom of the heavens and the earth? And besides Allah, you have neither a guardian ('Wali') nor a helper ('Naseer')!”**
+
+---
+
+## Who Truly Owns the Whole Universe?
+In Ayah 106, Allah explained why He updates rules wisely. Now in Ayah 107, He gives the simplest, biggest reason:
+**"Do you not know that to Allah alone belongs the kingdom of the heavens and the earth?"**
+
+Imagine a generous king who built a giant palace, planted every tree in its garden, provides all the food, and keeps the lights shining. Do guests have the right to argue with the King about the house rules?
+No! Every star, mountain, ocean, breath of air, and moment of life belongs 100% to Allah! As the sole King of all creation, He has every right to give rules and guide His servants!
+
+### Question:
+**Why does Allah remind people that the kingdom of the heavens and earth belongs to Him right after Ayah 106?**
+**Answer:** Because the One who owns the entire universe has complete authority to set and update laws in His kingdom with full wisdom!
+
+---
+
+## The Sweet Difference Between "Wali" and "Naseer"!
+Next, Allah reminds us of two special words:
+**"And besides Allah, you have neither a Wali nor a Naseer!"**
+Look at the beautiful difference between these two:
+- **Wali (Guardian):** Someone close and caring who looks after your daily needs, feeds you, and brings good things into your life—like loving parents taking care of their child!
+- **Naseer (Helper / Rescuer):** Someone strong who runs to defend and rescue you when danger, trouble, or an enemy shows up!
+
+Parents and friends can only help us as much as Allah lets them! In reality, **Allah alone** is our ultimate Guardian ('Wali') and our ultimate Rescuer ('Naseer')!
+
+### Question:
+**What is the difference between "Wali" and "Naseer" in this verse?**
+**Answer:** A "Wali" is a caring guardian who provides good and looks after your needs, while a "Naseer" is a strong helper who defends and rescues you from harm—and Allah alone is truly both!
+
+---
+
+## Never Feel Alone Again!
+Knowing that the King of the entire universe is your **Wali** and your **Naseer** makes your heart brave and peaceful! Whenever you face a test, a scary night, or a tough problem, you always have the strongest Friend waiting for you to make Dua!
+
+[QUESTION: Who owns the entire heavens and earth? | ANSWER: Allah alone—nothing belongs to anyone else!]
+[QUESTION: If someone turns away from Allah, can any idol or person rescue them? | ANSWER: No! Besides Allah, nobody has any true protector or helper!]
+
+---
+
+# Small Lesson
+Ayah 107 teaches us to put our deepest trust in Allah! Before turning to people when you need help, raise your hands first and say: *"O Allah, You are my Wali and my Naseer—please take care of me and help me!"*
+
+### Ask Yourself:
+**When I need help or feel worried, do I turn to Allah first as my truest Protector and Helper?**`
   },
   108: {
     arabic: 'أَمْ تُرِيدُونَ أَن تَسْأَلُوا رَسُولَكُمْ كَمَا سُئِلَ مُوسَىٰ مِن قَبْلُ ۗ وَمَن يَتَبَدَّلِ الْكُفْرَ بِالإِيمَانِ فَقَدْ ضَلَّ سَوَاءَ السَّبِيلِ',
@@ -156,51 +280,112 @@ This verse solidifies the believer's psychological independence from created dep
       { arabic: 'سَوَاءَ', transliteration: 'sawa\'a', translationEn: 'the even / middle part', translationUr: 'درمیانے / سیدھے' },
       { arabic: 'السَّبِيلِ', transliteration: 'as-sabeeli', translationEn: 'of the way / path', translationUr: 'راستے سے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۰۸ — بے جا اور گستاخانہ سوالات کی ممانعت، بنی اسرائیل کی روش سے انتباہ
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۰۸
 
-۱. شانِ نزول اور پس منظر:
-حضرت عبداللہ بن عباس رضی اللہ عنہما فرماتے ہیں کہ رافع بن حریملہ اور وہب بن زید (یہود کے نمائندے) اور قریشِ مکہ کے بعض سرداروں نے رسول اللہ ﷺ کے سامنے سرکشی اور ضد کی بنیاد پر عجیب و غریب مطالبات رکھے:
-- کہنے لگے: "اگر آپ سچے نبی ہیں تو ہمارے لیے صفا پہاڑ کو سونے کا بنا دیں!"
-- یا "آسمان سے ایک لکھی ہوئی کتاب ہمارے سامنے اتاریں جسے ہم خود چھو کر پڑھیں!"
-- یا "اللہ تعالیٰ کو ہمارے سامنے آمنے سامنے لا کر کھڑا کریں تاکہ ہم اسے کھلی آنکھوں سے دیکھ لیں!"
-اللہ تعالیٰ نے ان گستاخانہ مطالبات کے رد میں یہ آیت نازل فرمائی اور مسلمانوں کو خبردار کیا کہ تم بنی اسرائیل جیسی سرکشانہ روش اختیار نہ کرنا۔
+### أَمْ تُرِيدُونَ أَن تَسْأَلُوا رَسُولَكُمْ كَمَا سُئِلَ مُوسَىٰ مِن قَبْلُ ۗ وَمَن يَتَبَدَّلِ الْكُفْرَ بِالإِيمَانِ فَقَدْ ضَلَّ سَوَاءَ السَّبِيلِ
 
-۲. "كَمَا سُئِلَ مُوسَىٰ مِن قَبْلُ" — بنی اسرائیل کی تاریخ کا آئینہ:
-بنی اسرائیل نے اپنے عظیم پیغمبر حضرت موسیٰ علیہ السلام کے ساتھ بار بار یہی رویہ اختیار کیا تھا۔ کھلے کھلے معجزات (سمندر کا پھٹنا، عصا کا اژدہا بننا، یدِ بیضا) دیکھنے کے باوجود وہ نخرے کرتے تھے:
-- "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً" (ہم اس وقت تک آپ پر ایمان نہیں لائیں گے جب تک اللہ کو کھلم کھلا دیکھ نہ لیں)۔
-- بقرہ کے واقعے میں گائے کے اوصاف پوچھ پوچھ کر شریعت کو اپنے لیے خود ہی مشکل بنا لیا۔
-نتیجہ یہ نکلا کہ وہ دلوں کی سختی اور مسخِ فطرت کے عذاب میں مبتلا ہوئے۔
+**ترجمہ:**
+**“کیا تم چاہتے ہو کہ اپنے رسول سے ویسے ہی (بے جا اور ہٹ دھرمی پر مبنی) سوالات کرو جیسے اس سے پہلے موسیٰ سے کیے گئے تھے؟ اور جو شخص ایمان کے بدلے کفر اختیار کرے تو وہ یقیناً سیدھے راستے سے بھٹک گیا۔”**
 
-۳. سوالات کی شرعی تقسیم (محمود بمقابلہ مذموم):
-مفتی محمد شفیعؒ فرماتے ہیں: اس آیت اور احادیثِ نبویہ کی روشنی میں سوالات کی دو اقسام ہیں:
-اول — مستحسن اور محمود سوالات: انسان دین کے احکام، حلال و حرام کی تمیز، اور نیکی کے طریقے سیکھنے کے لیے پوچھے تاکہ اس پر عمل کر سکے۔ قرآن میں خود فرمایا: "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِن كُنتُمْ لَا تَعْلَمُونَ" (اہلِ علم سے پوچھو اگر تم نہیں جانتے)۔
-دوم — قبیح اور مذموم سوالات: ایسے سوالات جو محض بحث برائے بحث، اپنے علم کی نمائش، نبی کو تنگ کرنے، یا ایسے غیبی امور میں الجھنے کے لیے کیے جائیں جن کا انسانی عقل ادراک نہیں کر سکتی۔ صحیح مسلم میں رسول اللہ ﷺ نے فرمایا: "مجھ سے اس وقت تک سوالات نہ کرو جب تک میں تمہیں خود نہ بتاؤں، تم سے پہلی امتیں اپنے انبیاء پر کثرتِ سوالات اور ان سے بے جا اختلافات کی وجہ سے ہلاک ہوئیں۔"
+---
 
-۴. "وَمَن يَتَبَدَّلِ الْكُفْرَ بِالإِيمَانِ":
-حق کے واضح دلائل اور کھلی نشانیاں آ چکنے کے بعد بھی جو شخص معجزات پر معجزات طلب کرتا رہے اور ضد میں پڑا رہے، وہ درحقیقت ایمان کی دولت کو کفر کی تاریکی سے بدل رہا ہے۔
-'سَوَاءَ السَّبِيلِ' کے معنی اعتدال اور نجات کے سیدھے شاہراہ کے ہیں، یعنی وہ شخص صراطِ مستقیم سے بھٹک کر وادیٔ ہلاکت میں جا گرا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 108 - Prohibition of Cynical Demands, The Fate of the Israelites, & The Proper Etiquette of Inquiring
+## عجیب و غریب ضد اور "موسیٰؑ والے سوالات"!
+مدینہ اور مکہ میں کچھ ضدی لوگ پیارے نبی حضرت محمد ﷺ کے پاس آ کر سیکھنے کی بجائے تنگ کرنے کے لیے عجیب و غریب فرمائشیں کرتے تھے! مثلاً:
+- "اگر آپ سچے نبی ہیں تو صفا پہاڑ کو سونے کا بنا کر دکھائیں!"
+- "آسمان سے ہمارے نام کی لکھی ہوئی کتاب ابھی اتار کر ہمارے ہاتھ میں دیں!"
+- "یا اللہ کو ہمارے سامنے لے آئیں تاکہ ہم آنکھوں سے دیکھ لیں!"
 
-1. Occasion of Revelation (Shan-e-Nuzul):
-Ibn Abbas (r.a.) narrated that prominent Jewish instigators (such as Rafi' ibn Huraymilah and Wahb ibn Zayd) alongside pagan Qurayshite chieftains approached the Messenger of Allah ﷺ presenting arrogant, insolent demands:
-- "Transform Mount Safa into solid gold for us!"
-- "Bring down a tangible parchment book directly from the heavens that we can touch and read!"
-- "Bring Allah and the angels visibly before our physical eyes!"
-This verse was revealed to censure these bad-faith challenges and firmly admonish the early believers never to imitate the petulant skepticism of the Israelites.
+تب اللہ تعالیٰ نے لوگوں کو خبردار کیا کہ خبردار! تم بھی ان لوگوں جیسی غلطی مت کرنا جنہوں نے **حضرت موسیٰ علیہ السلام** سے ضد اور نخرے والے سوالات کیے تھے!
+یاد کیجیے کہ حضرت موسیٰؑ سے ان کی قوم نے کیسے ضد بھرے سوال کیے تھے:
+- سمندر پھٹنے جیسے معجزے دیکھنے کے بعد بھی کہنے لگے: "ہم تب تک نہیں مانیں گے جب تک اللہ کو سامنے کھلی آنکھوں سے نہ دیکھ لیں!"
+- اور گائے ذبح کرنے کے سیدھے حکم پر اتنے بے جا سوال کیے کہ ایک آسان کام خود اپنے لیے مشکل بنا لیا!
 
-2. Historical Mirror: "As Moses Was Questioned Before":
-Prophet Musa (Moses) was subjected to relentless, frivolous demands by his followers, despite witnessing undeniable cosmic miracles (the parting of the Red Sea, the living staff, the radiant hand).
-They insolently demanded: "We will never believe in you until we see Allah openly and face-to-face" (2:55), and in the incident of the heifer, they continuously complicated a simple commandment with pedantic questions until it became an almost impossible burden. Such obstinacy ultimately hardened their hearts and invited divine disfavor.
+### سوال:
+**یہود اور مشرکین نے نبی کریم ﷺ سے ضد میں آ کر کیسے عجیب مطالبات کیے تھے؟**
+**جواب:** انہوں نے کہا تھا کہ صفا پہاڑ کو سونے کا بنا دیں، یا آسمان سے لکھی کتاب اتار دیں، یا اللہ کو سامنے کھڑا کر دیں—جو بالکل حضرت موسیٰؑ کی قوم کے ضد بھرے سوالوں جیسا تھا!
 
-3. Jurisprudential Anatomy of Inquiries (Praised vs. Blameworthy):
-Grand Mufti Muhammad Shafi categorizes questioning into two distinct types:
-A) Commendable Questioning (Mahmud): Inquiring with sincere humility to comprehend religious obligations, understand Halal and Haram, and implement divine injunctions in daily life. This is explicitly commanded in the Qur'an: "So ask the people of knowledge if you do not know" (16:43).
-B) Censure-Worthy Questioning (Madhmoom): Inquiries driven by arrogance, intellectual vanity, malice to embarrass the teacher/prophet, or seeking to probe impenetrable metaphysical realms beyond human comprehension. In Sahih Muslim, the Prophet ﷺ cautioned: "Leave me as long as I leave you; for those before you were ruined only because of their excessive questioning and their disputes with their prophets."
+---
 
-4. "Whoever Exchanges Faith for Disbelief Has Strayed from the Sound Path":
-When convincing signs and divine guidance have already been manifested, demanding arbitrary miracles is sheer obstinacy. Trading the illuminated highway of faith ('Sawa as-Sabeel' - the balanced, righteous path) for cynical skepticism guarantees moral bankruptcy and spiritual ruin.`
+## سوال پوچھنے کے دو طریقے: اچھا سوال بمقابلہ برا سوال!
+یہاں ایک بہت ہی قیمتی اور دلچسپ بات سیکھیے! کیا سوال پوچھنا بری بات ہے؟
+**ہرگز نہیں!** بلکہ سوال پوچھنے کی **دو قسمیں** ہوتی ہیں:
+**۱. اچھا اور پیارا سوال:** جب کوئی بچہ یا بڑا نیکی سیکھنے کے لیے ادب سے پوچھے: "استاد جی! نماز میں یہ دعا کیسے پڑھتے ہیں؟" یا "حلال اور حرام میں کیا فرق ہے؟" — ایسا سوال پوچھنا تو اللہ کو بہت پسند ہے! قرآن خود کہتا ہے: *"اگر تم نہیں جانتے تو علم والوں سے پوچھ لو!"*
+**۲. برا اور ضد بھرا سوال:** جب کوئی شخص صرف بحث کرنے، کسی کا مذاق اڑانے، کام سے بچنے کے بہانے بنانے، یا اللہ کے رسول کو تنگ کرنے کے لیے فضول سوالات کرے! نبی کریم ﷺ نے فرمایا کہ پچھلی قومیں اسی طرح بے جا سوالات اور بحث بازی کی وجہ سے نقصان اٹھا بیٹھیں!
+
+### سوال:
+**سوال پوچھنے کی دو قسموں—اچھے سوال اور برے سوال—میں کیا فرق ہے؟**
+**جواب:** اچھا سوال وہ ہے جو سیکھنے اور عمل کرنے کے لیے ادب سے پوچھا جائے، اور برا سوال وہ ہے جو صرف بحث، ضد، مذاق یا حکم ٹالنے کے لیے پوچھا جائے!
+
+---
+
+## ہیرے کی سڑک چھوڑ کر اندھیرے گڑھے میں جانا!
+آیت کے آخر میں فرمایا:
+**"وَمَن يَتَبَدَّلِ الْكُفْرَ بِالإِيمَانِ فَقَدْ ضَلَّ سَوَاءَ السَّبِيلِ"**
+یعنی: **"جس نے ایمان کے بدلے کفر کا سودا کر لیا، وہ سیدھے اور روشن راستے سے بھٹک گیا!"**
+ذرا سوچیے! اگر کسی کے پاس سیدھی، روشن اور محفوظ شاہراہ ہو، اور وہ ضد میں آ کر اسے چھوڑ کر دلدل اور اندھیرے جنگل میں بھاگ جائے، تو وہ اپنا ہی نقصان کرے گا!
+
+[سوال: "كَمَا سُئِلَ مُوسَىٰ مِن قَبْلُ" میں کن واقعات کی طرف اشارہ ہے؟ | جواب: حضرت موسیٰؑ کی قوم کے اس مطالبے کی طرف کہ "ہمیں اللہ کو کھلم کھلا دکھاؤ" اور گائے والے واقعے میں ان کے بے جا سوالات کی طرف!]
+[سوال: "سَوَاءَ السَّبِيلِ" کا کیا مطلب ہے؟ | جواب: بالکل سیدھا، متوازن اور محفوظ راستہ جو انسان کو نجات اور کامیابی تک پہنچاتا ہے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۰۸ ہمیں سکھاتی ہے کہ ہمیشہ سیکھنے اور عمل کرنے کی نیت سے ادب کے ساتھ سوال پوچھو! کبھی بحث بازی، ضد یا بہانے بنانے کے لیے سوالات مت کرو، اور اللہ کی دی ہوئی ایمان کی نعمت کو دل سے تھامے رکھو!
+
+### اپنے آپ سے پوچھیے:
+**جب میں والدین یا استاد سے کوئی سوال پوچھتا ہوں، تو کیا میری نیت اچھا علم سیکھنے کی ہوتی ہے یا صرف بحث کرنے کی؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 108
+
+### أَمْ تُرِيدُونَ أَن تَسْأَلُوا رَسُولَكُمْ كَمَا سُئِلَ مُوسَىٰ مِن قَبْلُ ۗ وَمَن يَتَبَدَّلِ الْكُفْرَ بِالإِيمَانِ فَقَدْ ضَلَّ سَوَاءَ السَّبِيلِ
+
+**Meaning:**
+**“Or do you wish to ask your Messenger the same kind of stubborn questions that Moses was asked before? And whoever trades faith for disbelief has surely wandered far off the right path!”**
+
+---
+
+## Stubborn Demands Just Like Back in Musa's Time!
+Some stubborn leaders came to Prophet Muhammad not to learn, but to give him ridiculous, teasing demands:
+- *"If you are really a prophet, turn Mount Safa into solid gold!"*
+- *"Drop a written book straight from the sky into our hands!"*
+- *"Bring Allah down so we can see Him with our own eyes!"*
+
+So Allah warned everyone: *"Wait—do you want to ask your Messenger the same annoying, stubborn questions people asked Prophet Musa before?"*
+Remember what Prophet Musa's people did?
+- Even after seeing the Red Sea split wide open, they demanded: *"We won't believe until we see Allah face to face!"*
+- And remember the Cow incident (Ayah 67–71)? Instead of obeying a super simple command right away, they asked picky question after picky question until they made life hard for themselves!
+
+### Question:
+**What kinds of stubborn demands did opponents make to Prophet Muhammad?**
+**Answer:** They demanded things like turning a mountain into gold or seeing Allah openly—just like the stubborn demands made to Prophet Musa long ago!
+
+---
+
+## Two Kinds of Questions: Smart Questions vs. Stubborn Questions!
+Wait—is asking questions bad? **NO! Asking questions is awesome—when you ask the right way!** Look at the two kinds:
+1. **Good Questions (to Learn and Grow):** Asking politely because you truly want to understand and do good—like *"Teacher, how do I pray better?"* or *"Why should we be kind to animals?"* Allah loves this! The Quran tells us: *"Ask the people of knowledge if you do not know!"*
+2. **Bad Questions (to Argue or Dodge):** Asking sneaky or stubborn questions just to show off, tease someone, start an argument, or delay obeying a clear rule! Prophet Muhammad warned that earlier nations got into big trouble because of endless arguing and stubborn questioning!
+
+### Question:
+**What is the difference between a good question and a blameworthy question?**
+**Answer:** A good question is asked politely to learn and follow truth, while a bad question is asked out of pride, stubbornness, or to argue and avoid obeying!
+
+---
+
+## Leaving a Smooth Highway for a Dark Swamp
+Allah ends the verse with a clear warning:
+**"Whoever trades faith for disbelief has surely wandered far off the right path!"**
+Think about someone driving on a bright, smooth, safe highway—and then stubbornly turning off into a dark, muddy swamp! Clear signs are already right in front of us; refusing to believe until impossible demands are met only makes us lose the straight path ('Sawa as-Sabeel').
+
+[QUESTION: What past events are remembered in "as Moses was asked before"? | ANSWER: When people demanded to see Allah openly and when they asked endless picky questions about the cow instead of obeying simply!]
+[QUESTION: What does "Sawa as-Sabeel" mean? | ANSWER: The straight, balanced, safe highway that leads straight to success and Allah's pleasure!]
+
+---
+
+# Small Lesson
+Ayah 108 teaches us to ask polite questions with a sincere desire to learn and do good—never ask stubborn questions just to argue or delay doing what is right!
+
+### Ask Yourself:
+**When I ask my parents or teachers questions, do I ask politely to learn and improve, or just to argue?**`
   },
   109: {
     arabic: 'وَدَّ كَثِيرٌ مِّنْ أَهْلِ الْكِتَابِ لَوْ يَرُدُّونَكُم مِّن بَعْدِ إِيمَانِكُمْ كُفَّارًا حَسَدًا مِّنْ عِندِ أَنفُسِهِم مِّن بَعْدِ مَا تَبَيَّنَ لَهُمُ الْحَقُّ ۖ فَاعْفُوا وَاصْفَحُوا حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ ۗ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ',
@@ -229,55 +414,120 @@ When convincing signs and divine guidance have already been manifested, demandin
       { arabic: 'عَلَىٰ كُلِّ شَيْءٍ', transliteration: '\'ala kulli shay\'in', translationEn: 'over all things', translationUr: 'ہر چیز پر' },
       { arabic: 'قَدِيرٌ', transliteration: 'Qadeer', translationEn: 'is All-Powerful / Competent', translationUr: 'پوری قدرت رکھنے والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۰۹ — حاسدین کی فکری تخریب کاری، 'عفو' و 'صفح' کی حکمت اور صبر کا حکم
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۰۹
 
-۱. شانِ نزول اور تاریخی پس منظر:
-غزوۂ احد کے صدمے کے بعد مدینہ کے یہودی لیڈروں (جیسے حیی بن اخطب اور کعب بن اشرف) نے مسلمانوں کے ایمان کو متزلزل کرنے کے لیے باقاعدہ فکری مہم شروع کی۔ وہ کمزور اور نو مسلم صحابہ کے پاس جا کر کہتے: "دیکھو! اگر محمد (ﷺ) سچے نبی ہوتے تو جنگِ احد میں تمہیں شکست نہ ہوتی اور تمہارے ستر جلیل القدر صحابہ شہید نہ ہوتے۔ اب بھی وقت ہے اپنے آبائی دین کی طرف لوٹ آؤ۔"
-اسی طرح حضرت عمار بن یاسرؓ اور حضرت حذیفہ بن یمانؓ کے پاس بھی یہودی آئے اور انہیں اسلام چھوڑنے کی ترغیب دی جس پر حضرت عمارؓ نے انہیں منہ توڑ جواب دیا۔ اللہ تعالیٰ نے اس آیت میں یہود کے اس مذموم منصوبے کا پردہ چاک فرمایا۔
+### وَدَّ كَثِيرٌ مِّنْ أَهْلِ الْكِتَابِ لَوْ يَرُدُّونَكُم مِّن بَعْدِ إِيمَانِكُمْ كُفَّارًا حَسَدًا مِّنْ عِندِ أَنفُسِهِم مِّن بَعْدِ مَا تَبَيَّنَ لَهُمُ الْحَقُّ ۖ فَاعْفُوا وَاصْفَحُوا حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ ۗ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
 
-۲. حسد کا روگ اور شعوری کتمانِ حق:
-قرآن مجید نے ان کے کفر کی اصل جڑ کو ایک ہی جملے میں بیان فرما دیا:
-"حَسَدًا مِّنْ عِندِ أَنفُسِهِم مِّن بَعْدِ مَا تَبَيَّنَ لَهُمُ الْحَقُّ"
-ان کا انکار لاعلمی یا شبہات کی بنا پر نہ تھا، بلکہ وہ اپنی آسمانی کتابوں (تورات) کی پیشن گوئیوں کی روشنی میں اچھی طرح جانتے تھے کہ حضرت محمد ﷺ اللہ کے سچے اور آخری رسول ہیں، لیکن ان کے دل کا روگ 'حسد' تھا کہ نبوت ہمارے بنی اسرائیل کے خاندان سے نکل کر حضرت اسماعیل علیہ السلام کی اولاد میں کیوں چلی گئی۔
-حسد ایک ایسی باطنی آگ ہے جو انسان کی عقل پر پردہ ڈال دیتی ہے اور اسے سچائی تسلیم کرنے سے روک دیتی ہے۔
+**ترجمہ:**
+**“اہلِ کتاب کے بہت سے لوگ اپنے دلوں کے حسد کی بنا پر یہ چاہتے ہیں کہ کاش وہ تمہارے ایمان لانے کے بعد تمہیں پھر سے کافر بنا دیں، حالانکہ ان پر حق بالکل واضح ہو چکا ہے؛ پس تم معاف کرو اور درگزر سے کام لو یہاں تک کہ اللہ اپنا حکم لے آئے؛ بے شک اللہ ہر چیز پر پوری قدرت رکھنے والا ہے۔”**
 
-۳. 'عَفْو' اور 'صَفْح' کا فرق اور قرآنی تدبیر:
-اللہ تعالیٰ نے مسلمانوں کو حکم دیا: "فَاعْفُوا وَاصْفَحُوا" (پس تم معاف کرو اور درگزر کرو)۔
-- 'عفو' کا معنی ہے: گناہ اور زیادتی پر قابو اور بدلے کی طاقت پانے کے باوجود سزا نہ دینا اور معاف کر دینا۔
-- 'صفح' کا معنی ہے: دل سے بھی اس کا رنج و ملال اور گلہ نکال دینا اور ایسے روگردانی کرنا گویا کچھ ہوا ہی نہیں۔
-یہود کی مسلسل اشتعال انگیزیوں، طعنہ زنیوں اور سازشوں کے باوجود مسلمانوں کو اس وقت صبر و تحمل اور عفو و درگزر کا حکم اس لیے دیا گیا کہ ابھی اسلامی ریاست کی بنیادیں رکھی جا رہی تھیں اور مسلمان داخلی و خارجی دشمنوں میں گھرے ہوئے تھے۔ تصادم اور انتقام میں توانائی برباد کرنے کے بجائے اپنے ایمان اور اخلاق کو مضبوط کرنا مقصود تھا۔
+---
 
-۴. "حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ" کی تفسیری وسعت:
-"یہاں تک کہ اللہ اپنا حکم لے آئے":
-مفتی محمد شفیعؒ فرماتے ہیں: اس سے مراد جہاد اور قتال کا وہ قطعی حکم تھا جو بعد میں نازل ہوا جس کے ذریعے اسلامی ریاست کو عسکری و سیاسی غلبہ عطا کیا گیا اور فتنہ پرور عناصر (جیسے بنو قینقاع، بنو نضیر اور خیبر کے سازشیوں) کو ان کے کیے کی کیفرِ کردار سزا دی گئی۔
-جب تک وہ حکم نہیں آیا تھا، مسلمانوں کے لیے سب سے بڑا ہتھیار اخلاقی برتری، صبر اور معافی تھی۔
+## جنگِ احد کے بعد کی سچی کہانی اور حاسدوں کی چال!
+یہ آیت ایک بہت ہی اہم تاریخی واقعے پر نازل ہوئی!
+جب جنگِ احد میں مسلمانوں کو کچھ نقصان پہنچا اور ستر بہادر صحابہ کرام شہید ہو گئے، تو مدینہ کے کچھ حاسد سرداروں نے موقع دیکھ کر نئے مسلمانوں کا دل توڑنے کی چال چلی!
+وہ حضرت عمار بن یاسرؓ، حضرت حذیفہ بن یمانؓ اور دوسرے صحابہ کے پاس جا کر طعنے دینے لگے:
+"دیکھا! اگر محمد ﷺ سچے نبی ہوتے تو احد میں تمہیں اتنا نقصان کیوں ہوتا؟ اب بھی وقت ہے، اسلام چھوڑ کر واپس پرانے دین میں آ جاؤ!"
 
-۵. "إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ" کی تسلی:
-اللہ ہر چیز پر قادر ہے؛ دشمنوں کی سازشیں، خفیہ پلاننگ اور دولت کا زور اللہ کے آگے پرکاہ کی حیثیت بھی نہیں رکھتا۔ جب اللہ کا وقت آئے گا تو وہ اہل حق کو سربلند فرمائے گا اور باطل کی طاقت کو پاش پاش کر دے گا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 109 - Subversive Intrigues of Malicious Envy, Strategic Forbearance ("'Afw" & "Safh"), & Divine Timing
+تب اللہ تعالیٰ نے مسلمانوں کے سامنے ان کے دل کا راز کھول دیا:
+- یہ لوگ اس لیے نہیں کہہ رہے کہ انہیں کوئی شک ہے—ان پر تو سچائی دن کے سورج کی طرح واضح ہو چکی ہے!
+- اصل وجہ صرف **"حَسَدًا مِّنْ عِندِ أَنفُسِهِم"** — یعنی **ان کے اپنے سینے کی جلن (حسد)** ہے کہ اللہ نے مسلمانوں کو ایمان اور عزت کیوں دے دی!
 
-1. Historical Background & Shan-e-Nuzul:
-Following the setback at the Battle of Uhud, chief rabbinic provocateurs in Madinah (most notably Huyayy ibn Akhtab and Ka'b ibn al-Ashraf) exploited the community's grief to launch psychological warfare against Muslim converts. They argued: "If Muhammad were genuinely a divine prophet, you would not have experienced defeat at Uhud nor had seventy elite warriors slain. Return to your ancestral ways before it is too late!"
-Historical records document that Jewish polemicists approached prominent companions like Ammar ibn Yasir and Hudhayfah ibn al-Yaman (r.a.), aggressively proselytizing them away from Islam. This ayah unmasked their subversive psychological campaign.
+### سوال:
+**جنگِ احد کے بعد مدینہ کے کچھ لوگوں نے مسلمانوں کو اسلام چھوڑنے کا مشورہ کیوں دیا اور ان کی اصل وجہ کیا تھی؟**
+**جواب:** وہ طعنے دے کر مسلمانوں کے ایمان کو کمزور کرنا چاہتے تھے، اور ان کی اصل وجہ سچائی جان لینے کے باوجود دل کا حسد (جلن) تھی!
 
-2. Pathological Envy vs. Intellectual Ignorance:
-"Purely out of envy from their own souls, even after the truth has become manifest to them":
-The Qur'an diagnoses the precise psychological pathology: their repudiation was not born of honest theological doubt or lack of scriptural evidence. They recognized the Prophet's hallmarks and signs from the Torah with absolute certainty. Their intransigence stemmed entirely from 'Hasad' (poisonous jealousy) that the final mantle of universal prophethood was conferred upon the Ishmaelites rather than the House of Israel. Envy blinds the human conscience, transforming recognized truth into an object of spite.
+---
 
-3. Strategic Forbearance: "'Afw" and "Safh":
-Allah instructed the early Muslim community: "Fa'foo wasfahoo" (So pardon and gracefully overlook):
-- 'Afw (Pardon): Restraining the impulse to retaliate and withholding punishment despite possessing the physical capacity to avenge.
-- 'Safh' (Gracious Overlooking): Completely clearing the heart of lingering resentment, disregarding insults with dignified magnanimity.
-At this delicate juncture in Madinah, when the nascent community was vulnerable and navigating numerous external coalitions, dissipating physical and emotional energy in petty factional skirmishes would have proven disastrous. Believers were commanded to exhibit moral transcendence.
+## اللہ کی پیاری نصیحت: "فَاعْفُوا وَاصْفَحُوا" (معاف کرو اور درگزر کرو)!
+اب سوچیے! اگر کوئی آپ کو طعنے دے اور آپ کا ایمان چھیننا چاہے، تو دل میں کتنا غصہ آتا ہے؟
+مگر اس نازک وقت میں اللہ تعالیٰ نے مسلمانوں کو اتنا بلند اخلاق سکھایا:
+**"فَاعْفُوا وَاصْفَحُوا حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ"**
+یعنی: **"تم ابھی معاف کر دو اور درگزر سے کام لو، یہاں تک کہ اللہ اپنا فیصلہ اور حکم لے آئے!"**
 
-4. "Until Allah Brings Forth His Command":
-Mufti Muhammad Shafi clarifies that "His command" refers to the subsequent divine authorization for defensive engagement, armed struggle (Jihad), and legal jurisdiction over treachery.
-When the appropriate juncture arrived, conspirators who committed treason against the state charter (such as Banu Qaynuqa, Banu Nadir, and the fortresses of Khaybar) faced decisive justice. Until that appointed hour, patient moral discipline remained the believers' supreme shield.
+ان دو الفاظ کا خوبصورت فرق دیکھیے:
+- **عَفْو (معاف کرنا):** کسی کی غلطی پر بدلہ لینے کی طاقت ہوتے ہوئے بھی اسے سزا نہ دینا!
+- **صَفْح (درگزر کرنا):** صرف سزا نہ دینا ہی نہیں، بلکہ اپنے دل سے بھی ناراضگی اور گلہ بالکل نکال کر ایسے مسکرا کر آگے بڑھ جانا گویا کوئی بری بات ہوئی ہی نہیں!
 
-5. "Indeed, Allah is Over All Things Competent":
-The verse concludes with supreme reassurance: Allah holds absolute dominion over human history and political outcomes. Believers need not succumb to despair in the face of adversary propaganda, for divine victory arrives at its divinely orchestrated moment.`
+اس وقت مسلمان ابھی مدینہ میں اپنے قدم جما رہے تھے۔ اللہ نے فرمایا: "ان کے ساتھ چھوٹی موٹی لڑائیوں میں اپنی طاقت ضائع مت کرو—صبر اور معافی کے ساتھ اپنے اخلاق کو مضبوط کرو، جب صحیح وقت آئے گا تو اللہ خود اپنا فیصلہ (نصرت اور انصاف کا حکم) لے آئے گا!"
+
+### سوال:
+**قرآنی الفاظ "عفو" (معاف کرنا) اور "صفح" (درگزر کرنا) میں کیا پیارا فرق ہے؟**
+**جواب:** "عفو" کا مطلب بدلہ نہ لینا اور سزا معاف کر دینا ہے، جبکہ "صفح" کا مطلب دل سے بھی رنج و غصہ نکال کر خوش اخلاقی سے نظر انداز کر دینا ہے!
+
+---
+
+## اللہ کا وقت ہمیشہ بہترین ہوتا ہے!
+آیت کے آخر میں پھر وہی تسلی بھری بات آئی:
+**"إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ"** — اللہ ہر چیز پر قادر ہے! کوئی سازش اللہ کے منصوبے کو نہیں ہرا سکتی، اور بعد میں پوری دنیا نے دیکھا کہ صبر کرنے والے مسلمانوں کو اللہ نے کتنی شاندار فتح عطا فرمائی!
+
+[سوال: اس آیت کے مطابق ان لوگوں کے کفر اور مخالفت کی اصل جڑ کیا تھی؟ | جواب: حق واضح ہو جانے کے باوجود ان کے اپنے دلوں کی جلن اور حسد!]
+[سوال: "حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ" سے کیا مراد تھا؟ | جواب: یہ کہ اس وقت صبر و معافی اختیار کرو یہاں تک کہ اللہ کی طرف سے فتح یا دفاع کا نیا حکم آ جائے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۰۹ ہمیں سکھاتی ہے کہ جب کوئی جلن کی وجہ سے ہمیں تنگ کرے یا برا بھلا کہے، تو فوراً غصے میں آ کر جھگڑا شروع نہ کرو! صبر، معافی (عفو) اور بڑے دل سے درگزر (صفح) سے کام لو، اور فیصلہ اللہ پر چھوڑ دو!
+
+### اپنے آپ سے پوچھیے:
+**جب کوئی دوست یا جاننے والا مجھے تنگ کرتا ہے، تو کیا میں لڑنے کی بجائے بڑے دل سے معاف کر کے اللہ پر بھروسہ کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 109
+
+### وَدَّ كَثِيرٌ مِّنْ أَهْلِ الْكِتَابِ لَوْ يَرُدُّونَكُم مِّن بَعْدِ إِيمَانِكُمْ كُفَّارًا حَسَدًا مِّنْ عِندِ أَنفُسِهِم مِّن بَعْدِ مَا تَبَيَّنَ لَهُمُ الْحَقُّ ۖ فَاعْفُوا وَاصْفَحُوا حَتَّىٰ يَأْتِيَ اللَّهُ بِأَمْرِهِ ۗ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
+
+**Meaning:**
+**“Many of the People of the Book wish they could turn you back into disbelievers after you have believed—purely out of envy inside themselves, even after the truth has become clear to them! So pardon them and gracefully overlook it until Allah brings His command. Truly, Allah has power over all things!”**
+
+---
+
+## A True Story After the Battle of Uhud!
+This verse came down during a super tough, emotional moment in Madinah!
+After the Muslims suffered a setback at the Battle of Uhud—where seventy brave Companions became martyrs—some jealous leaders in Madinah saw a chance to shake the believers' hearts!
+They walked up to Companions like **Ammar ibn Yasir** and **Hudhayfah ibn al-Yaman** and taunted them:
+*"See?! If Muhammad were really a prophet, you wouldn't have lost at Uhud! Go back to your old ways before it's too late!"*
+
+Right away, Allah uncovered their true secret to comfort the Muslims:
+- They weren't saying this because they lacked proof—the truth had already become crystal clear to them!
+- They only wanted to pull believers away from faith **"out of envy from inside their own souls ('Hasadan')"!** Seeing Muslims blessed with faith and unity made them jealous!
+
+### Question:
+**Why did some jealous people try to push Muslims back toward disbelief after Uhud?**
+**Answer:** Not because the truth was unclear—they already knew the truth, but poisonous envy in their hearts made them dislike seeing Muslims blessed with faith!
+
+---
+
+## Allah's Gentle Advice: Pardon AND Overlook ('Afw & Safh)!
+Think about how angry you might feel if someone mocked your sadness and tried to steal your faith!
+Yet look at the super noble character Allah taught the believers right then:
+**"So pardon ('Fa'foo') and gracefully overlook ('Wasfahoo') until Allah brings His command!"**
+
+Look at the awesome difference between those two words:
+- **'Afw (Pardon):** Choosing NOT to hit back or punish someone even when you could!
+- **Safh (Graceful Overlooking):** Wiping the hurt and anger completely out of your heart and moving on peacefully without holding a grudge!
+
+At that time, the Muslim community in Madinah was still young. Fighting petty arguments would have wasted their strength. Allah told them: *"Stay patient, keep a big heart, and build your strength—when the right moment comes, Allah will bring His victory and justice!"*
+
+### Question:
+**What is the difference between "'Afw" (pardon) and "Safh" (graceful overlooking)?**
+**Answer:** "'Afw" means forgiving and not taking revenge, while "Safh" means clearing the hurt out of your heart completely and moving forward with dignity!
+
+---
+
+## Trusting Allah's Perfect Timing
+The verse ends with strong hope:
+**"Truly, Allah has power over all things!"**
+No mean plot or jealous whisper can ever stop Allah's plan—and just a few years later, Allah blessed those patient believers with wonderful victory!
+
+[QUESTION: What caused those opponents to try turning Muslims away from faith even after knowing the truth? | ANSWER: Pure envy (Hasad) inside their hearts!]
+[QUESTION: What does "until Allah brings His command" mean? | ANSWER: To stay patient and forgiving until Allah decrees the right time for justice and victory!]
+
+---
+
+# Small Lesson
+Ayah 109 teaches us to be strong, patient, and big-hearted! When jealous people tease you or try to drag you down, don't waste energy fighting back with anger—forgive, keep a clean heart, and trust Allah's timing!
+
+### Ask Yourself:
+**When someone teases me or treats me unfairly, can I be strong enough to forgive, let go of the grudge, and trust Allah?**`
   },
   110: {
     arabic: 'وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ۚ وَمَا تُقَدِّمُوا لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ اللَّهِ ۗ إِنَّ اللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ',
@@ -300,44 +550,119 @@ The verse concludes with supreme reassurance: Allah holds absolute dominion over
       { arabic: 'تَعْمَلُونَ', transliteration: 'ta\'maloona', translationEn: 'you do', translationUr: 'تم کرتے ہو' },
       { arabic: 'بَصِيرٌ', transliteration: 'Baseerun', translationEn: 'is All-Seeing', translationUr: 'خوب دیکھ رہا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۰ — باطنی و مالی عبادات کی مضبوطی، اعمال کا ذخیرۂ آخرت اور بصیرتِ الٰہی
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۰
 
-۱. آیت ۱۰۹ سے منطقی ربط:
-پچھلی آیت (۱۰۹) میں کفار و یہود کی عداوت، حسد اور مسلمانوں کو دین سے برگشتہ کرنے کی ناپاک سازشوں کا تذکرہ تھا۔ انسان فطری طور پر دشمنوں کی سازشوں کو دیکھ کر پریشان یا انتقام میں اندھا ہو جاتا ہے۔
-اللہ تعالیٰ نے مسلمانوں کو اس کا بہترین روحانی اور عملی علاج تجویز فرمایا:
-"دشمنوں کی عداوتوں اور کینہ پروریوں میں الجھ کر اپنا وقت ضائع کرنے کے بجائے اپنے باطنی تعلق کو نماز کے ذریعے اللہ سے مضبوط کرو اور اپنے مالی تعلق کو زکوٰۃ کے ذریعے بندگانِ خدا کے ساتھ مستحکم کرو۔"
+### وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ۚ وَمَا تُقَدِّمُوا لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ اللَّهِ ۗ إِنَّ اللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ
 
-۲. نماز کے 'قیام' اور زکوٰۃ کی 'ادائیگی' کا قرآنی فلسفہ:
-- "أَقِيمُوا الصَّلَاةَ": قرآن نے محض نماز پڑھنے کا نہیں بلکہ نماز قائم کرنے کا حکم دیا ہے۔ اقامتِ صلوٰۃ کا مطلب ہے نماز کو اس کے تمام ظاہری ارکان (طہارت، تعدیلِ ارکان، باجماعت ادائیگی، وقت کی پابندی) اور باطنی شرائط (خشوع و خضوع، اخلاص، اور حضورِ قلب) کے ساتھ ادا کرنا۔
-- "آتُوا الزَّكَاةَ": زکوٰۃ کی بروقت اور خوش دلی سے ادائیگی مال کو پاک کرتی ہے، حرص و بخل کی گندگی کو دل سے نکالتی ہے، اور اسلامی معاشرے کے کمزور اور نادار افراد کو سہارا دیتی ہے۔
+**ترجمہ:**
+**“اور تم نماز قائم کرو اور زکوٰۃ ادا کرو؛ اور جو بھلائی بھی تم اپنی جانوں کے لیے (آخرت کے واسطے) آگے بھیجو گے، اسے اللہ کے ہاں محفوظ اور دگنا پاؤ گے؛ بے شک تم جو کچھ بھی کرتے ہو اللہ اسے خوب دیکھ رہا ہے۔”**
 
-۳. "وَمَا تُقَدِّمُوا لِأَنفُسِكُم مِّنْ خَيْرٍ" — حقیقی سرمایہ:
-انسان دنیا میں مال، جائیداد اور دولت جمع کرنے میں دن رات لگا رہتا ہے، حالانکہ موت کے ساتھ ہی یہ سب وارثوں کے حوالے ہو جاتا ہے۔
-صحیح بخاری میں حضرت عبداللہ بن مسعودؓ سے روایت ہے کہ رسول اللہ ﷺ نے صحابہ کرام سے پوچھا: "تم میں سے کون ہے جسے اپنے مال سے زیادہ اپنے وارث کا مال پیارا ہو؟" صحابہ نے عرض کیا: "یا رسول اللہ! ہم میں سے ہر ایک کو اپنا ہی مال پیارا ہے۔" آپ ﷺ نے ارشاد فرمایا: "تمہارا اصل مال تو وہ ہے جو تم نے نیکی کے راستے میں آگے بھیج دیا، اور جو تم پیچھے چھوڑ کر مرو گے وہ تمہارا نہیں بلکہ تمہارے وارثوں کا مال ہے۔"
-'مِنْ خَيْرٍ' میں ہر چھوٹی بڑی نیکی شامل ہے: نفلی صدقات، روزہ، ذکر و تلاوت، دکھی انسانوں کی مدد، والدین کی خدمت، اور حق کی تبلیغ۔ انسان جو نیکی بھی خلوص کے ساتھ آگے بھیجے گا، وہ اللہ کے ہاں کبھی ضائع نہیں ہوگی بلکہ کم از کم دس گنا سے لے کر سات سو گنا اور اس سے بھی بے حساب بڑھا کر واپس ملے گی۔
+---
 
-۴. "إِنَّ اللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ":
-اس میں اہلِ ایمان کے لیے تسلی اور بدکاروں کے لیے انتباہ ہے۔ اللہ تعالیٰ بندے کے ہر عمل، اس کی نیت کے اخلاص، اس کی خفیہ قربانیوں اور شب بیداریوں کو کھلی آنکھوں سے دیکھ رہا ہے۔ کسی کا ایک ذرہ برابر عمل بھی اللہ کے علم اور جزا سے باہر نہیں رہ سکتا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 110 - Fortification Through Spiritual & Financial Pillars, The True Asset of the Hereafter, & Divine Watchfulness
+## دشمنوں کے حسد کا بہترین علاج: نماز اور زکوٰۃ!
+آیت ۱۰۹ میں اللہ نے بتایا کہ کچھ حاسد لوگ آپ کو تنگ کریں گے، تو ان کو معاف کر دو۔ اب آیت ۱۱۰ میں اللہ تعالیٰ بتا رہا ہے کہ حاسدوں کی پروا کیے بغیر خود کو اندر سے مضبوط کیسے بنائیں!
+اللہ نے دو مضبوط ستون بتائے:
+**۱. وَأَقِيمُوا الصَّلَاةَ (نماز قائم کرو):** صرف جلدی جلدی ٹکریں مار لینا نہیں، بلکہ وقت پر، دل لگا کر، پیار اور دھیان سے نماز پڑھو تاکہ تمہارا **اللہ سے تعلق** پہاڑ کی طرح مضبوط ہو جائے!
+**۲. وَآتُوا الزَّكَاةَ (زکوٰۃ ادا کرو):** اللہ کی دی ہوئی نعمتوں اور پیسوں میں سے غریبوں اور ضرورت مندوں کی خوشی سے مدد کرو تاکہ **انسانوں کے ساتھ محبت** بڑھے اور دل سے کنجوسی نکل جائے!
 
-1. Logical Connection to Ayah 109:
-In the preceding verse, the Qur'an exposed the bitter envy and clandestine plots of adversaries seeking to drag believers back into disbelief. Human nature often succumbs to anxiety, obsessive retaliation, or counterproductive disputes when confronting hostile propaganda.
-The Almighty provides the ultimate spiritual and practical antidote:
-Instead of dissipating moral and physical energy on enemy hostilities, believers must anchor their vertical communion with the Creator through Salah (prayer) and fortify their horizontal social cohesion through Zakah (charity).
+### سوال:
+**دشمنوں کے حسد اور مشکل حالات میں اللہ نے مسلمانوں کو کون سے دو عظیم کام مضبوط کرنے کا حکم دیا؟**
+**جواب:** نماز کو اچھے طریقے سے قائم کرنا (تاکہ اللہ سے رشتہ مضبوط ہو) اور زکوٰۃ ادا کرنا (تاکہ غریبوں کی مدد ہو اور دل پاک ہو)!
 
-2. The Architecture of "Aqeemu as-Salah" & "Aatoo az-Zakah":
-- "Aqeemu as-Salah" (Establish Prayer): The Qur'an commands not merely ritual performance, but establishing prayer. Iqamah involves fulfilling both external criteria (physical purity, punctual congregation, perfected postures, tranquility) and internal conditions (mindful awe, sincere humility, and complete detachment from worldly distractions).
-- "Aatoo az-Zakah" (Pay the Prescribed Alms): Paying Zakah purges the human soul from the disease of avarice and greed, sanitizes wealth, and bridges socio-economic disparity within the Islamic fraternity.
+---
 
-3. The Reality of Forwarded Wealth: "Whatever Good You Put Forward":
-Humanity labors incessantly to amass physical fortunes, real estate, and financial assets, all of which are instantly forfeited at the moment of death.
-In Sahih al-Bukhari, the Prophet ﷺ posed a profound question to his companions: "Which of you loves the wealth of his heir more than his own wealth?" They replied: "O Messenger of Allah, there is none among us who does not love his own wealth more." The Prophet ﷺ explained: "Your true personal wealth is exclusively that which you have sent forward [in righteous deeds for Allah]; whatever you leave behind belongs to your heirs."
-The word "Min Khayr" (of good) encompasses every act of virtue: voluntary almsgiving, fasting, Qur'anic recitation, easing the burden of a debtor, or comforting an orphan. Nothing is lost; it is preserved in the divine treasury and multiplied from tenfold to seven hundredfold and beyond.
+## پیارے نبی ﷺ کا حیرت انگیز سوال: "تمہارا اصلی پیسہ کون سا ہے؟"
+آگے قرآن ایک ایسی سچی بات بتاتا ہے جو ہر کسی کی آنکھیں کھول دیتی ہے:
+**"وَمَا تُقَدِّمُوا لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ اللَّهِ"**
+یعنی: **"جو بھی نیکی اور بھلائی تم اپنے لیے آگے بھیج دو گے، اسے اللہ کے پاس بالکل محفوظ اور بڑھا ہوا پا لو گے!"**
 
-4. "Indeed, Allah is All-Seeing of Whatever You Do":
-A dual declaration of divine consolation and accountability. For the sincere believer, it guarantees that nocturnal tears, covert charity, and uncelebrated sacrifices are intimately witnessed by the Creator. For the hypocrite and the schemer, it serves as a chilling reminder that no transgression escapes the divine sight.`
+اس پر **صحیح بخاری** کا ایک بہت ہی دلچسپ واقعہ سنیے!
+ایک دن نبی کریم ﷺ نے صحابہ کرامؓ سے پوچھا:
+**"تم میں سے کس کو اپنے وارث کا مال اپنے مال سے زیادہ پیارا ہے؟"**
+صحابہؓ نے حیران ہو کر عرض کیا: "یا رسول اللہ! ہم میں سے ہر ایک کو تو اپنا ہی مال پیارا ہے!"
+تب پیارے نبی ﷺ نے مسکرا کر فرمایا:
+**"تمہارا اپنا اصلی مال تو صرف وہی ہے جو تم نے اللہ کے راستے میں صدقہ اور نیکی کر کے آگے بھیج دیا! اور جو تم بینک، تجوری یا گھر میں چھوڑ کر چلے جاؤ گے، وہ تو تمہارے وارثوں کا مال ہے!"**
+
+واہ! کتنی سچی مثال ہے!
+جیسے کوئی شخص کسی نئے خوبصورت ملک میں ہمیشہ کے لیے شفٹ ہو رہا ہو—تو وہ اپنا قیمتی خزانہ پرانے کرائے کے کمرے میں نہیں چھوڑتا، بلکہ پہلے ہی اپنے نئے گھر کے بینک اکاؤنٹ میں بھیج دیتا ہے!
+ہم جو بھی چھوٹی بڑی نیکی کرتے ہیں—مسکرا کر بات کرنا، ماں باپ کا کام کر دینا، کسی غریب کو کھانا کھلانا، یا قرآن پڑھنا—وہ سب اللہ کے بینک میں محفوظ ہو کر دس گنا سے سات سو گنا تک بڑھ کر جنت میں ہمارے استقبال کے لیے تیار رہتی ہے!
+
+### سوال:
+**پیارے نبی ﷺ نے صحیح بخاری کی حدیث میں ہمارا "اصلی مال" کس چیز کو قرار دیا ہے؟**
+**جواب:** صرف اس مال اور نیکی کو جو ہم اللہ کے راستے میں صدقہ اور اچھے کام کر کے آخرت کے لیے آگے بھیج دیتے ہیں!
+
+---
+
+## اللہ سب کچھ دیکھ رہا ہے!
+آیت کے آخر میں فرمایا:
+**"إِنَّ اللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ"** — **"بیشک تم جو کچھ کرتے ہو اللہ اسے خوب دیکھ رہا ہے!"**
+اگر آپ نے چپکے سے کسی غریب کی مدد کی، یا تنہائی میں دل سے دو رکعت نماز پڑھی، اور دنیا میں کسی نے نہیں دیکھا—تو خوش ہو جائیے! آپ کا اللہ سب کچھ دیکھ رہا ہے اور ایک چھوٹی سی نیکی کو بھی ضائع نہیں فرماتا!
+
+[سوال: نماز پڑھنے اور "نماز قائم کرنے" (أَقِيمُوا الصَّلَاةَ) میں کیا فرق ہے؟ | جواب: نماز قائم کرنے کا مطلب ہے نماز کو وقت کی پابندی، پاکیزگی، اطمینان اور دل کی توجہ (خشوع) کے ساتھ ادا کرنا!]
+[سوال: جب کوئی نیکی انسان اللہ کے پاس آگے بھیجتا ہے تو اس کا کیا بدلہ ملتا ہے؟ | جواب: وہ نیکی اللہ کے خزانے میں بالکل محفوظ رہتی ہے اور دس گنا سے سات سو گنا بلکہ بے حساب بڑھا کر واپس ملتی ہے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۰ ہمیں سکھاتی ہے کہ اپنی زندگی کے دو خزانے کبھی مت چھوڑو: وقت پر پیاری نماز، اور دوسروں کی مدد و صدقہ! یاد رکھو، ہر چھوٹی نیکی جو تم آج کرتے ہو، وہ تمہارے جنت کے گھر کو خوبصورت بنا رہی ہے، اور اللہ ہر نیکی کو مسکرا کر دیکھ رہا ہے!
+
+### اپنے آپ سے پوچھیے:
+**آج میں نے اپنی نماز کے علاوہ ایسی کون سی ایک نیکی یا صدقہ آگے بھیجا ہے جسے کل اللہ کے پاس دیکھ کر مجھے بے حد خوشی ہو؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 110
+
+### وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ۚ وَمَا تُقَدِّمُوا لِأَنفُسِكُم مِّنْ خَيْرٍ تَجِدُوهُ عِندَ اللَّهِ ۗ إِنَّ اللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌ
+
+**Meaning:**
+**“And establish the prayer and give Zakah (charity). And whatever good you send ahead for yourselves, you will find it saved with Allah! Truly, Allah sees everything you do.”**
+
+---
+
+## The Best Cure Against Jealous Haters: Prayer & Charity!
+In Ayah 109, Allah told believers to stay patient and forgive jealous people. Now in Ayah 110, Allah gives the secret to staying strong inside: don't waste time fighting haters—instead, build TWO strong pillars!
+1. **Establish Salah ('Aqeemu as-Salah'):** Don't rush through prayer carelessly! Pray on time, calmly, and with full heart—so your connection with **Allah** stays super strong!
+2. **Give Zakah ('Aatoo az-Zakah'):** Happily share some of what Allah gave you with people in need—so your connection with **people** fills with kindness and your heart stays free from greed!
+
+### Question:
+**What two pillars did Allah tell believers to hold onto while staying patient with opponents?**
+**Answer:** Establishing regular, heartfelt prayer (Salah) and giving regular charity to help others (Zakah)!
+
+---
+
+## Prophet Muhammad's Amazing Riddle: "Which Money Is Really Yours?"
+Look at the next golden promise:
+**"Whatever good you send ahead for yourselves, you will find it right there with Allah!"**
+
+Here is a wonderful, true story from **Sahih al-Bukhari** that explains this!
+One day, Prophet Muhammad asked his Companions a fun riddle:
+*"Which one of you loves the money of your heirs MORE than your own money?"*
+The Companions looked surprised and said: *"O Messenger of Allah! Every single one of us loves our own money more!"*
+Then the Prophet smiled and taught them something unforgettable:
+**"Your OWN real money is ONLY what you already gave away in charity and sent ahead for Allah! Whatever you leave behind in your house belongs to your heirs!"**
+
+Think about that! Suppose you are moving to a wonderful forever home in a new country. Do you leave all your gold in a rented hotel room you're about to check out of—or do you send it ahead to your new forever home?
+Every single good deed you do today—praying sincerely, helping your parents, sharing lunch, smiling kindly, or giving charity—is safely stored in Allah's bank and multiplied **10 times, 700 times, or even more** waiting for you in Paradise!
+
+### Question:
+**In the Prophet's famous riddle, what did he say is a person's "true wealth"?**
+**Answer:** Only the charity and good deeds we send ahead for the Next Life—because everything we leave behind goes to others!
+
+---
+
+## Allah Sees Every Quiet Kindness!
+The verse closes with a warm promise:
+**"Truly, Allah sees everything you do!"**
+Even if you help someone secretly when nobody is looking, or pray carefully when everyone else is asleep, Allah sees every tiny bit of goodness—and not even an atom of good will ever be lost!
+
+[QUESTION: What does "establishing prayer" mean compared to just rushing through it? | ANSWER: Praying on time with cleanliness, calm movements, and a focused, loving heart!]
+[QUESTION: What happens to the good deeds we "send ahead for ourselves"? | ANSWER: Allah keeps every single one safe and multiplies its reward many times over when we meet Him!]
+
+---
+
+# Small Lesson
+Ayah 110 teaches us to send treasures ahead every single day! Pray your prayers with love, share kindness and charity whenever you can, and remember that Allah is smilingly watching every good deed you do—even the tiny secret ones!
+
+### Ask Yourself:
+**What good deed or act of kindness did I send ahead today that will make me smile when I find it with Allah?**`
   },
   111: {
     arabic: 'وَقَالُوا لَن يَدْخُلَ الْجَنَّةَ إِلَّا مَن كَانَ هُودًا أَوْ نَصَارَىٰ ۗ تِلْكَ أَمَانِيُّهُمْ ۗ قُلْ هَاتُوا بُرْهَانَكُمْ إِن كُنتُمْ صَادِقِينَ',
@@ -362,41 +687,114 @@ A dual declaration of divine consolation and accountability. For the sincere bel
       { arabic: 'كُنتُمْ', transliteration: 'kuntum', translationEn: 'you are', translationUr: 'تم ہو' },
       { arabic: 'صَادِقِينَ', transliteration: 'sadiqeen', translationEn: 'truthful', translationUr: 'سچے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۱ — جنت پر اجارہ داری کے جھوٹے دعوے، آرزوؤں کی حقیقت اور برہان کا مطالبہ
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۱
 
-۱. شانِ نزول اور نسلی اجارہ داری:
-یہودی کہتے تھے کہ جنت صرف یہودیوں کا موروثی حق ہے، اور عیسائی کہتے تھے کہ نجات صرف عیسائیت کے ماننے والوں کا حصہ ہے۔
-ان دونوں فرقوں نے نجات اور جنت کو اخلاق، ایمان اور اعمالِ صالحہ سے کاٹ کر محض اپنی نسلی اور گروہی شناخت کے ساتھ وابستہ کر لیا تھا۔
-قرآن مجید نے ان دونوں کے دعوؤں کو نقل کر کے ایک ہی جملے میں ان کی حقیقت کھول دی: "تِلْكَ أَمَانِيُّهُمْ"۔
+### وَقَالُوا لَن يَدْخُلَ الْجَنَّةَ إِلَّا مَن كَانَ هُودًا أَوْ نَصَارَىٰ ۗ تِلْكَ أَمَانِيُّهُمْ ۗ قُلْ هَاتُوا بُرْهَانَكُمْ إِن كُنتُمْ صَادِقِينَ
 
-۲. لفظ 'أَمَانِيُّ' کا لطیف تفسیری مفہوم:
-'امانی' جمع ہے 'امنیہ' کی، جس کے معنی ایسی خواہش، جھوٹی تمنا اور خیالی پلاؤ کے ہیں جس کے پیچھے کوئی حقیقت، دلیل یا عمل موجود نہ ہو۔
-مفتی محمد شفیعؒ فرماتے ہیں کہ دنیا میں کسی چیز کی آرزو کرنا اور ہے، اور اس کے لیے محنت کر کے عملی اسباب اختیار کرنا اور ہے۔ جو شخص محنت کے بغیر صرف خیالی تمناؤں پر تکیہ کرے وہ احمق ہے۔
-رسول اللہ ﷺ نے ارشاد فرمایا: "عقلمند وہ ہے جو اپنے نفس کا محاسبہ کرے اور موت کے بعد کی زندگی کے لیے عمل کرے؛ اور نادان و بے وقوف وہ ہے جو اپنے نفس کی خواہشات کے پیچھے چلے اور پھر اللہ سے رحمت اور بخشش کی جھوٹی امیدیں باندھے۔" (جامع ترمذی)۔
+**ترجمہ:**
+**“اور وہ (یہود و نصاریٰ) کہتے ہیں کہ جنت میں ہرگز کوئی داخل نہیں ہوگا سوائے اس شخص کے جو یہودی ہو یا عیسائی؛ یہ ان کی محض جھوٹی اور بے بنیاد آرزوئیں ہیں! آپ فرما دیجیے: اگر تم (اپنے اس دعوے میں) سچے ہو تو اپنی کوئی ٹھوس دلیل پیش کرو!”**
 
-۳. "قُلْ هَاتُوا بُرْهَانَكُمْ إِن كُنتُمْ صَادِقِينَ":
-عربی میں 'برہان' اس روشن اور ناقابلِ تردید دلیل کو کہتے ہیں جو حق کو سورج کی طرح واضح کر دے۔
-اسلام نے پوری دنیا کے سامنے یہ سنہری علمی اصول رکھا کہ عقائد اور دعوے محض خاندانی نسبت، نعروں اور زبانی دعوؤں سے ثابت نہیں ہوتے؛ ان کے لیے آسمانی وحی اور ٹھوس عقلی و نقلی دلیل درکار ہے۔
-اللہ تعالیٰ نے نبی کریم ﷺ سے فرمایا کہ ان سے پوچھئے کہ کیا تورات یا انجیل میں کہیں اللہ نے یہ لکھا ہے کہ جنت صرف تمہاری نسل کا حق ہے خواہ تم کتنے ہی شرک اور گناہ کرو؟ اگر نہیں، تو پھر تمہارے اس دعوے کی کیا حیثیت ہے؟`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 111 - Refutation of Sectarian Monopolies on Salvation, The Delusion of "Wishful Thinking," & The Epistemology of Proof
+---
 
-1. Occasion of Revelation & Tribal Exceptionalism:
-Both the Jewish rabbis and the Christian clergy had developed an exclusivist dogma regarding eternal salvation:
-The Jews declared that entry into Paradise was racially reserved for descendants of Israel; the Christians claimed that salvation belonged exclusively to those professing baptism and church dogma.
-Both communities severed the connection between salvation and moral virtue, substituting hereditary identity and sectarian affiliation for faith and righteousness.
-The Qur'an shatters this conceit with a swift diagnosis: "Tilka A牢aniyyuhum" (Those are merely their baseless fantasies).
+## خالی خیالی پلاؤ بمقابلہ محنت اور دلیل!
+ذرا سوچیے! اس آیت میں کتنے بڑے تکبر کی کہانی بیان ہو رہی ہے!
+مدینہ کے یہودی کہتے تھے: "جنت میں صرف یہودی جائیں گے، باقی سب باہر رہیں گے!"
+اور عیسائی کہتے تھے: "جنت میں صرف عیسائی جائیں گے، کسی اور کو داخلہ نہیں ملے گا!"
+یعنی دونوں نے جنت کو سچے ایمان اور اچھے کاموں کی بجائے صرف اپنے خاندان اور گروہ کی جاگیر سمجھ لیا تھا!
 
-2. Semantic Analysis of "A牢aniyy" (Wishful Fantasies):
-'A牢aniyy' is the plural of 'U牢niyyah', denoting an unfounded daydream or delusional longing detached from both rational evidence and practical striving.
-Grand Mufti Muhammad Shafi explains: In Islam, genuine hope (Raja') must be grounded in righteous exertion. Sincere hope is like a farmer who tills the soil, sows the seed, irrigates the crop, and then relies upon Allah's grace for rain. He who sits idle upon barren ground expecting a harvest is a fool indulging in 'Umniyyah'.
-The Prophet ﷺ warned: "The truly wise person is he who subdues his lower desires and works for what comes after death; and the helpless fool is he who surrenders to his passions and yet entertains wishful assumptions about Allah's pardon." (Jami' at-Tirmidhi).
+اللہ تعالیٰ نے ان کی اس ساری کہانی کو صرف دو لفظوں میں رد کر دیا:
+**"تِلْكَ أَمَانِيُّهُمْ"** — یعنی: **"یہ سب ان کے محض جھوٹے خیالی پلاؤ ہیں!"**
 
-3. The Golden Qur'anic Epistemic Standard: "Produce Your Proof":
-'Burhan' in classical Arabic denotes an irrefutable, definitive, luminescent proof that leaves no room for ambiguity.
-Islam presents a universal intellectual challenge: Religious dogmas cannot rest on tribal folklore, cultural legacy, or unverified slogans. Truth demands divine scriptural authority and coherent intellect.
-The Almighty commands the Prophet ﷺ to interrogate them: Where in the revealed Torah or Gospel has Allah promised Paradise purely based on ethnic descent, irrespective of belief and deed? Lacking divine testimony, their claims are hollow fabrications.`
+ایک بہت ہی دلچسپ مثال سے سمجھیے!
+فرض کریں ایک سست کسان سارا سال کھیت میں ایک بیج بھی نہ بوئے، نہ پانی دے، بس گھر کے صوفے پر بیٹھ کر چائے پیتے ہوئے شیخی بگھارے:
+"اس سال سب سے بہترین فصل کا انعام صرف مجھے ملے گا، کیونکہ میرے دادا بہت بڑے کسان تھے!"
+یا ایک طالب علم سارا سال کتاب کھولے بغیر کہے: "میں تو بغیر پڑھے ہی ۱۰۰ فیصد نمبر لوں گا!"
+کیسی بے وقوفی ہوگی نا؟
+بالکل یہی بات پیارے نبی ﷺ نے فرمائی:
+**"عقلمند وہ ہے جو اپنے نفس پر قابو رکھے اور موت کے بعد کی زندگی کے لیے اچھے اعمال کرے؛ اور نادان وہ ہے جو خواہشوں کے پیچھے بھاگتا رہے اور پھر بغیر عمل کے اللہ سے جھوٹی امیدیں باندھ لے!"**
+
+### سوال:
+**قرآن نے جنت پر قبضے کے دعووں کو "تِلْكَ أَمَانِيُّهُمْ" (خیالی آرزوئیں) کیوں فرمایا؟**
+**جواب:** کیونکہ بغیر سچے ایمان، بغیر اچھے اعمال اور بغیر کسی آسمانی دلیل کے خود کو جنت کا ٹھیکیدار سمجھ لینا محض بے بنیاد خیالی پلاؤ ہے!
+
+---
+
+## اسلام کا سنہری اصول: "ہَاتُوا بُرْهَانَكُمْ!" (دلیل لے آؤ!)
+پھر اللہ نے نبی کریم ﷺ سے فرمایا کہ ان سے صرف ایک سیدھا سوال پوچھو:
+**"قُلْ هَاتُوا بُرْهَانَكُمْ إِن كُنتُمْ صَادِقِينَ"**
+یعنی: **"ان سے کہو: اگر تم سچے ہو تو اپنی کتاب (تورات یا انجیل) سے کوئی مضبوط اور کھلی دلیل دکھاؤ!"**
+کیا اللہ نے کبھی کسی کتاب میں لکھا کہ "تم چاہے جتنے برے کام کرو، بس فلاں نام ہونے کی وجہ سے تم ہی جنت میں جاؤ گے"؟
+ہرگز نہیں! جنت کسی کے نام یا قبیلے کی میراث نہیں، بلکہ ایمان، سچائی اور نیکی کی میراث ہے!
+
+### سوال:
+**آیت میں لفظ "بُرْهَان" (دلیل) مانگنے سے ہمیں دین کا کون سا عظیم اصول ملتا ہے؟**
+**جواب:** یہ کہ مذہب اور سچائی کے معاملے میں خالی نعروں یا جھوٹی تمناؤں سے کام نہیں چلتا، بلکہ مضبوط اور سچی دلیل (وحی اور عقل) کی ضرورت ہوتی ہے!
+
+---
+
+[سوال: یہود اور نصاریٰ کا جنت کے بارے میں کیا غلط دعویٰ تھا؟ | جواب: یہودی کہتے تھے جنت صرف ہمارے لیے ہے اور عیسائی کہتے تھے جنت صرف ہمارے لیے ہے!]
+[سوال: سچی امید (رجاء) اور جھوٹی آرزو (امنیہ) میں کیا فرق ہے؟ | جواب: سچی امید کے ساتھ انسان محنت اور نیکی کرتا ہے، جبکہ جھوٹی آرزو صرف بغیر محنت کے خیالی پلاؤ پکانے کا نام ہے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۱ ہمیں سکھاتی ہے کہ کبھی صرف نام کے مسلمان ہونے پر گھمنڈ مت کرو اور نہ بغیر محنت کے خیالی پلاؤ پکاؤ! اگر ہم جنت میں جانا چاہتے ہیں، تو روزانہ سچے دل سے نماز، سچائی، ماں باپ کی خدمت اور اچھے اخلاق کے بیج بوئیں!
+
+### اپنے آپ سے پوچھیے:
+**کیا میں صرف جنت کی آرزوئیں کرتا ہوں، یا واقعی اچھے اعمال کر کے جنت کی تیاری بھی کر رہا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 111
+
+### وَقَالُوا لَن يَدْخُلَ الْجَنَّةَ إِلَّا مَن كَانَ هُودًا أَوْ نَصَارَىٰ ۗ تِلْكَ أَمَانِيُّهُمْ ۗ قُلْ هَاتُوا بُرْهَانَكُمْ إِن كُنتُمْ صَادِقِينَ
+
+**Meaning:**
+**“And they say: 'No one will ever enter Paradise unless he is a Jew or a Christian!' Those are merely their wishful daydreams! Say to them: 'Bring your clear proof, if you are telling the truth!'”**
+
+---
+
+## Empty Daydreams vs. Hard Work!
+Look at the funny rivalry going on here:
+One group boasted: *"Nobody goes to Heaven except Jews!"*
+The other group boasted: *"No way! Nobody goes to Heaven except Christians!"*
+Both groups forgot about faith and good deeds, and acted like Paradise was a private club reserved only for their group name!
+
+Allah summed up their proud boasts in just two words:
+**"Those are only their wishful daydreams ('Amani')!"**
+
+Think about this fun example!
+Imagine a lazy farmer who never plows the field, never plants a single seed, and never waters the soil—he just sits on his couch eating snacks and bragging: *"I'm going to win the Best Harvest Trophy because of my family name!"*
+Or imagine a student who never opens a textbook yet says: *"I'm getting 100% just because I wear this school jacket!"*
+How silly is that?!
+Prophet Muhammad taught us a golden saying:
+**"The smart person controls his desires and works for what comes after death; and the foolish person chases his wishes and then makes up empty daydreams about Allah!"**
+
+### Question:
+**Why did Allah call their claims about owning Paradise "wishful daydreams" ('Amani')?**
+**Answer:** Because expecting Paradise solely for a group label—without sincere faith, good deeds, or proof from Allah—is just empty daydreaming!
+
+---
+
+## Islam's Golden Rule: "Bring Your Proof!"
+Then Allah gave Prophet Muhammad a super smart question to ask them:
+**"Bring your clear proof ('Burhan'), if you are telling the truth!"**
+In Arabic, **"Burhan"** means bright, solid proof that shines like daylight! Did Allah ever write in the Torah or Gospel: *"No matter how wicked you act, you get a free pass to Heaven just for your family name"*?
+Of course not! Paradise isn't won by slogans—it needs true faith, honest deeds, and real proof!
+
+### Question:
+**What smart lesson do we learn from the challenge "Bring your proof"?**
+**Answer:** Truth is never proven by loud slogans or proud wishes—it must be backed by real, clear proof and honest actions!
+
+---
+
+[QUESTION: What unfair claim did those two groups make about Paradise? | ANSWER: Each group claimed that Paradise belonged ONLY to their own people and nobody else could enter!]
+[QUESTION: What is the difference between real hope and empty daydreaming? | ANSWER: Real hope works hard and plants good deeds like a careful farmer, while empty daydreaming sits idle and expects a trophy!]
+
+---
+
+# Small Lesson
+Ayah 111 teaches us never to brag about labels or expect big rewards without effort! If we hope for Allah's Paradise, let's work happily every day—praying with love, speaking truth, and helping others!
+
+### Ask Yourself:
+**Am I working kindly toward Paradise every day, or just hoping for rewards without trying?**`
   },
   112: {
     arabic: 'بَلَىٰ مَنْ أَسْلَمَ وَجْهَهُ لِلَّهِ وَهُوَ مُحْسِنٌ فَلَهُ أَجْرُهُ عِندَ رَبِّهِ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ',
@@ -418,50 +816,104 @@ The Almighty commands the Prophet ﷺ to interrogate them: Where in the revealed
       { arabic: 'وَلَا هُمْ', transliteration: 'wa la hum', translationEn: 'and nor will they', translationUr: 'اور نہ وہ' },
       { arabic: 'يَحْزَنُونَ', transliteration: 'yahzanoon', translationEn: 'grieve', translationUr: 'غمگین ہوں گے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۲ — نجات کا آفاقی قانون، اخلاص و اتباعِ سنت کے دو ستون اور ابدی امن کی بشارت
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۲
 
-۱. لفظ 'بَلَىٰ' سے نجات کے غلط معیار کا بطلان:
-عربی لغت میں کلمۂ 'بَلَىٰ' پچھلے کلام میں کیے گئے منفی دعوے کو توڑ کر مثبت حقیقت کو قائم کرنے کے لیے آتا ہے۔ یعنی یہود و نصاریٰ کا یہ دعویٰ کہ فلاں قوم ہی جنتی ہے بالکل باطل ہے۔
-اللہ تعالیٰ نے واضح فرما دیا کہ نجات کسی خاص قوم، نسل، رنگ، زبان یا جغرافیے کی جاگیر نہیں ہے، بلکہ اس کا ایک عالمگیر اور اٹل قانون ہے جو دو شرائط پر مشتمل ہے۔
+### بَلَىٰ مَنْ أَسْلَمَ وَجْهَهُ لِلَّهِ وَهُوَ مُحْسِنٌ فَلَهُ أَجْرُهُ عِندَ رَبِّهِ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ
 
-۲. قبولیتِ اعمال اور نجات کے دو ناگزیر ارکان:
-مفتی محمد شفیعؒ فرماتے ہیں کہ قرآن نے اس آیت میں نجات کے دو بنیادی ستون بیان فرمائے ہیں:
-۱. باطنی اخلاص ("أَسْلَمَ وَجْهَهُ لِلَّهِ"):
-'وجہ' چہرے کو کہتے ہیں جو انسان کے پورے جسم کا خلاصہ اور اس کے جذبات کا مظہر ہے۔ چہرے کو اللہ کے آگے جھکانے کا مطلب ہے کہ انسان اپنا تن، من، ارادہ، عقل اور پوری زندگی بغیر کسی چون و چرا کے اللہ تعالیٰ کے سپرد کر دے۔ یعنی عقیدہ خالص توحید پر مبنی ہو، کوئی شرک، نفاق، ریاکاری یا دکھاوا نہ ہو۔
-۲. ظاہری عمل کی درستی ("وَهُوَ مُحْسِنٌ"):
-'محسن' وہ ہے جس کا عمل نیک ہو اور وہ شریعت کے احکام کو کمال درجے کی خوبصورتی اور رسول اللہ ﷺ کی سنت کے مطابق ادا کرے۔
-جلیل القدر امام فضیل بن عیاضؒ نے فرمایا:
-"اللہ تعالیٰ کے ہاں کوئی عمل اس وقت تک قبول نہیں ہوتا جب تک وہ 'خالص' اور 'صواب' نہ ہو۔ خالص وہ ہے جو صرف اللہ کی رضا کے لیے ہو، اور صواب وہ ہے جو رسول اللہ ﷺ کی سنت کے عین مطابق ہو۔ اگر عمل میں اخلاص ہو مگر سنت کے مطابق نہ ہو تو مردود ہے؛ اور اگر بظاہر سنت کے مطابق ہو مگر اخلاص نہ ہو تب بھی مردود ہے۔"
+**ترجمہ:**
+**“کیوں نہیں! بلکہ جس کسی نے بھی اپنا چہرہ (اپنے پورے وجود کو) اللہ کے آگے جھکا دیا (خالص اس کا فرماں بردار بن گیا) اور وہ نیکوکار بھی ہو، تو اس کے لیے اس کا اجر اس کے رب کے پاس محفوظ ہے، اور ایسے لوگوں پر نہ کوئی خوف ہوگا اور نہ وہ رنجیدہ و غمگین ہوں گے۔”**
 
-۳. ابدی اجر اور خوف و حزن سے نجات:
-"فَلَهُ أَجْرُهُ عِندَ رَبِّهِ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ":
-جو انسان ان دو شرائط (اخلاص اور اتباعِ سنت) کو پورا کرے گا:
-- اس کا پورا پورا اجر اس کے رب کے پاس ہمیشہ کے لیے محفوظ ہے۔
-- "وَلَا خَوْفٌ عَلَيْهِمْ": مستقبل کے کسی خطرے، یعنی موت کی سکرات، قبر کی وحشت، قیامت کی ہولناکی اور جہنم کے عذاب کا انہیں کوئی خوف نہیں ہوگا۔
-- "وَلَا هُمْ يَحْزَنُونَ": ماضی میں دنیا سے چھوٹ جانے والی چیزوں، مال، اولاد یا رشتہ داروں کا انہیں کوئی صدمہ اور غم نہیں ہوگا کیونکہ جنت کی لازوال نعمتیں ان کے سامنے ہوں گی۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 112 - The Universal Charter of Salvation: Inward Sincerity, Prophetic Conformity, & Eternal Tranquility
+---
 
-1. Shattering Ethno-Religious Monopolies With "Bala":
-In classical Arabic grammar, the particle 'Bala' (Yes, on the contrary!) forcefully overturns a preceding negative claim. The narrow theological claims of the Jews and Christians—that salvation is restricted to their respective lineages—are decisively nullified.
-Salvation is governed by an immutable divine meritocracy rooted not in bloodlines or tribal labels, but in two indispensable spiritual pillars.
+## جنت کا اصل دروازہ کس کے لیے کھلا ہے؟
+آیت ۱۱۱ میں انہوں نے دعویٰ کیا تھا کہ جنت صرف ہمارے قبیلے کے لیے ہے۔
+اب آیت ۱۱۲ میں اللہ تعالیٰ **"بَلَىٰ" (کیوں نہیں!)** کہہ کر ان کا غلط دعویٰ توڑ دیتا ہے اور جنت کا اصلی، عالمگیر قانون بتاتا ہے—جو دنیا کے ہر رنگ، ہر نسل اور ہر زبان بولنے والے انسان کے لیے برابر ہے!
 
-2. The Two Non-Negotiable Pillars of Divine Acceptance:
-Grand Mufti Muhammad Shafi identifies the twin prerequisites for divine acceptance encapsulated in this verse:
-1. Complete Inward Submission ("Aslama Wajhahu Lillah"):
-The 'face' (Wajh) represents the crown of the human persona, the seat of dignity, perception, and intent. To surrender one's face to Allah signifies the absolute submission of intellect, volition, and soul exclusively to the Sovereign Creator. This demands pristine Tawhid (monotheism) completely cleansed of polytheism (Shirk), hypocrisy (Nifaq), and ostentation (Riya').
-2. Outward Prophetic Excellence ("Wa Huwa Muhsin"):
-'Ihsan' in actions means executing deeds with conscientious beauty, devotion, and strict conformity to the Sunnah of the Prophet Muhammad ﷺ.
-The celebrated scholar Al-Fudayl ibn 'Iyad commented:
-"A deed is not accepted until it is both sincere (Khalis) and correct (Sawab). Sincere means it is done exclusively for Allah; correct means it is executed in exact accord with the Prophetic Sunnah. If it is sincere but not according to the Sunnah, it is rejected; if it is according to the Sunnah but not sincere, it is rejected."
+جنت میں جانے اور ہر نیکی کے قبول ہونے کی **دو پیاری شرطیں** ہیں:
+**۱. أَسْلَمَ وَجْهَهُ لِلَّهِ (اپنا پورا وجود اللہ کے حوالے کر دینا):**
+چہرہ انسان کی عزت اور پہچان ہوتا ہے۔ اپنا چہرہ اللہ کے سامنے جھکانے کا مطلب ہے کہ دل میں کوئی دکھاوا یا شرک نہ ہو، بلکہ انسان سچے دل سے صرف ایک اللہ کا فرمانبردار بن جائے!
+**۲. وَهُوَ مُحْسِنٌ (اور وہ اچھے کام خوبصورتی سے کرنے والا ہو):**
+نیک کام صرف اپنی مرضی سے نہ کرے، بلکہ پیارے نبی حضرت محمد ﷺ کے بتائے ہوئے خوبصورت طریقے (سنت) کے مطابق اخلاص اور محبت سے کرے!
 
-3. The Celestial Reward: Freedom from Dread and Grief:
-"He will have his reward with his Lord, and no fear will there be concerning them, nor will they grieve":
-The soul that realizes sincere submission and prophetic conformity receives a three-tiered divine promise:
-- Divine Custody of Reward: Preserved safely with "Rabbih" (his Lord and Sustainer), multiplied beyond human imagination.
-- Immunity from Dread ("La Khawfun 'Alayhim"): Complete security against future perils—the throes of death, the trial of the grave, the terror of the Day of Resurrection, and the fires of Hell.
-- Immunity from Grief ("Wa La Hum Yahzanoon"): Complete eradication of sorrow over worldly fortunes left behind, as the eternal splendors of Paradise eclipse every temporal sacrifice.`
+مشہور بزرگ **حضرت فضیل بن عیاضؒ** نے ان دونوں شرطوں کو ایک بہت خوبصورت مثال سے سمجھایا:
+فرمایا: **"کوئی عمل اس وقت تک قبول نہیں ہوتا جب تک وہ 'خالص' (صرف اللہ کے لیے) اور 'صواب' (نبی ﷺ کے طریقے کے مطابق) نہ ہو!"**
+جیسے کوئی پرندہ ایک پر سے نہیں اڑ سکتا، یا کوئی بہترین کھانا خالص نیت اور صحیح ترکیب دونوں کے بغیر نہیں بنتا—ایسے ہی نیکی کے لیے **سچی نیت** اور **صحیح طریقہ** دونوں ضروری ہیں!
+
+### سوال:
+**اللہ تعالیٰ کے ہاں کسی عمل کے قبول ہونے اور نجات پانے کی دو بنیادی شرائط کیا ہیں؟**
+**جواب:** پہلی شرط "اخلاص" (اپنے آپ کو صرف اللہ کے سپرد کر دینا)، اور دوسری شرط "احسان" (نبی ﷺ کے صحیح طریقے کے مطابق خوبصورت نیکی کرنا)!
+
+---
+
+## تین حیرت انگیز خوشخبریاں!
+جو شخص یہ دو کام کرتا ہے، اللہ اسے تین ایسی نعمتیں دیتا ہے جن کی خواہش ہر دل میں ہوتی ہے:
+**۱. فَلَهُ أَجْرُهُ عِندَ رَبِّهِ:** اس کا انعام خود اس کے پیارے رب کے پاس بالکل محفوظ اور بڑھا چڑھا کر تیار ہے!
+**۲. وَلَا خَوْفٌ عَلَيْهِمْ (نہ کوئی خوف ہوگا):** آنے والی زندگی—قبر، قیامت اور حساب کتاب—کا کوئی ڈر ان پر نہیں ہوگا!
+**۳. وَلَا هُمْ يَحْزَنُونَ (نہ وہ غمگین ہوں گے):** دنیا میں جو چیزیں پیچھے رہ گئیں یا جو مشکلات آئیں، جنت کی خوشیوں کو دیکھ کر ان کا کوئی غم باقی نہیں رہے گا!
+
+### سوال:
+**"لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ" میں "خوف" اور "حزن" (غم) کا کیا فرق ہے؟**
+**جواب:** "خوف" آنے والے کل کے خطرے سے ہوتا ہے اور "حزن" (غم) گزرے ہوئے کل کے نقصان پر ہوتا ہے—جنتی لوگ مستقبل کے خوف اور ماضی کے غم دونوں سے بالکل آزاد ہوں گے!
+
+---
+
+[سوال: کیا جنت کسی ایک نسل، ملک یا زبان کے لوگوں کے لیے مخصوص ہے؟ | جواب: ہرگز نہیں! جو بھی سچے دل سے اللہ کا فرمانبردار ہو کر اچھے عمل کرے گا، اللہ کے ہاں اس کا اجر محفوظ ہے!]
+[سوال: حضرت فضیل بن عیاضؒ نے عمل کے قبول ہونے کی کون سی دو علامتیں بتائیں؟ | جواب: عمل کا "خالص" ہونا (صرف اللہ کی رضا کے لیے) اور "صواب" ہونا (پیارے نبی ﷺ کی سنت کے مطابق)!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۲ ہمیں جنت کی دو سنہری چابیاں دیتی ہے: پہلی چابی ہے **"سچی نیت"** (ہر کام صرف اللہ کو خوش کرنے کے لیے کرنا)، اور دوسری چابی ہے **"اچھا عمل"** (نبی ﷺ کے پیارے طریقے پر چلنا)! یہ دو چابیاں جس کے پاس ہوں، وہ کبھی نہ ڈرتا ہے اور نہ اداس ہوتا ہے!
+
+### اپنے آپ سے پوچھیے:
+**کیا میں جب کوئی نیکی (جیسے نماز، صدقہ یا مدد) کرتا ہوں، تو صرف اللہ کی خوشی کے لیے اور صحیح طریقے سے کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 112
+
+### بَلَىٰ مَنْ أَسْلَمَ وَجْهَهُ لِلَّهِ وَهُوَ مُحْسِنٌ فَلَهُ أَجْرُهُ عِندَ رَبِّهِ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ
+
+**Meaning:**
+**“Yes, indeed! Whoever submits his face (his whole self) sincerely to Allah while doing good with excellence will have his reward safely with his Lord—and there will be no fear on them, nor will they ever feel sad!”**
+
+---
+
+## Who Actually Gets the Key to Paradise?
+In Ayah 111, people bragged that only their group owned Paradise.
+Here in Ayah 112, Allah starts with a strong **"Bala!" ("Yes, indeed!")**—meaning Paradise is open to ANYONE from ANY country, language, or family who brings **two golden keys**:
+
+1. **Sincere Surrender ('Aslama wajhahu lillah'):** Your "face" represents your whole heart, mind, and honor! Turning your whole self toward Allah means loving and obeying Him sincerely—without showing off or worshipping anything else!
+2. **Doing Good With Excellence ('Wa huwa muhsin'):** Doing kind, honest deeds the right way—following the beautiful example (Sunnah) of Prophet Muhammad!
+
+Think of a bird trying to fly! Can a bird fly with just one wing? No!
+A great early teacher, **Al-Fudayl ibn 'Iyad**, explained this beautifully: *"A good deed is only accepted when it has BOTH qualities: it must be **sincere** (done ONLY to please Allah) and **correct** (done the way the Prophet taught)!"*
+
+### Question:
+**What are the two keys needed for any deed to be accepted and rewarded by Allah?**
+**Answer:** Sincerity (submitting your whole heart only to Allah) and excellence (doing good deeds in the right way taught by the Prophet)!
+
+---
+
+## Three Amazing Promises From Allah!
+Anyone who holds those two keys gets three wonderful promises:
+1. **Your Reward Is Safe With Your Lord:** Not with a careless bank that can lose it, but safely kept and multiplied by your loving Creator!
+2. **No Fear ('La khawfun alayhim'):** Zero fear about what is coming next—not the grave, not Judgment Day, not anything ahead!
+3. **No Sadness ('Wa la hum yahzanoon'):** Zero sadness about anything hard that happened in the past or anything left behind in this world, because Paradise brings pure joy!
+
+### Question:
+**What is the difference between having "no fear" and having "no sadness"?**
+**Answer:** Fear is worrying about the future, while sadness is hurting over the past—true believers will be completely free from both worries!
+
+---
+
+[QUESTION: Does Paradise belong to one race or nation? | ANSWER: Not at all! Allah welcomes anyone from any background who submits sincerely to Him and does good deeds!]
+[QUESTION: According to Al-Fudayl ibn 'Iyad, why do deeds need both sincerity and the right way? | ANSWER: Because a deed done for show isn't accepted, and a deed done the wrong way isn't accepted—just like a bird needs two wings to fly!]
+
+---
+
+# Small Lesson
+Ayah 112 hands us the two keys to happiness forever: **a pure heart for Allah alone**, and **kind, careful good deeds following Prophet Muhammad's example!** Hold both keys tight, and you never need to be scared or sad!
+
+### Ask Yourself:
+**When I do something good today, am I doing it purely to make Allah happy and in the kindest, best way possible?**`
   },
   113: {
     arabic: 'وَقَالَتِ الْيَهُودُ لَيْسَتِ النَّصَارَىٰ عَلَىٰ شَيْءٍ وَقَالَتِ النَّصَارَىٰ لَيْسَتِ الْيَهُودُ عَلَىٰ شَيْءٍ وَهُمْ يَتْلُونَ الْكِتَابَ ۗ كَذَٰلِكَ قَالَ الَّذِينَ لَا يَعْلَمُونَ مِثْلَ قَوْلِهِمْ ۚ فَاللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ الْقِيَامَةِ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ',
@@ -496,52 +948,115 @@ The soul that realizes sincere submission and prophetic conformity receives a th
       { arabic: 'فِيهِ', transliteration: 'feehi', translationEn: 'in it', translationUr: 'اس میں' },
       { arabic: 'يَخْتَلِفُونَ', transliteration: 'yakhtalifoon', translationEn: 'differ / dispute', translationUr: 'باہم اختلاف و نزاع کرتے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۳ — یہود و نصاریٰ کی باہمی تکفیر، فرقہ وارانہ تعصب، اور کتاب کے باوجود جہالت
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۳
 
-۱. شانِ نزول اور تاریخی واقعہ:
-امام ابن جریر طبری اور دیگر مفسرین نے حضرت عبداللہ بن عباس رضی اللہ عنہما سے روایت نقل کی ہے کہ جب نجران کے عیسائیوں کا ایک وفد رسول اللہ ﷺ کی خدمتِ اقدس میں حاضر ہوا، تو مدینہ منورہ کے سرکردہ یہودی علماء (احبار) ان کے پاس آئے۔ رسول اللہ ﷺ کے سامنے دونوں کے درمیان شدید مذہبی مناظرہ شروع ہو گیا:
-- یہودیوں کے سردار رافع بن حرملہ نے چیخ کر کہا: "تم عیسائیوں کا دین کسی بنیاد پر نہیں ہے!" اور انہوں نے حضرت عیسیٰ علیہ السلام کی نبوت اور انجیل کا مکمل انکار کر دیا۔
-- اس کے جواب میں نجران کے ایک عیسائی عالم نے کہا: "تم یہودیوں کا دین کسی بنیاد پر نہیں ہے!" اور انہوں نے حضرت موسیٰ علیہ السلام کی شریعت اور تورات کو منسوخ و باطل قرار دے دیا۔
-اللہ تعالیٰ نے اس آیت میں دونوں فریقوں کے اس انتہا پسندانہ اور اندھے تعصب کی پردہ دری فرمائی۔
+### وَقَالَتِ الْيَهُودُ لَيْسَتِ النَّصَارَىٰ عَلَىٰ شَيْءٍ وَقَالَتِ النَّصَارَىٰ لَيْسَتِ الْيَهُودُ عَلَىٰ شَيْءٍ وَهُمْ يَتْلُونَ الْكِتَابَ ۗ كَذَٰلِكَ قَالَ الَّذِينَ لَا يَعْلَمُونَ مِثْلَ قَوْلِهِمْ ۚ فَاللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ الْقِيَامَةِ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ
 
-۲. "وَهُمْ يَتْلُونَ الْكِتَابَ" کی الٰہی ملامت:
-قرآن مجید نے دونوں گروہوں کو جھنجھوڑا کہ تم دونوں کے پاس آسمانی کتابیں موجود ہیں:
-- یہودیوں کے پاس تورات ہے جس میں حضرت عیسیٰ علیہ السلام کی آمد کی پیشین گوئیاں اور بشارتیں درج ہیں، پھر یہودی حضرت عیسیٰؑ کا انکار کیسے کر سکتے ہیں؟
-- عیسائیوں کے پاس انجیل ہے جو تورات کی تصدیق کرتی ہے اور حضرت موسیٰؑ کو جلیل القدر پیغمبر مانتی ہے، پھر عیسائی حضرت موسیٰؑ اور تورات کی اصل کا انکار کیسے کر سکتے ہیں؟
-معلوم ہوا کہ محض کتاب کا ہاتھ میں ہونا یا اسے زبانی پڑھ لینا کافی نہیں؛ جب دلوں پر تعصب اور حسد کا غلبہ ہو تو انسان کتابِ الٰہی کے ہوتے ہوئے بھی حق کا بدترین منکر بن جاتا ہے۔
+**ترجمہ:**
+**“اور یہودی کہتے ہیں کہ عیسائیوں کی کوئی بنیاد (حق) نہیں ہے، اور عیسائی کہتے ہیں کہ یہودیوں کی کوئی بنیاد نہیں ہے، حالانکہ وہ دونوں آسمانی کتاب پڑھتے ہیں! اسی طرح کی بے بنیاد باتیں ان لوگوں نے بھی کہیں جو کچھ علم نہیں رکھتے (یعنی مشرکینِ عرب)؛ پس اللہ قیامت کے دن ان کے درمیان اس بات کا حتمی فیصلہ فرما دے گا جس میں وہ باہم اختلاف کرتے تھے۔”**
 
-۳. "كَذَٰلِكَ قَالَ الَّذِينَ لَا يَعْلَمُونَ":
-'الَّذِينَ لَا يَعْلَمُونَ' (وہ جو کچھ علم نہیں رکھتے) سے مراد مشرکینِ عرب اور بت پرست ہیں۔
-مشرکینِ عرب کے پاس کوئی آسمانی کتاب یا نبی نہ تھا، وہ بھی مسلمانوں، یہودیوں اور عیسائیوں سب کے بارے میں یہی کہتے تھے کہ یہ سب باطل ہیں اور کسی اصل پر نہیں۔
-قرآن نے اہلِ کتاب کو آئینہ دکھایا کہ تمہاری حالت تو ان ان پڑھ مشرکوں جیسی ہو چکی ہے؛ وہ بے علمی کی بنا پر ایسی باتیں کرتے تھے اور تم کتاب کے حامل ہو کر بھی وہی جاہلانہ بول بول رہے ہو!
+---
 
-۴. قیامت کے دن الٰہی فیصلہ:
-"فَاللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ الْقِيَامَةِ"
-دنیا میں جب انسان دلیل کے بجائے ہٹ دھرمی، ضد اور انا پرستی کو اپنا مذہب بنا لے تو مناظروں سے فیصلہ نہیں ہو سکتا۔ اللہ تعالیٰ قیامت کے دن ان کے درمیان عدل و انصاف کے ساتھ حتمی فیصلہ فرمائے گا، جب سچے اہلِ ایمان کو جنت کی ابدی نعمتیں عطا ہوں گی اور ہٹ دھرم منکرین کو جہنم کے ہولناک عذاب میں دھکیل دیا جائے گا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 113 - Mutual Anathemas of the Sects, Scriptural Illiteracy, & Absolute Divine Adjudication
+## نبی ﷺ کی مجلس کا ایک حیرت انگیز واقعہ!
+مدینہ منورہ میں ایک دن بڑا ہی دلچسپ واقعہ پیش آیا!
+نجران کے علاقے سے عیسائیوں کا ایک بڑا وفد نبی کریم ﷺ سے بات چیت کے لیے آیا، اور اسی مجلس میں مدینہ کے یہودی عالم بھی آ کر بیٹھ گئے۔
+کچھ ہی دیر میں دونوں گروہوں کے درمیان زوردار بحث چھڑ گئی!
+- یہودی عالم غصے سے چلائے: **"تم عیسائی بالکل جھوٹے ہو، تمہارا دین کسی چیز پر نہیں!"**
+- عیسائی عالم فوراً پلٹ کر بولے: **"نہیں، تم یہودی بالکل جھوٹے ہو، تمہارا دین کسی چیز پر نہیں!"**
 
-1. Occasion of Revelation & The Historic Encounter in Madinah:
-Imam Ibn Jarir at-Tabari documents from Abdullah ibn Abbas (r.a.) that when a prominent Christian delegation from Najran arrived in Madinah to confer with the Prophet Muhammad ﷺ, the leading rabbinic scholars of Madinah confronted them inside the Prophet's presence. A tempestuous theological dispute erupted:
-- Rafi' ibn Huraymilah (a prominent rabbi) bellowed: "You Christians have zero truth to stand on!" categorically repudiating the prophethood of Isa (Jesus) and the revelation of the Injil (Gospel).
-- A Christian dignitary from Najran retorted with equal vehemence: "You Jews have zero truth to stand on!" dismissing Moses and declaring the Torah wholly illegitimate.
-This ayah descended exposing the grotesque sectarian chauvinism and cognitive dissonance gripping both communities.
+اللہ تعالیٰ نے ان کے اس جھگڑے پر اتنی پیاری اور حیران کر دینے والی بات فرمائی:
+**"وَهُمْ يَتْلُونَ الْكِتَابَ"** — یعنی: **"کمالات کی بات تو دیکھو کہ یہ دونوں گروہ خود آسمانی کتاب پڑھتے ہیں!"**
+- یہودیوں کے پاس **تورات** تھی، جس میں حضرت عیسیٰ علیہ السلام کے آنے کی خوشخبریاں موجود تھیں!
+- عیسائیوں کے پاس **انجیل** تھی، جو خود حضرت موسیٰ علیہ السلام اور تورات کو سچا مانتی تھی!
+پھر بھی آپس کی ضد اور تعصب نے دونوں کی آنکھوں پر ایسی پٹی باندھ دی کہ کتاب ہاتھ میں ہوتے ہوئے بھی ایک دوسرے کی سچائی کا بالکل انکار کر بیٹھے!
 
-2. The Severe Divine Indictment: "Although They Both Recite the Scripture":
-The Qur'an emphasizes the acute irony of their mutual condemnation:
-- The Jews possessed the Torah, which contained explicit prophecies and heralds announcing the advent of the Messiah, Prophet Isa (Jesus).
-- The Christians possessed the Gospel, which explicitly affirmed the divine origin of the Torah and honored Prophet Moses.
-Possessing sacred scripture provides no spiritual benefit when reading is divorced from sincerity. When religious leadership is blinded by institutional pride, tribal malice, and theological narcissism, they discard their own sacred texts in order to strike at their rivals.
+### سوال:
+**یہود اور نصاریٰ کے ایک دوسرے کو بالکل باطل کہنے پر اللہ نے کیا حیرت ظاہر فرمائی؟**
+**جواب:** یہ کہ دونوں فریق آسمانی کتابیں پڑھنے کے باوجود ایک دوسرے کے دین کی بنیادی سچائی کا بھی انکار کر رہے تھے، حالانکہ ان کی کتابیں آپس میں ایک دوسرے کی تصدیق کرتی تھیں!
 
-3. "Thus Spoke Those Who Possess No Knowledge":
-The phrase "Allatheena la ya'lamoon" designates the illiterate pagan polytheists of Arabia who possessed neither prophet nor scripture.
-The Quraysh polytheists similarly asserted: "Neither the Jews, nor the Christians, nor the Muslims have anything of truth; our idolatrous ancestors alone were right."
-The Qur'an draws a devastating comparison: By indulging in sweeping, dogmatic invalidation of each other, the scriptural elite reduced themselves to the intellectual and spiritual baseline of illiterate idolaters.
+---
 
-4. The Ultimate Verdict on the Day of Resurrection:
-"Allah will judge between them on the Day of Resurrection concerning that wherein they used to differ":
-When debates degenerate into stubborn vanity and partisan entrenchment, intellectual proofs cease to persuade. The final, immutable judgment rests exclusively with Allah on the Day of Reckoning, when historical masks are stripped away and each soul receives the exact recompense of its sincerity or sectarian rebellion.`
+## ان پڑھ مشرکوں جیسی زبان!
+پھر قرآن نے ایک زبردست آئینہ دکھایا:
+**"كَذَٰلِكَ قَالَ الَّذِينَ لَا يَعْلَمُونَ مِثْلَ قَوْلِهِمْ"**
+مکہ کے بت پرست مشرک—جن کے پاس نہ کوئی کتاب تھی اور نہ کوئی علم—وہ بھی ہر کسی کو کہتے تھے: "سب جھوٹے ہیں، بس ہمارے بت سچے ہیں!"
+تو اللہ نے فرمایا کہ جب تم کتابیں پڑھنے والے ہو کر بھی بغیر دلیل کے صرف ضد میں سب کو جھٹلاتے ہو، تو تمہاری بول چال اور ان پڑھ مشرکوں کی بول چال میں کیا فرق رہ گیا؟
+
+### سوال:
+**آیت میں "الَّذِينَ لَا يَعْلَمُونَ" (جو کچھ علم نہیں رکھتے) سے کون لوگ مراد ہیں؟**
+**جواب:** مکہ کے ان پڑھ مشرک اور بت پرست لوگ، جن کے پاس کوئی آسمانی کتاب نہیں تھی اور وہ بھی بے علمی سے سب سچے دینوں کا انکار کرتے تھے!
+
+---
+
+## اصل فیصلہ قیامت کے دن ہوگا!
+جب لوگ دلیل سننے کی بجائے صرف ضد پر اڑ جائیں، تو دنیا کی بحث ختم نہیں ہوتی۔ اللہ فرماتا ہے:
+**"فَاللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ الْقِيَامَةِ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ"**
+یعنی قیامت کے دن اللہ سچوں اور جھوٹوں کے درمیان پورا انصاف فرما دے گا، جب ساری سچائی کھل کر سامنے آ جائے گی!
+
+[سوال: یہ آیت مدینہ میں کس واقعے کے وقت نازل ہوئی؟ | جواب: جب نجران کے عیسائی وفد اور مدینہ کے یہودی علماء کے درمیان آپس میں ایک دوسرے کو جھوٹا کہنے کی بحث چھڑ گئی تھی!]
+[سوال: کیا صرف کتاب ہاتھ میں ہونے یا تلاوت کر لینے سے انسان ہدایت پا لیتا ہے؟ | جواب: نہیں، جب تک دل میں تعصب اور ضد ختم نہ ہو اور انسان کھلے دل سے سچائی قبول نہ کرے، صرف پڑھنے سے فائدہ نہیں ہوتا!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۳ ہمیں سکھاتی ہے کہ کبھی ضد، غصے یا گروہ بندی میں آ کر سچائی سے آنکھیں بند مت کرو! اگر کسی دوسرے کے پاس کوئی سچی اور اچھی بات ہے تو کھلے دل سے مان لو، اور کبھی ان پڑھ لوگوں کی طرح بغیر سوچے سمجھے بحث و تکرار مت کرو!
+
+### اپنے آپ سے پوچھیے:
+**کیا میں کسی سے اختلاف ہونے پر غصے میں سب کچھ جھٹلانے کی بجائے سچائی اور انصاف سے بات کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 113
+
+### وَقَالَتِ الْيَهُودُ لَيْسَتِ النَّصَارَىٰ عَلَىٰ شَيْءٍ وَقَالَتِ النَّصَارَىٰ لَيْسَتِ الْيَهُودُ عَلَىٰ شَيْءٍ وَهُمْ يَتْلُونَ الْكِتَابَ ۗ كَذَٰلِكَ قَالَ الَّذِينَ لَا يَعْلَمُونَ مِثْلَ قَوْلِهِمْ ۚ فَاللَّهُ يَحْكُمُ بَيْنَهُمْ يَوْمَ الْقِيَامَةِ فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ
+
+**Meaning:**
+**“The Jews say: 'The Christians have nothing true to stand on!' And the Christians say: 'The Jews have nothing true to stand on!'—even though both of them read the Scripture! In the exact same way, those who have no knowledge (the idol-worshippers) spoke just like them. So Allah will judge between them on Judgment Day regarding everything they used to argue about!”**
+
+---
+
+## A Loud Argument Right in Madinah!
+Here is a real historical scene from Madinah!
+One day, a group of Christian leaders from Najran visited Prophet Muhammad, and some Jewish scholars from Madinah came too. Pretty soon, both groups started shouting at each other!
+- The Jewish leaders shouted: *"You Christians have ZERO truth!"*
+- The Christian leaders shouted right back: *"No! You Jews have ZERO truth!"*
+
+Look at what Allah pointed out about that noisy fight:
+**"Even though BOTH of them read the Scripture!"**
+Think about how ironic that was!
+- The Torah gave clear signs welcoming Prophet Isa (Jesus)!
+- The Gospel clearly honored Prophet Musa (Moses) and the Torah!
+Yet blind stubbornness made each side throw out even the true things written in their own books just to win an argument!
+
+### Question:
+**Why was it so surprising that both groups said the other had "nothing true to stand on"?**
+**Answer:** Because both groups actually read Allah's scriptures—the Torah and the Gospel—which honored the same true prophets!
+
+---
+
+## Sounding Just Like People With No Book at All!
+Allah then showed them an honest mirror:
+**"In the exact same way, those who have no knowledge spoke just like them!"**
+The idol-worshippers of Makkah didn't have any Scripture or Prophet, so out of ignorance they mocked everyone else and said: *"None of them have any truth—only our statues are right!"*
+When scholars who actually read Allah's Book start shouting sweeping insults just out of stubbornness, they end up sounding no wiser than people who never read a Book at all!
+
+### Question:
+**Who is meant by "those who have no knowledge" in this verse?**
+**Answer:** The idol-worshippers of Arabia who had no Scripture—yet spoke the same stubborn insults out of ignorance!
+
+---
+
+## Allah Will Judge Fairly on Judgment Day
+When people argue only out of pride, nobody wins on earth. So Allah closes calmly:
+**"Allah will judge between them on the Day of Resurrection!"** On that Day, every mask falls away and pure justice shines!
+
+[QUESTION: What happened in Madinah when this verse was revealed? | ANSWER: Visiting Christian delegates from Najran and Jewish scholars from Madinah got into a heated argument, each claiming the other had zero truth!]
+[QUESTION: What happens when pride takes over even people who read religious books? | ANSWER: Pride blinds them from being fair, making them argue blindly just like people with no knowledge at all!]
+
+---
+
+# Small Lesson
+Ayah 113 teaches us to be fair and humble! Never let group pride make you blind to what is true, and never shout rude insults when you disagree with someone—listen calmly and always respect the truth!
+
+### Ask Yourself:
+**When I disagree with someone, do I stay calm and fair, or do I let pride make me argue blindly?**`
   },
   114: {
     arabic: 'وَمَنْ أَظْلَمُ مِمَّن مَّنَعَ مَسَاجِدَ اللَّهِ أَن يُذْكَرَ فِيهَا اسْمُهُ وَسَعَىٰ فِي خَرَابِهَا ۚ أُولَٰئِكَ مَا كَانَ لَهُمْ أَن يَدْخُلُوهَا إِلَّا خَائِفِينَ ۚ لَهُمْ فِي الدُّنْيَا خِزْيٌ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ عَظِيمٌ',
@@ -571,52 +1086,104 @@ When debates degenerate into stubborn vanity and partisan entrenchment, intellec
       { arabic: 'فِي الْآخِرَةِ', transliteration: 'fil-akhirati', translationEn: 'in the Hereafter', translationUr: 'آخرت کے اندر' },
       { arabic: 'عَذَابٌ عَظِيمٌ', transliteration: '\'athabun \'adheem', translationEn: 'a tremendous punishment', translationUr: 'بہت بڑا عذاب ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۴ — مساجد کی حرمت، نمازیوں کو روکنے کا سنگین جرم اور ویرانی کی اقسام
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۴
 
-۱. شانِ نزول اور تاریخی مصادیق:
-مفسرین کرام نے اس آیت کے پس منظر میں دو اہم تاریخی واقعات ذکر فرمائے ہیں:
-- تاریخی پس منظر (اوّل): عیسائیوں اور بخت نصر کا بیت المقدس پر حملہ:
-بخت نصر (Nebuchadnezzar) نے جب بیت المقدس پر حملہ کر کے ہیکل سلیمانی کو گرایا اور تورات کو جلا دیا، تو رومی عیسائیوں نے یہودیوں کی دشمنی میں بخت نصر کی مدد کی اور مسجد اقصیٰ میں غلاظت ڈالی۔
-- تاریخی پس منظر (دوم): مشرکینِ مکہ کی طرف سے مسلمانوں کو مسجد حرام سے روکنا:
-مکہ کے قریش مسلمانوں کو خانہ کعبہ میں نماز اور طواف سے روکتے تھے، اور سن ۶ ہجری میں صلح حدیبیہ کے موقع پر رسول اللہ ﷺ اور چودہ سو صحابہ کرام کو عمرہ کرنے سے زبردستی روک دیا تھا۔
-مفتی محمد شفیعؒ فرماتے ہیں کہ اگرچہ آیت کا کوئی خاص سببِ نزول ہو، مگر اس کا شرعی حکم عام ہے جو قیامت تک ان تمام ظالموں پر لاگو ہوتا ہے جو کسی بھی مسجد کو گرانے یا اس میں عبادت روکنے کی کوشش کریں۔
+### وَمَنْ أَظْلَمُ مِمَّن مَّنَعَ مَسَاجِدَ اللَّهِ أَن يُذْكَرَ فِيهَا اسْمُهُ وَسَعَىٰ فِي خَرَابِهَا ۚ أُولَٰئِكَ مَا كَانَ لَهُمْ أَن يَدْخُلُوهَا إِلَّا خَائِفِينَ ۚ لَهُمْ فِي الدُّنْيَا خِزْيٌ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ عَظِيمٌ
 
-۲. مساجد کی ویرانی (خرابِ مساجد) کی دو صورتیں:
-قرآن مجید نے "وَسَعَىٰ فِي خَرَابِهَا" فرما کر واضح کیا کہ مساجد کی ویرانی دو طرح کی ہوتی ہے:
-۱. حسی ویرانی: مسجد کی عمارت کو شہید کر دینا، اس میں توڑ پھوڑ کرنا، آگ لگا دینا یا اس میں گندگی اور نجاست ڈالنا۔
-۲. معنوی ویرانی: مسجد میں مسلمانوں کو نماز، جماعت، اذان، تلاوت اور ذکرِ الٰہی سے روکنا۔
-مسجد کی اصل آبادی سیمنٹ اور پتھروں سے نہیں بلکہ سجدہ ریز ہونے والے نمازیوں اور ذکرِ الٰہی سے ہوتی ہے؛ پس جو شخص مسجد کے دروازوں پر تالے لگائے، یا نمازیوں کو کسی فرقہ وارانہ تعصب یا ذاتی دشمنی کی بنا پر نماز سے روکے، وہ اس آیت کی رُو سے روئے زمین کا سب سے بڑا ظالم ہے۔
+**ترجمہ:**
+**“اور اس شخص سے بڑھ کر بڑا ظالم کون ہوگا جو اللہ کی مسجدوں سے روکے کہ ان میں اس کے نام کا ذکر کیا جائے اور وہ ان کی ویرانی و بربادی میں سرگرم کوشش کرے؟ ایسے ظالموں کا تو یہ حق تھا کہ وہ ان عبادت گاہوں میں خوف کھاتے اور کانپتے ہوئے داخل ہوتے؛ ان کے لیے دنیا میں بھی رسوائی و ذلت ہے اور آخرت میں بھی ان کے لیے زبردست بھاری عذاب ہے۔”**
 
-۳. "مَا كَانَ لَهُمْ أَن يَدْخُلُوهَا إِلَّا خَائِفِينَ" کا مفہوم:
-اللہ کے گھر عظمت، ہیبت اور جلال کا مقام ہیں۔ یہاں ہر انسان کو لرزتے ہوئے اور عاجزی کے ساتھ حاضر ہونا چاہیے تھا۔ ظالموں کا یہ گھمنڈ کہ وہ مسجدوں پر اپنی اجارہ داری قائم کریں اور عبادت گزاروں کو دھمکائیں، فطرتِ الٰہی کے صریح منافی ہے۔
-نیز اس میں ایک غیبی پیشین گوئی تھی کہ عنقریب مسلمانوں کو غلبہ حاصل ہوگا اور مشرکین و کافر ان عبادت گاہوں میں فاتحانہ غرور کے ساتھ داخل نہیں ہو سکیں گے بلکہ مسلمانوں کے رعب اور خوف کی حالت میں داخل ہوں گے۔ چنانچہ فتحِ مکہ کے بعد سورۃ التوبہ میں اعلان کر دیا گیا: "مَا كَانَ لِلْمُشْرِكِينَ أَن يَعْمُرُوا مَسَاجِدَ اللَّهِ" اور "إِنَّمَا الْمُشْرِكُونَ نَجَسٌ فَلَا يَقْرَبُوا الْمَسْجِدَ الْحَرَامَ بَعْدَ عَامِهِمْ هَٰذَا"۔
+---
 
-۴. دنیا میں رسوائی اور آخرت میں عذابِ عظیم:
-"لَهُمْ فِي الدُّنْيَا خِزْيٌ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ عَظِيمٌ"
-اللہ تعالیٰ نے مساجد پر حملہ کرنے والوں کا یہ انجام مقرر فرمایا ہے کہ دنیا ہی میں انہیں ذلت و رسوائی کا سامنا کرنا پڑے گا۔ تاریخ گواہ ہے کہ بیت المقدس کو تاراج کرنے والا بخت نصر پاگل ہو کر ذلیل ہوا، رومی سلطنت ٹکڑے ٹکڑے ہوئی، اور مکہ کے جن سرداروں (ابوجہل، عتبہ، شیبہ وغیرہ) نے مسلمانوں کو کعبہ سے روکا تھا وہ بدر کے کنویں میں ذلت کی موت مرے اور مکہ مسلمانوں کے زیرِ نگیں آ گیا۔ اور آخرت میں ان کے لیے جہنم کا دائمی اور بدترین عذاب تیار ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 114 - Sacrosanct Sanctity of Mosques, The Crime of Obstructing Worship, & Profanation Deconstructed
+## اللہ کے گھروں کو روکنے اور ویران کرنے کا سب سے بڑا ظلم!
+دنیا میں سب سے پیاری اور امن والی جگہ **اللہ کی مسجد** ہوتی ہے—جہاں کوئی بھی بندہ آ کر اپنے رب کو یاد کر سکتا ہے!
+مگر تاریخ میں دو بار ایسا ہوا کہ ظالموں نے اللہ کے گھروں پر حملے کیے:
+۱. **مکہ کے مشرکین:** جب انہوں نے پیارے نبی ﷺ اور ۱۴۰۰ پرامن مسلمانوں کو حدیبیہ کے موقع پر خانہ کعبہ (مسجد حرام) میں عمرہ اور نماز پڑھنے سے زبردستی روک دیا!
+۲. **قدیم زمانے کے ظالم (بخت نصر اور اس کے ساتھی):** جنہوں نے بیت المقدس (مسجد اقصیٰ) پر حملہ کر کے اسے توڑ پھوڑ کر ویران کر دیا تھا!
 
-1. Occasion of Revelation & Historical Manifestations:
-Classical exegetes identify two monumental historical events reflected in this divine declaration:
-- Primary Historical Archetype (Jerusalem): When the Babylonian tyrant Nebuchadnezzar pillaged Jerusalem and razed the Temple of Solomon (Bayt al-Maqdis), Christian Roman factions allied with him out of anti-Jewish animus, hurling refuse and defiling the sacred sanctuary.
-- Primary Arabian Archetype (Makkah): The pagan Quraysh violently barred the early Muslims from praying beside the Ka'bah and, in the 6th year of Hijrah (Treaty of Hudaybiyyah), forcibly intercepted the Prophet ﷺ and 1,400 unarmed pilgrims from entering the Sacred Sanctuary.
-Mufti Muhammad Shafi emphasizes that while these events represent historical catalysts, the legal and moral ruling is universal until the end of time: Anyone who desecrates a sanctuary or obstructs worshippers commits the highest order of injustice.
+اسی لیے اللہ نے فرمایا:
+**"وَمَنْ أَظْلَمُ مِمَّن مَّنَعَ مَسَاجِدَ اللَّهِ أَن يُذْكَرَ فِيهَا اسْمُهُ وَسَعَىٰ فِي خَرَابِهَا"**
+یعنی روئے زمین پر اس سے بڑا ظالم کوئی نہیں جو لوگوں کو مسجدوں میں اللہ کا نام لینے سے روکے اور انہیں ویران کرنے کی کوشش کرے!
 
-2. Dual Anatomy of Mosque Destruction ("Kharab al-Masajid"):
-The phrase "wa sa'a fee kharabiha" encompasses two dimensions of sabotage:
-1. Physical Destruction (Kharab Hissi): Demolishing walls, burning structures, defiling courtyards with impurities, or converting houses of worship into secular or idolatrous facilities.
-2. Spiritual Desecration (Kharab Ma'nawi): Obstructing believers from performing the obligatory prayers, chanting the Adhan, reciting the Qur'an, or attending sacred circles of knowledge.
-The true life of a mosque resides not in marble columns or architectural ornamentation, but in the prostrations of sincere worshippers. Anyone who padlocks mosques, persecutes worshippers, or imposes sectarian litmus tests to bar Muslims is identified by the Qur'an as the supreme tyrant.
+### سوال:
+**اس آیت میں کن دو مشہور تاریخی واقعات کی طرف اشارہ ہے جہاں اللہ کے گھروں میں عبادت روکی گئی؟**
+**جواب:** پہلا بیت المقدس پر بخت نصر اور دشمنوں کا حملہ و ویرانی، اور دوسرا مکہ کے مشرکین کا مسلمانوں کو خانہ کعبہ (مسجد حرام) میں نماز و عمرہ سے روکنا!
 
-3. Pronominal Command: "They Ought Not to Enter Them Except in Awe":
-Houses of God are earthly sanctuaries of the King of Kings. Worshippers must cross their thresholds in trembling humility, fear of God, and reverence.
-This sentence also functioned as a decisive prophetic foreshadowing: within years of revelation, the arrogance of the persecutors would be broken. When the Prophet ﷺ peacefully liberated Makkah in 8 AH, pagan dominance over the Ka'bah was irrevocably dissolved. Surah At-Tawbah subsequently codified: "The polytheists have no right to maintain the mosques of Allah" (9:17) and prohibited their entry into the Sacred Mosque.
+---
 
-4. Retribution: Earthly Humiliation and Celestial Agony:
-"For them in this world is disgrace, and in the Hereafter a tremendous punishment":
-Desecrators of sacred spaces incur immediate historical ignominy. Nebuchadnezzar descended into madness; Roman dominance eroded; the Quraysh warlords who barred the Prophet ﷺ (Abu Jahl, Umayyah, Utbah) were vanquished and disgraced at Badr, their hegemony collapsing beneath the triumph of Islam. In the eternal realm, their desecration of divine sanctuaries is recompensed with the severe levels of Hellfire.`
+## مسجد کو ویران کرنے کے دو طریقے!
+ذرا سوچیے! کسی مسجد کو صرف توڑ پھوڑ کر ہی ویران نہیں کیا جاتا، بلکہ **مسجد کی ویرانی دو طرح سے ہوتی ہے:**
+**۱. ظاہری ویرانی:** مسجد کی دیواریں گرانا، نقصان پہنچانا یا اسے گندا کرنا۔
+**۲. روحانی ویرانی:** مسجد کا دروازہ بند کر دینا، اذان اور نماز روک دینا، یا نمازیوں کو ڈرا دھمکا کر بھگا دینا!
+کیونکہ مسجد کی اصل رونق اور زندگی اینٹوں اور قالینوں سے نہیں، بلکہ **سجدے کرنے والے نمازیوں اور اللہ کے ذکر** سے ہوتی ہے!
+
+### سوال:
+**مسجد کو "ویران کرنے" (خرابِ مساجد) کی دو صورتیں کون سی ہیں؟**
+**جواب:** پہلی ظاہری توڑ پھوڑ یا گندگی کرنا، اور دوسری نمازیوں کو نماز، اذان اور اللہ کے ذکر سے روک کر مسجد کو سونا کر دینا!
+
+---
+
+## انجام: دنیا میں ذلت اور آخرت میں بڑا عذاب!
+اللہ تعالیٰ نے فرمایا کہ اللہ کے گھروں میں تو ہر کسی کو ادب اور خوف کے ساتھ داخل ہونا چاہیے تھا۔ اور ساتھ ہی ایک عظیم پیشین گوئی فرمائی کہ ان ظالموں کا غرور ٹوٹ جائے گا اور انہیں دنیا میں ہی رسوائی ملے گی—اور واقعی صرف دو سال بعد **فتحِ مکہ** ہو گئی اور خانہ کعبہ ہمیشہ کے لیے ظالموں سے آزاد ہو کر نمازیوں کے لیے کھل گیا!
+
+[سوال: مسجد کی اصل آبادی اور رونق کس چیز سے ہوتی ہے؟ | جواب: صرف خوبصورت عمارت سے نہیں، بلکہ نمازیوں کے سجدوں، تلاوت اور اللہ کے ذکر سے!]
+[سوال: اس آیت کی وہ پیشین گوئی کیسے پوری ہوئی کہ "وہ مسجدوں میں خوف سے داخل ہوں گے" اور "دنیا میں رسوا ہوں گے"؟ | جواب: فتحِ مکہ کے بعد ظالم سرداروں کی طاقت ختم ہو گئی اور خانہ کعبہ پر ہمیشہ کے لیے اہلِ ایمان کا پرامن کنٹرول قائم ہو گیا!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۴ ہمیں مسجدوں کی عزت اور محبت سکھاتی ہے! مسجد اللہ کا گھر ہے—جب بھی مسجد میں جاؤ تو ادب، خاموشی اور صفائی کا خیال رکھو، اور کبھی کسی مسلمان کو مسجد سے دور کرنے کی وجہ مت بنو، بلکہ سب کو پیار سے مسجد کی طرف بلاؤ!
+
+### اپنے آپ سے پوچھیے:
+**کیا میں مسجد کی صفائی، خاموشی اور ادب کا پورا خیال رکھتا ہوں اور نماز کے لیے مسجد جانے سے محبت کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 114
+
+### وَمَنْ أَظْلَمُ مِمَّن مَّنَعَ مَسَاجِدَ اللَّهِ أَن يُذْكَرَ فِيهَا اسْمُهُ وَسَعَىٰ فِي خَرَابِهَا ۚ أُولَٰئِكَ مَا كَانَ لَهُمْ أَن يَدْخُلُوهَا إِلَّا خَائِفِينَ ۚ لَهُمْ فِي الدُّنْيَا خِزْيٌ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ عَظِيمٌ
+
+**Meaning:**
+**“And who can be more unfair than someone who stops Allah's mosques from having His Name remembered inside them, and works hard to ruin them? Such people had no right to enter them except in awe and fear! For them in this world is shame, and in the Next Life there is a tremendous punishment.”**
+
+---
+
+## The Greatest Unfairness: Blocking Allah's Houses!
+A mosque is the most peaceful house on earth—it belongs to Allah, and its doors should always be open for believers to pray and remember Him!
+Yet in history, tyrants tried to block Allah's houses twice in huge ways:
+1. **In Makkah:** The pagan leaders stopped Prophet Muhammad and 1,400 peaceful Muslims at Hudaybiyyah from visiting the Ka'bah to pray and make Umrah!
+2. **In Jerusalem:** Long before, tyrant Nebuchadnezzar and his allies attacked Jerusalem's sacred mosque, damaged it, and threw trash inside!
+
+That is why Allah asks: **"Who could be more cruel than someone who stops people from remembering Allah in His mosques and tries to ruin them?"**
+
+### Question:
+**Which two famous historical events are connected to stopping worship in Allah's mosques?**
+**Answer:** First, when enemies attacked and ruined the sacred mosque in Jerusalem; and second, when Makkah's leaders blocked Prophet Muhammad and the Muslims from praying at the Ka'bah!
+
+---
+
+## Two Ways a Mosque Can Be "Ruined"!
+Wait—you don't need a bulldozer to ruin a mosque! A mosque can be ruined in **two ways**:
+1. **Physical Ruin:** Breaking walls, damaging things, or making it dirty.
+2. **Spiritual Ruin:** Locking its doors, banning the Adhan or prayers, or scaring worshippers away!
+Because what truly brings a mosque to life isn't shiny marble or fancy chandeliers—it is **people praying, bowing in sujood, and remembering Allah!**
+
+### Question:
+**What are the two ways someone can ruin a mosque?**
+**Answer:** Either by physically damaging/dirtying the building, or by stopping believers from praying, calling the Adhan, and remembering Allah inside it!
+
+---
+
+## Shame in This World, Justice Forever
+Allah reminded those proud tyrants that anyone stepping into Allah's House should walk in with trembling respect and humility! And Allah promised that their pride would crumble in disgrace—which came true just two years later when Makkah opened peacefully and the Ka'bah was filled forever with worshippers!
+
+[QUESTION: What truly keeps a mosque alive and flourishing? | ANSWER: Believers praying regularly, reciting Quran, and remembering Allah inside it!]
+[QUESTION: How did Allah's promise about "disgrace in this world" come true for those who blocked the Ka'bah? | ANSWER: Within a couple of years, their rule collapsed and Makkah opened peacefully to Islam!]
+
+---
+
+# Small Lesson
+Ayah 114 teaches us to love, respect, and take care of mosques! When you visit a mosque, keep it super clean, speak softly, respect everyone praying there, and help make the mosque a welcoming place for all!
+
+### Ask Yourself:
+**When I enter a mosque, do I show gentle respect, keep it clean, and love praying there?**`
   },
   115: {
     arabic: 'وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ ۚ إِنَّ اللَّهَ وَاسِعٌ عَلِيمٌ',
@@ -636,48 +1203,114 @@ Desecrators of sacred spaces incur immediate historical ignominy. Nebuchadnezzar
       { arabic: 'وَاسِعٌ', transliteration: 'Wasi\'un', translationEn: 'is All-Encompassing / Vast in bounty', translationUr: 'بڑی وسعت والا ہے' },
       { arabic: 'عَلِيمٌ', transliteration: '\'Aleemun', translationEn: 'All-Knowing', translationUr: 'سب کچھ جاننے والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۵ — تیرہویں رکوع کا اختتام، جہات کی حقیقت، وسعتِ رحمت اور قبلے کے شرعی احکام
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۵
 
-۱. مقام اور پس منظر:
-پچھلی آیت (۱۱۴) میں مسجدوں کی ویرانی اور مسلمانوں کو کعبہ سے روکے جانے کا ذکر تھا۔ یہ سن کر صحابہ کرام کے دلوں میں دکھ پیدا ہوا کہ ہم سے اللہ کا سب سے محبوب گھر چھین لیا گیا۔ اس پر یہ تسلی بخش آیت نازل ہوئی کہ عبادت کسی ایک مکان یا پتھروں کی عمارت کی محتاج نہیں؛ مشرق، مغرب، شمال، جنوب اور پوری زمین اللہ کی ملکیت ہے۔ تم جہاں کہیں بھی اللہ کے حکم پر سر جھکاؤ گے، وہیں اللہ کی رحمت اور اس کی ذات متوجہ پاؤ گے۔
-رسول اللہ ﷺ نے اس قرآنی اصول کو یوں بیان فرمایا: "جُعِلَتْ لِيَ الْأَرْضُ مَسْجِدًا وَطَهُورًا" (میرے لیے پوری روئے زمین کو سجدہ گاہ اور پاکی حاصل کرنے کا ذریعہ بنا دیا گیا ہے)۔
+### وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ ۚ إِنَّ اللَّهَ وَاسِعٌ عَلِيمٌ
 
-۲. اسبابِ نزول اور فقہی احکام:
-مفتی محمد شفیعؒ فرماتے ہیں کہ اس آیتِ مبارکہ کے تحت ائمۂ فقہ نے چار عظیم الشان شرعی سہولتیں اور احکام مستنبط فرمائے ہیں:
-۱. تحویلِ قبلہ کی تمہید: یہود مسلمانوں پر اعتراض کرتے تھے کہ پہلے تم بیت المقدس کی طرف منہ کر کے نماز پڑھتے تھے، اب کعبہ کی طرف رخ کیوں کر لیا؟ فرمایا کہ مشرق اور مغرب کسی کی ذاتی ملکیت نہیں، دونوں اللہ کے ہیں۔ اصل نیکی سمت میں نہیں بلکہ اللہ کی اطاعت میں ہے، وہ جدھر منہ کرنے کا حکم دے ادھر ہی رخ کرنا اصل دین ہے۔
-۲. سفر میں سواری پر نفل نماز: صحیح بخاری اور مسلم میں حضرت عبداللہ بن عمرؓ سے مروی ہے کہ رسول اللہ ﷺ دورانِ سفر اپنی سواری (اونٹنی) پر نفل اور وتر نماز ادا فرما لیتے تھے، سواری کا رخ جس طرف بھی پھرتا رہتا، آپ نماز جاری رکھتے، اور اسی آیت کی تلاوت فرماتے: "فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ"۔
-۳. رات کی تاریکی میں قبلہ مشتبہ ہونا (تحری / اجتہاد): اگر مسافر کسی ایسے بیابان یا تاریک رات میں ہو جہاں قبلہ کی سمت معلوم نہ ہو سکے اور نہ کوئی بتانے والا ہو، تو وہ اپنے فہم و فراست سے سوچ بچار (تحری) کر کے جس طرف گمان غالب ہو نماز پڑھ لے۔ اگر بعد میں معلوم ہو کہ قبلہ دوسری طرف تھا، تب بھی اس کی نماز درست ہو گی اور دہرانے کی ضرورت نہیں ہوگی۔
-۴. شدید خوف اور جنگ کی حالت: میدانِ جنگ میں جب دشمن کے حملے کا خطرہ ہو اور قبلہ رخ ہونا جان لیوا ہو، تو مسلمان جس رخ پر بھی ہو اشارے سے نماز پڑھ سکتا ہے۔
+**ترجمہ:**
+**“اور مشرق اور مغرب (اور تمام جہات) اکیلے اللہ ہی کی ملکیت ہیں؛ پس تم جہاں کہیں بھی (اس کے حکم سے) رخ کرو ادھر ہی اللہ کا رخ (توجہ اور رحمت) ہے؛ بے شک اللہ بڑی وسعت والا، ہر بات کو خوب جاننے والا ہے۔”**
 
-۳. 'وَجْهُ اللَّهِ' کا کلامی مفہوم:
-اللہ تعالیٰ جسم، مادی جہت اور مکان سے پاک ہے۔ 'وجہ' سے مراد اللہ کی ذات، اس کی خاص توجہ، اس کی خوشنودی اور اس کی رحمت ہے۔ یعنی بندہ خلوصِ نیت کے ساتھ جہاں بھی سجدہ کرے، اللہ تعالیٰ کی رحمت اس کے بالکل قریب ہوتی ہے۔
+---
 
-۴. "إِنَّ اللَّهَ وَاسِعٌ عَلِيمٌ" پر تیرہویں رکوع کا خاتمہ:
-- 'واسع' (بڑی وسعت والا): اللہ تعالیٰ کی رحمت، اس کا فضل اور اس کی قدرت لامحدود ہے۔ وہ اپنے بندوں پر تنگی نہیں ڈالتا بلکہ مجبوری اور مشقت کے وقت وسعت اور رخصتیں عطا فرماتا ہے۔
-- 'علیم' (سب کچھ جاننے والا): وہ بندے کے دل کی نیت، اس کے خلوص اور اس کی مجبوریوں سے ذرہ ذرہ باخبر ہے۔ اگر قبلہ رخ ہونے میں خطا بھی ہو جائے تو وہ نیت کے اخلاص کو دیکھ کر پورا اجر مرحمت فرماتا ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 115 - Conclusion of Ruku 13: Cosmic Omnipresence, The Reality of Cardinal Directions, & Legal Dispensations of the Qiblah
+## جب کعبے کا راستہ بند ہوا تو اللہ نے پوری زمین کو مسجد بنا دیا!
+آیت ۱۱۴ میں ہم نے پڑھا کہ مکہ کے ظالموں نے مسلمانوں کو خانہ کعبہ میں جانے سے روک دیا تھا۔ اس بات سے پیارے صحابہ کرامؓ کے دل بہت اداس ہوئے کہ ہائے، ہم اللہ کے گھر میں نماز نہیں پڑھ سکتے!
+تب اللہ تعالیٰ نے اتنی پیاری اور دل کو ٹھنڈک پہنچانے والی آیت نازل فرمائی:
+**"وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ"**
+یعنی: **"اداس مت ہو! مشرق بھی اللہ کا ہے اور مغرب بھی اللہ کا ہے! تم دنیا کے کسی بھی کونے میں اللہ کے حکم سے رخ کر کے سجدہ کرو، وہیں تم اللہ کی رحمت، توجہ اور قرب کو پاؤ گے!"**
 
-1. Thematic Context and Solace to the Believers:
-Following Ayah 114 (which condemned the Quraysh for barring believers from the Ka'bah and desecrating sanctuaries), early Muslims grieved over being expelled from Makkah and deprived of their ancestral prayer site.
-This verse descended as an immense spiritual comfort: Physical coordinates and stone monuments do not confine the Divine. The east, the west, and all spatial dimensions belong unconditionally to Allah. Wherever the believer prostrates in obedience to His command, there is the divine grace and presence.
-The Messenger of Allah ﷺ affirmed this universal charter: "The entire earth has been made for me a mosque and a means of purification" (Sahih al-Bukhari).
+پیارے نبی حضرت محمد ﷺ نے کتنی خوبصورت خوشخبری سنائی:
+**"میرے لیے پوری کی پوری زمین کو مسجد (نماز کی جگہ) اور پاک بنا دیا گیا ہے!"**
 
-2. Causes of Revelation & Four Foundational Jurisprudential Rules:
-Grand Mufti Muhammad Shafi delineates four major legal dispensations derived by classical jurists from this verse:
-1. Prelude to the Shift of the Qiblah: When the command changed the Qiblah from Jerusalem (Bayt al-Maqdis) to the Ka'bah in Makkah, Jewish critics objected. The verse establishes that spatial directions possess no intrinsic divinity. Holiness belongs exclusively to the divine decree.
-2. Voluntary Prayers Atop Riding Mounts During Travel: Sahih al-Bukhari and Sahih Muslim record that Abdullah ibn Umar (r.a.) witnessed the Prophet ﷺ performing voluntary night prayers (Nafl and Witr) while seated upon his riding camel during journeys, praying in whatever direction his mount naturally turned, reciting this exact verse: "Wherever you turn, there is the Face of Allah."
-3. Inability to Discern the Qiblah (Ijtihad / Taharri): If a traveler finds himself in dense darkness, fog, or unfamiliar wilderness with neither compass nor guide, he must make an honest conscientious estimation (Taharri). His prayer is fully valid, and even if it is later revealed that he faced away from the actual Qiblah, no repetition is required.
-4. Prayer Under Extreme Threat (Salat al-Khawf): In the heat of active military combat where turning toward the Qiblah would expose a believer to lethal flanking, he may pray in whichever direction safety dictates.
+### سوال:
+**مسجد حرام سے روکے جانے پر اللہ نے مسلمانوں کو کون سی پیاری تسلی عطا فرمائی؟**
+**جواب:** یہ کہ مشرق اور مغرب اور ساری زمین اللہ ہی کی ہے، تم جہاں بھی سچے دل سے اس کے حکم پر نماز پڑھو گے وہیں اللہ کی رحمت اور توجہ پائی جائے گی!
 
-3. Theological Exposition of "Wajhullah":
-Orthodox Sunni theology affirms that Allah transcends spatial confinement, material form, and physical containment.
-'Wajh' in this verse denotes the Divine Countenance, Pleasure, Attention, and Mercy. Prostration performed with absolute sincerity directly encounters divine acceptance irrespective of terrestrial geography.
+---
 
-4. "Indeed, Allah is All-Encompassing, All-Knowing" (End of Ruku 13):
-- 'Al-Wasi'' (The All-Encompassing): Boundless in generosity, mercy, and jurisdiction. He does not burden humanity with impossible rigidity, providing compassionate legal dispensations during times of hardship.
-- 'Al-'Aleem' (The All-Knowing): Fully cognizant of the servant's internal intention, unspoken devotion, and physical constraints. He rewards the sincere heart that sought Him, even when directional accuracy was impeded.`
+## سفر اور اندھیرے کی تین زبردست آسانیاں!
+اس آیت سے مسلمانوں کو روزمرہ زندگی کی **تین بہت ہی پیاری آسانیاں** ملیں:
+**۱. سفر میں سواری پر نفل نماز:**
+صحیح بخاری کی پیاری روایت ہے کہ جب پیارے نبی ﷺ سفر میں اونٹنی پر سوار ہوتے، تو نفل نماز سواری پر بیٹھے بیٹھے ہی پڑھ لیتے—چاہے اونٹنی کا رخ کسی بھی طرف گھوم جائے! اور آپ ﷺ یہی آیت پڑھتے: **"فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ"**!
+**۲. اندھیری رات میں قبلہ بھول جائے تو:**
+اگر کوئی مسافر جنگل، جہاز یا اندھیرے کمرے میں ہو اور بہت کوشش کے باوجود قبلے کی صحیح سمت معلوم نہ ہو سکے، تو وہ اندازے سے جس طرف زیادہ گمان ہو ادھر منہ کر کے نماز پڑھ لے! اگر بعد میں پتا چلے کہ قبلہ دوسری طرف تھا، تب بھی اس کی نماز بالکل قبول ہے اور دہرانی نہیں پڑے گی!
+**۳. قبلے کی تبدیلی کا جواب:**
+جب قبلہ بیت المقدس سے کعبہ کی طرف بدلا گیا تو کچھ لوگوں نے اعتراض کیا۔ اللہ نے بتا دیا کہ مشرق اور مغرب سب اللہ کے ہیں، نیکی سمت میں نہیں بلکہ **اللہ کا حکم ماننے** میں ہے!
+
+### سوال:
+**سفر اور مجبوری کے وقت اس آیت سے نماز کے بارے میں کون سی آسانیاں معلوم ہوتی ہیں؟**
+**جواب:** سفر کے دوران سواری پر نفل نماز جس طرف سواری جائے پڑھی جا سکتی ہے، اور اگر اندھیرے میں قبلہ معلوم نہ ہو تو اندازے سے پڑھی گئی نماز بھی اللہ قبول فرماتا ہے!
+
+---
+
+## "إِنَّ اللَّهَ وَاسِعٌ عَلِيمٌ" — تیرہویں رکوع کا خوبصورت اختتام!
+آیت کے آخر میں اللہ کے دو پیارے نام آئے ہیں:
+- **وَاسِعٌ (بڑی وسعت والا):** اللہ کی رحمت بہت بڑی ہے، وہ اپنے بندوں کو تنگی میں نہیں ڈالتا بلکہ مشکل وقت میں آسانیاں عطا فرماتا ہے!
+- **عَلِيمٌ (سب کچھ جاننے والا):** اللہ آپ کے دل کی سچی نیت اور آپ کی مجبوری کو خوب جانتا ہے، اس لیے وہ نیت کے اخلاص پر پورا ثواب عطا فرماتا ہے!
+
+[سوال: "فَثَمَّ وَجْهُ اللَّهِ" کا کیا خوبصورت مطلب ہے؟ | جواب: اللہ تعالیٰ جسم اور جگہ سے پاک ہے؛ اس کا مطلب ہے کہ وہاں اللہ کی رحمت، توجہ اور خوشنودی بندے کے بالکل قریب ہوتی ہے!]
+[سوال: اگر کسی مسافر کو بہت تلاش کے بعد بھی قبلے کی سمت معلوم نہ ہو اور وہ غلط سمت نماز پڑھ لے تو کیا حکم ہے؟ | جواب: اس کی نماز بالکل درست ہے، دوبارہ پڑھنے کی ضرورت نہیں کیونکہ اللہ دل کی نیت اور کوشش کو جانتا ہے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۵ ہمیں سکھاتی ہے کہ اللہ ہر وقت اور ہر جگہ ہمارے قریب ہے—چاہے ہم گھر میں ہوں، سفر میں ہوں یا دنیا کے کسی بھی ملک میں! ہمارا دین مشکل نہیں بلکہ آسان اور رحمت والا ہے؛ بس سچے دل سے اللہ کو یاد رکھو اور ہر جگہ نماز کی پابندی کرو!
+
+### اپنے آپ سے پوچھیے:
+**کیا میں گھر میں ہوں یا سفر میں، ہر جگہ وقت پر نماز پڑھ کر اپنے رب کی رحمت اور قرب حاصل کرنے کی کوشش کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 115
+
+### وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ ۚ إِنَّ اللَّهَ وَاسِعٌ عَلِيمٌ
+
+**Meaning:**
+**“And to Allah belong the East and the West! So wherever you turn [under His command], there is Allah's attention and mercy! Truly, Allah is All-Encompassing (Vast in bounty) and All-Knowing!”**
+
+---
+
+## When One Door Closed, Allah Opened the Whole Earth!
+In Ayah 114, the Companions felt sad because Makkah's leaders stopped them from praying at the Ka'bah.
+Right here in Ayah 115, Allah sent down the warmest, most comforting message:
+**"To Allah belong the East and the West! So wherever you turn, there is Allah's Face (attention, mercy, and pleasure)!"**
+
+Don't think Allah only listens inside one building! **Allah owns the North, South, East, West, and the entire universe!**
+Prophet Muhammad taught us an incredible blessing:
+**"The entire earth has been made a mosque (a clean place to pray) for me!"**
+
+### Question:
+**How did Allah comfort believers when opponents blocked them from praying at the Ka'bah?**
+**Answer:** By reminding them that the East, the West, and the whole earth belong to Allah—wherever a believer prays sincerely under His command, Allah's mercy and attention are right there!
+
+---
+
+## Three Wonderful Easinesses From This Verse!
+Look at three super helpful blessings scholars learn from Ayah 115:
+1. **Praying Optional Prayers While Traveling:**
+   In **Sahih al-Bukhari**, we learn that when Prophet Muhammad traveled on his camel, he would pray voluntary prayers ('Nafl') right on the camel, whichever direction the camel walked—and he would recite this exact verse!
+2. **When You Can't Find the Qiblah in the Dark:**
+   Suppose you are traveling in the dark with no compass and no one to ask, so you try your best to guess the Qiblah and pray. Even if you find out later you faced slightly the wrong way, **Allah still accepts your prayer** completely!
+3. **Why Changing the Qiblah Wasn't Strange:**
+   Since all directions belong to Allah, goodness isn't inside East or West by themselves—goodness is **obeying Allah** in whichever direction He tells us to face!
+
+### Question:
+**What makes prayer easy for travelers according to this verse?**
+**Answer:** You can pray optional prayers on a moving ride during a trip, and if you sincerely try your best to find the Qiblah in the dark, Allah accepts your prayer even if your guess is off!
+
+---
+
+## Closing Ruku 13 With Two Sweet Names of Allah
+The verse ends with:
+- **Al-Wasi' (Vast and Generous):** Allah's mercy is huge! He never traps believers in impossible rules—He makes life easy in tough times!
+- **Al-'Aleem (All-Knowing):** Allah knows every sincere effort in your heart—even if you guessed the direction wrong in the dark, He knows you tried for Him!
+
+[QUESTION: What does "there is the Face of Allah (Wajhullah)" mean? | ANSWER: Allah is beyond any physical place or direction; it means Allah's special attention, acceptance, and mercy are always near every sincere worshipper!]
+[QUESTION: If a traveler cannot tell the Qiblah in darkness and prays after trying their best to guess, do they have to repeat the prayer? | ANSWER: No! Their prayer is completely valid because Allah is Vast in mercy and knows their sincere effort!]
+
+---
+
+# Small Lesson
+Ayah 115 teaches us that Allah is near us everywhere—at home, at school, on a plane, or across the ocean! Islam is easy, loving, and practical. Wherever you are in the world, never skip your prayer—turn your heart to Allah and feel His closeness!
+
+### Ask Yourself:
+**Whether I am at home or traveling somewhere new, do I always make sure to pray on time and feel Allah's closeness?**`
   },
   116: {
     arabic: 'وَقَالُوا اتَّخَذَ اللَّهُ وَلَدًا ۗ سُبْحَانَهُ ۖ بَل لَّهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ كُلٌّ لَّهُ قَانِتُونَ',
