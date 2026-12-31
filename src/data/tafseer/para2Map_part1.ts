@@ -1062,28 +1062,88 @@ Notice the hopeful promise closing this chapter: turning toward the Ka'bah wasn'
       { arabic: 'وَالْحِكْمَةَ', transliteration: 'wal-hikmata', translationEn: 'and wisdom', translationUr: 'اور حکمت و سنت' },
       { arabic: 'وَيُعَلِّمُكُم مَّا لَمْ تَكُونُوا تَعْلَمُونَ', transliteration: 'wa yu\'allimukum ma lam takoonoo ta\'lamoon', translationEn: 'and teaching you what you did not know', translationUr: 'اور وہ باتیں سکھاتے ہیں جو تم نہ جانتے تھے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۱ - بعثتِ نبوی کے چار بنیادی فرائضِ منصبی
+    tafseerUr: `# آیت ۱۵۱ — حضرت ابراہیمؑ کی دعا کا پھل اور رسول ﷺ کے چار عظیم تحفے
 
-۱. حضرت ابراہیم علیہ السلام کی دعا کی قبولیت:
-پارہ ۱ کی آیت ۱۲۹ میں حضرت ابراہیم علیہ السلام نے کعبہ تعمیر کرتے وقت دعا فرمائی تھی: "رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ یَتْلُو عَلَیْهِمْ آیَاتِکَ..."۔ اس آیت میں اللہ تعالیٰ نے مسلمانوں پر احسان جتاتے ہوئے واضح فرمایا کہ تمہارے قبلہ کا کعبہ ہونا اور حضور ﷺ کی بعثتِ مبارکہ اسی خلیل اللہ کی دعا کا کامل ظہور ہے۔
+### كَمَا أَرْسَلْنَا فِيكُمْ رَسُولًا مِّنكُمْ يَتْلُو عَلَيْكُمْ آيَاتِنَا وَيُزَكِّيكُمْ وَيُعَلِّمُكُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُعَلِّمُكُم مَّا لَمْ تَكُونُوا تَعْلَمُونَ
 
-۲. رسول اللہ ﷺ کے چار عظیم مقاصدِ بعثت:
-- تلاوتِ آیات: قرآن کے الفاظ کو صحت کے ساتھ سنانا اور اس کے متن کی حفاظت فرمانا۔
-- تزکیۂ نفوس (وَيُزَكِّيكُمْ): باطنی اخلاق کو کفر، نفاق، کبر، حسد، ریاکاری اور دنیا پرستی کی آلائشوں سے پاک کر کے اخلاص اور حسنِ اخلاق سے مزین کرنا۔
-- تعلیمِ کتاب: قرآن مجید کے معانی، احکام اور الٰہی منشاء کی تفصیل سمجھانا۔
-- تعلیمِ حکمت (وَالْحِكْمَةَ): جمہور مفسرین کے نزدیک حکمت سے مراد حضور ﷺ کی مبارک سنت اور شریعت کی گہری بصیرت و فہم ہے۔ محض کتاب کافی نہیں ہوتی، جب تک صاحبِ کتاب کا عملی نمونہ سامنے نہ ہو۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 151 - The Four Prophetic Offices and Fulfillment of Ibrahim's Supplication
+**ترجمہ (مفہوم):**
+جس طرح ہم نے تم میں خود تم ہی میں سے ایک رسول بھیجا، جو تمہیں ہماری آیتیں پڑھ کر سناتے ہیں، تمہیں پاک کرتے ہیں، تمہیں کتاب اور حکمت کی تعلیم دیتے ہیں، اور تمہیں وہ باتیں سکھاتے ہیں جو تم نہیں جانتے تھے۔
 
-1. Fulfillment of the Abrahamic Covenant:
-In Ayah 129, Patriarch Ibrahim prayed while constructing the Ka'bah: "Our Lord, send among them a messenger from themselves who will recite to them Your verses..." Ayah 151 announces the fulfillment of that millennial prayer through the advent of Muhammad ﷺ.
+![قرآنِ مجید کی روشنی اور لالٹین — وحی، تزکیہ اور حکمت کی دائمی نعمت](/src/assets/images/quran_recitation_light_1794589553927.jpg)
 
-2. The Fourfold Dimensions of Prophetic Mission:
-- Tilawah (Recitation): Accurately conveying and preserving the precise Arabic verbatim text of the Qur'an.
-- Tazkiyah (Spiritual Purification): Cleansing the soul from the maladies of polytheism, pride, hypocrisy, envy, and greed, and adorning it with spiritual purity.
-- Ta'leem al-Kitab (Teaching the Book): Clarifying the meanings, legal statutes, and constitutional principles of the Scripture.
-- Ta'leem al-Hikmah (Teaching Wisdom): According to consensus among classical exegetes, 'Hikmah' represents the Sunnah and Hadith—the practical wisdom and prophetic methodology essential for embodying divine guidance.`
+---
+
+## صدیوں پہلے مانگی گئی ایک دعا کا جواب
+کئی سو سال پہلے جب حضرت ابراہیم اور حضرت اسماعیل علیہما السلام نے کعبہ کی دیواریں اٹھائیں، تو انہوں نے دل سے دعا مانگی تھی:
+
+**"اے ہمارے رب! ان میں خود انہی میں سے ایک رسول بھیج جو انہیں تیری آیتیں سنائے، انہیں کتاب اور حکمت سکھائے اور انہیں پاک کرے۔"** (سورۃ البقرہ: ۱۲۹)
+
+اور یہاں اللہ تعالیٰ اعلان فرما رہا ہے کہ اس کی سب سے بڑی نعمت تمہارے درمیان آ چکی ہے: **رسول اللہ ﷺ کی بعثت**!
+
+---
+
+## رسول اللہ ﷺ کی چار پیاری ذمہ داریاں
+اس آیت میں دیکھیے، نبی کریم ﷺ نے صرف ایک کتاب لا کر نہیں رکھی—بلکہ پورے انسان کو اندر اور باہر سے سنوارا:
+
+1. **تلاوتِ آیات:** اللہ کا پاک کلام ہو بہو، درست الفاظ اور محبت کے ساتھ پہنچایا۔
+2. **تزکیہ (دل کی صفائی):** یہاں تزکیہ کو کتاب سکھانے سے **پہلے** ذکر کیا گیا! کیونکہ جب تک دل سے حسد، تکبر، جھوٹ اور دکھاوا صاف نہ ہو، علم صرف بحث بنتا ہے—نور نہیں بنتا۔
+3. **کتاب کی تعلیم:** قرآن کے معانی، مقاصد اور زندگی کے اصول کھول کر سمجھائے۔
+4. **حکمت کی تعلیم:** یعنی **سنتِ نبوی ﷺ** اور وہ عملی دانائی جس سے انسان سیکھتا ہے کہ قرآن کی باتیں گھر، بازار، غصے اور محبت میں کیسے جیی جاتی ہیں!
+
+---
+
+## "اور تمہیں وہ سکھاتے ہیں جو تم نہ جانتے تھے"
+قبل از اسلام لوگ اندھیروں، جہالت اور ظلم میں ڈوبے ہوئے تھے۔ بیٹیوں کو زندہ دفن کیا جاتا، کمزور کا حق مارا جاتا، اور چھوٹی چھوٹی باتوں پر برسوں جنگیں چلتیں۔ نبی کریم ﷺ کی آمد نے انہیں **عزت، رحمت، عدل اور اللہ سے براہِ راست تعلق** سکھایا جو وہ پہلے خواب میں بھی نہیں جانتے تھے۔
+
+[سوال: یہاں 'حکمت' سے سنتِ نبوی ﷺ کیوں مراد ہے؟ | جواب: کیونکہ صرف کتاب کا متن پڑھ لینے سے ہم یہ نہیں جان پاتے کہ نماز کی کتنی رکعتیں ہیں، زکوٰۃ کیسے دی جائے اور غصے میں کیسا لہجہ رکھا جائے۔ کتاب کے ساتھ صاحبِ کتاب کا عملی نمونہ (سنت) ہی اصل حکمت ہے!]
+
+[سوال: اگر میں قرآن سیکھنا چاہوں تو شروعات کہاں سے کروں؟ | جواب: بالکل اسی آیت کی ترتیب سے: روزانہ تھوڑی سی تلاوت، ساتھ میں اپنے دل کی نرمی و صفائی کی کوشش، قرآن کا ترجمہ و مفہوم، اور سیرتِ نبوی ﷺ سے عمل کا طریقہ!]
+
+---
+
+# زندگی کا سبق
+**علم صرف معلومات اکٹھی کرنے کا نام نہیں۔ سچا علم وہ ہے جو پہلے تمہارے دل کو پاک کرے، پھر تمہارے اخلاق کو حسین بنائے، اور تمہیں رب کے قریب لے آئے۔**`,
+    tafseerEn: `# Ayah 151 — An Answered Prayer: The Four Gifts of the Messenger ﷺ
+
+### كَمَا أَرْسَلْنَا فِيكُمْ رَسُولًا مِّنكُمْ يَتْلُو عَلَيْكُمْ آيَاتِنَا وَيُزَكِّيكُمْ وَيُعَلِّمُكُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُعَلِّمُكُم مَّا لَمْ تَكُونُوا تَعْلَمُونَ
+
+**Translation (meaning):**
+Just as We sent among you a Messenger from yourselves, who recites Our verses to you, purifies you, teaches you the Book and wisdom, and teaches you what you did not know.
+
+![Open Qur'an glowing gently beside a brass lantern — revelation, purification, and wisdom](/src/assets/images/quran_recitation_light_1794589553927.jpg)
+
+---
+
+## A Prayer Answered Centuries Later
+Back in Ayah 129, as Prophet Ibrahim and Ismail (AS) raised the walls of the Ka'bah, they whispered a timeless prayer into the future:
+
+*"Our Lord, raise among them a Messenger from themselves who will recite Your verses, teach them the Book and wisdom, and purify them."*
+
+Here in Ayah 151, Allah reminds us that the greatest blessing ever poured onto humanity has arrived: **Prophet Muhammad ﷺ**—sent not as a distant stranger, but *from among us*, feeling our pain, speaking our language, and walking right beside us.
+
+---
+
+## The Four Dimensions of His Mission
+Notice how the Prophet ﷺ didn't just drop off a book and leave—he nurtured complete human beings from the inside out:
+
+1. **Reciting Allah's Verses:** Delivering the pure, untouched words of the Qur'an with beauty and faithfulness.
+2. **Purifying Hearts (*Tazkiyah*):** Remarkably, **purification** is mentioned even *before* teaching the Book here! Without cleaning pride, envy, anger, and selfishness from the heart, knowledge only feeds ego instead of wisdom.
+3. **Teaching the Book:** Opening up the meanings, guidance, and living principles of the Qur'an.
+4. **Teaching Wisdom (*Hikmah*):** Classical scholars understand *hikmah* as the **Sunnah**—the gentle, practical wisdom showing how to actually *live* the Qur'an in your marriage, work, friendships, and private struggles.
+
+---
+
+## "And He Teaches You What You Did Not Know"
+Before the Prophet ﷺ arrived, cruelty and division felt normal. Women had few rights, tribal revenge swallowed generations, and hearts wandered without hope. Through him, humanity learned mercy, dignity, justice, and a direct bond with the Creator they never imagined possible.
+
+[QUESTION: Why isn't reading the Qur'an alone enough without the Sunnah (*Hikmah*)? | ANSWER: The Qur'an commands prayer, charity, and kindness—and the Prophet's living example shows us *how* to pray, *how* to give warmly, and *how* to stay gentle under pressure. You need both the book and the teacher!]
+
+[QUESTION: How can I apply this verse to my own spiritual growth? | ANSWER: Follow its gentle order: recite a few lines of the Qur'an daily, actively soften and purify your heart, reflect on the meaning, and bring one small prophetic habit into your day.]
+
+---
+
+# Life Lesson
+**Real knowledge isn't about filling your head with quotes. It is letting Allah's words clean your heart, shape your manners, and transform how you treat people.**`
   },
 
   152: {
@@ -1096,33 +1156,99 @@ In Ayah 129, Patriarch Ibrahim prayed while constructing the Ka'bah: "Our Lord, 
       { arabic: 'وَاشْكُرُوا لِي', transliteration: 'washkuroo lee', translationEn: 'and be grateful to Me', translationUr: 'اور میرا شکر ادا کرو' },
       { arabic: 'وَلَا تَكْفُرُونِ', transliteration: 'wa la takfuroon', translationEn: 'and do not deny Me', translationUr: 'اور میری ناشکری مت کرو' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۲ - ذکر اور شکر کی بے نظیر برکات
+    tafseerUr: `# آیت ۱۵۲ — مجھے یاد رکھو، میں تمہیں یاد رکھوں گا!
 
-۱. "فَاذْكُرُونِي أَذْكُرْكُمْ" کا لاہوتی اعزاز:
-پوری کائنات کا خالق و مالک جب ایک ادنیٰ اور عاجز انسان کو یہ پیشکش فرمائے کہ "تم مجھے یاد کرو، میں تمہیں یاد رکھوں گا"، تو اس سے بڑا کوئی اعزاز انسانی تصور میں نہیں آ سکتا۔
-حدیثِ قدسی میں ہے: "میں اپنے بندے کے گمان کے ساتھ ہوں جب وہ مجھے یاد کرتا ہے۔ اگر وہ اپنے دل میں مجھے یاد کرے تو میں اسے اپنے دل میں یاد فرماتا ہوں، اور اگر وہ کسی مجلس میں میرا ذکر کرے تو میں اس سے بہتر مجلس (فرشتوں کی جماعت) میں اس کا ذکرِ خیر فرماتا ہوں۔"
+### فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ
 
-۲. ذکر کے تین بنیادی درجات:
-- لسانی ذکر: کلمہ طیبہ، تسبیح، استغفار اور تلاوتِ قرآن۔
-- قلبی ذکر: دل میں اللہ کی عظمت، محبت اور نگرانی کا احساس بیدار رکھنا۔
-- عملی ذکر: ہر کام میں اللہ کے حلال و حرام کے ضوابط کی پاسداری کرنا۔
+**ترجمہ (مفہوم):**
+پس تم مجھے یاد رکھو، میں تمہیں یاد رکھوں گا! اور میرا شکر ادا کرو، اور میری ناشکری مت کرو۔
 
-۳. شکر گزاری کی حقیقت:
-شکر کا مفہوم یہ ہے کہ اللہ کی دی ہوئی ہر نعمت (آنکھ، کان، زبان، مال، وقت) کو اسی کے بتائے ہوئے راستے میں خرچ کیا جائے، اور ان نعمتوں کے ذریعے اس کی نافرمانی سے قطعی اجتناب کیا جائے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 152 - The Unmatched Station of Dhikr and Shukr
+![اسلامی صحن کی پرسکون خاموشی — اللہ کی یاد اور شکرگزاری کی مٹھاس](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
-1. The Incomparable Honor of "Remember Me; I will Remember You":
-No spiritual elevation compares to the Creator promising a mortal creature His direct remembrance. In an authentic Hadith Qudsi, Allah proclaims: "I am as My servant expects Me to be. If he remembers Me within himself, I remember him within Myself; and if he remembers Me in a gathering, I remember him in a gathering far superior to his."
+---
 
-2. The Tripartite Reality of Dhikr:
-- Vocal Remembrance: Uttering words of praise (Tasbih, Tahmid, Istighfar) and reciting the Qur'an.
-- Contemplative Remembrance: Constantly nurturing awe, gratitude, and awareness of divine omnipresence.
-- Practical Remembrance: Aligning daily business, speech, and moral conduct with divine commandments.
+## دنیا کا سب سے بڑا اعزاز صرف دو لفظوں میں
+ذرا ایک سیکنڈ کے لیے ساری مصروفیات چھوڑ کر اس جملے کو دل پر محسوس کیجیے:
 
-3. True Shukr (Gratitude):
-True gratitude extends far beyond verbal thanks; it requires employing every divine blessing (intellect, wealth, physical vitality) strictly in pursuit of divine pleasure while refraining from utilizing divine gifts in transgressions.`
+**"فَاذْكُرُونِي أَذْكُرْكُمْ"**
+*(تم مجھے یاد رکھو—میں تمہیں یاد رکھوں گا!)*
+
+کبھی کبھی ہم کتنا خوش ہوتے ہیں اگر کوئی مشہور انسان، کوئی بڑا افسر یا کوئی پیارا دوست ہمارا نام لے کر ہمیں یاد کر لے! تو سوچیے، جب **تمام آسمانوں اور زمینوں کا مالک اللہ** آپ کا نام لے کر کہے کہ *"تم مجھے یاد کرو، میں تمہیں یاد رکھوں گا"*—اس سے بڑا اعزاز بھلا کیا ہو سکتا ہے؟
+
+حدیثِ قدسی میں اللہ تعالیٰ فرماتا ہے:
+
+**"اگر میرا بندہ مجھے اپنے دل میں یاد کرتا ہے، تو میں اسے اپنے اندر یاد کرتا ہوں؛ اور اگر وہ کسی مجلس میں میرا ذکر کرتا ہے، تو میں اس سے بہتر مجلس (فرشتوں کی محفل) میں اس کا ذکر کرتا ہوں!"** (صحیح بخاری و مسلم)
+
+---
+
+## یاد (ذکر) کے تین خوبصورت رنگ
+اللہ کو یاد کرنے کا مطلب صرف کونے میں بیٹھ کر تسبیح گننا نہیں—یہ پوری زندگی کا حسن ہے:
+
+1. **زبان کا ذکر:** *سبحان اللہ، الحمد للہ، اللہ اکبر، استغفراللہ*، درود شریف، اور قرآن کی تلاوت۔
+2. **دل کا ذکر:** خاموشی میں اللہ کی محبت، عظمت اور ساتھ ہونے کا احساس جگانا۔
+3. **عمل کا ذکر:** جب حرام کمائی سامنے ہو، غصہ آئے، یا جھوٹ بولنا آسان لگے—اور تم اللہ کو یاد کر کے رک جاؤ! یہی سب سے اونچا ذکر ہے!
+
+---
+
+## "میرا شکر ادا کرو، ناشکری مت کرو"
+ذکر کے فوراً بعد اللہ نے **شکر** کا حکم دیا۔ کیوں؟ کیونکہ جو دل اللہ کو یاد رکھتا ہے، اسے اپنی نعمتیں فوراً نظر آتی ہیں: سانس، آنکھیں، ماں باپ، پانی، ایمان اور صبح کی روشنی!
+
+اصل شکر صرف *"الحمد للہ"* کہنا نہیں—بلکہ **اللہ کی دی ہوئی نعمتوں کو اللہ کی پسندیدہ جگہ پر استعمال کرنا** ہے۔ اگر کوئی انسان اللہ کی دی ہوئی زبان سے غیبت کرے اور آنکھوں سے حرام دیکھے، تو یہ نعمتوں کی ناشکری ہے۔
+
+[سوال: کیا مصروف کام کے دوران دل میں اللہ کو یاد کرنا بھی ذکر ہے؟ | جواب: بالکل! گاڑی چلاتے، کھانا پکاتے، دفتر میں کام کرتے یا سونے سے پہلے چھوٹے چھوٹے اذکار اور ایمانداری کے فیصلے سب اللہ کی یاد ہی ہیں۔]
+
+[سوال: جب دل میں شکایتیں بڑھ جائیں تو شکر کیسے پیدا کریں؟ | جواب: چند لمحے آنکھیں بند کر کے صرف ۳ ایسی نعمتیں یاد کریں جو اس وقت آپ کے پاس موجود ہیں اور آپ نے ان کے لیے کل دعا کی تھی۔ دل کا بوجھ فوراً ہلکا ہونے لگے گا!]
+
+---
+
+# زندگی کا سبق
+**تم جتنی بار اللہ کا نام محبت سے لیتے ہو، آسمانوں میں تمہارا نام اس سے زیادہ محبت کے ساتھ لیا جاتا ہے۔ یاد رکھو، شکرگزاری دل کو امیر اور زندگی کو پرسکون بنا دیتی ہے۔**`,
+    tafseerEn: `# Ayah 152 — Remember Me, and I Will Remember You
+
+### فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ
+
+**Translation (meaning):**
+So remember Me; I will remember you. And be grateful to Me, and never be ungrateful.
+
+![Tranquil classical courtyard in soft daylight — quiet remembrance and heartfelt gratitude](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
+
+---
+
+## The Greatest Invitation Ever Offered
+Stop everything for just one heartbeat and let these four Arabic words sink in:
+
+**"Fadhkurooni adhkurkum"** — *Remember Me; I will remember you.*
+
+Think how warm your chest feels when someone you admire mentions your name with affection. Now imagine the **Lord of every galaxy, every ocean, and every heartbeat** making you a personal promise: *whenever you think of Me, I think of you.*
+
+In a breathtaking Hadith Qudsi (Sahih al-Bukhari & Muslim), Allah says:
+
+**"If My servant remembers Me within himself, I remember him within Myself. And if he remembers Me in a gathering, I remember him in a gathering far better than theirs (among the angels)!"**
+
+---
+
+## Three Beautiful Ways to Remember Allah (*Dhikr*)
+Remembrance isn't locked inside a quiet corner with prayer beads—it breathes through your entire day:
+
+1. **With your tongue:** Whispering *SubhanAllah, Alhamdulillah, Allahu Akbar, Astaghfirullah*, blessings upon the Prophet ﷺ, and reading Qur'an.
+2. **With your heart:** Pausing amidst chaos to feel Allah's nearness, love, and peace.
+3. **With your choices:** When anger flares, temptation knocks, or honesty costs you—and you pause, remember Allah, and choose right. That is remembrance at its highest!
+
+---
+
+## Gratitude Protects Every Blessing
+Right beside remembrance, Allah places **Shukr (gratitude)**: *"And be grateful to Me, and do not deny My blessings."*
+
+A heart that remembers Allah naturally notices what it already holds—breathing lungs, eyesight, family, a roof, warm food, faith. Real gratitude isn't only saying *"Alhamdulillah"*—it is **using the gifts Allah gave you in ways that please Him**, instead of spending His blessings on sin.
+
+[QUESTION: Does quietly remembering Allah while cooking, driving, or working truly count as Dhikr? | ANSWER: Yes! Some of the sweetest remembrance happens in ordinary moments—saying *Bismillah* before tasks, whispering *Alhamdulillah* in traffic, and keeping honesty inside busy workdays.]
+
+[QUESTION: How do I rebuild gratitude on heavy days when my heart feels anxious or drained? | ANSWER: Sit still for one minute and name three ordinary blessings you take for granted right now—like breath, shelter, or a loved one's voice. Gratitude gently resets a tired heart.]
+
+---
+
+# Life Lesson
+**You are never forgotten by the One who created you. Whisper His name on earth, and your name is remembered with love in the heavens—and let gratitude turn ordinary days into peace.**`
   },
 
   153: {
@@ -1137,34 +1263,104 @@ True gratitude extends far beyond verbal thanks; it requires employing every div
       { arabic: 'إِنَّ اللَّهَ', transliteration: 'inna Allaha', translationEn: 'indeed Allah', translationUr: 'بے شک اللہ' },
       { arabic: 'مَعَ الصَّابِرِينَ', transliteration: 'ma\'a as-sabireen', translationEn: 'is with the patient', translationUr: 'صبر کرنے والوں کے ساتھ ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۳ - صبر اور نماز — مؤمن کا ناقابلِ تسخیر قلعہ
+    tafseerUr: `# آیت ۱۵۳ — صبر اور نماز: مشکل وقت میں مومن کے دو مضبوط سہارے
 
-۱. صبر کی جامع تعریف اور اس کی تین اقسام:
-عربی میں صبر کے معنی 'روکنے اور باندھنے' کے ہیں۔ شریعت میں صبر کی تین عظیم شاخیں ہیں:
-- صبر علی الطاعۃ: نفس کی سستی پر قابو پا کر پابندی سے عبادات و احکام بجا لانا۔
-- صبر عن المعصیۃ: گناہ کی پرکشش خواہشات کے سامنے اپنے نفس کی باگیں کھینچ کر گناہ سے بچنا۔
-- صبر علی المصائب: حوادث، بیماری، غربت اور اموات کے موقع پر چیخ و پکار اور شکوہ کیے بغیر تقدیرِ الٰہی پر راضی رہنا۔
+### يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ
 
-۲. نماز کی روح اور استعانت:
-نماز بندے کا معراج اور رب العالمین کے سامنے سجدہ ریز ہو کر استغاثہ ہے۔ سنن ابوداؤد میں ہے کہ رسول اللہ ﷺ کو جب بھی کوئی غم یا تشویشناک مرحلہ درپیش ہوتا تو آپ فوراً نماز کی طرف متوجہ ہو جاتے۔
+**ترجمہ (مفہوم):**
+اے ایمان والو! صبر اور نماز کے ذریعے مدد مانگو—بے شک اللہ صبر کرنے والوں کے ساتھ ہے۔
 
-۳. "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ":
-اللہ تعالیٰ کی معیتِ خاصہ (خصوصی نصرت، غیبی حفاظت اور تسلی) صبر کرنے والوں کو نصیب ہوتی ہے۔ جس کے ساتھ خود مالکِ کائنات ہو جائے اسے کسی طاقت سے خوفزدہ ہونے کی ضرورت نہیں رہتی۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 153 - Sabr and Salah: The Invincible Citadel of the Faithful
+![حرمِ کعبہ کا پرسکون اور روشن منظر — مشکل گھڑی میں صبر اور نماز کا سہارا](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
-1. The Tripartite Anatomy of Sabr (Patience & Fortitude):
-In Islamic theology, Sabr is far from passive resignation; it is active spiritual discipline divided into three branches:
-- Sabr in Obedience: Overcoming lethargy to faithfully perform worship and duties.
-- Sabr in Abstinence: Exercising internal restraint against sinful impulses and sensual temptations.
-- Sabr in Calamity: Maintaining dignified composure when struck by bereavement, illness, or financial distress without lamentation against divine decree.
+---
 
-2. Salah as the Direct Conduit of Divine Aid:
-Salah brings the human heart into immediate communion with the Almighty. As recorded in the Sunan of Abu Dawud, whenever severe anxiety or a crisis befell the Messenger of Allah ﷺ, he would hasten to prayer.
+## جب زندگی بوجھل ہو جائے تو کہاں جایا جائے؟
+انسان کا دل جب ٹوٹ جاتا ہے، راستے بند نظر آتے ہیں اور پریشانیاں چاروں طرف سے گھیر لیتی ہیں—تو اکثر لوگ مایوسی، غصے یا دنیا کے عارضی سہاروں کی طرف دوڑتے ہیں۔
 
-3. "Indeed, Allah is with the Patient":
-This denotes the special divine presence (Ma'iyyah Khassah)—encompassing divine protection, guidance, and triumph. One who enjoys the alliance of the Sovereign of the Universe cannot be defeated.`
+اللہ تعالیٰ بڑے پیار سے پکارتا ہے: **"يَا أَيُّهَا الَّذِينَ آمَنُوا"** — *اے ایمان والو!* جب بوجھ بڑھ جائے، تو دو دروازے کھولو: **صبر اور نماز!**
+
+---
+
+## صبر کا مطلب بے بسی نہیں، ہمت ہے!
+اکثر لوگ سمجھتے ہیں کہ صبر شاید صرف چپ چاپ آنسو بہانے کا نام ہے۔ ہرگز نہیں! عربی میں **صبر** کا مطلب ہے **دل کو تھام کر مضبوط رکھنا**—اور اس کے تین خوبصورت درجے ہیں:
+
+1. **نیکی پر صبر:** نیند اور سستی کے باوجود وقت پر نماز پڑھنا اور اچھائی پر ڈٹے رہنا۔
+2. **گناہ سے صبر:** جب غلط کام آسان اور دلکش لگے، مگر اللہ کی خاطر خود کو روک لینا۔
+3. **مصیبت پر صبر:** بیماری، نقصان یا جدائی کے وقت چیخ و پکار اور شکوے کے بجائے رب کے فیصلے پر دل کو سنبھالنا۔
+
+---
+
+## نماز: تھکی ہوئی روح کی چارجنگ
+نماز محض فرض کی ادائیگی نہیں—یہ رب کے سامنے بیٹھ کر اپنا سارا بوجھ اتار دینے کی جگہ ہے!
+
+سنن ابو داؤد میں آتا ہے کہ **جب بھی نبی کریم ﷺ کو کوئی مشکل، غم یا فکر پیش آتی، تو آپ ﷺ فوراً نماز کے لیے کھڑے ہو جاتے!**
+
+کیونکہ جب انسان مصلے پر کھڑے ہو کر *"اللہ اکبر"* کہتا ہے، تو گویا وہ اپنی ہر پریشانی سے کہتا ہے: *"میرا رب تم سب سے بڑا ہے!"*
+
+---
+
+## سب سے بڑی خوشخبری: "اللہ صبر کرنے والوں کے ساتھ ہے"
+یہ نہیں فرمایا کہ اللہ صبر کرنے والوں کو دور سے دیکھ رہا ہے۔ فرمایا: **"إِنَّ اللَّهَ مَعَ الصَّابِرِينَ"** — *اللہ صبر کرنے والوں کے ساتھ ہے!*
+
+یہ **خاص ساتھ** ہے: تسلی، حفاظت، مدد اور درست رہنمائی کا ساتھ! جس انسان کے ساتھ خود کائنات کا مالک کھڑا ہو جائے، اس کا طوفان آخرکار گزر ہی جاتا ہے!
+
+[سوال: صبر کرتے وقت اگر آنکھوں سے آنسو نکل آئیں تو کیا صبر ٹوٹ جاتا ہے؟ | جواب: ہرگز نہیں! اپنے صاحبزادے حضرت ابراہیمؓ کی وفات پر خود رسول اللہ ﷺ کی آنکھوں میں آنسو آ گئے تھے۔ آپ نے فرمایا: آنکھ روتی ہے اور دل غمگین ہوتا ہے، مگر ہم زبان سے وہی کہتے ہیں جو ہمارے رب کو پسند ہو۔]
+
+[سوال: جب دل پریشانی سے بوجھل ہو تو نماز میں سکون کیسے پائیں؟ | جواب: جلدی جلدی نماز پڑھنے کے بجائے دو رکعت نفل اطمینان سے پڑھیں، سجدے میں تھوڑی دیر رکیں، اور اپنے رب سے بالکل سچے دل کی بات کہہ دیں—جیسے کوئی تھکا ہوا بچہ اپنے سب سے شفیق سہارے کے پاس آتا ہے۔]
+
+---
+
+# زندگی کا سبق
+**مشکل گھڑی میں شکایتوں کی جگہ سجدے بڑھاؤ۔ صبر تمہیں اندر سے مضبوط کرے گا، نماز تمہیں آسمان سے جوڑ دے گی—اور یاد رکھو، تم اکیلے نہیں ہو: اللہ صبر کرنے والوں کے ساتھ ہے۔**`,
+    tafseerEn: `# Ayah 153 — Patience and Prayer: Your Two Strongest Anchors
+
+### يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ
+
+**Translation (meaning):**
+O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.
+
+![Calm glowing courtyard of the Sacred Mosque — finding strength through patience and prayer](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
+
+---
+
+## Where Do You Run When Life Feels Too Heavy?
+When stress crushes your chest, doors slam shut, and exhaustion steals your sleep, our instincts pull us toward panic, anger, or distraction.
+
+Allah calls out tenderly: **"O you who believe!"** Whenever the weight becomes too much to carry alone, reach for two timeless lifelines: **Patience (*Sabr*) and Prayer (*Salah*).**
+
+---
+
+## Patience Is Not Weakness—It Is Quiet Strength
+*Sabr* doesn't mean silently crumbling inside. In Arabic, it means **holding your heart steady and refusing to break apart**. Scholars describe three luminous forms of patience:
+
+1. **Patience in doing good:** Getting up for prayer when tired and staying honest when shortcuts tempt you.
+2. **Patience in avoiding harm:** Pulling back from sin, gossip, or harsh words when your lower ego begs for them.
+3. **Patience during hardship:** Carrying illness, grief, or loss with grace—feeling the pain without losing trust in Allah.
+
+---
+
+## Prayer: Resting Your Tired Soul Before Allah
+Prayer isn't just a checkbox on your schedule—it is your **safe harbor**.
+
+Abu Dawud records a beautiful habit of the Prophet Muhammad ﷺ: **whenever any deep worry or heavy trial crossed his path, he hurried straight to prayer.**
+
+Every time you raise your hands and whisper *"Allahu Akbar"*, you remind your racing thoughts of one unshakeable truth: **Allah is greater than every fear standing in front of you.**
+
+---
+
+## The Sweetest Promise: "Allah Is With the Patient"
+Allah doesn't say He watches patient people from far away. He says: **"Indeed, Allah is with the patient."**
+
+That is His *special* closeness—comforting your aching heart, guarding your steps, and opening doors you couldn't see through your tears. If the Creator of the universe is standing beside you, no storm can win forever.
+
+[QUESTION: If I cry during a painful trial, does that mean I've lost patience (*Sabr*)? | ANSWER: Not at all! Tears are mercy, not weakness. When his young son Ibrahim passed away, the Prophet ﷺ wept gently and said: "The eyes shed tears and the heart grieves, yet we say only what pleases our Lord."]
+
+[QUESTION: How can I actually feel comfort in prayer when my mind is overwhelmed? | ANSWER: Slow down. Pray two quiet extra units (*nafl*) without rushing, stay a few extra breaths inside *sujood*, and pour your honest feelings out to Allah in plain words—He understands tired hearts deeply.]
+
+---
+
+# Life Lesson
+**When life knocks you down, don't reach for despair—reach for patience and your prayer mat. You are never walking through the dark alone: Allah is right beside the patient.**`
   },
 
   154: {
@@ -1180,28 +1376,87 @@ This denotes the special divine presence (Ma'iyyah Khassah)—encompassing divin
       { arabic: 'وَلَٰكِن', transliteration: 'wa lakin', translationEn: 'but', translationUr: 'لیکن' },
       { arabic: 'لَّا تَشْعُرُونَ', transliteration: 'la tash\'uroon', translationEn: 'you do not perceive', translationUr: 'تم شعور نہیں رکھتے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۴ - شہداء کی برزخی حیات اور ان کا عظیم مقام
+    tafseerUr: `# آیت ۱۵۴ — اللہ کی راہ میں جان دینے والے مردہ نہیں، زندہ ہیں
 
-۱. حیاتِ شہداء کی حقیقت:
-اگرچہ دنیاوی اعتبار سے شہید کی روح اس کے جسم سے نکل جاتی ہے اور اس پر احکامِ شریعت کے مطابق تجہیز و تکفین کے بعد تدفین کی جاتی ہے، مگر عالمِ برزخ میں اللہ تعالیٰ شہید کو ایک ایسی شاندار، پرلطف اور حقیقی حیات عطا فرماتے ہیں جس کا تعلق جنت کی نعمتوں اور رزق سے ہوتا ہے۔
+### وَلَا تَقُولُوا لِمَن يُقْتَلُ فِي سَبِيلِ اللَّهِ أَمْوَاتٌ ۚ بَلْ أَحْيَاءٌ وَلَٰكِن لَّا تَشْعُرُونَ
 
-۲. احادیث میں شہید کی روح کی کیفیت:
-صحیح مسلم شریف کی حدیث میں آتا ہے کہ شہداء کی ارواح سبز پرندوں کے قالب میں رکھی جاتی ہیں جو جنت کے باغات میں جہاں چاہیں پرواز کرتی ہیں، جنت کے پھل کھاتی ہیں اور عرشِ الٰہی کے سائے میں لٹکی ہوئی سنہری قندیلوں میں آرام کرتی ہیں۔
+**ترجمہ (مفہوم):**
+اور جو لوگ اللہ کے راستے میں شہید کر دیے جائیں، انہیں مردہ مت کہو—بلکہ وہ زندہ ہیں، لیکن تم ان کی زندگی کا شعور نہیں رکھتے۔
 
-۳. "وَلَٰكِن لَّا تَشْعُرُونَ":
-دنیا کے محدود مادی حواس اور آلاتِ ادراک اس برزخی حیات کی لطافت اور کیفیت کو دیکھنے یا محسوس کرنے سے قاصر ہیں۔ لہٰذا انہیں عام میتوں کی طرح "مردہ" کہنا ان کے عظیم روحانی مقام کی توہین ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 154 - The Celestial Life of Martyrs (Shuhada) in the Realm of Barzakh
+![مکہ کی قدیم وادی کا پر سکون سحر — قربانی، شہادت اور ابدی زندگی کی علامت](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
-1. The Reality of the Life of the Slain:
-While on the earthly plane a martyr's physical body experiences death and is given funerary rites, in the Barzakh (interim realm) Allah endows them with an elevated, conscious, joyful existence directly connected with Paradise.
+---
 
-2. Prophetic Description in Sahih Muslim:
-The Prophet ﷺ explained: "The souls of the martyrs reside in the bodies of green birds that roam freely in the gardens of Paradise, feeding on its celestial fruits and perching upon golden chandeliers suspended beneath the Divine Throne."
+## قربانی کبھی رائیگاں نہیں جاتی
+مدینہ کے مشکل دور میں جب **بدر** جیسے معرکے پیش آئے اور پیارے صحابہؓ اللہ کی راہ میں شہید ہوئے، تو کئی گھروں میں غم اور آنسو پھیل گئے۔ کچھ لوگ کہنے لگے: *"افسوس! وہ تو دنیا کی خوشیاں دیکھے بغیر ہی مر گئے۔"*
 
-3. "You Perceive Not":
-Earthly biological faculties cannot sense the metaphysics of the unseen. Calling them "dead" in the mundane sense diminishes the sublime status bestowed upon them by the Creator.`
+اللہ تعالیٰ نے ان کے زخموں پر رحمت کا ایسا مرہم رکھا جس نے موت کا تصور ہی بدل دیا:
+
+**"وَلَا تَقُولُوا لِمَن يُقْتَلُ فِي سَبِيلِ اللَّهِ أَمْوَاتٌ ۚ بَلْ أَحْيَاءٌ وَلَٰكِن لَّا تَشْعُرُونَ"**
+*(انہیں مردہ ہرگز مت کہو—وہ زندہ ہیں، بس تم اسے محسوس نہیں کر سکتے!)*
+
+---
+
+## شہداء کی زندگی کی خوبصورتی
+اگرچہ ظاہری طور پر شہید کی روح جسم سے رخصت ہو جاتی ہے اور ہم ان کی نمازِ جنازہ پڑھ کر انہیں سپردِ خاک کرتے ہیں—مگر عالمِ برزخ میں اللہ انہیں ایک ایسی شاندار، پرسکون اور عزت والی زندگی عطا فرماتا ہے جس کا اندازہ ہماری دنیاوی آنکھیں نہیں لگا سکتیں!
+
+صحیح مسلم میں رسول اللہ ﷺ نے بتایا کہ **شہداء کی روحیں سبز پرندوں کی صورت میں جنت کے باغات میں اڑتی پھرتی ہیں، جہاں چاہیں پھل کھاتی ہیں اور عرشِ الٰہی کے نیچے سنہری قندیلوں میں آرام کرتی ہیں۔**
+
+---
+
+## "لیکن تم شعور نہیں رکھتے"
+یہ چھوٹا سا جملہ ہمیں بڑی عاجزی سکھاتا ہے!
+
+ہماری آنکھیں، کان اور دماغ صرف اس مادی دنیا کی حد تک دیکھ پاتے ہیں۔ ہر حقیقت ہماری نظر کی قید میں نہیں ہوتی۔ **اللہ کے نزدیک سب سے بڑی کامیابی یہ نہیں کہ انسان نے دنیا میں کتنے سال گزارے—بلکہ یہ ہے کہ اس نے کس مقصد کے لیے زندگی دی!**
+
+[سوال: اگر شہید زندہ ہیں تو پھر ان کے لیے غسل اور نمازِ جنازہ کا کیا حکم ہے؟ | جواب: دنیا کے ظاہری احکام الگ ہیں اور برزخی حیات الگ حقیقت ہے۔ فقہی احکام کے مطابق شہید کو عام میت کی طرح غسل نہیں دیا جاتا (ان کا پاک خون ان کی گواہی ہے)، ان کی نمازِ جنازہ پڑھ کر عزت کے ساتھ دفن کیا جاتا ہے—جبکہ اللہ کے ہاں وہ زندہ اور شادمان ہیں۔]
+
+[سوال: عام زندگی میں یہ آیت ہمیں کیا حوصلہ دیتی ہے؟ | جواب: یہ سکھاتی ہے کہ اللہ کے راستے میں دی گئی کوئی بھی قربانی—چاہے وقت ہو، محنت ہو، سچائی پر ڈٹ جانا ہو یا کسی مظلوم کا ساتھ—کبھی ختم نہیں ہوتی۔ اس کا بدلہ ہمیشہ زندہ اور باقی رہنے والا ہوتا ہے۔]
+
+---
+
+# زندگی کا سبق
+**دنیا کی نگاہ جس چیز کو "نقصان" یا "اختتام" سمجھتی ہے، اللہ کی راہ میں وہی ایک حسین اور ابدی زندگی کا آغاز ہو سکتی ہے۔ حق کے لیے کی گئی کوئی قربانی کبھی ضائع نہیں جاتی۔**`,
+    tafseerEn: `# Ayah 154 — They Are Not Dead: The Living Honour of Those Who Give for Allah
+
+### وَلَا تَقُولُوا لِمَن يُقْتَلُ فِي سَبِيلِ اللَّهِ أَمْوَاتٌ ۚ بَلْ أَحْيَاءٌ وَلَٰكِن لَّا تَشْعُرُونَ
+
+**Translation (meaning):**
+And do not say of those who are killed in the path of Allah, "They are dead." Rather, they are alive—but you do not perceive it.
+
+![Quiet morning light across the ancient valley of Makkah — honouring eternal sacrifice](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## Sacrifice in Allah's Path Is Never Lost
+When early believers lost beloved companions, fathers, and sons standing up for truth—beginning with the Battle of Badr—some aching voices whispered, *"What a loss... they're gone so young, without enjoying life."*
+
+Allah lifted their grief with a breathtaking promise that forever transforms how believers view sacrifice:
+
+**"Do not call them dead. Rather, they are alive—but you cannot perceive it."**
+
+---
+
+## A Life Beyond What Our Eyes Can Measure
+On earth, their physical bodies are laid to rest with honour and prayer. Yet in the unseen realm (*Barzakh*), Allah gifts them a vivid, joyful, honoured life far beyond anything we know here.
+
+In Sahih Muslim, the Prophet Muhammad ﷺ gave us a radiant glimpse: **the souls of martyrs reside inside green birds, roaming freely through the gardens of Paradise, enjoying its fruits, and resting beneath golden lamps hanging beneath the Throne of Allah.**
+
+---
+
+## "But You Do Not Perceive It"
+Those final words gently humble us. Human eyes and ears only capture a tiny slice of reality. Just because we cannot see a joy does not mean it isn't real!
+
+True greatness isn't measured by how many years someone spent chasing comfort—it is measured by **what noble purpose they loved enough to give their heart and life for.**
+
+[QUESTION: If martyrs are alive, why do we still pray over them and bury them? | ANSWER: Because earthly laws apply to the physical world while their elevated life exists in the unseen realm of *Barzakh*. Out of honour, a martyr is buried without the usual washing (their sacrifice is their purity), prayed over with respect, and entrusted gladly to Allah.]
+
+[QUESTION: What does this ayah mean for an ordinary believer living a peaceful life? | ANSWER: It reassures your heart that nothing sincerely given for Allah—time, energy, standing up for fairness, helping the vulnerable, or letting go of a worldly desire—ever truly dies. It stays alive with Allah forever.]
+
+---
+
+# Life Lesson
+**What the world calls an ending, Allah can turn into the brightest beginning. Never think a sacrifice made for truth is wasted—anything given sincerely to Allah lives on forever.**`
   },
 
   155: {
@@ -1217,37 +1472,157 @@ Earthly biological faculties cannot sense the metaphysics of the unseen. Calling
       { arabic: 'وَالثَّمَرَاتِ', transliteration: 'wath-thamarati', translationEn: 'and fruits/produce', translationUr: 'اور پھلوں و پیداوار کے خسارے سے' },
       { arabic: 'وَبَشِّرِ الصَّابِرِينَ', transliteration: 'wa bashshiri as-sabireen', translationEn: 'and give good tidings to the patient', translationUr: 'اور آپ خوشخبری سنا دیجیے صبر کرنے والوں کو' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۵ - امتحانات کا فلسفہ اور صابرین کی بشارت
+    tafseerUr: `# آیت ۱۵۵ — آزمائشیں ضرور آئیں گی، مگر خوشخبری صبر والوں کے لیے ہے!
 
-۱. دنیا کا دار الامتحان ہونا:
-اللہ تعالیٰ نے تاکید کے ساتھ واضح فرمایا کہ یہ دنیا دار الجزاء (عیش و آرام کی دائمی جگہ) نہیں بلکہ امتحان گاہ ہے۔ یہاں ہر انسان، خصوصاً اہل ایمان، آزمائشوں کے مراحل سے گزریں گے۔
-لفظ 'بِشَیْءٍ' فرما کر رحم کا اظہار فرمایا کہ یہ آزمائشیں تھوڑی اور انسان کی وسعت کے مطابق ہوتی ہیں، اتنی شدید نہیں ہوتیں کہ انسان برداشت ہی نہ کر سکے۔
+### وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ
 
-۲. آزمائشوں کی پانچ صورتیں:
-- خوف: دشمن کا ڈر، جنگی حالات یا غیر یقینی کی صورتحال۔
-- بھوک: فاقہ کشی، قحط یا اشیائے خورد و نوش کی تنگی۔
-- اموال کی کمی: تجارت میں نقصان، چوری یا وسائل کا کم ہونا۔
-- جانوں کا نقصان: بیماری، شہادت یا اپنے پیاروں اور رشتہ داروں کا بچھڑنا۔
-- ثمرات کا خسارہ: فصلوں، باغات یا محنت کے ثمرات کا برباد ہو جانا۔
+**ترجمہ (مفہوم):**
+اور ہم ضرور تمہیں کچھ خوف اور بھوک سے، اور مالوں، جانوں اور پھلوں (محنت کے ثمرات) کے نقصان سے آزمائیں گے—اور (اے نبی!) صبر کرنے والوں کو خوشخبری سنا دیجیے۔
 
-۳. گناہوں کی معافی اور بلندیٔ درجات:
-ان تکالیف کا مقصد مومن کو عذاب دینا نہیں بلکہ اس کے گناہ جھاڑ کر اسے سونے کی طرح کندن بنانا اور جنت میں اس کے درجات کو بلند کرنا ہے۔ اس پر ثابت قدم رہنے والوں کے لیے دائمی کامیابی کی بشارت ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 155 - The Divine Pedagogy of Tribulation and Tidings for the Steadfast
+![صحرا اور پہاڑوں پر ڈھلتے سورج کی کرنیں — آزمائشوں کے بعد رحمت اور سکون کی امید](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
-1. The Terrestrial Arena of Divine Examination:
-The Almighty emphasizes that this temporal world is structured as a testing ground rather than a place of permanent bliss. The term "bi-shay'in" (with something of) indicates divine compassion: the hardships sent are calculated within human endurance, never exceeding the capacity of the soul.
+---
 
-2. The Five Dimensions of Human Tribulation:
-- Fear: Threats of persecution, physical danger, or anxiety.
-- Hunger: Scarcity of sustenance or economic stringency.
-- Depletion of Wealth: Commercial losses, poverty, or property destruction.
-- Loss of Lives: Illness, martyrdom, and the demise of cherished family and friends.
-- Ruin of Harvests: Agricultural failure, lost crops, and withered business ventures.
+## جب مشکل آئے تو یہ مت سوچو: "میرے ساتھ ہی کیوں؟"
+یہ آیت ہر اس دل کے لیے ہے جو کبھی پریشانی میں بیٹھ کر سوچتا ہے: *"میں تو نمازیں بھی پڑھتا ہوں، اچھا بننے کی کوشش بھی کرتا ہوں—پھر میرے اوپر یہ تکلیف کیوں آ گئی؟"*
 
-3. Spiritual Purification:
-For the believer, suffering is not punitive vengeance but purifying alchemy, expiating shortcomings and raising spiritual stations to heights unattainable through voluntary worship alone.`
+اللہ تعالیٰ صاف اور سچی بات پہلے ہی بتا رہا ہے: **یہ دنیا ہمیشہ آرام کی جگہ نہیں—یہ امتحان گاہ ہے!**
+
+مگر ذرا ایک چھوٹے سے لفظ پر غور کیجیے: **"بِشَيْءٍ"** — *کچھ*!
+اللہ نے یہ نہیں فرمایا کہ *"ہم تمہیں پورے خوف یا پوری بھوک میں ڈبو دیں گے۔"* فرمایا **تھوڑے سے** خوف، **تھوڑی سی** کمی سے آزمائیں گے—کیونکہ ربِ کریم ہر بندے پر اس کی برداشت سے زیادہ بوجھ کبھی نہیں ڈالتا!
+
+---
+
+## زندگی کی ۵ بڑی آزمائشیں
+قرآن نے ہماری پوری زندگی کے امتحانات ان پانچ خوبصورت لفظوں میں سمو دیے:
+
+1. **خوف:** مستقبل کی فکر، غیر یقینی حالات، یا کسی دشمن کا ڈر۔
+2. **بھوک:** رزق کی تنگی، مہنگائی یا ضروریات کا کم پڑ جانا۔
+3. **مالوں کا نقصان:** کاروبار کا خسارہ، ملازمت چلی جانا یا جمع پونجی کا ختم ہونا۔
+4. **جانوں کا نقصان:** بیماری، تکلیف، یا کسی عزیز اور پیارے کا بچھڑ جانا۔
+5. **ثمرات (پھلوں) کا نقصان:** مہینوں اور برسوں کی محنت کا وہ نتیجہ نہ ملنا جس کی امید تھی۔
+
+---
+
+## آزمائش سزا نہیں—دل کو نکھارنے کا ذریعہ ہے
+جس طرح سنار سونے کو آگ میں تپا کر میل صاف کرتا ہے اور اسے چمکا دیتا ہے، اسی طرح مومن پر آنے والی تکلیفیں اس کے گناہ جھاڑتی ہیں، اسے اللہ کے قریب کرتی ہیں اور اس کا درجہ بلند کرتی ہیں۔
+
+اور آیت کا اختتام کسی دھمکی پر نہیں، ایک **خوشخبری** پر ہوتا ہے:
+
+**"وَبَشِّرِ الصَّابِرِينَ"** — *اور صبر کرنے والوں کو خوشخبری سنا دیجیے!*
+
+[سوال: صبر کے بدلے میں اللہ نے کون سی خوشخبری دی ہے؟ | جواب: اگلی دو آیات (۱۵۶ اور ۱۵۷) اس کا جواب کھولتی ہیں—جب صبر کرنے والے مشکل میں *"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ"* کہتے ہیں، تو ان پر رب کی خاص مہربانیاں، رحمت اور سیدھی راہ کی ہدایت اترتی ہے!]
+
+[سوال: جب کوئی شدید آزمائش آئے تو سب سے پہلا قدم کیا ہونا چاہیے؟ | جواب: دل کو قابو میں رکھ کر کہیں *"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ"*، دو رکعت نماز پڑھ کر رب سے مدد اور عافیت مانگیں، اور یاد رکھیں کہ یہ موسم گزرنے کے لیے آیا ہے—ہمیشہ رہنے کے لیے نہیں!]
+
+---
+
+# زندگی کا سبق
+**مشکل کا آنا اس بات کی نشانی نہیں کہ اللہ تم سے ناراض ہے۔ کبھی کبھی سب سے گہرے زخم وہی دروازے ہوتے ہیں جن سے اللہ تمہارے دل میں اپنا سب سے خاص سکون اور انعام اتارتا ہے۔**
+
+---
+
+## آیات ۱۵۱ تا ۱۵۵ کے ۵ سنہری اسباق
+1. سچا علم صرف کتاب پڑھنے کا نام نہیں—پہلے دل کی صفائی (تزکیہ)، پھر قرآن اور سنت کی عملی حکمت!
+2. اللہ کو یاد رکھو (*فاذکرونی*)، وہ تمہیں آسمانوں میں یاد رکھے گا—اور شکرگزاری سے نعمتیں بڑھتی ہیں۔
+3. مشکل وقت میں صبر اور نماز کو اپنا مضبوط قلعہ بناؤ؛ اللہ صبر کرنے والوں کے ساتھ ہوتا ہے۔
+4. اللہ کے راستے میں دی گئی کوئی قربانی ضائع نہیں ہوتی—حق کے لیے جان دینے والے ہمیشہ زندہ ہیں۔
+5. یہ دنیا امتحان گاہ ہے؛ ہر تکلیف برداشت کے اندر ہے، اور صبر کرنے والوں کے لیے یقینی خوشخبری ہے۔
+
+---
+
+## خوبصورت دعائیں جو دل میں بسائی جائیں
+1. **اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
+   *(اے اللہ! اپنے ذکر، شکر اور بہترین عبادت پر میری مدد فرما۔)*
+2. **رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا**
+   *(اے ہمارے رب! ہم پر صبر نازل فرما اور ہمارے قدم مضبوط رکھ۔)*
+3. **إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا**
+   *(ہم اللہ ہی کے ہیں اور اسی کی طرف لوٹ کر جانے والے ہیں۔ اے اللہ! مجھے میری مصیبت میں اجر دے اور مجھے اس سے بہتر عطا فرما۔)*
+
+---
+
+## خود سے پوچھنے کے لیے چند لمحے
+- میں اپنے علم کے ساتھ اپنے دل کی صفائی (تزکیہ) پر کتنی توجہ دے رہا ہوں؟
+- آج میں نے کتنی بار دل سے اللہ کو یاد کیا اور اس کا شکر ادا کیا؟
+- جب پریشانی آتی ہے، تو میرا پہلا رخ کس طرف ہوتا ہے—شکایت یا نماز؟
+- اس وقت میری زندگی کی کون سی آزمائش مجھے صبر کے ساتھ اللہ کے قریب بلا رہی ہے؟
+
+**اللہ تعالیٰ ہمارے دلوں کو قرآن و سنت کی روشنی، کثرتِ ذکر و شکر، صبر و نماز کی طاقت، اور ہر آزمائش میں اپنی خاص رحمت و عافیت عطا فرمائے۔ آمین!**`,
+    tafseerEn: `# Ayah 155 — Trials Will Come, and Glad Tidings Wait for the Patient
+
+### وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ
+
+**Translation (meaning):**
+And We will surely test you with something of fear and hunger, and a loss of wealth, lives, and fruits—but give good news to the patient.
+
+![Golden sunbeams stretching over desert mountains — quiet hope beyond every season of trial](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
+
+---
+
+## When Hardship Strikes, Stop Asking "Why Me?"
+Every sincere heart has whispered this at least once during a hard season: *"I pray, I try to be kind, I avoid harming people—so why did this happen to me?"*
+
+Allah lovingly answers up front so we are never blindsided: **this world was never designed as final Paradise. It is a testing ground.**
+
+Yet notice one gentle, merciful word tucked right inside the sentence: **"bi-shay'in"**—*with something of.* Allah never said He would drown you in endless fear or total emptiness. He sends only a measured portion—**calibrated carefully within what your soul can carry.**
+
+---
+
+## Five Trials Every Generation Knows
+In just five simple words, the Qur'an names almost every heartbreak humanity carries:
+
+1. **Fear:** Anxiety about tomorrow, uncertainty, or feeling unsafe.
+2. **Hunger:** Scarcity, financial strain, or struggling to stretch what you have.
+3. **Loss of wealth:** A failed business, a lost job, or unexpected bills.
+4. **Loss of lives:** Illness, grief, or saying goodbye to someone you deeply love.
+5. **Loss of fruits:** Pouring months or years into hard work—only to watch the harvest fall short.
+
+---
+
+## Trials Are Not Always Punishment—Often They Are Polishing
+Just as a goldsmith passes pure gold through heat to lift away impurities and let it shine brighter, hardships wash away sins, soften proud hearts, and bring a servant closer to Allah than comfortable days ever could.
+
+And notice the verse doesn't end on a heavy note—it ends on a **celebration**:
+
+**"And give good news to the patient!"**
+
+[QUESTION: What exact good news is promised to those who endure patiently? | ANSWER: The very next two verses (156–157) unfold the surprise: when patient believers respond with *"Inna lillahi wa inna ilayhi raji'oon"*, Allah pours down His blessings, mercy, and guidance directly upon them!]
+
+[QUESTION: What is the best first response the moment a painful trial hits? | ANSWER: Steady your breath and say *"Inna lillahi wa inna ilayhi raji'oon"*, pray two quiet units asking Allah for strength and relief, and remind yourself gently: this storm came to pass through—not to stay forever.]
+
+---
+
+# Life Lesson
+**A heavy season never means Allah abandoned you. Often, the deepest trials are the very places where He shapes your strength, wipes your slate clean, and prepares a brighter good news ahead.**
+
+---
+
+## 5 Key Lessons From Ayahs 151–155
+1. True guidance cleans your heart first (*tazkiyah*), then fills your life with Qur'an and prophetic wisdom.
+2. Remember Allah in your ordinary days—and He remembers you with love; gratitude keeps blessings alive.
+3. When life grows heavy, lean on patience and prayer: Allah stands personally beside the patient.
+4. No sincere sacrifice for truth ever dies—those who give their lives for Allah remain alive in His honour.
+5. Every human faces measured trials of fear, scarcity, and loss—and good news always waits for the patient.
+
+---
+
+## Beautiful Duas to Carry in Your Heart
+1. **اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
+   *(O Allah, help me to remember You, thank You, and worship You beautifully.)*
+2. **رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا**
+   *(Our Lord, pour patience over us and keep our feet firm.)*
+3. **إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا**
+   *(To Allah we belong, and to Him we return. O Allah, reward me in my hardship and replace it with something better.)*
+
+---
+
+## Final Reflection: Ask Yourself
+- Am I pairing my learning with steady effort to purify my heart?
+- How many times today did I pause to remember Allah and say *Alhamdulillah*?
+- When worry strikes first thing in the morning, do I rush toward complaint or toward prayer?
+- What current challenge in my life might be gently inviting me into deeper patience and closeness to Allah?
+
+**May Allah illuminate our hearts with His Book and the Sunnah, fill our tongues with remembrance and gratitude, strengthen us with patience and prayer, and answer every hard season with His sweetest mercy. Ameen.**`
   },
 
   156: {
@@ -1263,26 +1638,98 @@ For the believer, suffering is not punitive vengeance but purifying alchemy, exp
       { arabic: 'وَإِنَّا إِلَيْهِ', transliteration: 'wa inna ilayhi', translationEn: 'and indeed to Him', translationUr: 'اور بے شک ہم اسی کی طرف' },
       { arabic: 'رَاجِعُونَ', transliteration: 'raji\'oon', translationEn: 'we will return"', translationUr: 'لوٹ کر جانے والے ہیں"' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۶ - کلمہ استرجاع اور غم و صدمے کا روحانی علاج
+    tafseerUr: `# آیت 156 — انا للہ وانا الیہ راجعون: ہر غم میں دل کا سب سے مضبوط سہارا
 
-۱. کلمہ استرجاع کی حقیقت:
-"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ" وہ معجزاتی قرآنی کلمہ ہے جو دنیا کے بڑے سے بڑے غم کو پگھلا کر دل میں تسکین اتار دیتا ہے۔ اس کلمے میں دو ایسی اٹل حقیقتیں بیان کی گئی ہیں کہ اگر انسان ان پر غور کر لے تو ہر صدمہ آسان ہو جاتا ہے:
-- پہلی حقیقت (إِنَّا لِلَّهِ): ہماری جان، ہمارا مال، اولاد اور جسم کے اعضاء غرض ہر چیز اللہ کی ملکیت ہے۔ جب مالک اپنی چیز میں کوئی تصرف فرمائے تو کرائے دار یا خادم کو شکایت کا کوئی حق نہیں پہنچتا۔
-- دوسری حقیقت (وَإِنَّا إِلَيْهِ رَاجِعُونَ): ہم خود بھی مسافر ہیں اور عنقریب دنیا چھوڑ کر اسی کے پاس جانے والے ہیں جہاں اس صبر کے بدلے میں لامتناہی راحتیں اور دائمی وصال نصیب ہوگا۔
+### الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ
 
-۲. حدیث میں استرجاع کی فضیلت:
-صحیح مسلم میں ام المومنین حضرت ام سلمہ رضی اللہ عنہا سے مروی ہے کہ جب ان کے شوہر حضرت ابو سلمہ کا انتقال ہوا تو انہوں نے حضور ﷺ کی تعلیم کے مطابق یہ دعا پڑھی: "اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا" (اے اللہ! مجھے میری اس مصیبت پر اجر عطا فرما اور مجھے اس سے بہتر نعم البدل عطا فرما)۔ چنانچہ اللہ تعالیٰ نے انہیں حضرت ابو سلمہ سے بہتر شوہر یعنی خود رسول اللہ ﷺ کی رفاقت اور ام المومنین کا شرف عطا فرمایا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 156 - The Principle of Istirja': Psychological Healing and Metaphysical Anchor
+**ترجمہ (مفہوم):**
+جن کا حال یہ ہے کہ جب انہیں کوئی مصیبت پہنچتی ہے تو وہ کہتے ہیں: "ہم تو خود اللہ ہی کی ملکیت ہیں اور ہم اسی کی طرف لوٹ کر جانے والے ہیں۔"
 
-1. The Dual Realities of Istirja':
-The formula "Inna lillahi wa inna ilayhi raji'un" is Islam's sovereign remedy for grief. It anchors the broken soul in two indisputable realities:
-- First, "Inna lillahi" (We belong to Allah): Our bodies, loved ones, wealth, and faculties belong unconditionally to the Creator. A custodian has no legitimate complaint when the Owner recalls His loan.
-- Second, "Wa inna ilayhi raji'un" (To Him we shall return): We are temporary travelers on this earth. The separation from deceased loved ones or lost treasures is ephemeral; eternal reunion and boundless recompense await in the divine presence.
+![کعبۃ اللہ کا پُرسکون حرم — ہر آزمائش میں دل کی واپسی کا مرکز](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
-2. Prophetic Promise of Divine Compensation:
-In Sahih Muslim, Umm Salamah (R.A.) narrates that upon the death of her beloved husband Abu Salamah, she recited Istirja' along with the prophetic supplication: "O Allah, reward me in my affliction and grant me better in exchange." Allah subsequently honored her with the hand of the Holy Prophet Muhammad ﷺ, making her a Mother of the Believers.`
+---
+
+## وہ صبر کرنے والے کون ہیں جنہیں خوشخبری دی گئی؟
+پچھلی آیت کے آخر میں اللہ تعالیٰ نے خوشخبری کا وعدہ فرمایا تھا: **"وَبَشِّرِ الصَّابِرِينَ"** — اور صبر کرنے والوں کو خوشخبری سنا دو!
+
+اب یہ آیت ان خوش نصیب لوگوں کا خوبصورت تعارف کرواتی ہے۔ وہ کوئی ایسے لوگ نہیں جن پر غم یا نقصان نہیں آتا۔ وہ بھی روتے ہیں، ٹوٹتے ہیں، پیاروں کو کھوتے ہیں اور مشکل دن دیکھتے ہیں—مگر ان کا **پہلا ردِ عمل** مختلف ہوتا ہے!
+
+جب کوئی صدمہ آتا ہے تو ان کے لبوں اور دل سے یہ جملہ نکلتا ہے:
+**"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ"**
+
+---
+
+## صرف ایک جملہ نہیں، دو گہری حقیقتیں
+یہ قرآنی کلمہ صرف کسی کے انتقال پر پڑھنے کے لیے نہیں—بلکہ ہر چھوٹے بڑے نقصان، بیماری، ٹوٹے ہوئے دل اور مشکل خبر کے وقت روح کی شفا ہے:
+
+1. **إِنَّا لِلَّهِ (ہم اللہ ہی کے ہیں):**
+   ہماری جان، ہماری صحت، ہمارا وقت، ہمارے پیارے، اور ہمارا مال—سب کچھ اللہ کی دی ہوئی امانت ہے۔ جب اصل مالک اپنی کوئی امانت واپس مانگ لے تو امانت دار کو شکایت نہیں، صبر اور تسلیم زیب دیتی ہے۔
+
+2. **وَإِنَّا إِلَيْهِ رَاجِعُونَ (اور ہم اسی کی طرف لوٹنے والے ہیں):**
+   یہ دنیا ہمارا مستقل گھر نہیں، صرف ایک مسافر خانہ ہے۔ یہاں کی ہر جدائی عارضی ہے اور ہر درد ختم ہونے والا ہے—اور آخرت میں اللہ کے پاس ایسی ملاقات اور راحت ہے جس کے بعد کبھی کوئی غم نہیں ہوگا۔
+
+---
+
+## حضرت ام سلمہؓ کا دل کو چھو لینے والا واقعہ
+جب ام المومنین حضرت ام سلمہ رضی اللہ عنہا کے پیارے شوہر حضرت ابو سلمہؓ کا انتقال ہوا، تو انہوں نے نبی کریم ﷺ کی سکھائی ہوئی دعا پڑھی:
+*"اے اللہ! مجھے میری اس مصیبت میں اجر عطا فرما اور اس کے بدلے میں مجھے اس سے بہتر چیز عطا فرما۔"*
+
+وہ خود سوچتی تھیں کہ ابو سلمہؓ سے بہتر بھلا کون ہو سکتا ہے؟ مگر عدت پوری ہونے پر اللہ تعالیٰ نے انہیں خود رسول اللہ ﷺ کی زوجیت اور ام المومنین کا عظیم مقام عطا فرمایا۔
+
+[سوال: کیا "انا للہ وانا الیہ راجعون" صرف موت کے وقت پڑھنا چاہیے؟ | جواب: ہرگز نہیں! جب بھی کوئی چیز کھو جائے، کوئی کام رک جائے، مالی نقصان ہو، کسی بات سے دل دکھے یا بیماری آئے، تو فوراً یہ کلمہ پڑھیں—یہ دل کے زخموں کو ٹھنڈک اور اجر دونوں دیتا ہے۔]
+
+[سوال: کیا صدمے پر آنسو بہانا صبر کے خلاف ہے؟ | جواب: بالکل نہیں! خود نبی کریم ﷺ اپنے بیٹے حضرت ابراہیمؓ کی وفات پر روئے تھے۔ صبر کا مطلب بے حس ہو جانا نہیں، بلکہ آنسوؤں کے ساتھ دل و زبان کو شکایت اور ناشکری سے بچانا ہے۔]
+
+---
+
+# زندگی کا سبق
+**جو چیز آپ سے چھن جائے اسے صرف "میرا نقصان" مت سمجھیں—وہ اللہ کی امانت تھی جو اس کی طرف لوٹ گئی، اور اگر آپ نے صبر کیا تو بدلے میں اللہ کے پاس اس سے کہیں بہتر منتظر ہے۔**`,
+    tafseerEn: `# Ayah 156 — Inna Lillahi: The Deepest Anchor for a Breaking Heart
+
+### الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ
+
+**Translation (meaning):**
+Who, when disaster strikes them, say, "Indeed we belong to Allah, and indeed to Him we will return."
+
+![The peaceful Sacred Sanctuary of the Ka'bah — where weary hearts return in every trial](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
+
+---
+
+## Who Are the Patient Ones Given Good News?
+The previous verse ended on a breathtaking promise: **"And give good news to the patient."**
+
+Now Allah introduces them. They are not superhuman people who never feel pain, never grieve, or never lose what they love. They feel the full ache of being human—yet their **first anchor** when hardship strikes is different.
+
+Rather than collapsing into despair, they steady their hearts with timeless words:
+**"Inna lillahi wa inna ilayhi raji'oon."**
+
+---
+
+## Two Healing Truths Inside One Short Sentence
+This phrase is not reserved solely for funerals. It is a daily medicine for every setback, medical report, broken plan, or quiet heartbreak:
+
+1. **"Indeed, we belong to Allah":**
+   Our breath, our health, our savings, our opportunities, and even the people we cherish most are sacred trusts on loan from Allah. Remembering who owns everything softens the sting when He calls a trust back home.
+
+2. **"And indeed, to Him we will return":**
+   Earth is only a brief station, never the final address. Every separation here is temporary, every tear is recorded, and ahead lies an eternal homecoming where pain can never reach you again.
+
+---
+
+## The True Story of Umm Salamah (R.A.)
+When Sayyidatuna Umm Salamah lost her deeply loved husband Abu Salamah, she swallowed her grief and recited *Inna lillahi* along with the prophetic prayer:
+*"O Allah, reward me in my affliction and grant me something better in return."*
+
+In her heart she wondered quietly: *"Who could possibly be better than Abu Salamah?"* Yet when her waiting period ended, Allah answered that prayer by blessing her with marriage to the Prophet Muhammad ﷺ himself—elevating her as a Mother of the Believers.
+
+[QUESTION: Is "Inna lillahi wa inna ilayhi raji'oon" only meant to be said when someone passes away? | ANSWER: Not at all! The Prophet ﷺ taught believers to say it in every hardship—a lost job, a flat tire, a misplaced wallet, an illness, or a broken expectation. Every small loss becomes a source of peace and reward.]
+
+[QUESTION: Does crying during grief mean a person lacks patience (Sabr)? | ANSWER: Never. The Prophet ﷺ himself shed tears when his infant son Ibrahim passed away. True patience is not numbness—it is letting your tears fall while guarding your heart and tongue from complaining against Allah.]
+
+---
+
+# Life Lesson
+**When you lose something precious, remind your heart gently: it was never truly gone—it belonged to Allah, returned to Him, and He always holds something far better for those who stay patient.**`
   },
 
   157: {
@@ -1298,28 +1745,89 @@ In Sahih Muslim, Umm Salamah (R.A.) narrates that upon the death of her beloved 
       { arabic: 'وَأُولَٰئِكَ', transliteration: 'wa oola\'ika', translationEn: 'and those', translationUr: 'اور وہی لوگ' },
       { arabic: 'هُمُ الْمُهْتَدُونَ', transliteration: 'humu al-muhtadoon', translationEn: 'are the guided ones', translationUr: 'صحیح راستے پر ہدایت پانے والے ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۷ - صابرین کے لیے رب کریم کی تین عظیم نوازشیں
+    tafseerUr: `# آیت 157 — صبر کرنے والوں کے لیے رب کے تین عظیم تاج
 
-۱. تین گنا انعام:
-اللہ تعالیٰ نے مصائب پر استقامت اختیار کرنے والوں کو تین زبردست اعزازات سے نوازا:
-- صَلَوَاتٌ: یعنی اللہ کی طرف سے مغفرت، گناہوں کی بخشش، اور ملائکہ کے سامنے ان کی تعریف و توصیف۔
-- رَحْمَةٌ: یعنی دنیا اور آخرت میں اس کی رحمتِ خاصہ جو غموں کے زخموں کو مندمل کرتی ہے اور جنت کا حقدار بناتی ہے۔
-- هُمُ الْمُهْتَدُونَ: یعنی اللہ نے خود ان کی ہدایت یافتہ ہونے کی گواہی دی کہ یہی لوگ حقیقی زندگی کی صحیح راہ پر گامزن ہیں۔
+### أُولَٰئِكَ عَلَيْهِمْ صَلَوَاتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ ۖ وَأُولَٰئِكَ هُمُ الْمُهْتَدُونَ
 
-۲. حضرت عمر فاروق رضی اللہ عنہ کا ارشاد:
-حضرت عمر رضی اللہ عنہ نے اس آیت اور پچھلی آیت کو سن کر فرمایا: "نِعْمَ الْعِدْلَانِ وَنِعْمَتِ الْعِلَاوَةُ" (کتنے ہی شاندار دو بدلے ہیں اور کتنا ہی شاندار ان پر کا اضافی انعام ہے!)۔ دو بدلے 'صلوات' اور 'رحمت' ہیں اور ان پر اضافی انعام 'ھدایت یافتہ ہونے' کا پروانہ ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 157 - The Triple Crowns Bestowed Upon the Steadfast
+**ترجمہ (مفہوم):**
+یہ وہ لوگ ہیں جن پر ان کے رب کی طرف سے خصوصی عنایات اور رحمتیں ہیں، اور یہی لوگ صراطِ مستقیم پر ہدایت یافتہ ہیں۔
 
-1. The Triad of Celestial Honors:
-The Almighty honors those who endure trials with Sabr through three distinct crowns:
-- Salawat: Divine forgiveness, magnification in the celestial assembly, and elevation of status.
-- Rahmah: Pervasive divine grace that heals existential wounds in this world and guarantees Paradise in the next.
-- Al-Muhtadoon: Divine certification that they are the truly guided individuals who navigate life's stormy waters with supreme spiritual wisdom.
+![نورِ قرآن کی نرم روشنی — صبر کرنے والوں پر اللہ کی عنایات اور رحمت کا عکس](/src/assets/images/quran_recitation_light_1794589553927.jpg)
 
-2. The Insight of Sayyiduna Umar (R.A.):
-Reflecting upon these verses, Umar ibn al-Khattab remarked: "How excellent are the two equal rewards (Salawat and Rahmah), and how excellent is the added bounty atop the saddle (the certificate of Guidance)!"`
+---
+
+## دنیا کے خسارے کے بدلے آسمان کی تین دولتیں
+انسانی عقل سوچتی ہے: *"میں نے سب کچھ صبر سے برداشت کر لیا، اب مجھے بدلے میں کیا ملا؟"*
+
+اللہ تعالیٰ صرف ایک نہیں، ایک ساتھ **تین شاندار انعامات** کا اعلان فرماتے ہیں:
+
+1. **صَلَوَاتٌ مِّن رَّبِّهِمْ (رب کی طرف سے خصوصی نوازشیں اور تعریف):**
+   اللہ کی طرف سے بندے پر صلوات کا مطلب اس کی بخشش، اس کا مقام بلند کرنا، اور آسمانوں میں فرشتوں کے سامنے اس کا محبت سے ذکر فرمانا ہے۔ ذرا سوچیں! ایک بندہ زمین پر چپ چاپ صبر کر رہا ہو، اور اوپر عرشِ الٰہی سے اس کا نام عزت سے لیا جائے!
+
+2. **وَرَحْمَةٌ (اور خاص رحمت):**
+   وہ نرم رحمت جو دل کے زخموں کو دھیرے دھیرے بھر دیتی ہے، دنیا میں نئے دروازے کھولتی ہے، اور آخرت میں جنت کا راستہ ہموار کر دیتی ہے۔
+
+3. **وَأُولَٰئِكَ هُمُ الْمُهْتَدُونَ (اور یہی لوگ ہدایت یافتہ ہیں):**
+   جب لوگ مشکل وقت میں بھٹک کر غلط راستوں، بے صبری یا مایوسی کی طرف نکل جاتے ہیں، تو صبر کرنے والا اللہ کے سہارے سیدھے راستے پر کھڑا رہتا ہے۔ خود اللہ اس کے ہدایت یافتہ ہونے کی گواہی دیتے ہیں!
+
+---
+
+## حضرت عمر فاروقؓ کی خوبصورت تعبیر
+جب حضرت عمرؓ نے ان آیات (156 اور 157) پر غور فرمایا تو خوشی اور حیرت سے فرمایا:
+**"نِعْمَ الْعِدْلَانِ وَنِعْمَتِ الْعِلَاوَةُ!"**
+*(کتنے شاندار دو برابر بدلے ہیں، اور کتنا بہترین ان پر کا اضافی انعام ہے!)*
+
+دو برابر کے عظیم بدلے ہیں: **صلوات** اور **رحمت**—اور ان کے اوپر رکھا گیا خاص تحفہ ہے: **ہدایت یافتہ ہونے کی سند!**
+
+[سوال: صبر کی کمائی صرف آخرت میں ملتی ہے یا دنیا میں بھی؟ | جواب: دونوں جہانوں میں! دنیا میں دل کا سکون، عزت، مضبوطی اور بہتر نعم البدل ملتا ہے—اور آخرت میں بے حساب اجر اور اللہ کی دائمی رحمت! جیسے صبر کرنے والے تاجر کی عزت اور وقار وقت کے ساتھ بڑھتا رہتا ہے۔]
+
+[سوال: میں کیسے جانوں کہ میری مشکل میں میرا صبر اللہ کو پسند آ رہا ہے؟ | جواب: اگر تکلیف کے باوجود آپ کے دل میں اللہ سے بدگمانی نہ آئے، نماز نہ چھوٹے، اور دوسروں کے ساتھ آپ کا اخلاق خراب نہ ہو—تو یہ سب سے خوبصورت نشانی ہے کہ آپ ہدایت کی راہ پر قائم ہیں۔]
+
+---
+
+# زندگی کا سبق
+**جب آپ دنیا کی کوئی چیز صبر سے اللہ کے لیے چھوڑ دیتے ہیں، تو اللہ اس کے بدلے صرف ایک شے نہیں دیتے—بلکہ اپنی عنایت، اپنی رحمت اور ہدایت کا مکمل پیکج آپ کے دل میں اتار دیتے ہیں۔**`,
+    tafseerEn: `# Ayah 157 — Three Celestial Crowns for the Steadfast Heart
+
+### أُولَٰئِكَ عَلَيْهِمْ صَلَوَاتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ ۖ وَأُولَٰئِكَ هُمُ الْمُهْتَدُونَ
+
+**Translation (meaning):**
+Those are the ones upon whom are blessings from their Lord and mercy. And it is those who are the [rightly] guided.
+
+![Warm light spilling over an open Qur'an — quiet blessings, mercy, and guidance for steadfast hearts](/src/assets/images/quran_recitation_light_1794589553927.jpg)
+
+---
+
+## Heaven's Three Gifts for One Patient Response
+When a person endures hardship quietly, a quiet whisper sometimes asks: *"Was all that patience worth it?"*
+
+In one sweeping answer, Allah unveils **three extraordinary rewards** resting upon the patient:
+
+1. **Salawat (Blessings & Praise from their Lord):**
+   Allah's *salawat* upon a servant means His forgiveness, His special elevation, and His loving mention of their name among the angels above. Imagine choosing silence and trust during a dark night on earth—while your name is honoured across the heavens!
+
+2. **Rahmah (All-Encompassing Mercy):**
+   A gentle mercy that stitches broken wounds back together, opens unexpected doors of relief in this world, and welcomes the believer into eternal ease in the next.
+
+3. **Al-Muhtadoon (The Truly Guided):**
+   Hardship causes many people to lose their way into bitterness, panic, or wrong choices. Those who hold onto Allah through the storm receive His personal certificate of guidance.
+
+---
+
+## Sayyiduna Umar's Joyful Reflection
+Whenever Umar ibn al-Khattab (R.A.) reflected on Ayahs 156 and 157, his heart lit up and he smiled:
+**"How magnificent are the two equal rewards, and how wonderful is the extra gift placed right on top!"**
+
+The two matched treasures are **salawat (blessings)** and **mercy**—and the bonus crown resting above them is being named among **the rightly guided.**
+
+[QUESTION: Does patience only pay off in the Hereafter, or in this life too? | ANSWER: In both worlds! In this life it brings quiet dignity, inner calm, clearer judgment, and often a better replacement—and in the Hereafter it brings boundless reward and Allah's lasting mercy.]
+
+[QUESTION: How can I tell if I am truly walking on guidance during a tough season? | ANSWER: If the pain hasn't soured your view of Allah, hasn't pushed you away from prayer, and hasn't made you harsh toward innocent people—that gentle steadiness is a shining sign of His guidance.]
+
+---
+
+# Life Lesson
+**Earthly losses take away temporary comforts; patience unlocks three gifts nothing in this world can buy—Allah's praise, Allah's mercy, and His sure guidance.**`
   },
 
   158: {
@@ -1337,31 +1845,87 @@ Reflecting upon these verses, Umar ibn al-Khattab remarked: "How excellent are t
       { arabic: 'وَمَن تَطَوَّعَ خَيْرًا', transliteration: 'wa man tatawwa\'a khayran', translationEn: 'and whoever volunteers good', translationUr: 'اور جو کوئی نیکی کرے خوشی سے' },
       { arabic: 'فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ', transliteration: 'fa-inna Allaha shakirun \'aleem', translationEn: 'then indeed Allah is Appreciative, Knowing', translationUr: 'تو بے شک اللہ قدر دان، خوب جاننے والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۸ - صفا و مروہ کی سعی اور شعائرِ اللہ کی تعظیم
+    tafseerUr: `# آیت 158 — صفا اور مروہ: ایک ماں کی تڑپ جو قیامت تک عبادت بن گئی
 
-۱. شعائرِ اللہ کا مفہوم اور تاریخی پس منظر:
-'شعائر' جمع ہے 'شعیرہ' کی، جس کے معنی علامت اور نشانی کے ہیں۔ شعائر اللہ سے مراد وہ مقامات، اوقات یا افعال ہیں جو خاص طور پر اللہ تعالیٰ کی بندگی کی علامت بن جائیں۔
-صفا اور مروہ مکہ مکرمہ کی دو پہاڑیاں ہیں جہاں حضرت ہاجرہ علیہا السلام اپنے ننھے شیر خوار بچے حضرت اسماعیل علیہ السلام کی پیاس بجھانے کے لیے پانی کی تلاش میں تڑپ کر دوڑی تھیں۔ اللہ تعالیٰ کو ایک بے بس اور توکل کرنے والی ماں کی یہ ادا اتنی پسند آئی کہ قیامت تک کے تمام حاجیوں اور معتمرین پر ان دونوں پہاڑیوں کے درمیان سعی (سات چکر) کو لازمی عبادت بنا دیا۔
+### ۞ إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ
 
-۲. "فَلَا جُنَاحَ عَلَيْهِ" کا پس منظر (شانِ نزول):
-زمانہ جاہلیت میں مشرکین نے صفا پہاڑی پر 'اساف' نامی اور مروہ پر 'نائلہ' نامی بت رکھ دیے تھے اور وہ ان بتوں کے چکر لگاتے تھے۔ جب اسلام آیا اور بت توڑ دیے گئے، تو صحابہ کرام کے دل میں کھٹک پیدا ہوئی کہ شاید ان پہاڑیوں کے درمیان دوڑنا جاہلیت کا کوئی فعل نہ ہو!
-قرآن نے یہ جھجک دور فرمائی کہ یہ پہاڑیاں مشرکین کے بتوں کی وجہ سے نہیں بلکہ حضرت ہاجرہ و اسماعیل کے پاکیزہ عمل کی وجہ سے شعائرِ الٰہی ہیں، لہٰذا یہاں سعی کرنا قطعی پاکیزہ اور ثواب کا کام ہے۔
+**ترجمہ (مفہوم):**
+بے شک صفا اور مروہ اللہ کی نشانیوں (شعائر) میں سے ہیں، پس جو شخص بیت اللہ کا حج کرے یا عمرہ کرے اس پر ان دونوں کا طواف (سعی) کرنے میں کوئی گناہ نہیں ہے، اور جو شخص خوشی اور اخلاص سے کوئی نیکی کرے تو بے شک اللہ قدر دان ہے، سب کچھ جاننے والا ہے۔
 
-۳. فقہی مسئلہ:
-ائمہ اربعہ کے نزدیک صفا و مروہ کے درمیان سعی حج اور عمرہ کا لازمی رکن یا واجب ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 158 - The Sacred Symbols of Safa and Marwah and the Sanctity of Sa'i
+![مکہ مکرمہ کی تاریخی وادی اور پہاڑیاں — حضرت ہاجرہؑ کے صبر اور توکل کی لازوال یادگار](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
-1. The Sacred History of the Two Hills:
-'Sha'a'ir' (symbols) refers to consecrated rites and landmarks dedicated exclusively to the remembrance of Allah. Safa and Marwah are two historic mounds in Makkah between which Sayyidatuna Hajar ran seven times in desperation seeking water for her infant son Isma'il (A.S.). Allah so deeply cherished this desperate act of maternal devotion and unshakeable trust (Tawakkul) that He immortalized it as an obligatory rite for all pilgrims until the Day of Judgment.
+---
 
-2. Context of Revelation: "No Blame Upon Him":
-During the pre-Islamic Jahiliyyah, pagans had erected two idols (Isaf on Safa and Na'ilah on Marwah) and would stroke them during circumambulation. After the liberation of Makkah, early Muslims hesitated to walk between the two hills, fearing they might emulate pagan customs.
-This verse lifted their hesitation, affirming that these two mounts were consecrated long before the idols were set up, and that pagan contamination had been completely eradicated.
+## صبر کی ایک زندہ تاریخ: حضرت ہاجرہؑ کا دوڑنا
+صبر اور رحمت کی باتیں کرتے ہی قرآن ہمیں مکہ کی دو خاموش پہاڑیوں—**صفا اور مروہ**—پر لے جاتا ہے!
 
-3. Jurisprudential Ruling:
-According to the majority of jurists (including Imams Malik, Shafi'i, and Ahmad), performing Sa'i between Safa and Marwah is a fundamental pillar (Rukn) of Hajj and Umrah, while Imam Abu Hanifah considers it an obligatory requirement (Wajib).`
+تصور کیجیے وہ کڑا امتحان: ایک ویران، تپتی ہوئی خشک وادی، نہ کوئی سایہ، نہ آبادی، نہ پانی کا ایک قطرہ۔ اور ایک ماں حضرت ہاجرہؓ اپنے ننھے بیٹے حضرت اسماعیلؑ کو لیے رب پر مکمل بھروسہ کرتے ہوئے کھڑی ہیں۔ جب بچہ پیاس سے تڑپنے لگا تو ماں ہاتھ پر ہاتھ رکھ کر نہیں بیٹھیں—وہ پانی کی تلاش میں سات بار صفا سے مروہ اور مروہ سے صفا دوڑیں!
+
+پانی ان کے اپنے پیروں سے نہیں نکلا—مگر ان کی **محنت اور توکل** اللہ کو اتنا پسند آیا کہ زمزم کا چشمہ صدیوں کے لیے جاری کر دیا، اور قیامت تک کے ہر بادشاہ، عالم اور حاجی پر اس ماں کی طرح ان دو پہاڑیوں کے درمیان چلنا عبادت بنا دیا!
+
+---
+
+## "کوئی گناہ نہیں" کیوں فرمایا گیا؟
+زمانۂ جاہلیت میں مشرکین نے صفا اور مروہ پر دو بت رکھ دیے تھے۔ جب اسلام آیا اور بت ہٹا دیے گئے، تو صحابہ کرامؓ کے دل میں احتیاط اور جھجک پیدا ہوئی کہ کہیں یہاں چکر لگانا پرانے شرک کی مشابہت نہ ہو۔
+
+اللہ تعالیٰ نے یہ تردد صاف فرما کر اعلان کیا:
+**یہ جگہ بتوں کی وجہ سے نہیں، بلکہ حضرت ہاجرہؑ اور اسماعیلؑ کی پاکیزہ بندگی کی وجہ سے اللہ کی نشانیوں میں سے ہے۔** لہٰذا یہاں سعی کرنا نہ صرف جائز ہے بلکہ حج و عمرہ کا عظیم رکن اور شرف ہے۔
+
+---
+
+## وَمَن تَطَوَّعَ خَيْرًا — اللہ قدر دان ہے!
+آیت کا اختتام کتنا دل نواز ہے: *"اور جو خوشی سے کوئی نیکی کرے، تو بے شک اللہ بڑا قدر دان (شاکر) اور خوب جاننے والا (علیم) ہے۔"*
+
+دنیا میں کئی بار لوگ آپ کی محنت اور نیکی کی قدر نہیں کرتے۔ مگر اللہ وہ **شاکر** ہے جو ایک چھوٹی سی خالص کوشش، ایک سچے آنسو اور ایک نرم مسکراہٹ کو بھی ضائع نہیں ہونے دیتا—اور کئی گنا بڑھا کر عطا فرماتا ہے!
+
+[سوال: صفا و مروہ کی سعی سے ہمیں روزمرہ زندگی کا کیا سبق ملتا ہے؟ | جواب: یہ کہ توکل کا مطلب ہاتھ پر ہاتھ رکھ کر بیٹھ جانا نہیں! حضرت ہاجرہؓ کی طرح پوری کوشش کریں، اور نتیجہ اللہ پر چھوڑ دیں—مدد شاید بالکل دوسری طرف سے، زمزم کی طرح پھوٹ پڑے۔]
+
+[سوال: آیت میں اللہ کے اسم "شاکر" (قدر دان) کا کیا خوبصورت معنی ہے؟ | جواب: اس کا مطلب ہے کہ اللہ اپنے بندے کی تھوڑی سی خالص نیکی کو بھی بہت بڑا مقام اور بے پناہ اجر دیتا ہے، اور دل کی ہر پوشیدہ نیت کو خوب جانتا ہے۔]
+
+---
+
+# زندگی کا سبق
+**خلوص سے کی گئی ایک سچی کوشش اور ماں جیسی بے لوث قربانی اللہ کے ہاں کبھی پرانی نہیں ہوتی—اللہ کی قدر دانی آپ کی محنت کو نسلوں کے لیے مثال اور صدقہ جاریہ بنا سکتی ہے۔**`,
+    tafseerEn: `# Ayah 158 — Safa & Marwah: A Mother's Trust Immortalized Forever
+
+### ۞ إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ ۖ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَن يَطَّوَّفَ بِهِمَا ۚ وَمَن تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ
+
+**Translation (meaning):**
+Indeed, as-Safa and al-Marwah are among the symbols of Allah. So whoever makes Hajj to the House or performs 'Umrah—there is no blame upon him for walking between them. And whoever volunteers good—then indeed, Allah is Appreciative and Knowing.
+
+![The historic desert valley and hills of Makkah — an enduring memorial of Hajar's faith and trust](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## Right After Patience Comes a Living Story of Trust
+Immediately after praising patience and mercy, Allah walks us straight to two hills in Makkah: **Safa and Marwah.**
+
+Picture the scene: a blazing, empty desert valley. No shade, no towns, not a single drop of water. Sayyidatuna Hajar stands alone with her infant son Isma'il (A.S.), anchored by fierce trust in Allah. When her baby cried from thirst, she didn't freeze in helplessness—she climbed, searched, and ran seven times between those two rugged hills!
+
+Water didn't come from the mountain top she climbed—it gushed right beneath her baby's heels as **Zamzam.** And Allah loved her striving so deeply that every king, scholar, and pilgrim until the Last Day must retrace her exact footsteps in worship.
+
+---
+
+## Why Did Allah Say "There Is No Blame"?
+Before Islam, pagans had placed two idols atop Safa and Marwah. After the idols were removed, the early Companions hesitated—fearing they might accidentally imitate old pagan rituals by walking between the two hills.
+
+Allah gently cleared their conscience: these hills never belonged to idols. They are **sacred symbols of pure devotion and monotheism**, so performing *Sa'i* between them is deeply honoured and rewarded in Hajj and Umrah.
+
+---
+
+## Allah Is "Shakir" — The Most Appreciative
+Look at the tender closing line: **"And whoever volunteers good—then indeed, Allah is Appreciative and Knowing."**
+
+People often overlook your quiet sacrifices. Allah never does. Being *Shakir* means He notices every extra step, every silent charity, and every sincere effort—and rewards it far beyond what you ever imagined.
+
+[QUESTION: What does the Sa'i between Safa and Marwah teach us in everyday life? | ANSWER: True trust in Allah (tawakkul) never means sitting idle. Do your honest part like Hajar—keep walking with hope—and watch Allah send relief from the very place you least expected, just like Zamzam!]
+
+[QUESTION: What does Allah's beautiful name "Shakir" (Appreciative) mean for a struggling believer? | ANSWER: It means Allah treasures even small, unseen acts of goodness and multiplies their reward, because He knows the quiet sincerity hidden inside your heart.]
+
+---
+
+# Life Lesson
+**A single sincere effort paired with unshakable trust never fades in Allah's sight. When you keep moving forward in faith, He can turn your desert search into a spring of blessing for generations.**`
   },
 
   159: {
@@ -1378,30 +1942,84 @@ According to the majority of jurists (including Imams Malik, Shafi'i, and Ahmad)
       { arabic: 'أُولَٰئِكَ يَلْعَنُهُمُ اللَّهُ', transliteration: 'oola\'ika yal\'anuhumu Allahu', translationEn: 'those will be cursed by Allah', translationUr: 'یہی لوگ ہیں جن پر اللہ لعنت فرماتا ہے' },
       { arabic: 'وَيَلْعَنُهُمُ اللَّاعِنُونَ', transliteration: 'wa yal\'anuhumu al-la\'inoon', translationEn: 'and cursed by the cursers', translationUr: 'اور لعنت کرتے ہیں ان پر تمام لعنت کرنے والے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۹ - کتمانِ علم اور حق چھپانے والوں پر ہمہ گیر لعنت
+    tafseerUr: `# آیت 159 — حق کو چھپانا: علم کی امانت میں سب سے بڑی خیانت
 
-۱. کتمانِ حق کا سنگین جرم:
-یہود کے علماء رسول اللہ ﷺ کے اوصاف، بعثت کی پیشین گوئیاں، رجم کے احکام اور قبلہ کے دلائل کو جانتے بوجھتے چھپاتے تھے تاکہ ان کی عوامی چودھراہٹ اور مذہبی نذرانے بند نہ ہو جائیں۔ اللہ تعالیٰ نے اس عمل کو کائنات کا بدترین روحانی جرم قرار دیا۔
+### إِنَّ الَّذِينَ يَكْتُمُونَ مَا أَنزَلْنَا مِنَ الْبَيِّنَاتِ وَالْهُدَىٰ مِن بَعْدِ مَا بَيَّنَّاهُ لِلنَّاسِ فِي الْكِتَابِ ۙ أُولَٰئِكَ يَلْعَنُهُمُ اللَّهُ وَيَلْعَنُهُمُ اللَّاعِنُونَ
 
-۲. "يَلْعَنُهُمُ اللَّاعِنُونَ" کا ہولناک منظر:
-'لعنت' کے معنی اللہ کی رحمت سے مکمل دوری اور محرومی کے ہیں۔
-آیت میں فرمایا کہ حق چھپانے والے علماء پر صرف اللہ ہی لعنت نہیں بھیجتا، بلکہ تمام لعنت کرنے والے (فرشتے، مومن انسان اور حتیٰ کہ زمین کے جانور اور حشرات الارض بھی) ان پر لعنت کرتے ہیں، کیونکہ جب علماء علم چھپا کر گمراہی پھیلاتے ہیں تو زمین پر گناہوں کی وجہ سے قحط سالی اور مصائب آتے ہیں جس سے جانور بھی تکلیف اٹھاتے ہیں۔
+**ترجمہ (مفہوم):**
+بے شک جو لوگ ہماری نازل کردہ روشن نشانیوں اور ہدایت کو چھپاتے ہیں اس کے بعد کہ ہم نے اسے کتاب میں لوگوں کے لیے کھول کر بیان کر دیا ہے، یہی وہ لوگ ہیں جن پر اللہ لعنت فرماتا ہے اور تمام لعنت کرنے والے بھی ان پر لعنت بھیجتے ہیں۔
 
-۳. امتِ محمدیہ کے علماء کے لیے تنبیہ:
-حدیث شریف میں رسول اللہ ﷺ نے فرمایا: "جس شخص سے دین کا کوئی ایسا علم پوچھا گیا جو وہ جانتا تھا اور اس نے اسے چھپا لیا، تو قیامت کے دن اسے آگ کی لگام پہنائی جائے گی۔" لہٰذا دنیاوی مفادات کے لیے قرآنی احکام پر پردہ ڈالنا ہلاکت خیز جرم ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 159 - The Heinous Crime of Concealing Sacred Knowledge and Universal Imprecation
+![پرانے اسلامی علم و حکمت کا صحن — سچا علم امانت ہے جسے چھپانا نہیں، روشنی کی طرح پھیلانا ہے](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
-1. Concealing Truth for Worldly Retainers:
-The corrupt rabbinical leaders of Bani Israel suppressed biblical prophecies regarding the advent of Muhammad ﷺ, ethical laws, and monotheistic precepts to preserve their financial stipends and sectarian dominance. The Qur'an condemns this intellectual dishonesty in the strongest terms.
+---
 
-2. Cursed by Allah and the Universal Cursers:
-Linguistically, 'La'nah' (Curse) denotes total expulsion from divine mercy.
-The verse specifies that such corrupt scholars are cursed not only by Allah, but by "all who curse"—meaning the angels, righteous believers, and according to classical commentaries, even non-human creatures. When spiritual leaders conceal the truth, moral decay infects society, provoking droughts and environmental catastrophes that harm all creation.
+## جب علم ایک ذاتی دکان بن جائے
+اس آیت میں اللہ تعالیٰ نے ان علماء اور بااثر لوگوں کو سخت تنبیہ فرمائی جنہوں نے اپنی کتاب میں صاف اور کھلی ہوئی حق کی باتیں پڑھیں، سمجھیں—مگر دنیاوی فائدے، عہدے، لوگوں کی خوشنودی یا انا کی خاطر انہیں لوگوں سے **چھپا لیا۔**
 
-3. Eternal Warning to Muslim Scholars:
-The Prophet ﷺ sternly warned: "Whoever is asked about sacred knowledge that he possesses and conceals it, will be reined with a bridle of fire on the Day of Resurrection." Altering or silencing Islamic truths to appease regimes or public whims brings catastrophic divine retribution.`
+بنی اسرائیل کے بعض علماء نبی کریم ﷺ کی واضح نشانیاں اور اللہ کے کھلے احکام جانتے تھے، مگر وہ ڈرتے تھے کہ اگر سچ بول دیا تو ان کی چودھراہٹ اور نذرانے ختم ہو جائیں گے۔
+
+مگر یاد رکھیں! یہ صرف پچھلی امتوں کی کہانی نہیں۔ **یہ ہر زمانے کے علماء، اساتذہ، والدین، اور عام مسلمانوں کے لیے ایک آئینہ ہے۔**
+
+---
+
+## حق چھپانے کی آج کی صورتیں
+ذرا اپنے اردگرد اور اپنے اندر جھانکیں:
+- جب کسی کو دین کی درست بات معلوم ہو، مگر وہ لوگوں کی ناراضگی یا "ٹروَلنگ" کے ڈر سے چپ رہے۔
+- جب کوئی صرف وہی آیات یا احادیث سنائے جو لوگوں کو اچھی لگیں، اور نفس پر گراں گزرنے والی سچائیوں کو دبا دے۔
+- جب کوئی کسی کی اصلاح کر سکتا ہو، مگر صرف دنیاوی تعلقات بچانے کے لیے غلط کو غلط نہ کہے۔
+
+## اتنی سخت وعید کیوں؟
+چوری یا ظلم کسی ایک شخص کو نقصان پہنچاتا ہے—مگر **حق اور ہدایت کو چھپانا پوری نسل کو اندھیرے میں دھکیل دیتا ہے۔** اسی لیے فرمایا کہ ایسے لوگ اللہ کی رحمت سے دور کر دیے جاتے ہیں، اور تمام لعنت کرنے والے (فرشتے، مومنین، اور مفسرین کے مطابق زمین کی بے زبان مخلوق تک) اس گمراہی پر بیزاری کا اظہار کرتے ہیں۔
+
+نبی کریم ﷺ کا ارشاد ہے: *"جس شخص سے کوئی ایسی علمی بات پوچھی جائے جو وہ جانتا ہو، اور وہ اسے چھپا لے، تو قیامت کے دن اسے آگ کی لگام پہنائی جائے گی۔"*
+
+[سوال: کیا اس کا مطلب ہے کہ ہر کسی سے سختی سے بحث شروع کر دیں؟ | جواب: بالکل نہیں! حق کو بیان کرنے کے لیے حکمت، نرمی، سچائی اور صحیح موقع ضروری ہے۔ حق چھپانا جرم ہے، اور حق کو بدتمیزی سے مسلط کرنا بھی غلط—درمیانی راستہ یہ ہے کہ صاف بات محبت اور اخلاص کے ساتھ پہنچائی جائے۔]
+
+[سوال: اگر مجھے کوئی مسئلہ ٹھیک سے نہ معلوم ہو تو کیا کروں؟ | جواب: خاموش رہنا یا "مجھے معلوم نہیں، میں معلوم کر کے بتاؤں گا" کہنا گناہ نہیں بلکہ دیانت داری اور تقویٰ ہے۔ سخت وعید ان پر ہے جو سچ کو جانتے بوجھتے مفاد کی خاطر چھپائیں یا بدلیں۔]
+
+---
+
+# زندگی کا سبق
+**علم ایک قیمتی امانت ہے، ذاتی جاگیر نہیں۔ جہاں حق کہنا ضروری ہو وہاں لوگوں کی ناراضگی سے زیادہ اللہ کی ناراضگی سے ڈرنا ہی سچی دیانت ہے۔**`,
+    tafseerEn: `# Ayah 159 — Concealing the Truth: The Heaviest Betrayal of Knowledge
+
+### إِنَّ الَّذِينَ يَكْتُمُونَ مَا أَنزَلْنَا مِنَ الْبَيِّنَاتِ وَالْهُدَىٰ مِن بَعْدِ مَا بَيَّنَّاهُ لِلنَّاسِ فِي الْكِتَابِ ۙ أُولَٰئِكَ يَلْعَنُهُمُ اللَّهُ وَيَلْعَنُهُمُ اللَّاعِنُونَ
+
+**Translation (meaning):**
+Indeed, those who conceal what We sent down of clear proofs and guidance after We made it clear for the people in the Scripture—those are cursed by Allah and cursed by the cursers.
+
+![A sunlit courtyard of sacred learning — knowledge is a lantern meant to be shared, never hidden](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
+
+---
+
+## When Sacred Knowledge Gets Locked Behind Ego
+After celebrating honesty and devotion, the Qur'an delivers one of its most sobering warnings—against those who clearly recognize Allah's truth yet deliberately **hide it** to protect their status, income, or popularity.
+
+Some scholars of the past knew the unmistakable descriptions of Prophet Muhammad ﷺ and clear divine commands sitting right inside their own scriptures. Yet they silenced the truth because admitting it threatened their authority and comfort.
+
+Still, this verse is never just ancient history. **It is a living mirror for every teacher, influencer, leader, parent, and believer today.**
+
+---
+
+## Quiet Ways Truth Gets Hidden Today
+It happens closer to home than we think:
+- Sharing only the soft, popular parts of religion while hiding the parts that challenge our comfort.
+- Staying silent about a clear moral truth simply to keep followers, friendships, or applause.
+- Twisting or burying plain guidance so someone in power won't feel offended.
+
+## Why Is the Warning So Severe?
+Stealing a wallet harms one person; **hiding clear guidance leaves entire generations stumbling in the dark.** That is why the curse of distance from Allah's mercy falls upon willful concealment—and why the angels, the righteous, and all creation condemn it.
+
+The Prophet ﷺ warned gently yet firmly: *"Whoever is asked about beneficial knowledge that he knows and conceals it will be bridled with fire on the Day of Resurrection."*
+
+[QUESTION: Does speaking the truth mean starting harsh arguments everywhere? | ANSWER: Never! Islam pairs honesty with wisdom, kindness, and good timing. Hiding truth out of selfish fear is wrong—and throwing truth harshly at people is wrong too. The prophetic way is clarity wrapped in mercy.]
+
+[QUESTION: What if I'm asked about something I genuinely don't know? | ANSWER: Saying "I don't know yet, let me check properly" is not concealing knowledge—it is noble humility! This severe warning applies to those who know clear truth and intentionally bury or distort it.]
+
+---
+
+# Life Lesson
+**Knowledge is a lantern handed to you in trust, never a private trophy. Fear losing Allah's pleasure far more than losing applause when it is time to stand honestly with the truth.**`
   },
 
   160: {
@@ -1416,32 +2034,154 @@ The Prophet ﷺ sternly warned: "Whoever is asked about sacred knowledge that he
       { arabic: 'أَتُوبُ عَلَيْهِمْ', transliteration: 'atoobu \'alayhim', translationEn: 'I will accept repentance from them', translationUr: 'میں قبول فرماتا ہوں ان کی توبہ' },
       { arabic: 'وَأَنَا التَّوَّابُ الرَّحِيمُ', transliteration: 'wa ana at-Tawwabu ar-Raheem', translationEn: 'and I am the Accepter of Repentance, Merciful', translationUr: 'اور میں ہی بڑا توبہ قبول فرمانے والا، نہایت رحم والا ہوں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۶۰ - سچی توبہ کی تین لازمی شرائط
+    tafseerUr: `# آیت 160 — توبہ کا کھلا دروازہ: اللہ کبھی دروازہ بند نہیں کرتا
 
-۱. رحمت کے دروازے کی کشادگی:
-پچھلی آیت میں لعنت کے سخت ترین اعلان کے فوراً بعد اللہ تعالیٰ نے اپنی صفتِ رحمت و مغفرت کا دروازہ کھول دیا۔ کتنا ہی بڑا گناہ گار اور کتمانِ حق کرنے والا کیوں نہ ہو، اگر وہ سچے دل سے رجوع کرے تو اللہ معاف فرما دیتے ہیں۔
+### إِلَّا الَّذِينَ تَابُوا وَأَصْلَحُوا وَبَيَّنُوا فَأُولَٰئِكَ أَتُوبُ عَلَيْهِمْ ۚ وَأَنَا التَّوَّابُ الرَّحِيمُ
 
-۲. توبہ کی تین بنیادی شرائط:
-- تَابُوا (توبہ کرنا): اپنے سابقہ گناہ پر دل سے شرمندہ ہونا اور آئندہ نہ کرنے کا پختہ عزم کرنا۔
-- أَصْلَحُوا (اصلاح کرنا): اپنے عقائد، معاملات اور عملی زندگی کو شریعت کے مطابق سنوارنا۔
-- بَيَّنُوا (کھول کر بیان کرنا): جس حق کو پہلے چھپایا تھا یا جس میں تحریف کی تھی، اب اسی کے برعکس سرِ عام حق کا اعلان کرنا تاکہ جو لوگ ان کے مغالطے سے گمراہ ہوئے تھے ان کی اصلاح ہو سکے۔
+**ترجمہ (مفہوم):**
+سوائے ان لوگوں کے جنہوں نے توبہ کی اور (اپنے اعمال و عقائد کی) اصلاح کر لی اور (جو چھپایا تھا اسے صاف صاف) بیان کر دیا، تو یہی وہ لوگ ہیں جن کی توبہ میں قبول فرماتا ہوں، اور میں بڑا توبہ قبول فرمانے والا، نہایت رحم کرنے والا ہوں۔
 
-۳. "وَأَنَا التَّوَّابُ الرَّحِيمُ":
-اللہ تعالیٰ صرف توبہ قبول ہی نہیں فرماتا بلکہ اپنے بندے پر دوبارہ اپنی رحمتوں کی بارش فرما دیتا ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 160 - The Three Golden Pillars of Authentic Repentance (Tawbah)
+![صحرا پر غروبِ آفتاب کی سنہری کرنیں — مایوسی کے بعد رحمت اور سچی توبہ کا کھلا دروازہ](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
-1. Unbounded Divine Mercy:
-Immediately following the severe warning against concealing truth, divine compassion opens an expansive door of restoration. No transgression is too monstrous for divine mercy if met with sincere contrition.
+---
 
-2. The Three Conditions for True Rehabilitation:
-- Taboo (Repented): Genuine remorse over past deception and abandoning the sin completely.
-- Aslahoo (Corrected Themselves): Practical moral and spiritual reform aligning life with righteous conduct.
-- Bayyanoo (Made Truth Plain): Publicly declaring the exact truths they formerly obscured, thereby rectifying the ideological harm inflicted on those they had misled.
+## سخت ترین تنبیہ کے فوراً بعد سب سے نرم پکار
+ذرا قرآن کے اس بے مثال حسنِ رحمت کو دیکھیں! ابھی پچھلی آیت میں لعنت کی سب سے سخت وعید سنائی گئی تھی—اور ایک ہی لمحے بعد اللہ نے خود رحمت کا دروازہ چوڑا کھول کر فرمایا: **"سوائے ان لوگوں کے..."**
 
-3. "At-Tawwabu ar-Raheem":
-The divine name 'At-Tawwab' signifies that Allah constantly turns towards His servants with forgiveness, turning their past sorrow into spiritual elevation.`
+گویا رب فرما رہے ہوں: *"چاہے تم نے کتنی ہی بڑی غلطی کی ہو، کتنی ہی دیر سچ چھپایا ہو—اگر آج تم پلٹ آؤ، تو میرا دروازہ تمہارے لیے کھلا ہے!"*
+
+---
+
+## سچی توبہ کے تین خوبصورت قدم
+جب غلطی کا تعلق صرف اپنے آپ سے نہ ہو بلکہ دوسروں کو گمراہ کرنے یا نقصان پہنچانے سے بھی ہو، تو اللہ تعالیٰ نے مکمل بحالی کا ایک شفاف راستہ سکھایا:
+
+1. **تَابُوا (دل سے توبہ کی):**
+   اپنی پرانی غلطی پر سچی ندامت، اللہ سے معافی اور آئندہ نہ دہرانے کا پختہ ارادہ۔
+
+2. **وَأَصْلَحُوا (اپنی اصلاح کی):**
+   صرف لفظوں کا "سوری" کافی نہیں—اپنے عمل، نیت اور رویے کو درست کر کے نیکی کی راہ اختیار کرنا۔
+
+3. **وَبَيَّنُوا (اب صاف صاف بیان کر دیا):**
+   جو سچ پہلے چھپایا تھا، یا جس غلط فہمی کو پھیلایا تھا، اب کھلے دل اور ہمت کے ساتھ اس کی اصلاح کر دینا تاکہ دوسروں کے دلوں سے اندھیرا دور ہو جائے۔
+
+---
+
+## وَأَنَا التَّوَّابُ الرَّحِيمُ — میں خود پلٹنے والا مہربان ہوں!
+یہاں اللہ نے صرف یہ نہیں فرمایا کہ "وہ توبہ کر لیں"—بلکہ انتہائی محبت سے اپنے لیے فرمایا: **"فَأُولَٰئِكَ أَتُوبُ عَلَيْهِمْ — تو میں خود ان پر رحمت سے متوجہ ہوتا ہوں!"**
+
+*"التَّوَّاب"* کا مطلب وہ رب ہے جو بار بار توبہ کرنے والے بندے کو بار بار گلے لگا کر قبول فرماتا ہے، اور *"الرَّحِيم"* وہ جو معاف کرنے کے بعد ماضی کے داغوں کو بھی اپنی رحمت سے دھو دیتا ہے۔
+
+[سوال: اگر میں نے ماضی میں کسی کو غلط مشورہ یا غلط معلومات دی تھیں، تو اب کیا کروں؟ | جواب: سچے دل سے توبہ کریں، پھر ہمت کر کے اس شخص کو پیغام دیں یا بات کریں: "پہلے میں نے غلط بات کہی تھی، اصل درست بات یہ ہے۔" یہ ایک جملہ آپ کے لیے عظیم نجات اور عزت کا سبب بن جائے گا!]
+
+[سوال: کیا بار بار گناہ کے بعد بھی توبہ قبول ہو سکتی ہے؟ | جواب: جی ہاں! شرط یہ ہے کہ جب بھی ٹھوکر لگے، بندہ شرمندگی کے ساتھ سچے دل سے رب کی طرف پلٹ آئے اور مایوس نہ ہو—کیونکہ اللہ کا نام ہی "التواب" (بہت توبہ قبول فرمانے والا) ہے۔]
+
+---
+
+# زندگی کا سبق
+**سب سے بڑا جرم غلطی کرنا نہیں—بلکہ غلطی جان کر بھی انا کی وجہ سے اسے درست نہ کرنا ہے۔ سچی توبہ، اصلاح اور سچ کا اعتراف آپ کو پھر سے اللہ کی رحمت میں لا کھڑا کرتا ہے۔**
+
+---
+
+## آیات ۱۵۶ تا ۱۶۰ کے ۵ سنہری اسباق
+1. ہر مشکل اور نقصان کا پہلا سکون بھرا جواب *"إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ"* ہے—سب کچھ اللہ کی امانت ہے۔
+2. صبر کرنے والوں کو اللہ تین عظیم تاج عطا فرماتے ہیں: اپنی عنایتیں، اپنی خاص رحمت اور ہدایت کا پروانہ۔
+3. صفا اور مروہ سکھاتے ہیں کہ توکل اور سچی کوشش ساتھ چلتے ہیں—اور اللہ ہر خالص نیکی کے قدر دان (شاکر) ہیں۔
+4. علم اور سچ ایک مقدس امانت ہے؛ دنیاوی فائدے یا لوگوں کے ڈر سے حق کو چھپانا بہت بڑا جرم ہے۔
+5. توبہ کا دروازہ کبھی بند نہیں ہوتا—ندامت، عملی اصلاح اور سچائی کے اعتراف سے اللہ فوراً رحمت کے ساتھ قبول فرماتے ہیں۔
+
+---
+
+## خوبصورت دعائیں جو دل میں بسائی جائیں
+1. **إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا**
+   *(ہم اللہ ہی کے ہیں اور اسی کی طرف لوٹنے والے ہیں۔ اے اللہ! مجھے میری مصیبت میں اجر دے اور اس سے بہتر عطا فرما۔)*
+2. **رَبَّنَا هَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا**
+   *(اے ہمارے رب! ہمیں اپنی طرف سے رحمت عطا فرما اور ہمارے کام میں ہدایت و درستگی پیدا فرما۔)*
+3. **رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ**
+   *(اے ہمارے رب! ہم نے اپنی جانوں پر ظلم کیا، اگر تو ہمیں معاف نہ کرے اور ہم پر رحم نہ فرمائے تو ہم ضرور نقصان اٹھانے والوں میں ہو جائیں گے۔)*
+
+---
+
+## خود سے پوچھنے کے لیے چند لمحے
+- جب زندگی میں اچانک کوئی نقصان ہوتا ہے، تو کیا میں پہلے شکایت کرتا ہوں یا *انا للہ وانا الیہ راجعون* کہتا ہوں؟
+- کون سی مشکل اس وقت مجھے حضرت ہاجرہؑ کی طرح توکل اور کوشش سکھا رہی ہے؟
+- کیا میری زندگی میں کوئی ایسی سچی بات ہے جسے میں لوگوں کی ناراضگی کے ڈر سے چھپا رہا ہوں؟
+- کیا کوئی پرانی غلطی ہے جس کے لیے آج ہی سچی توبہ، اصلاح اور معافی کا ایک قدم اٹھایا جا سکتا ہے؟
+
+**اللہ تعالیٰ ہمیں ہر آزمائش میں صبر و تسلیم، ہر قدم پر توکل، سچ کہنے کی جرأت اور سچی توبہ کے ساتھ اپنی بے پایاں رحمت عطا فرمائے۔ آمین!**`,
+    tafseerEn: `# Ayah 160 — The Wide-Open Door of Repentance: Allah Never Locks You Out
+
+### إِلَّا الَّذِينَ تَابُوا وَأَصْلَحُوا وَبَيَّنُوا فَأُولَٰئِكَ أَتُوبُ عَلَيْهِمْ ۚ وَأَنَا التَّوَّابُ الرَّحِيمُ
+
+**Translation (meaning):**
+Except for those who repent and correct themselves and make clear [what they concealed]. Those—I will accept their repentance, and I am the Accepting of repentance, the Merciful.
+
+![Golden sunset rays across desert dunes — after every storm, the door of divine mercy remains wide open](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
+
+---
+
+## Right After the Loudest Warning Comes the Softest Call
+Pause and admire the breathtaking mercy of the Qur'an! One single verse earlier, Allah issued one of the heaviest warnings imaginable—and in the very next breath, He swings the door wide open: **"Except for those who..."**
+
+It is as if He is speaking directly to every guilty heart: *"No matter how long you stayed silent, no matter how deep your mistake ran—turn back today, and My door is still open."*
+
+---
+
+## The Three Golden Steps of Authentic Repentance
+When a mistake affects not just your own soul but also misled or harmed other people, Allah gives a crystal-clear blueprint for true restoration:
+
+1. **Taboo (Sincere Repentance):**
+   Genuine regret over what happened, asking Allah's forgiveness, and making a firm decision to walk away from it.
+
+2. **Aslahoo (Correct Yourself):**
+   Words alone are never enough—real repentance shows up in changed character, repaired habits, and steady good deeds.
+
+3. **Bayyanoo (Make the Truth Clear):**
+   Summoning the humility and courage to plainly declare the truth you once hid, so anyone confused by your past silence or error can finally see clearly again.
+
+---
+
+## "I Am At-Tawwab, Ar-Raheem"
+Notice the tender intimacy in Allah's promise: He doesn't merely say "their repentance will be forgiven." He says personally: **"Those—I Myself turn toward them in forgiveness!"**
+
+*At-Tawwab* means the One who turns back in mercy again and again—every single time His servant sincerely returns. And *Ar-Raheem* means He doesn't just erase the sin; He pours soothing grace over the scars left behind.
+
+[QUESTION: What if I misled someone in the past or gave bad advice—how do I make it right? | ANSWER: Ask Allah to forgive you first, then take one humble, brave step: reach out and say plainly, "I spoke wrongly before; here is what is actually right." That single honest correction lifts a heavy burden and earns Allah's immense pleasure.]
+
+[QUESTION: What if I stumbled and fell into the same mistake more than once? | ANSWER: Never let despair whisper that the door is shut! As long as your heart feels genuine sorrow and turns back sincerely, His name remains At-Tawwab—the Ever-Accepting of Repentance.]
+
+---
+
+# Life Lesson
+**Making a mistake never ruins a soul forever—refusing to correct it out of pride does. Honest repentance, real change, and speaking the truth bring you straight back into Allah's warmest mercy.**
+
+---
+
+## 5 Key Lessons From Ayahs 156–160
+1. Every loss finds its first healing breath in *"Inna lillahi wa inna ilayhi raji'oon"*—everything belongs to Allah.
+2. Patience unlocks three celestial gifts: Allah's praise, Allah's mercy, and His sure guidance.
+3. Safa and Marwah remind us that real trust walks hand-in-hand with effort—and Allah appreciates every sincere step.
+4. Knowledge and truth are sacred trusts; silencing them for comfort, money, or applause is a grave betrayal.
+5. Repentance is always open: genuine remorse, real reform, and clarifying the truth draw you straight into Allah's embrace.
+
+---
+
+## Beautiful Duas to Carry in Your Heart
+1. **إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَخْلِفْ لِي خَيْرًا مِنْهَا**
+   *(To Allah we belong, and to Him we return. O Allah, reward me in my affliction and replace it with something better.)*
+2. **رَبَّنَا هَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا**
+   *(Our Lord, grant us mercy from Yourself and guide us rightly in our affairs.)*
+3. **رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ**
+   *(Our Lord, we have wronged ourselves; if You do not forgive us and have mercy on us, we will surely be among the losers.)*
+
+---
+
+## Final Reflection: Ask Yourself
+- When unexpected loss strikes, is my first instinct to complain—or to whisper *Inna lillahi wa inna ilayhi raji'oon*?
+- Which current struggle is inviting me to keep moving with Hajar-like effort and trust?
+- Is there a quiet truth I have been hiding just to avoid discomfort or criticism?
+- Is there one past mistake I can begin repairing today through sincere repentance, reform, and honest clarity?
+
+**May Allah anchor our hearts in patience during every trial, pair our trust with sincere effort, grant us courage to speak truth kindly, and welcome us always under the shade of His forgiving mercy. Ameen.**`
   },
 
   161: {
@@ -1457,29 +2197,82 @@ The divine name 'At-Tawwab' signifies that Allah constantly turns towards His se
       { arabic: 'وَالْمَلَائِكَةِ', transliteration: 'wal-mala\'ikati', translationEn: 'and the angels', translationUr: 'اور فرشتوں کی' },
       { arabic: 'وَالنَّاسِ أَجْمَعِينَ', transliteration: 'wan-nasi ajma\'een', translationEn: 'and of all people together', translationUr: 'اور تمام انسانوں کی' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۶۱ - خاتمہ بالکفر کا بھیانک انجام اور لعنتِ عامہ
+    tafseerUr: `# آیت 161 — فیصلہ انجام پر ہے: زندگی کے ہر سانس کی قدر
 
-۱. اصل فیصلہ خاتمے پر ہے:
-آیت میں واضح فرمایا کہ کفر پر دائمی لعنت اور جہنم کا فیصلہ اس وقت ہوتا ہے جب انسان کفر ہی کی حالت میں موت کی دہلیز پار کر جائے ("وَمَاتُوا وَهُمْ كُفَّارٌ")۔
-اگر کسی شخص نے زندگی بھر کفر کیا مگر مرنے سے پہلے سچے دل سے توبہ کر کے اسلام قبول کر لیا تو اس کے تمام سابقہ گناہ معاف ہو جاتے ہیں۔ اصل اعتبار خاتمہ بالخیر کا ہے۔
+### إِنَّ الَّذِينَ كَفَرُوا وَمَاتُوا وَهُمْ كُفَّارٌ أُولَٰئِكَ عَلَيْهِمْ لَعْنَةُ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ
 
-۲. تمام کائنات کی لعنت:
-کفر پر مرنے والے بدبختوں پر روزِ قیامت اللہ، مقرب فرشتے اور خود انسانوں کی اکثریت لعنت بھیجے گی، یہاں تک کہ خود کفار اور ان کے باطل پیشوا بھی جہنم میں ایک دوسرے پر لعنتیں برسائیں گے۔
+**ترجمہ (مفہوم):**
+بے شک جن لوگوں نے کفر کیا اور کفر ہی کی حالت میں مر گئے، یہی وہ لوگ ہیں جن پر اللہ کی لعنت ہے، اور فرشتوں کی اور تمام انسانوں کی لعنت ہے۔
 
-۳. فقہی مسئلہ (کسی معین کافر پر لعنت کا حکم):
-زندہ کافر کو نام لے کر لعنت کرنا جائز نہیں، کیونکہ ہو سکتا ہے کہ موت سے پہلے اسے ایمان نصیب ہو جائے۔ البتہ بالعموم کفار یا ظالمین پر لعنت کرنا، یا ان پر جن کے کفر پر مرنے کی خبر قرآن و حدیث نے دی ہے (جیسے ابو لہب، فرعون، نمرود) جائز ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 161 - The Catastrophic Fate of Dying in Unbelief and Universal Condemnation
+![علم و حکمت کا پُرسکون صحن — ہر زندہ انسان کے لیے ہدایت اور اصلاح کی امید کا پیغام](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
-1. The Decisive Factor of the Final End (Khatimah):
-The divine decree of perpetual damnation attaches specifically to those who persist in denial and die in that state ("and died while they were disbelievers"). If an individual spent decades in idolatry but embraced sincere faith before death, their previous sins are extinguished. The ultimate criterion is the state of the soul at departure.
+---
 
-2. Universal Curse on the Day of Reckoning:
-On the Day of Judgment, the divine curse is reinforced by the consensus of angels and the assembly of humanity. Even deniers in Hell will curse the false leaders who misled them.
+## کفر پر موت: سب سے اہم شرط کیا ہے؟
+پچھلی آیت میں ہم نے سنا تھا کہ توبہ کا دروازہ ہر انسان کے لیے کھلا ہے۔ اب اس آیت میں وہ لکیر واضح فرما دی گئی ہے جہاں یہ دروازہ بند ہو جاتا ہے: **"وَمَاتُوا وَهُمْ كُفَّارٌ"** — *اور وہ انکار ہی کی حالت میں مر گئے!*
 
-3. Jurisprudential Note Regarding Cursing Individuals:
-Jurists note that one should not curse a specific living non-Muslim by name, because their future outcome remains unknown; they might receive guidance and accept Islam. One may, however, curse injustice and disbelief generally, or specific historical tyrants whose demise in infidelity is scripturally confirmed (e.g., Pharaoh, Abu Lahab).`
+ذرا غور کریں! اللہ تعالیٰ نے صرف "جنہوں نے کفر کیا" نہیں فرمایا، بلکہ ایک نہایت اہم قید لگائی: **اور اسی حالت میں مر گئے۔**
+
+اس ایک لفظ میں دو بہت بڑے سبق چھپے ہیں:
+1. **امید کا سبق:** چاہے کسی نے کتنی ہی زندگی غفلت، شک یا انکار میں گزار دی ہو—اگر موت سے پہلے اس کا دل جاگ جائے اور وہ سچے دل سے توبہ کر لے، تو اللہ پچھلا سب معاف فرما دیتے ہیں!
+2. **احتیاط کا سبق:** اس دنیا میں فیصلہ ابھی ہوا نہیں؛ اصل امتحان اس آخری سانس کا ہے۔ ہمیں اپنے انجام (خاتمہ بالخیر) کے لیے ہمیشہ فکر مند اور دعا گو رہنا چاہیے۔
+
+---
+
+## کیا ہم کسی زندہ انسان پر لعنت کر سکتے ہیں؟
+اسلامی تعلیمات ہمیں گہری نرمی اور ادب سکھاتی ہیں۔ فقہاء اور علماء واضح کرتے ہیں کہ کسی **زندہ شخص** کو نام لے کر لعنت کرنا جائز نہیں—کیونکہ ہمیں کیا خبر کہ موت سے پہلے اللہ اسے ہدایت دے دے اور وہ ہم سے بہتر بن جائے! البتہ قرآن و حدیث نے جن کے انجام پر خبر دے دی (جیسے فرعون یا ابو لہب)، یا عموماً ظالموں اور کفر کی صفت پر لعنت کی بات الگ ہے۔
+
+---
+
+## روزمرہ زندگی کی ایک حقیقت
+کسی کھلاڑی کی جیت کا فیصلہ میچ کے پہلے گھنٹے سے نہیں، **آخری سیٹی** پر ہوتا ہے۔ اسی طرح انسان کی اصل کامیابی بھی اس بات سے طے ہوتی ہے کہ اس نے اس دنیا کو کس ایمان اور کس دل کے ساتھ الوداع کہا۔
+
+[سوال: اگر میرا کوئی رشتہ دار یا دوست ابھی دین سے دور ہو تو میرا رویہ کیسا ہو؟ | جواب: کبھی مایوس نہ ہوں اور کبھی کسی پر طعنہ یا لعنت نہ کریں! محبت، اچھے اخلاق اور ان کے لیے خفیہ ہدایت کی دعا کرتے رہیں—شاید اللہ آپ ہی کے ذریعے ان کے دل کا دروازہ کھول دے۔]
+
+[سوال: اپنے انجام کو خوبصورت (خاتمہ بالخیر) بنانے کا بہترین طریقہ کیا ہے؟ | جواب: ہر نماز میں حسنِ خاتمہ کی دعا مانگیں، روزانہ سونے سے پہلے توبہ کر کے سوئیں، دل سے تکبر اور بغض صاف رکھیں، اور نیکی کی صحبت اختیار کریں۔]
+
+---
+
+# زندگی کا سبق
+**جب تک سانس چل رہی ہے، نہ کسی دوسرے انسان کے بارے میں مایوس ہوں اور نہ اپنے انجام سے غافل—آج کا دن آپ کی کہانی کا نیا اور خوبصورت موڑ بن سکتا ہے۔**`,
+    tafseerEn: `# Ayah 161 — Everything Turns on How the Story Ends
+
+### إِنَّ الَّذِينَ كَفَرُوا وَمَاتُوا وَهُمْ كُفَّارٌ أُولَٰئِكَ عَلَيْهِمْ لَعْنَةُ اللَّهِ وَالْمَلَائِكَةِ وَالنَّاسِ أَجْمَعِينَ
+
+**Translation (meaning):**
+Indeed, those who disbelieve and die while they are disbelievers—upon them will be the curse of Allah and of the angels and the people, all together.
+
+![A quiet courtyard of wisdom and reflection — as long as breath remains, guidance and hope stay alive](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
+
+---
+
+## Notice the Crucial Phrase: "And Died in That State"
+Right after holding the door of repentance wide open in Ayah 160, Allah shows the single line where that door finally closes: **"and died while they were disbelievers."**
+
+He didn't simply say "those who disbelieve." He added the decisive condition of **dying upon rejection.**
+
+Inside those few words live two unforgettable truths:
+1. **Mercy While You Breathe:** No matter how many years someone spent lost in doubt or denial, one sincere awakening before death wipes the slate completely clean.
+2. **Humility About Your Own Ending:** Final victory isn't guaranteed by yesterday's label. Every believer should gently guard their faith and pray daily for a beautiful ending (*husn al-khatimah*).
+
+---
+
+## Never Write Off a Living Person
+Classical scholars draw a deeply merciful lesson here: we are never allowed to curse a specific living person by name—because none of us knows tomorrow's chapter! The person struggling far from truth today might turn around tomorrow and stand closer to Allah than we do.
+
+---
+
+## A Simple Life Example
+No match is decided at halftime; it is decided when the **final whistle** blows. In the very same way, what matters most in the sight of Allah is the state of your heart when you finally step out of this world.
+
+[QUESTION: How should I treat a friend or relative who seems very far from faith right now? | ANSWER: With patience, kindness, and quiet prayers for their guidance—never harsh condemnation or despair. Hearts belong to Allah, and He turns them in a single moment.]
+
+[QUESTION: What practical habit helps protect a believer's final ending? | ANSWER: Make sincere tawbah a nightly habit before sleep, keep asking Allah for a good ending in your duas, protect your heart from arrogance, and stay close to people who remind you of Him.]
+
+---
+
+# Life Lesson
+**While a person is still breathing, their final chapter hasn't been written yet—so never lose hope in Allah's guidance for others, and never grow careless about guarding your own heart.**`
   },
 
   162: {
@@ -1492,22 +2285,76 @@ Jurists note that one should not curse a specific living non-Muslim by name, bec
       { arabic: 'عَنْهُمُ الْعَذَابُ', transliteration: '\'anhumu al-\'athabu', translationEn: 'from them the punishment', translationUr: 'ان سے عذاب' },
       { arabic: 'وَلَا هُمْ يُنظَرُونَ', transliteration: 'wa la hum yunzaron', translationEn: 'nor will they be reprieved', translationUr: 'اور نہ ہی انہیں کوئی مہلت دی جائے گی' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۶۲ - عذابِ جہنم کی ابدیت اور مہلت کا خاتمہ
+    tafseerUr: `# آیت 162 — وقت ختم ہونے کے بعد کوئی مہلت نہیں ملتی
 
-۱. جہنم کا دائمی عذاب:
-اہلِ کفر کے لیے عذابِ جہنم کبھی ختم نہیں ہوگا ("خَالِدِينَ فِيهَا")۔ ان کی یہ تمنا کہ ایک دن کے لیے بھی عذاب ہلکا کر دیا جائے، سختی سے رد کر دی جائے گی، جیسا کہ سورۃ غافر میں فرمایا: "وَقَالَ الَّذِينَ فِي النَّارِ لِخَزَنَةِ جَهَنَّمَ ادْعُوا رَبَّكُمْ يُخَفِّفْ عَنَّا يَوْمًا مِّنَ الْعَذَابِ... فَمَا دُعَاءُ الْكَافِرِينَ إِلَّا فِي ضَلَالٍ"۔
+### خَالِدِينَ فِيهَا ۖ لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنظَرُونَ
 
-۲. "وَلَا هُمْ يُنظَرُونَ" کی حقیقت:
-دنیا مہلت اور توبہ کی جگہ تھی، موت کے بعد کوئی مہلت، معذرت یا تاخیر قبول نہیں کی جائے گی۔ انصاف کا ترازو قطعی طور پر قائم ہو چکا ہوگا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 162 - The Eternity of Retribution and Total Absence of Reprieve
+**ترجمہ (مفہوم):**
+وہ ہمیشہ اسی (لعنت اور جہنم کے عذاب) میں رہیں گے، نہ ان سے عذاب ہلکا کیا جائے گا اور نہ انہیں مہلت دی جائے گی۔
 
-1. Perpetual Remorse Without Mitigation:
-For unrepentant rejectors of divine truth, the retribution of the Fire is eternal ("Khalideena feeha"). Their desperate pleas for even a single day of reduced agony will be decisively rejected, as Surah Ghafir affirms: "And those in the Fire will say to the keepers of Hell, 'Pray to your Lord to lighten for us a day from the punishment!' But the supplication of the disbelievers is only in futility."
+![مکہ کے تاریخی پہاڑ اور خاموش وادی — دنیا کی مہلت عارضی ہے، آج کی نیکی ہی اصل سرمایہ ہے](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
-2. No Postponement or Second Chance:
-"Nor will they be reprieved": The earthly sphere was the arena of respite and moral trial. Once the veil of eternity lifts, probation ends, and absolute justice is irreversibly executed.`
+---
+
+## آج کی خاموش مہلت کتنی قیمتی ہے!
+یہ آیت انسان کو نیند سے جگانے والی ایک ہلکی مگر گہری دستک ہے۔
+
+اس دنیا میں جب ہم کوئی غلطی کرتے ہیں تو کتنے دروازے کھلے رہتے ہیں:
+- "کل سے نماز شروع کروں گا۔"
+- "اگلے مہینے توبہ کر لوں گا۔"
+- "کسی دن معافی مانگ لوں گا۔"
+
+مگر جب موت آ جاتی ہے تو **مہلت کا وقت پورا ہو جاتا ہے۔** اس آیت میں واضح فرما دیا گیا کہ جو جان بوجھ کر کفر اور حق کی دشمنی پر اڑ کر مر گئے، ان کے لیے وہاں نہ عذاب کی شدت کم ہوگی اور نہ "ایک اور دن" کی مہلت ملے گی۔
+
+---
+
+## "کل کروں گا" کا خطرناک دھوکا
+ذرا اس طالبِ علم کے بارے میں سوچیں جو پورا سال کھیل کود میں گزار دے اور امتحان کے آخری گھنٹے پر گھنٹی بجنے کے بعد کہے: *"سر، بس مجھے دس منٹ اور دے دیجیے!"*
+
+مگر جب وقت ختم ہو جائے تو کاپیاں واپس لے لی جاتی ہیں۔ دنیا کی یہ مہلت بھی بالکل اسی امتحان کے وقت کی طرح ہے۔ آج ہر صبح آپ کی آنکھ کھلنے کا مطلب ہے: **اللہ نے آپ کو نیکی، معافی اور اصلاح کے لیے ایک اور دن عطا فرمایا ہے!**
+
+[سوال: کیا جہنم کی یہ سخت آیات ہمیں مایوس کرنے کے لیے ہیں؟ | جواب: ہرگز نہیں! بلکہ ٹھیک اس کے برعکس—اللہ ہمیں خبردار کر کے بچانا چاہتے ہیں، بالکل جیسے ایک مہربان باپ اپنے بچے کو تیز آگ کے قریب جانے سے ڈرا کر روک لیتا ہے۔]
+
+[سوال: موت کے بعد سب سے بڑی حسرت کس چیز پر ہوگی؟ | جواب: اس قیمتی وقت پر جو ہم نے سستی، بے فائدہ بحثوں اور "کل سے کروں گا" کے وعدوں میں ضائع کر دیا—جبکہ صرف چند لمحوں کی سچی توبہ اور نیکی ہمارا مقدر بدل سکتی تھی۔]
+
+---
+
+# زندگی کا سبق
+**مہلت کا نام آج ہے، کل نہیں۔ جس معافی، نماز یا نیکی کو آپ کل پر ٹال رہے ہیں، اس کا پہلا قدم آج ہی اٹھا لیجیے—اس سے پہلے کہ وقت کی گھنٹی بج جائے۔**`,
+    tafseerEn: `# Ayah 162 — When the Respite Ends, There Is No Extension
+
+### خَالِدِينَ فِيهَا ۖ لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنظَرُونَ
+
+**Translation (meaning):**
+Abiding eternally therein. The punishment will not be lightened for them, nor will they be reprieved.
+
+![Ancient quiet valley and ridges near Makkah — earthly respite is a passing gift never meant to be wasted](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## Feel the Worth of Today's Breathing Space
+Notice how comfortably we lean on tomorrow in this world:
+- *"I'll take prayer seriously next week."*
+- *"I'll ask forgiveness when I'm older."*
+- *"I'll fix my habits once life calms down."*
+
+Yet this verse serves as an honest wake-up bell. Once a life ends upon willful rejection, **no second clock starts ticking.** There is no lighter sentence, no weekend pass, and no request for *"just one more hour"* left on the table.
+
+---
+
+## The Illusion of "One More Minute"
+Picture a student who scrolls away an entire exam hour—then begs when the bell rings: *"Please, just five more minutes!"*
+
+Once time is called, the papers are collected. Every morning that your eyes open in this world is Allah's quiet mercy telling you: **your pen is still moving—write something better while there is still time.**
+
+[QUESTION: Are severe verses like this meant to crush a believer's hope? | ANSWER: Never! They are the exact opposite—pure mercy acting as a warning fence. Just like a loving parent warns a child fiercely away from a cliff, Allah warns us plainly so we never walk toward regret.]
+
+[QUESTION: What regret hits hardest once life's clock stops? | ANSWER: Watching all the ordinary Tuesdays and quiet evenings we wasted delaying repentance and goodness—when one sincere turn back today could have changed everything.]
+
+---
+
+# Life Lesson
+**"Tomorrow" is not a guarantee—today is your priceless window of respite. Stop postponing the prayer, the apology, or the fresh start your heart already knows it needs.**`
   },
 
   163: {
@@ -1522,27 +2369,82 @@ For unrepentant rejectors of divine truth, the retribution of the Fire is eterna
       { arabic: 'الرَّحْمَٰنُ', transliteration: 'ar-Rahmanu', translationEn: 'the Entirely Merciful', translationUr: 'جو بہت بڑا مہربان' },
       { arabic: 'الرَّحِيمُ', transliteration: 'ar-Raheem', translationEn: 'the Especially Merciful', translationUr: 'نہایت رحم فرمانے والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۶۳ - کلمہ توحید، اسمِ اعظم، اور رحمٰن و رحیم کی صفات
+    tafseerUr: `# آیت 163 — تمہارا رب ایک ہی ہے، اور وہ بے حد رحم والا ہے
 
-۱. توحیدِ خالص کا اعلان:
-کفر و شرک کی تمام تاریکیوں کی تردید کے بعد یہ آیت قرآن مجید کا مرکزی ترین پیغام سناتی ہے کہ کائنات کی ہر شے کا معبودِ برحق، خالق، مالک، رازق اور حاجت روا صرف اور صرف ایک ہی ذاتِ بابرکات ہے، جس کی ذات اور صفات میں کوئی شریک یا ہمسر نہیں۔
+### وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ ۖ لَّا إِلَٰهَ إِلَّا هُوَ الرَّحْمَٰنُ الرَّحِيمُ
 
-۲. اسمِ اعظم کی برکت:
-سنن ابوداؤد اور ترمذی شریف کی صحیح حدیث میں حضرت اسماء بنت یزید رضی اللہ عنہا سے مروی ہے کہ نبی کریم ﷺ نے فرمایا: "اللہ کا اسمِ اعظم ان دو آیتوں میں ہے: ایک سورۃ البقرہ کی یہ آیت: 'وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ لَّا إِلَٰهَ إِلَّا هُوَ الرَّحْمَٰنُ الرَّحِيمُ'، اور دوسری سورۃ آل عمران کی ابتدائی آیت: 'الم اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ'"۔ اس کلمے کے واسطے سے کی جانے والی دعا اللہ کے ہاں رد نہیں ہوتی۔
+**ترجمہ (مفہوم):**
+اور تمہارا معبود صرف ایک ہی معبود ہے، اس کے سوا کوئی معبود (برحق) نہیں، وہ نہایت مہربان، بے حد رحم فرمانے والا ہے۔
 
-۳. رحمٰن اور رحیم کا امتزاج:
-معبودِ برحق کو 'الرَّحْمَٰنُ الرَّحِيمُ' کے ساتھ متصف کر کے مخلوق کو تسلی دی گئی کہ وہ جبار و قہار ہی نہیں بلکہ اپنی مخلوق پر ماں سے بھی ہزاروں گنا زیادہ شفیق، رحیم اور مہربان ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 163 - The Cardinal Declaration of Tawhid and the Supreme Name (Ism al-A'zam)
+![کعبۃ اللہ کا مرکزی منظر — تمام دلوں کا رخ صرف ایک ہی معبودِ برحق کی طرف](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
-1. The Foundational Keystone of Monotheism:
-Displacing all polytheistic and idolatrous constructs, this verse declares pure unadulterated Tawhid: the Sole Deity deserving of adoration, worship, and absolute obedience is One, Unique, and without peer or partner in His essence, attributes, or actions.
+---
 
-2. Presence of the Supreme Name of Allah (Ism al-A'zam):
-In an authentic Hadith recorded by Abu Dawud and al-Tirmidhi, the Prophet ﷺ stated: "The Greatest Name of Allah (Ism al-A'zam) is contained in these two verses: Ayah 163 of Surah Al-Baqarah ('And your God is one God; there is no deity except Him, the Entirely Merciful, the Especially Merciful') and the opening of Surah Ali 'Imran ('Alif-Lam-Meem. Allah, there is no deity except Him, the Ever-Living, the Sustainer of all existence')." Supplications invoked through this formula meet divine acceptance.
+## قرآن کا دل، ایمان کی جان: صرف ایک اللہ!
+توحید کا یہ اعلان کائنات کی سب سے بڑی سچائی، اور تھکے ہوئے دل کے لیے سب سے بڑی آزادی ہے:
 
-3. The Twin Ocean of Mercy (Ar-Rahman, Ar-Raheem):
-Coupling absolute sovereignty with infinite benevolence assures humanity that the Almighty's dominant character toward His creation is boundless grace and tender compassion.`
+**"تمہارا معبود صرف ایک ہی معبود ہے—اس کے سوا کوئی معبود برحق نہیں!"**
+
+ذرا غور کریں کہ توحید انسان کو کتنا آزاد کر دیتی ہے! جب انسان کے سو مالک ہوں—کبھی لوگوں کی رائے کا غلام، کبھی پیسے کے ڈر کا شکار، کبھی دنیا کے خوف میں مبتلا—تو اس کا دل ٹکڑوں میں بٹ جاتا ہے۔ مگر جب وہ دل سے کہہ دیتا ہے: **"لَا إِلَٰهَ إِلَّا هُوَ"** — تو وہ صرف ایک رب کا ہو کر سب کے خوف سے آزاد ہو جاتا ہے!
+
+---
+
+## صرف طاقت کا نہیں، رحمت کا بھی اعلان!
+کتنا خوبصورت انداز ہے! اللہ نے اپنا تعارف جبار یا منتقم سے نہیں کرایا—بلکہ ایک ساتھ رحمت کے دو دریا جوڑ دیے: **الرَّحْمَٰنُ الرَّحِيمُ**!
+- **الرَّحْمَٰنُ:** وہ رب جس کی بے پایاں رحمت اس دنیا میں ہر مخلوق، ہر جاندار اور ہر انسان پر برس رہی ہے۔
+- **الرَّحِيمُ:** وہ مہربان رب جو ایمان والوں پر دنیا اور آخرت میں ہمیشہ رہنے والی خاص شفقت اور رحمت فرماتا ہے۔
+
+---
+
+## اسمِ اعظم والی خاص دعا کی آیت
+صحیح احادیث (ابوداؤد اور ترمذی) میں حضرت اسماء بنت یزیدؓ سے مروی ہے کہ رسول اللہ ﷺ نے فرمایا: اللہ کا **اسمِ اعظم** (سب سے بڑا نام، جس کے واسطے سے مانگی ہوئی دعا قبول ہوتی ہے) دو آیات میں ہے۔ ان میں سے ایک یہی آیت ہے:
+**وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ ۖ لَّا إِلَٰهَ إِلَّا هُوَ الرَّحْمَٰنُ الرَّحِيمُ**
+
+[سوال: میں اپنی روزمرہ کی دعا میں اس آیت کو کیسے شامل کروں؟ | جواب: دعا شروع کرتے وقت اللہ کی حمد اور درود کے بعد محبت اور یقین سے یہی آیت پڑھیں، پھر اپنی دل کی بات اپنے ایک مہربان رب کے سامنے رکھ دیں!]
+
+[سوال: جب ہم سب ایک ہی اللہ کو مانتے ہیں، پھر بھی روزمرہ زندگی میں دل کیوں بھٹکتا ہے؟ | جواب: کیونکہ کئی بار ہم غیر محسوس طور پر لوگوں کی تعریف، دولت یا اسباب پر اتنا بھروسہ کر لیتے ہیں جتنا صرف اللہ پر کرنا چاہیے۔ ہر روز "لا الہ الا اللہ" دل سے دہرانا ہمیں واپس مرکز پر لے آتا ہے۔]
+
+---
+
+# زندگی کا سبق
+**جب آپ اپنے تمام ڈر، امیدیں اور دعائیں صرف ایک ہی مہربان رب کے در پر رکھ دیتے ہیں، تو نہ صرف دل کا بوجھ اتر جاتا ہے بلکہ زندگی میں وہ سکون ملتا ہے جس کی دنیا میں کوئی قیمت نہیں۔**`,
+    tafseerEn: `# Ayah 163 — One God, Infinite Mercy, Total Freedom
+
+### وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ ۖ لَّا إِلَٰهَ إِلَّا هُوَ الرَّحْمَٰنُ الرَّحِيمُ
+
+**Translation (meaning):**
+And your god is one God. There is no deity [worthy of worship] except Him, the Entirely Merciful, the Especially Merciful.
+
+![The Ka'bah at the heart of the Sanctuary — every heart united toward One Lord of infinite mercy](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
+
+---
+
+## The Heartbeat of Faith: One Single Lord
+Here stands the single most liberating sentence a human heart can ever embrace:
+
+**"Your God is One God—there is no deity except Him."**
+
+Think about how exhausted a heart becomes when it serves ten different masters at once—chasing people's approval, worrying about status, trembling before wealth, begging validation from fragile humans. The moment you anchor yourself in **"La ilaha illa Huwa,"** the noise quiets down. You answer to **One Owner**, so fear of everyone else shrinks away.
+
+---
+
+## Notice How He Introduces Himself
+After saying He is One, Allah could have named His might or thunderous power. Instead, He chose **two overflowing names of mercy**:
+- **Ar-Rahman (The Entirely Merciful):** Whose mercy spills over every living soul across the entire earth right now.
+- **Ar-Raheem (The Especially Merciful):** Whose lasting, tender love cradles believers through this life and forever in the next.
+
+---
+
+## A Verse Carrying the Greatest Name (*Ism al-A'zam*)
+In authentic narrations recorded in Abu Dawud and at-Tirmidhi, the Prophet ﷺ taught that Allah's Greatest Name—through which sincere prayers are answered—is found in two verses, and **Ayah 163 of Surah Al-Baqarah is one of them.**
+
+[QUESTION: How can I bring this beautiful verse into my daily prayers? | ANSWER: After praising Allah and sending blessings on the Prophet ﷺ, recite this verse slowly with presence of heart—remembering you are speaking directly to One Lord whose defining traits are mercy—and then pour out whatever weighs on your soul.]
+
+[QUESTION: If I already believe in One God, why does my heart still feel anxious? | ANSWER: Because subtle habits quietly pull our reliance toward salaries, opinions, and worldly backups instead of Allah alone. Returning often to *La ilaha illa Huwa* brings the restless heart straight back home.]
+
+---
+
+# Life Lesson
+**Serving many masters shatters peace; surrendering completely to One Merciful Lord frees your heart, steadies your fears, and makes every prayer feel close to home.**`
   }
 };
