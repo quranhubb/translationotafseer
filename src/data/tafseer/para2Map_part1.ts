@@ -27,28 +27,96 @@ export const PARA2_VERSES_PART1: Record<number, Para2AyahDetail> = {
       { arabic: 'يَهْدِي مَن يَشَاءُ', transliteration: 'yahdee man yasha\'u', translationEn: 'He guides whom He wills', translationUr: 'وہ ہدایت دیتا ہے جسے چاہتا ہے' },
       { arabic: 'إِلَىٰ صِرَاطٍ مُّسْتَقِيمٍ', transliteration: 'ila siratin mustaqeem', translationEn: 'to a straight path', translationUr: 'سیدھے راستے کی طرف' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۴۲ - تحویلِ قبلہ کا پس منظر اور نادانوں کے اعتراضات کا رد
+    tafseerUr: `# آیت ۱۴۲ — دوسرے پارے کا آغاز: مشرق و مغرب سب اللہ کے ہیں
 
-۱. تحویلِ قبلہ کی تاریخی حقیقت:
-ہجرتِ مدینہ کے بعد تقریباً ۱۶ یا ۱۷ ماہ تک رسول اللہ ﷺ اور صحابہ کرام بیت المقدس (مسجدِ اقصیٰ) کی طرف رخ کر کے نماز ادا فرماتے رہے۔ رسول اللہ ﷺ کے دل میں حضرت ابراہیم علیہ السلام کے تعمیر کردہ کعبہ کی طرف رخ کرنے کی شدید قلبی تمنا تھی، کیونکہ کعبہ تمام انسانیت کا اولین عبادت خانہ تھا۔
+### ۞ سَيَقُولُ السُّفَهَاءُ مِنَ النَّاسِ مَا وَلَّاهُمْ عَن قِبْلَتِهِمُ الَّتِي كَانُوا عَلَيْهَا ۚ قُل لِّلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ ۚ يَهْدِي مَن يَشَاءُ إِلَىٰ صِرَاطٍ مُّسْتَقِيمٍ
 
-۲. غیب کی پیشین گوئی اور مخالفین کا رد:
-اللہ تعالیٰ نے واقعہ رونما ہونے سے قبل ہی لفظ 'سَيَقُولُ' (عنقریب کہیں گے) فرما کر اپنے حبیب ﷺ کو باخبر فرما دیا کہ جب قبلہ تبدیل ہوگا تو یہود، مشرکین اور منافقین چہ مگوئیاں کریں گے۔ قرآن نے ان معترضین کو 'السفھاء' (بے وقوف اور نادان) قرار دیا کیونکہ وہ یہ نہیں سمجھتے کہ اصل تقدس کسی مٹی یا پتھر کی جہت کا نہیں بلکہ اللہ جل شانہ کے حکم کا ہے۔
+**ترجمہ (مفہوم):**
+عنقریب نادان لوگ کہیں گے: "انہیں ان کے پہلے قبلے سے کس چیز نے پھیر دیا؟" کہہ دو: "مشرق اور مغرب سب اللہ ہی کے ہیں؛ وہ جسے چاہتا ہے سیدھے راستے کی طرف ہدایت دیتا ہے۔"
 
-۳. "قُل لِّلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ" کی بلاغت:
-تمام سمتیں (مشرق، مغرب، شمال، جنوب) اللہ کی پیدا کردہ ہیں اور کسی سمت کی اپنی کوئی ذاتی خدائی نہیں ہے۔ جس وقت اللہ نے بیت المقدس کی طرف رخ کرنے کا حکم دیا تو وہی اطاعت تھی، اور جب کعبہ کی طرف رخ کرنے کا حکم دیا تو وہی حق بن گیا۔ مومن کا کام کسی سمت کی پرستش نہیں بلکہ رب العالمین کے امر کی کامل پیروی ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 142 - The Historic Reorientation of the Qiblah and the Preemptive Refutation of Skeptics
+![کعبہ شریف اور حرم کا پُر نور صحن — مشرق و مغرب سب اللہ کے حکم کے تابع ہیں](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
-1. Historical Background of Tahweel al-Qiblah:
-Following the Hijrah (emigration) to Madinah, the Holy Prophet ﷺ and the nascent Muslim community prayed towards Bayt al-Maqdis (Jerusalem) for roughly sixteen to seventeen months. However, the Prophet's ﷺ heart deeply longed to face the ancient sanctuary of the Ka'bah in Makkah, built by his forefather Ibrahim (A.S.).
+---
 
-2. The Miraculous Preemptive Prophecy:
-Using the future prefix "Sayaqool" ("Soon will say"), the Qur'an accurately prophesied the cynical reactions of the Jewish rabbis, hypocrites, and pagan critics before the command was even publicly promulgated. The Almighty labels these critics "al-Sufaha'" (the foolish and spiritually short-sighted) because they conflated geographical orientation with intrinsic divinity.
+## جب قبلہ بدلا تو لوگوں نے کیا کہا؟
+اس آیت سے **قرآن مجید کا دوسرا پارہ (سیقول)** شروع ہوتا ہے!
 
-3. "To Allah belongs the East and the West":
-Divine spatial sovereignty is absolute. No direction possesses inherent sanctity apart from the divine command. When Allah ordained Jerusalem, obedience to Him lay there; when He ordained the Ka'bah, obedience transitioned thither. The believer's duty is unconditional submission to the Creator, not fixation on cardinal points.`
+ہجرتِ مدینہ کے بعد تقریباً **۱۶ سے ۱۷ مہینے** تک نبی کریم ﷺ اور صحابہ کرامؓ بیت المقدس (مسجدِ اقصیٰ) کی طرف رخ کر کے نماز پڑھتے رہے۔ پھر جب اللہ کے حکم سے قبلہ دوبارہ **خانہ کعبہ (مکہ مکرمہ)** کی طرف پھیرا گیا، تو مدینہ کے مخالفین، منافقین اور معترضین کو تنقید کا ایک نیا بہانہ مل گیا۔
+
+قرآن نے یہ اعتراض ہونے سے پہلے ہی پیشین گوئی کر دی: **"عنقریب نادان لوگ کہیں گے..."**
+
+انہوں نے طعنہ دیا: *"یہ کیسا دین ہے؟ پہلے اس طرف نماز پڑھتے تھے، اب دوسری طرف مڑ گئے!"*
+
+---
+
+## انہیں "نادان" کیوں کہا گیا؟
+کسی کا مذاق اڑانے کے لیے نہیں—بلکہ ایک گہری حقیقت سمجھانے کے لیے!
+
+وہ لوگ یہ نہیں سمجھ سکے کہ **کسی سمت کی اپنی کوئی خدائی نہیں ہوتی۔** چاہے بیت المقدس ہو یا کعبہ، تمام مشرق و مغرب، شمال و جنوب اللہ ہی کی ملکیت ہیں۔
+
+**"قُل لِّلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ"** — کہہ دو: مشرق اور مغرب سب اللہ ہی کے ہیں!
+
+اگر اللہ نے کل بیت المقدس کی طرف منہ کرنے کا حکم دیا تو اطاعت وہاں تھی۔ اور جب آج اس نے کعبہ کی طرف رخ کرنے کا حکم دیا تو اطاعت یہاں ہے۔ **مومن سمت کا پجاری نہیں—رب کے حکم کا مطیع ہوتا ہے!**
+
+[سوال: نماز میں قبلہ کی طرف منہ کرنا کیوں ضروری ہے جب اللہ ہر جگہ موجود ہے؟ | جواب: اللہ کسی ایک سمت میں قید نہیں، لیکن اس نے امت کو ایک دل، ایک صف اور ایک مرکز پر متحد کرنے کے لیے کعبہ کو عبادت کی سمت مقرر فرمایا ہے۔ اس سے دنیا بھر کے کروڑوں مسلمان ایک ہی مرکز کی طرف جھکتے ہیں۔]
+
+---
+
+## جب لوگ آپ کے صحیح بدلاؤ پر تنقید کریں
+آج کی زندگی میں بھی ایسا اکثر ہوتا ہے: جب آپ بری عادت چھوڑ کر نماز شروع کرتے ہیں، یا اپنی سوچ اور راستہ اللہ کی خاطر بہتر بناتے ہیں، تو کچھ لوگ ضرور طعنہ دیتے ہیں: *"ارے، کل تک تو تم ویسے تھے، آج اچانک کیسے بدل گئے؟"*
+
+یہ آیت آپ کے دل کو مضبوط کرتی ہے: **لوگوں کے شور پر نہیں، اللہ کے حکم پر چلو!** جو لوگ تبدیلی کا مطلب نہیں سمجھتے وہ بولتے رہتے ہیں—لیکن اللہ سچے بندے کو سیدھے راستے پر قائم رکھتا ہے۔
+
+[سوال: لفظ 'السُّفَهَاء' سے کون لوگ مراد ہیں؟ | جواب: وہ کم فہم اور ہٹ دھرم لوگ (چاہے مخالف علماء ہوں، منافقین ہوں یا مشرکین) جو اصل حکمت سمجھنے کے بجائے صرف اعتراض اور وسوسے پھیلانے میں لگے رہے۔]
+
+---
+
+# زندگی کا سبق
+**سمتیں، عادتیں اور رائے بدل سکتی ہیں—مگر اصل وفا اللہ کے حکم سے ہے! جب وہ رخ بدلنے کو کہے، تو لوگوں کی باتوں سے ڈرے بغیر فوراً مڑ جاؤ۔**`,
+    tafseerEn: `# Ayah 142 — The Opening of Para 2: East and West Both Belong to Allah
+
+### ۞ سَيَقُولُ السُّفَهَاءُ مِنَ النَّاسِ مَا وَلَّاهُمْ عَن قِبْلَتِهِمُ الَّتِي كَانُوا عَلَيْهَا ۚ قُل لِّلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ ۚ يَهْدِي مَن يَشَاءُ إِلَىٰ صِرَاطٍ مُّسْتَقِيمٍ
+
+**Translation (meaning):**
+The foolish among the people will say, "What has turned them away from their previous Qiblah?" Say, "To Allah belongs the east and the west. He guides whom He wills to a straight path."
+
+![Illuminated sanctuary of the Ka'bah at twilight — the unifying center of prayer](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
+
+---
+
+## When the Direction of Prayer Changed
+With this verse opens the **second Juz (Para 2 — Sayaqool)** of the Qur'an—and one of the most defining moments in early Muslim history.
+
+For roughly **16 to 17 months** after migrating to Medina, Prophet Muhammad ﷺ and his companions prayed facing Bayt al-Maqdis (Jerusalem). When Allah commanded them to turn toward the **Ka'bah in Makkah**, critics eagerly jumped on the change: *"What made them abandon their old direction? Why do they keep switching?"*
+
+Before the chatter even spread, Allah foretold it with one word: **"Sayaqool"**—*soon they will say.*
+
+---
+
+## Why Were Those Critics Called "Foolish"?
+Because they mistook a **direction** for **God Himself**.
+
+No compass point owns sanctity on its own. Allah answers with calm majesty:
+
+**"To Allah belongs the east and the west."**
+
+Yesterday, when Allah commanded prayer toward Jerusalem, obedience lived in facing Jerusalem. Today, when Allah commands prayer toward Makkah, obedience lives in facing Makkah. A true believer doesn't worship geography—**a believer worships Allah by obeying whatever He asks.**
+
+[QUESTION: If Allah is not limited to one direction, why do Muslims all face the Ka'bah in prayer? | ANSWER: Facing one Qiblah doesn't limit Allah—it unites His servants. From every continent and time zone, millions of hearts face a single humble house, reminding us we are one family bowing to One Creator.]
+
+---
+
+## When People Mock a Change for the Better
+Think about how closely this touches modern life. Whenever a person leaves behind bad habits, starts guarding their prayers, or changes course to obey Allah, voices inevitably whisper: *"Look at them—yesterday they were just like us, and suddenly they've changed!"*
+
+This ayah hands you quiet confidence: **you don't owe your obedience to people's expectations.** Let the critics talk. Walk toward the direction Allah loves, and trust Him to keep your feet on the straight path.
+
+[QUESTION: Who were "as-Sufaha" (the foolish ones) in this ayah? | ANSWER: Critics among the opponents, hypocrites, and skeptics who turned a wise divine command into mockery instead of pausing to understand that all directions belong to Allah.]
+
+---
+
+# Life Lesson
+**A believer's loyalty is never trapped in a habit or a compass direction—it belongs to Allah. When His command asks you to turn, turn without fear of what crowds will say.**`
   },
 
   143: {
@@ -68,32 +136,103 @@ Divine spatial sovereignty is absolute. No direction possesses inherent sanctity
       { arabic: 'إِنَّ اللَّهَ بِالنَّاسِ', transliteration: 'inna Allaha bin-nasi', translationEn: 'Indeed Allah to people is', translationUr: 'بے شک اللہ لوگوں پر' },
       { arabic: 'لَرَءُوفٌ رَّحِيمٌ', transliteration: 'lara\'oofun raheem', translationEn: 'Full of Kindness, Most Merciful', translationUr: 'بہت شفقت فرمانے والا، نہایت رحم والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۴۳ - امتِ وسط کا مقام اور آزمائشِ قبلہ
+    tafseerUr: `# آیت ۱۴۳ — امتِ وسط: توازن، گواہی اور رب کی مہربانی
 
-۱. "أُمَّةً وَسَطًا" کا عمیق مفہوم:
-عربی لغت میں 'وسط' کے معنی عدل، اعتدال، توازن اور بہترین درجے کے ہیں۔ امتِ محمدیہ کو 'امتِ وسط' اس لیے فرمایا گیا کہ:
-- عقائد میں: یہ نہ تو یہود کی طرح انبیاء کی گستاخی اور تکذیب کرتی ہے، اور نہ عیسائیوں کی طرح کسی نبی کو خدا کا بیٹا بنا کر شرک میں مبتلا ہوتی ہے، بلکہ توحیدِ خالص اور تمام انبیاء کے ادب پر قائم ہے۔
-- اخلاق و اعمال میں: نہ رہبانیت کی انتہا پسندی اختیار کرتی ہے اور نہ مادہ پرستی کی دلدل میں گرتی ہے۔
+### وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ وَيَكُونَ الرَّسُولُ عَلَيْكُمْ شَهِيدًا ۗ وَمَا جَعَلْنَا الْقِبْلَةَ الَّتِي كُنتَ عَلَيْهَا إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ الرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ ۚ وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى الَّذِينَ هَدَى اللَّهُ ۗ وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ ۚ إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَّحِيمٌ
 
-۲. قیامت کے روز عالمی شہادت:
-حدیث شریف میں آتا ہے کہ قیامت کے دن جب سابقہ امتیں اپنے انبیاء کی تبلیغ کا انکار کریں گی تو امتِ محمدیہ بارگاہِ الٰہی میں قرآن کی بنیاد پر گواہی دے گی کہ تمام انبیاء نے حق پہنچا دیا تھا۔ پھر رسول اللہ ﷺ اپنی امت کی عدالت و صداقت کی تصدیق فرمائیں گے۔
+**ترجمہ (مفہوم):**
+اور اسی طرح ہم نے تمہیں ایک معتدل اور بہترین امت بنایا تاکہ تم لوگوں پر گواہ بنو اور رسول ﷺ تم پر گواہ بنیں۔ اور ہم نے پہلا قبلہ صرف اس لیے رکھا تھا تاکہ ظاہر ہو جائے کہ کون رسول کی پیروی کرتا ہے اور کون الٹے پاؤں پھر جاتا ہے—اور یہ بہت بھاری بات تھی مگر جنہیں اللہ نے ہدایت دی۔ اور اللہ تمہارے ایمان (پہلی نمازوں) کو ہرگز ضائع نہیں کرے گا۔ بے شک اللہ لوگوں پر بہت شفقت والا، نہایت رحم فرمانے والا ہے۔
 
-۳. "وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ":
-تحویلِ قبلہ کے بعد صحابہ کرام کے دل میں کھٹک پیدا ہوئی کہ جو مخلص مسلمان اس حکم سے قبل بیت المقدس کی طرف نماز پڑھتے ہوئے وفات پا گئے کیا ان کی عبادات ضائع ہو گئیں؟ قرآن نے نماز کو 'ایمان' کے مبارک لفظ سے تعبیر کر کے واضح فرمایا کہ اللہ تعالیٰ کسی خلوص والی عبادت کو ہرگز رائیگاں نہیں کرتا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 143 - The Doctrine of Ummatan Wasata (The Balanced Nation) and Divine Trial
+![روشن اور متوازن اسلامی صحن — اعتدال، عدل اور ذمہ دار گواہی کا استعارہ](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
-1. The Theological Meaning of "Ummatan Wasata":
-Linguistically, 'Wasat' signifies the golden mean, absolute equity, and supreme excellence. The Muslim Ummah is crowned as the "Middle Nation" because:
-- In Theology: It avoids the irreverence of the Jews (who slew prophets) and the theological excess of the Christians (who deified Jesus), adhering strictly to pure Monotheism (Tawhid).
-- In Ethics: It rejects monastic withdrawal from the world as well as hedonistic materialism, balancing worldly responsibilities with transcendent spirituality.
+---
 
-2. Universal Witness on the Day of Resurrection:
-As recorded in authentic Hadith collections, when previous nations falsely claim their messengers never brought them divine guidance, this Ummah will stand as truthful witnesses based upon Qur'anic testimony, and the Prophet Muhammad ﷺ will testify to the integrity and veracity of his Ummah.
+## "أُمَّةً وَسَطًا" — درمیانی اور متوازن امت
+قرآن کی سب سے حسین پہچان یہاں دی گئی ہے: اللہ نے مسلمانوں کو **"أُمَّةً وَسَطًا"** یعنی ایک **معتدل، منصف اور بہترین امت** بنایا۔
 
-3. "Never would Allah allow your faith to be lost":
-When the Qiblah shifted, believers worried about the reward of deceased brethren who had prayed towards Jerusalem. In response, the verse refers to their past Salah as "Iman" (Faith), underscoring that every prayer offered in obedience was fully accepted and rewarded.`
+عربی میں "وسط" کا مطلب محض "درمیان" نہیں بلکہ **بہترین توازن اور انصاف** ہے:
+- **عقیدے میں توازن:** نہ کسی نبی کی توہین و انکار، نہ کسی نبی کو خدا کا درجہ دینا—بلکہ خالص توحید اور ہر نبی کی سچی عزت!
+- **زندگی میں توازن:** نہ دنیا سے کٹ کر جنگلوں میں جا بیٹھنا، اور نہ پیسے کے پیچھے بھاگ کر آخرت بھول جانا۔
+- **اخلاق میں توازن:** نہ ضرورت سے زیادہ سختی اور نفرت، نہ حق بات پر بزدلی اور کمزوری۔
+
+اللہ نے یہ مقام صرف فخر کے لیے نہیں، ایک **ذمہ داری** کے لیے دیا: تاکہ تم اپنے کردار سے دنیا کے لیے سچائی کے گواہ بنو، اور قیامت کے دن رسول اللہ ﷺ تمہاری گواہی کی تصدیق فرمائیں!
+
+---
+
+## قبلہ کی تبدیلی ایک دل کو جانچنے والا امتحان تھی
+پھر اللہ نے ایک بڑا پیارا راز کھولا کہ پہلے بیت المقدس کی طرف نماز کیوں رکھی گئی تھی؟
+
+یہ ایک امتحان تھا: *"کون رسول اللہ ﷺ کی محبت اور اطاعت میں جہاں وہ مڑیں وہیں مڑ جاتا ہے، اور کون پرانی عادت یا تعصب کی وجہ سے الٹے پاؤں پھر جاتا ہے؟"*
+
+ہمیشہ کی طرح، جس دل کو اللہ نے ہدایت دی تھی اس کے لیے یہ حکم **آسان اور خوشی کا سبب** بن گیا، اور جس دل میں شک تھا اس کے لیے یہ بہت بھاری ہو گیا!
+
+---
+
+## ایک نازک پریشانی اور اللہ کا بے حد نرم جواب
+جب قبلہ بدلا تو صحابہ کرامؓ کے دل میں ایک نہایت مخلص خیال آیا: *"یا رسول اللہ! ہمارے جو ساتھی بیت المقدس کی طرف نماز پڑھتے پڑھتے وفات پا گئے، کیا ان کی نمازیں ضائع ہو گئیں؟"*
+
+اللہ تعالیٰ کا جواب دیکھیے—کتنی شفقت اور محبت ہے اس میں!
+
+**"وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ"**
+*(اللہ کی یہ شان نہیں کہ تمہارے ایمان کو ضائع کر دے!)*
+
+دھیان دیجیے: اللہ نے ان کی **پہلی نمازوں** کو "ایمان" کہا! اور آیت کا اختتام اپنے دو سب سے نرم ناموں پر کیا: **"لَرَءُوفٌ رَّحِيمٌ"** — بہت شفیق، نہایت مہربان!
+
+[سوال: کیا اس کا مطلب ہے کہ اگر کسی انسان نے خلوص سے کسی حکم پر عمل کیا ہو، تو اللہ اس کی کوئی نیکی ضائع نہیں کرتا؟ | جواب: جی ہاں! چاہے وہ حکم بعد میں بدل گیا ہو یا بندے سے انجانے میں کوئی کمی رہ گئی ہو—اللہ نیت کی سچائی دیکھتا ہے اور مخلص کوشش کا ایک ذرہ بھی ضائع نہیں ہونے دیتا۔]
+
+[سوال: ہم آج اپنی زندگی میں "امتِ وسط" یعنی متوازن کیسے بن سکتے ہیں؟ | جواب: ہر انتہا سے بچیں: نماز و عبادت کے ساتھ والدین اور گھر والوں کے حقوق ادا کریں، دین پر مضبوطی کے ساتھ گفتگو میں نرمی رکھیں، اور مال کمانے کے ساتھ صدقہ اور حلال کا خیال رکھیں۔]
+
+---
+
+# زندگی کا سبق
+**دین انتہا پسندی کا نہیں، خوبصورت توازن کا نام ہے۔ اور اطمینان رکھو—تمہارا رب نہایت مہربان ہے، وہ تمہارے دل کے خلوص اور ایک بھی سجدے کو کبھی ضائع نہیں کرے گا۔**`,
+    tafseerEn: `# Ayah 143 — A Balanced Nation and a Lord Who Never Wastes Your Faith
+
+### وَكَذَٰلِكَ جَعَلْنَاكُمْ أُمَّةً وَسَطًا لِّتَكُونُوا شُهَدَاءَ عَلَى النَّاسِ وَيَكُونَ الرَّسُولُ عَلَيْكُمْ شَهِيدًا ۗ وَمَا جَعَلْنَا الْقِبْلَةَ الَّتِي كُنتَ عَلَيْهَا إِلَّا لِنَعْلَمَ مَن يَتَّبِعُ الرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ ۚ وَإِن كَانَتْ لَكَبِيرَةً إِلَّا عَلَى الَّذِينَ هَدَى اللَّهُ ۗ وَمَا كَانَ اللَّهُ لِيُضِيعَ إِيمَانَكُمْ ۚ إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَّحِيمٌ
+
+**Translation (meaning):**
+And thus We have made you a balanced, just community so that you may be witnesses over humanity, and the Messenger will be a witness over you. We only appointed the Qiblah you used to face to reveal who truly follows the Messenger and who turns back on their heels. Indeed, it was a hard test except for those whom Allah guided. And Allah would never let your faith go to waste. Surely, Allah is Kind and Merciful to people.
+
+![Balanced arches of a tranquil Islamic courtyard — reflecting harmony, justice, and moderation](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
+
+---
+
+## "Ummatan Wasata" — The Beauty of Balance
+Right in the very center of Surah Al-Baqarah (ayah 143 out of 286!), Allah places a breathtaking description of this community: **"Ummatan Wasata"**—*a justly balanced, upright nation.*
+
+In Arabic, *wasat* doesn't mean lukewarm or half-hearted. It means **golden balance, fairness, and excellence**:
+- **Balance in belief:** Neither rejecting and mistreating prophets, nor elevating any human being into God—pure devotion to One Creator and love for every prophet.
+- **Balance in life:** Neither escaping the world into total isolation, nor drowning in greed and forgetting the Hereafter.
+- **Balance in character:** Firm on truth, yet gentle in heart; principled, yet merciful.
+
+That honour comes with a mission: to live with such honesty and justice that our lives become living witnesses to goodness—and on the Day of Judgement, the Prophet ﷺ testifies for us.
+
+---
+
+## Why the Change of Qiblah Tested Hearts
+Allah explains that praying toward Jerusalem first wasn't accidental. It was a quiet test of loyalty: *who truly trusts the Messenger ﷺ and turns with him whenever Allah commands, and who clings to old bias and turns away?*
+
+To an arrogant or doubtful heart, letting go of the familiar felt impossibly heavy. To a heart guided by Allah, it felt natural—because the real comfort was always in **obeying Him**.
+
+---
+
+## A Tender Worry Answered With Mercy
+Right after the Qiblah changed, a deeply caring question echoed among the Companions: *"What about our brothers and sisters who passed away while praying toward Jerusalem—were their prayers lost?"*
+
+Look at how lovingly Allah reassured them:
+
+**"And Allah would never let your faith go to waste."**
+
+He didn't even just call their past prayers "prayers"—He honoured them as **"Iman" (faith)**. And He ended the verse with two of His gentlest names: **Ra'oof (deeply Kind) and Raheem (Most Merciful)**.
+
+[QUESTION: Does this mean Allah rewards sincere worship even when circumstances change later? | ANSWER: Yes! Allah never erases an honest prayer, an earnest effort, or a sincere intention. He sees the heart behind the action and preserves every single atom of goodness.]
+
+[QUESTION: How can an individual live as part of "a balanced nation" today? | ANSWER: Avoid extremes in every corner of life—pair deep worship with warm family care, hold firmly to principles while keeping gentle manners, and work hard for honest living while remembering the Hereafter.]
+
+---
+
+# Life Lesson
+**True faith is never extreme or harsh—it is gracefully balanced. And take comfort: Allah is deeply kind, and not one sincere prayer of yours will ever be forgotten.**`
   },
 
   144: {
@@ -112,28 +251,105 @@ When the Qiblah shifted, believers worried about the reward of deceased brethren
       { arabic: 'فَوَلُّوا وُجُوهَكُمْ', transliteration: 'fawalloo wujoohakum', translationEn: 'turn your faces', translationUr: 'اپنے چہرے پھیر لو' },
       { arabic: 'شَطْرَهُ', transliteration: 'shatrahu', translationEn: 'toward it', translationUr: 'اسی کی طرف' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۴۴ - ادبِ نبوی اور مقامِ محبوبیت
+    tafseerUr: `# آیت ۱۴۴ — جب رب نے اپنے حبیب ﷺ کی خاموش دعا کو بھی سن لیا
 
-۱. حضور ﷺ کا ادب اور اشتیاقِ وحی:
-حضور نبی کریم ﷺ کعبہ کو قبلہ بنانا چاہتے تھے کیونکہ وہ حضرت ابراہیم علیہ السلام کا تعمیر کردہ پہلا گھر تھا۔ تاہم آپ ﷺ نے اپنے کمالِ ادب اور تسلیم و رضا کی بنا پر زبانِ مبارک سے کوئی دعا یا تقاضا نہیں کیا، بلکہ اشتیاق کے عالم میں بار بار اپنی مبارک آنکھیں اور چہرہ آسمان کی طرف اٹھاتے تھے کہ شاید جبرائیل امین یہ بشارت لے کر اتریں۔
+### قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ ۗ وَإِنَّ الَّذِينَ أُوتُوا الْكِتَابَ لَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا اللَّهُ بِغَافِلٍ عَمَّا يَعْمَلُونَ
 
-۲. "فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا" کی شان:
-اللہ تعالیٰ نے اپنے حبیب ﷺ کی اس خاموش آرزو کی ایسی قدر افزائی فرمائی کہ فرمایا: "پس ہم ضرور آپ کو اس قبلہ کی طرف پھیر دیں گے جسے آپ پسند فرماتے ہیں!" یہ آیت مقامِ محبوبیتِ مصطفیٰ ﷺ کی روشن ترین دلیل ہے کہ رب تعالیٰ نے اپنے رسول کی قلبی خوشی کا کیسا بے نظیر اکرام فرمایا۔
+**ترجمہ (مفہوم):**
+ہم بار بار آپ کے چہرے کا آسمان کی طرف اٹھنا دیکھ رہے ہیں، پس ہم ضرور آپ کو اس قبلے کی طرف پھیر دیں گے جسے آپ پسند کرتے ہیں۔ اب اپنا رخ مسجدِ حرام کی طرف پھیر لیجیے—اور تم جہاں کہیں بھی ہو، اپنے چہرے اسی کی طرف کرو۔ اور جن لوگوں کو کتاب دی گئی ہے وہ خوب جانتے ہیں کہ یہ ان کے رب کی طرف سے سچ ہے؛ اور اللہ ان کے کاموں سے بے خبر نہیں۔
 
-۳. فقہی حکم اور کعبہ کی سمت:
-لفظ 'شطر' کے معنی 'سمت اور جہت' کے ہیں۔ فقہائے کرام نے اس سے استنباط فرمایا ہے کہ جو شخص مسجدِ حرام کے اندر ہو اس کے لیے عینِ کعبہ کی طرف رخ کرنا فرض ہے، اور جو کعبہ سے دور ہو اس کے لیے کعبہ کی عمومی سمت (جہتِ کعبہ) کی طرف رخ کرنا نماز کی درستگی کے لیے کافی ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 144 - Prophetic Etiquette and Divine Elevation of the Prophet's Pleasure
+![مکہ کی قدیم وادی اور سنہری افق — مسجدِ حرام کی طرف دل کی تڑپ کا حسین منظر](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
-1. Sublime Etiquette of the Prophet ﷺ:
-The Prophet ﷺ yearned for the Ka'bah to be restored as the Qiblah because it was consecrated by Ibrahim (A.S.). Yet, out of transcendent modesty and total surrender to divine wisdom, he never verbally uttered a request; he merely cast his eyes towards the heavens awaiting Jibreel.
+---
 
-2. "A Qiblah With Which You Will Be Pleased":
-The Almighty honored this unspoken yearning with exquisite tenderness: "We will surely turn you to a Qiblah with which you will be pleased." Scholars note that this verse showcases the immense love Allah possesses for His Final Messenger ﷺ, orchestrating universal cosmic decrees to bring delight to the Prophet's heart.
+## بغیر لفظوں کے سنی جانے والی خواہش
+قرآن کی یہ آیت دل کو پیار اور محبت سے بھر دیتی ہے!
 
-3. Jurisprudential Meaning of "Shatr":
-Linguistically, 'Shatr' signifies direction. Classical jurists derive from this that while praying inside Masjid al-Haram requires exact visual alignment with the physical Ka'bah, praying from afar anywhere on earth requires facing the general cardinal orientation (Jihat al-Ka'bah).`
+مدینہ کے ۱۶-۱۷ ماہ کے دوران نبی کریم ﷺ بیت المقدس کی طرف رخ کر کے نماز پڑھتے رہے، مگر آپ ﷺ کے دل میں اپنے دادا **حضرت ابراہیم علیہ السلام کے بنائے ہوئے کعبہ** کی طرف رخ کرنے کی بڑی گہری اور میٹھی آرزو تھی۔
+
+آپ ﷺ کا ادب دیکھیے: آپ نے زبان سے کبھی تقاضا نہیں کیا کہ *"قبلہ بدل دیا جائے۔"* بس خاموشی اور انتظار کے ساتھ بار بار اپنا چہرہِ انور آسمان کی طرف اٹھاتے رہتے تھے کہ شاید جبرائیلؑ کوئی خوشخبری لے کر اتر آئیں!
+
+اور رب العالمین نے اپنے محبوب ﷺ کی اس خاموش خواہش کی کیسی قدر کی؟
+
+**"فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا"**
+*(ہم ضرور آپ کو اس قبلے کی طرف پھیر دیں گے جسے آپ پسند فرماتے ہیں!)*
+
+سبحان اللہ! یہاں یہ تک نہیں فرمایا کہ *"جو تم نے مانگا"*—بلکہ فرمایا **"جس سے تم خوش ہو جاؤ!"** یہ اللہ کی اپنے نبی ﷺ سے بے پناہ محبت کا سب سے حسین اظہار ہے۔
+
+---
+
+## دل کی حالت بھی اللہ جانتا ہے
+اس آیت میں ہمارے لیے بھی ایک بڑی پیاری تسلی چھپی ہے!
+
+بعض اوقات زندگی میں کچھ خواہشیں اور دعائیں اتنی گہری ہوتی ہیں کہ ہم انہیں لفظوں میں بیان بھی نہیں کر پاتے—بس آنکھیں نم کر کے آسمان کی طرف دیکھ لیتے ہیں۔ یہ آیت یاد دلاتی ہے کہ **تمہارا رب تمہاری بے آواز آہ کو بھی دیکھ رہا ہے!**
+
+---
+
+## "شَطْرَ الْمَسْجِدِ الْحَرَامِ" — آسان اور واضح حکم
+**"اب اپنا رخ مسجدِ حرام کی طرف پھیر لیجیے، اور تم جہاں کہیں بھی ہو اپنے چہرے اسی طرف کرو۔"**
+
+عربی میں لفظ **"شَطْر"** کا مطلب **سمت اور رخ** ہے۔ فقہائے کرام بتاتے ہیں کہ:
+- جو شخص خود کعبہ کے سامنے کھڑا ہو، وہ عین کعبہ کی طرف رخ کرے۔
+- اور جو دنیا کے کسی دور دراز ملک میں ہو، اس کے لیے کعبہ کی **عمومی سمت** کی طرف رخ کرنا نماز کے درست ہونے کے لیے کافی ہے—دین میں کوئی بے جا تنگی نہیں!
+
+اور ساتھ ہی اللہ نے فرمایا کہ اہلِ کتاب کے علماء خود اپنی کتابوں میں یہ نشانی جانتے تھے کہ آخری نبی ﷺ کا قبلہ کعبہ ہوگا—مگر ضد کی وجہ سے ماننے سے انکار کیا۔
+
+[سوال: جب تحویلِ قبلہ کا حکم آیا تو صحابہؓ کا ردِعمل کیا تھا؟ | جواب: ان کا عشق اور اطاعت حیرت انگیز تھی! مسجدِ قبا اور بنی سلمہ میں لوگ نماز کے درمیان ہی رکوع کی حالت میں قبلے کی طرف گھوم گئے—جس کی یاد میں آج بھی مدینہ میں "مسجدِ قبلتین" (دو قبلوں والی مسجد) موجود ہے۔]
+
+[سوال: اگر کسی سفر یا نئی جگہ پر قبلہ معلوم نہ ہو تو نماز کیسے پڑھیں؟ | جواب: پوری کوشش کر کے اندازے یا کمپاس سے قبلے کی سمت معلوم کریں، اور جس طرف دل مطمئن ہو اسی طرف نماز پڑھ لیں۔ اللہ نیت اور کوشش کو دیکھتا ہے۔]
+
+---
+
+# زندگی کا سبق
+**جو رب اپنے نبی کی خاموش نگاہوں کی تڑپ دیکھ رہا تھا، وہ تمہارے دل کی ان دعاؤں کو بھی سن رہا ہے جنہیں تم الفاظ میں بیان نہیں کر پاتے—بس ادب اور صبر کے ساتھ آسمان کی طرف امید رکھو۔**`,
+    tafseerEn: `# Ayah 144 — When Allah Answered a Silent Look Toward the Sky
+
+### قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ ۖ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا ۚ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ ۗ وَإِنَّ الَّذِينَ أُوتُوا الْكِتَابَ لَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِن رَّبِّهِمْ ۗ وَمَا اللَّهُ بِغَافِلٍ عَمَّا يَعْمَلُونَ
+
+**Translation (meaning):**
+We have certainly seen the turning of your face toward the sky, and We will surely turn you to a Qiblah that pleases you. So turn your face toward the Sacred Mosque—and wherever you all may be, turn your faces toward it. Indeed, those given the Scripture surely know this is the truth from their Lord; and Allah is never unaware of what they do.
+
+![Golden horizon over the ancient valley of Makkah — longing to face the Sacred House](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## A Prayer Without Words
+This is one of the tenderest verses in the entire Qur'an.
+
+While praying toward Jerusalem for nearly a year and a half, Prophet Muhammad ﷺ carried a quiet ache in his heart—he deeply longed to face the **Ka'bah**, the ancient sanctuary raised by his forefather Ibrahim (AS).
+
+Yet look at his extraordinary humility and respect: he never pushed, complained, or demanded a change. He simply kept glancing quietly upward toward the heavens, waiting in hopeful silence for whatever his Lord wished.
+
+And listen to the warmth in Allah's reply:
+
+**"We have surely seen the turning of your face toward the sky—so We will turn you to a Qiblah that *pleases* you."**
+
+Allah didn't even say *"a Qiblah you asked for."* He said **"a Qiblah that makes you happy."** What breathtaking tenderness!
+
+---
+
+## Allah Understands Your Unspoken Hopes Too
+There is deep comfort here for every human heart.
+
+Sometimes life brings wishes or heartaches too heavy to put into sentences. You don't even know how to ask—you just look up quietly with tired eyes and hope Allah understands. This ayah gently reminds you: **He sees even the silent turning of your face.**
+
+---
+
+## "Shatr al-Masjid al-Haram" — A Universal, Gentle Command
+**"Turn your face toward the Sacred Mosque—and wherever you are, turn your faces toward it."**
+
+The Arabic word **"Shatr"** means *in the direction of*. Scholars draw an easy, merciful rule from it:
+- Standing right in front of the Ka'bah, you align directly with the House itself.
+- Living anywhere else across the globe, facing the **general direction** of Makkah fulfills the command with ease and beauty.
+
+[QUESTION: How did the Companions respond the moment the Qiblah changed? | ANSWER: With unforgettable love and immediacy! In one famous gathering (remembered today at Masjid al-Qiblatayn in Medina), the congregation literally rotated mid-prayer—turning their bodies toward Makkah the instant they heard the new revelation.]
+
+[QUESTION: What if I'm traveling somewhere unfamiliar and genuinely can't be 100% sure of the exact Qiblah? | ANSWER: Do your honest best using a compass, app, or local guidance, then pray with a peaceful heart facing the direction you believe is right. Allah values sincere effort over perfectionist stress.]
+
+---
+
+# Life Lesson
+**The same Lord who noticed His Prophet's quiet gaze toward the sky notices every unspoken hope inside your heart too. Wait with grace, keep turning to Him, and trust His timing.**`
   },
 
   145: {
@@ -151,28 +367,140 @@ Linguistically, 'Shatr' signifies direction. Classical jurists derive from this 
       { arabic: 'مِّن بَعْدِ مَا جَاءَكَ', transliteration: 'min ba\'di ma ja\'aka', translationEn: 'after what came to you', translationUr: 'اس کے بعد جو آ چکا آپ کے پاس' },
       { arabic: 'مِنَ الْعِلْمِ', transliteration: 'mina al-\'ilm', translationEn: 'of knowledge', translationUr: 'علم میں سے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۴۵ - تعصب و ہٹ دھرمی کا انجام اور حق پر استقامت
+    tafseerUr: `# آیت ۱۴۵ — سچ جان کر بھی ضد پر اڑ جانا: حق پر استقامت کی دعوت
 
-۱. اہلِ کتاب کے انکار کی اصل وجہ:
-اہلِ کتاب (یہود و نصاریٰ) کا قبلہ سے انکار کسی دلیل کی کمی کی وجہ سے نہ تھا، بلکہ خالص عناد، خاندانی حسد اور ضد پر مبنی تھا۔ وہ جانتے تھے کہ نبی آخر الزماں ﷺ کا کعبہ کی طرف رخ کرنا تورات و انجیل کی پیشین گوئیوں کے عین مطابق ہے، مگر وہ اس حق کو تسلیم کرنے پر آمادہ نہ تھے۔
+### وَلَئِنْ أَتَيْتَ الَّذِينَ أُوتُوا الْكِتَابَ بِكُلِّ آيَةٍ مَّا تَبِعُوا قِبْلَتَكَ ۚ وَمَا أَنتَ بِتَابِعٍ قِبْلَتَهُمْ ۚ وَمَا بَعْضُهُم بِتَابِعٍ قِبْلَةَ بَعْضٍ ۚ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم مِّن بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ ۙ إِنَّكَ إِذًا لَّمِنَ الظَّالِمِينَ
 
-۲. خود ان کا باہمی اختلاف:
-"وَمَا بَعْضُهُم بِتَابِعٍ قِبْلَةَ بَعْضٍ": یہود کا قبلہ صخرہ بیت المقدس تھا جبکہ عیسائی مشرق کی طرف رخ کرتے تھے۔ وہ خود ایک دوسرے کے قبلہ پر متفق نہ تھے، تو وہ مسلمانوں کے حق کو کیسے قبول کرتے؟
+**ترجمہ (مفہوم):**
+اور اگر آپ اہلِ کتاب کے پاس ہر قسم کی نشانی بھی لے آئیں تو وہ آپ کے قبلے کی پیروی نہیں کریں گے، اور نہ آپ ان کے قبلے کی پیروی کرنے والے ہیں، اور نہ وہ ایک دوسرے کے قبلے کی پیروی کرتے ہیں۔ اور اگر آپ اس علم کے بعد جو آپ کے پاس آ چکا ہے ان کی خواہشات کے پیچھے چلیں، تو اس وقت آپ بھی یقیناً ظلم کرنے والوں میں سے ہوں گے۔
 
-۳. امت کے لیے تنبیہ:
-اگرچہ نبی کریم ﷺ سے گناہ یا گمراہی کا صدور عقلاً و شرعاً ناممکن ہے، لیکن آیت میں "وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم" کا خطاب حضور ﷺ کے توسط سے پوری امت کو سنانا مقصود ہے کہ وحی اور قطعی دلائل کے بعد باطل پسندوں کی خوشنودی کی خاطر دین کے احکام میں کسی قسم کا سمجھوتہ کرنا ظلمِ عظیم ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 145 - The Pathology of Stubborn Denial and Uncompromising Adherence to Divine Revelation
+![قرآنِ مجید کا روشن علم — لوگوں کے دباؤ کے مقابلے میں حق پر استقامت](/src/assets/images/quran_recitation_light_1794589553927.jpg)
 
-1. The True Roots of Rejection:
-The denial of the Ka'bah by the theologians of Bani Israel stemmed not from rational inadequacy or deficiency of proof, but from sheer obstinacy, tribal jealousy, and ingrained pride. Even if every cosmic miracle were placed before their eyes, their preconceived prejudice would prevent them from submitting.
+---
 
-2. Internal Sectarian Disarray:
-"Nor would they be followers of one another's Qiblah": While the Jews faced the sacred rock in Jerusalem, the Christians faced the geographical East. If they could not reconcile their own conflicting directions, their objections to the Islamic Qiblah were totally hypocritical.
+## جب مسئلہ دلیل کی کمی نہیں، ضد ہو
+بعض اوقات ہم سوچتے ہیں: *"کاش میں اسے بس ایک اور اچھی دلیل دے دوں، ایک اور ثبوت دکھا دوں، تو شاید یہ مان جائے!"*
 
-3. Divine Warning Directed to the Ummah:
-The conditional warning ("If you were to follow their desires after knowledge came to you") addresses the entire Muslim Ummah through the Prophet ﷺ. When definitive divine truth is illuminated, compromising religious principles to appease societal fashion or political pressure constitutes severe spiritual wrongdoing.`
+اللہ تعالیٰ نے نبی کریم ﷺ کو حقیقت سے باخبر کر کے دل ہلکا کر دیا:
+
+**"اگر آپ ان کے پاس ہر نشانی بھی لے آئیں، تب بھی وہ آپ کے قبلے کی پیروی نہیں کریں گے!"**
+
+کیوں؟ کیونکہ ان کا انکار معلومات کی کمی سے نہیں، **ضد، تعصب اور پرانی انا** سے تھا۔ خود ان کے درمیان بھی اتفاق نہ تھا—یہود ایک طرف منہ کرتے تھے اور عیسائی مشرق کی طرف—پھر بھی وہ مسلمانوں پر اعتراض کرتے رہتے تھے!
+
+---
+
+## "حق ملنے کے بعد خواہشات کی پیروی نہ کرو"
+آیت کے آخری حصے میں ایک بہت اہم اور سنجیدہ سبق ہے:
+
+**"وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم مِّن بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ..."**
+
+گویا بات تو نبی کریم ﷺ کے ذریعے کی جا رہی ہے، لیکن دراصل یہ **قیامت تک آنے والی پوری امت کے لیے مضبوط انتباہ** ہے: جب اللہ کی طرف سے واضح حق اور علم تم تک پہنچ چکا ہو، تو پھر لوگوں کو خوش کرنے کے لیے، فیشن یا معاشرتی دباؤ کی وجہ سے، **اپنے دین اور اصولوں پر سمجھوتہ مت کرنا!**
+
+کیونکہ جس شخص کے پاس حق کا علم ہو اور وہ پھر بھی لوگوں کی خواہشات کے پیچھے چل پڑے، قرآن کی نظر میں یہ اپنی روح پر بہت بڑا ظلم ہے۔
+
+[سوال: کیا اس کا مطلب یہ ہے کہ ہمیں دوسروں کو حق کی دعوت دینا چھوڑ دینا چاہیے؟ | جواب: بالکل نہیں! دعوت، نرمی اور اچھے اخلاق سے سچ پہنچانا ہمارا فرض ہے۔ یہ آیت صرف اس مایوسی سے بچاتی ہے کہ ہر شخص ضرور مان ہی جائے—ہدایت دینا اللہ کے ہاتھ میں ہے، ہمارا کام بس خوبصورتی سے بات پہنچانا اور خود ثابت قدم رہنا ہے۔]
+
+[سوال: آج کی زندگی میں ہم 'لوگوں کی خواہشات کے پیچھے چلنے' سے کیسے بچیں؟ | جواب: ہر بات میں *"لوگ کیا کہیں گے؟"* کے بجائے *"اللہ کیا پسند کرتا ہے؟"* پوچھنے کی عادت ڈالیں۔ اگر آپ نرمی اور وقار سے اپنے حلال و حرام پر قائم رہیں، تو اللہ دلوں میں آپ کی عزت بھی رکھتا ہے۔]
+
+---
+
+# زندگی کا سبق
+**ہر کسی کو راضی کرنے کی دوڑ چھوڑ دو۔ جب اللہ کا سچ تمہارے سامنے واضح ہو، تو لوگوں کے دباؤ کی خاطر اپنے اصول کبھی مت بیچو۔**
+
+---
+
+## آیات ۱۴۱ تا ۱۴۵ کے ۵ سنہری اسباق
+1. پچھلے بزرگ اپنی کمائی لے کر جا چکے—اب ہمارا امتحان صرف اپنے آج کے ایمان اور اعمال سے ہے۔
+2. مشرق و مغرب سب اللہ کے ہیں؛ مومن سمتوں یا لوگوں کی باتوں کا نہیں، رب کے حکم کا پابند ہوتا ہے۔
+3. اللہ نے ہمیں ایک متوازن امت (امتِ وسط) بنایا ہے—اور وہ ہمارا کوئی بھی خلوص بھرا سجدہ ضائع نہیں کرتا۔
+4. اللہ ہمارے دل کی ان خاموش دعاؤں اور آرزوؤں کو بھی دیکھ رہا ہے جو ہم الفاظ میں نہیں کہہ پاتے۔
+5. واضح حق اور علم آ جانے کے بعد لوگوں کی خوشنودی کی خاطر اپنے دین پر سمجھوتہ کرنا سخت ناانصافی ہے۔
+
+---
+
+## خوبصورت دعائیں جو دل میں بسائی جائیں
+1. **رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا**
+   *(اے ہمارے رب! ہمیں اپنے پاس سے رحمت عطا فرما اور ہمارے کام میں ہدایت و آسانی پیدا فرما۔)*
+2. **اللَّهُمَّ أَرِنَا الْحَقَّ حَقًّا وَارْزُقْنَا اتِّبَاعَهُ، وَأَرِنَا الْبَاطِلَ بَاطِلًا وَارْزُقْنَا اجْتِنَابَهُ**
+   *(اے اللہ! ہمیں حق کو حق دکھا اور اس پر چلنے کی توفیق دے، اور باطل کو باطل دکھا اور اس سے بچنے کی توفیق دے۔)*
+3. **رَبَّنَا هَبْ لَنَا مِنَ الْقُرْآنِ نُورًا وَثَبِّتْنَا عَلَى الصِّرَاطِ الْمُسْتَقِيمِ**
+   *(اے ہمارے رب! قرآن کو ہمارے لیے نور بنا دے اور ہمیں سیدھے راستے پر ثابت قدم رکھ۔)*
+
+---
+
+## خود سے پوچھنے کے لیے چند لمحے
+- میں پچھلے وقت یا خاندان پر فخر کر رہا ہوں، یا اپنے آج کے اعمال سنوار رہا ہوں؟
+- میری زندگی اور اخلاق میں اعتدال اور خوبصورت توازن نظر آتا ہے؟
+- جب لوگ میرے کسی صحیح بدلاؤ پر تنقید کریں، تو کیا میں ڈگمگا جاتا ہوں یا اللہ کے ساتھ جڑا رہتا ہوں؟
+- کیا میں کبھی لوگوں کی خواہشات کی خاطر وہ سچ چھوڑ دیتا ہوں جسے میرا دل اچھی طرح جانتا ہے؟
+
+**اللہ تعالیٰ ہمیں سیدھے راستے پر توازن اور استقامت عطا فرمائے، ہماری خاموش دعاؤں کو قبول کرے، اور ہر حال میں حق پر قائم رکھے۔ آمین!**`,
+    tafseerEn: `# Ayah 145 — When Proof Isn't Enough: Standing Firm Upon Truth
+
+### وَلَئِنْ أَتَيْتَ الَّذِينَ أُوتُوا الْكِتَابَ بِكُلِّ آيَةٍ مَّا تَبِعُوا قِبْلَتَكَ ۚ وَمَا أَنتَ بِتَابِعٍ قِبْلَتَهُمْ ۚ وَمَا بَعْضُهُم بِتَابِعٍ قِبْلَةَ بَعْضٍ ۚ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم مِّن بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ ۙ إِنَّكَ إِذًا لَّمِنَ الظَّالِمِينَ
+
+**Translation (meaning):**
+Even if you brought every sign to those given the Scripture, they would never follow your Qiblah. Nor will you follow their Qiblah, nor do they follow one another's Qiblah. And if you were to follow their desires after the knowledge that has come to you, you would surely be among the wrongdoers.
+
+![Open Qur'an glowing with calm clarity — holding fast to revealed truth over pressure](/src/assets/images/quran_recitation_light_1794589553927.jpg)
+
+---
+
+## When Rejection Isn't About Lack of Evidence
+Have you ever exhausted yourself thinking, *"If I just find one better argument, one clearer proof, surely they'll finally see it"*?
+
+Allah releases His Prophet ﷺ from that exhausting illusion:
+
+**"Even if you brought them every sign, they would never follow your Qiblah."**
+
+Their refusal didn't come from missing information—it came from **deep-seated bias and stubbornness**. They didn't even agree with each other—different groups faced completely different directions—yet they united in opposing the truth simply because it didn't match their desires.
+
+---
+
+## Never Trade Clear Truth for Approval
+The closing warning carries weight for every generation of believers:
+
+**"If you were to follow their desires after the knowledge that has come to you, you would surely be among the wrongdoers."**
+
+Spoken gently through the Prophet ﷺ to the entire Ummah, this rule is crystal clear: **once Allah gives you clear truth, never water it down just to keep crowds comfortable.** Bending your principles to chase applause, fitting in, or dodging criticism is a deep injustice to your own soul.
+
+[QUESTION: If some people refuse to accept truth despite every sign, should we stop sharing goodness with them? | ANSWER: Not at all! We always share truth with patience, kindness, and good character. This ayah simply lifts the unfair burden off your shoulders: our job is sincere delivery and quiet consistency—opening hearts belongs to Allah alone.]
+
+[QUESTION: What helps a believer resist modern pressure to compromise values? | ANSWER: Replace "What will people think?" with "What pleases Allah?" When you stand gently yet firmly by your principles, you earn deep inner peace—and often quiet respect even from those who disagree.]
+
+---
+
+# Life Lesson
+**You don't have to convince everyone, and you cannot please every crowd. Once truth is clear in your heart, hold it gently—and never trade it away for temporary approval.**
+
+---
+
+## 5 Key Lessons From Ayahs 141–145
+1. Earlier generations finished their test—our only real task is what we choose to build today.
+2. East and west both belong to Allah; loyalty belongs to His command, not old habits or critic voices.
+3. Allah made this a balanced, just community (*Ummatan Wasata*)—and He never lets a single sincere prayer go to waste.
+4. The Lord who answered His Prophet's quiet glance toward the sky hears your unspoken prayers too.
+5. Once clear knowledge reaches you, never bend Allah's truth just to please passing desires.
+
+---
+
+## Beautiful Duas to Carry in Your Heart
+1. **رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا**
+   *(Our Lord, grant us mercy from Yourself, and guide our affair toward what is right.)*
+2. **اللَّهُمَّ أَرِنَا الْحَقَّ حَقًّا وَارْزُقْنَا اتِّبَاعَهُ، وَأَرِنَا الْبَاطِلَ بَاطِلًا وَارْزُقْنَا اجْتِنَابَهُ**
+   *(O Allah, show us truth as truth and grant us strength to follow it, and show us falsehood as falsehood and grant us strength to avoid it.)*
+3. **رَبَّنَا ثَبِّتْنَا عَلَى الصِّرَاطِ الْمُسْتَقِيمِ**
+   *(Our Lord, keep us steadfast upon the straight path.)*
+
+---
+
+## Final Reflection: Ask Yourself
+- Am I leaning on past history, or actively building good deeds right now?
+- Does my life reflect quiet balance, fairness, and mercy?
+- When critics mock a change for the better, do I hold my course toward Allah?
+- Where in my life am I tempted to hide or soften clear truth just to fit in?
+
+**May Allah grant us balanced hearts, unwavering courage upon truth, acceptance of our silent prayers, and the peace of putting His pleasure above every passing crowd. Ameen.**`
   },
 
   146: {
@@ -189,24 +517,92 @@ The conditional warning ("If you were to follow their desires after knowledge ca
       { arabic: 'لَيَكْتُمُونَ الْحَقَّ', transliteration: 'layaktumoona al-haqqa', translationEn: 'surely conceal the truth', translationUr: 'ضرور چھپاتے ہیں حق کو' },
       { arabic: 'وَهُمْ يَعْلَمُونَ', transliteration: 'wa hum ya\'lamoon', translationEn: 'while they know', translationUr: 'حالانکہ وہ جانتے ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۴۶ - نبوتِ محمدی کی بے مثل شناخت اور کتمانِ حق کا جرم
+    tafseerUr: `# آیت ۱۴۶ — جیسے اپنے بیٹے کو پہچانتے ہیں: سچ جان کر بھی چھپانا
 
-۱. "کَمَا یَعْرِفُونَ أَبْنَاءَهُمْ" کی جامع تمثیل:
-انسان اپنے بیٹے کی شکل و صورت، خدوخال اور عادات سے اس طرح واقف ہوتا ہے کہ ہزاروں بچوں کے ہجوم میں بھی اپنے بیٹے کو پہچاننے میں ایک لمحے کا شک نہیں کرتا۔ قرآن نے یہی تمثیل دے کر فرمایا کہ تورات و انجیل کے علماء رسول اللہ ﷺ کے اوصاف، چہرہ انور، حلیہ مبارک، ہجرت کے مقام اور قبلہ کے احوال سے اتنے ہی یقین اور قطعیت کے ساتھ واقف تھے۔
-حضرت عبداللہ بن سلام رضی اللہ عنہ (جو پہلے یہود کے سب سے بڑے عالم تھے) سے جب حضرت عمر رضی اللہ عنہ نے اس آیت کے متعلق دریافت کیا تو انہوں نے عرض کیا: "یا امیر المومنین! میں حضور ﷺ کو اپنے بیٹے سے بھی زیادہ یقین کے ساتھ پہچانتا ہوں، کیونکہ اپنے بیٹے کے بارے میں تو شاید کوئی شبہ ہو سکتا ہے مگر محمد ﷺ کے سچے رسول ہونے میں مجھے رتی برابر شک نہیں۔"
+### الَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَعْرِفُونَهُ كَمَا يَعْرِفُونَ أَبْنَاءَهُمْ ۖ وَإِنَّ فَرِيقًا مِّنْهُمْ لَيَكْتُمُونَ الْحَقَّ وَهُمْ يَعْلَمُونَ
 
-۲. کتمانِ حق کی مذمت:
-اہل کتاب کا المیہ یہ تھا کہ وہ جانتے بوجھتے محض اپنی مذہبی چودھراہٹ اور مالی مفادات کی خاطر عام لوگوں سے اس حق کو چھپاتے تھے۔ قرآن نے اس منافقت کا پردہ چاک کیا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 146 - Flawless Recognition of Prophetic Reality and the Crime of Concealment
+**ترجمہ (مفہوم):**
+جن لوگوں کو ہم نے کتاب دی ہے، وہ اسے (رسول ﷺ اور سچے قبلے کو) اس طرح پہچانتے ہیں جیسے اپنے بیٹوں کو پہچانتے ہیں؛ لیکن ان میں سے ایک گروہ جان بوجھ کر حق کو چھپاتا ہے، حالانکہ وہ اسے جانتا ہے۔
 
-1. The Analogy of Recognizing One's Own Children:
-A father recognizes his biological child with instantaneous, infallible certainty among thousands of faces. By using this metaphor, the Qur'an highlights that Jewish and Christian theologians recognized the physical traits, character, geography, and Qiblah of Prophet Muhammad ﷺ with absolute clarity from their own uncorrupted scriptures.
-When Sayyiduna Umar (R.A.) asked Abdullah ibn Salam (R.A.)—a former chief rabbi of Madinah—about this verse, he responded: "By Allah, I recognized the Prophet ﷺ even more certainly than my own son; for I know beyond all doubt that Muhammad is the genuine Messenger of Allah."
+![اسلامی صحن میں کھلی کتاب کا پرسکون منظر — واضح علم اور سچی پہچان کی مثال](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
-2. Willful Concealment of Truth:
-Their failure was not cognitive obscurity but moral corruption. Driven by fear of losing clerical prestige and worldly offerings, their religious elites deliberately suppressed scriptural prophecies from their congregations.`
+---
+
+## ایک ایسی مثال جو دل پر نقش ہو جائے
+کیا دنیا میں کوئی باپ یا ماں ہزاروں بچوں کے ہجوم میں اپنے بیٹے کو پہچاننے میں غلطی کر سکتا ہے؟ کبھی نہیں!
+
+اللہ تعالیٰ نے بالکل یہی خوبصورت مثال دے کر فرمایا کہ اہلِ کتاب کے علماء **نبی کریم ﷺ اور کعبہ کے حق ہونے کو اتنی ہی یقین کے ساتھ پہچانتے تھے جتنے یقین سے وہ اپنے بیٹوں کو پہچانتے تھے!**
+
+جب امیر المومنین حضرت عمرؓ نے مدینہ کے سابق بڑے یہودی عالم **حضرت عبداللہ بن سلامؓ** (جو اسلام لے آئے تھے) سے اس آیت کے بارے میں پوچھا، تو انہوں نے کیا خوبصورت جواب دیا:
+
+**"خدا کی قسم! میں رسول اللہ ﷺ کو اپنے بیٹے سے بھی زیادہ یقین کے ساتھ پہچانتا ہوں—کیونکہ مجھے آپ ﷺ کے سچا نبی ہونے میں ذرہ برابر شک نہیں!"**
+
+---
+
+## "فَرِيقًا مِّنْهُمْ" — قرآن کا انصاف دیکھیے!
+ذرا قرآن کے عدل اور خوبصورتی پر غور کیجیے۔ اللہ نے یہ نہیں کہا کہ *"وہ سب حق چھپاتے ہیں۔"* بلکہ فرمایا **"ان میں سے ایک گروہ"** (*fareeqan minhum*)۔
+
+کیونکہ ان میں عبداللہ بن سلامؓ جیسے سچے، نیک اور بہادر لوگ بھی تھے جنہوں نے حق کو پہچانتے ہی کھلے دل سے قبول کر لیا! صرف وہ لوگ پیچھے ہٹے جنہوں نے اپنی **چودھراہٹ، عہدے اور مالی مفاد** کو سچائی پر ترجیح دی۔
+
+[سوال: اگر وہ اتنے یقین سے جانتے تھے تو انہوں نے پھر انکار کیوں کیا؟ | جواب: ان کا مسئلہ عقل یا علم کی کمی نہیں، بلکہ دل کا لالچ اور انا تھی۔ انہیں ڈر تھا کہ سچ مان لیا تو لوگوں پر ان کا رعب اور نذرانے ختم ہو جائیں گے۔]
+
+---
+
+## ہمارے دلوں کے لیے خاموش آئینہ
+یہ آیت ہم سے بھی ایک اہم سوال کرتی ہے:
+
+آج جب ہمیں کوئی بات 100 فیصد سچ معلوم ہو—چاہے کسی کا حق ہو، اپنی کوئی غلطی ہو، یا اللہ کا کوئی صاف حکم—تو کیا ہم فوراً اسے تسلیم کرتے ہیں؟ یا اپنی **عزت، فائدے اور انا** کے ڈر سے خاموش ہو جاتے ہیں؟
+
+[سوال: سچ چھپانے والے انسان کو سب سے زیادہ نقصان کس چیز کا ہوتا ہے؟ | جواب: اس کے اپنے سکون اور آخرت کا! وقتی طور پر عہدہ یا پیسہ بچ جائے، مگر دل کی روشنی اور اللہ کی رضا ہاتھ سے نکل جاتی ہے۔]
+
+---
+
+# زندگی کا سبق
+**سچائی کی سب سے بڑی آزمائش اسے جاننا نہیں، بلکہ جاننے کے بعد اسے تسلیم کرنا ہے۔ کبھی اپنی انا یا فائدے کے لیے اس روشنی کو مت چھپاؤ جسے تمہارا دل صاف دیکھ چکا ہو۔**`,
+    tafseerEn: `# Ayah 146 — As Clearly as Their Own Sons: Knowing Truth and Hiding It
+
+### الَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَعْرِفُونَهُ كَمَا يَعْرِفُونَ أَبْنَاءَهُمْ ۖ وَإِنَّ فَرِيقًا مِّنْهُمْ لَيَكْتُمُونَ الْحَقَّ وَهُمْ يَعْلَمُونَ
+
+**Translation (meaning):**
+Those to whom We gave the Scripture recognize him just as they recognize their own sons. Yet a group of them deliberately hides the truth, even though they know it.
+
+![Quiet classical courtyard holding an open book — clear recognition of revealed truth](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
+
+---
+
+## An Analogy No Parent Can Forget
+Could a father or mother ever confuse their own child in a crowded room? Never—they recognize the voice, the walk, the eyes in half a second.
+
+That is the exact comparison Allah uses here. Scholars of the earlier scriptures recognized Prophet Muhammad ﷺ—his character, his signs, his migration, and his Qiblah—**with the same instinctive certainty with which they recognized their own sons.**
+
+When Umar (RA) asked **Abdullah ibn Salam (RA)**—a respected former Jewish scholar who embraced Islam—about this very ayah, he replied with unforgettable warmth:
+
+**"By Allah, I recognized the Prophet ﷺ even more certainly than I recognize my own son—for I have zero doubt that Muhammad is the true Messenger of Allah!"**
+
+---
+
+## Notice the Fairness of the Qur'an
+Look closely at one small phrase: Allah did not say *"all of them hide the truth."* He said **"a group of them"** (*fareeqan minhum*).
+
+Even inside heated conflict, the Qur'an remains scrupulously fair. There were brave, honest souls like Abdullah ibn Salam (RA) who walked straight toward the truth the moment they recognized it. Only those who clung to **status, pride, and worldly income** chose to keep it hidden.
+
+[QUESTION: If they recognized the Prophet ﷺ so clearly, why did some scholars still refuse to accept him? | ANSWER: Not from a lack of evidence, but from a love of comfort and authority. Accepting him meant stepping down from prestige, leadership, and financial privilege—a sacrifice their pride refused to make.]
+
+---
+
+## A Mirror for Ordinary Moments
+This verse reaches far beyond ancient Medina. Think about everyday life:
+
+- When you *know* you owe someone an apology, do you speak up or hide behind pride?
+- When you *know* a rule from Allah is crystal clear, do you follow it or look for loopholes?
+- When you *know* someone else is being treated unfairly, do you stand by truth or stay silent to protect your comfort?
+
+[QUESTION: Who suffers most when someone deliberately hides a clear truth? | ANSWER: Their own heart. Protecting pride or position might feel safer for a moment, yet it quietly dims inner peace and steals closeness to Allah.]
+
+---
+
+# Life Lesson
+**The hardest test of truth is rarely finding it—it is owning it once you see it. Never bury a truth your heart already knows as clearly as a familiar face.**`
   },
 
   147: {
@@ -219,22 +615,89 @@ Their failure was not cognitive obscurity but moral corruption. Driven by fear o
       { arabic: 'فَلَا تَكُونَنَّ', transliteration: 'fala takoonanna', translationEn: 'so never be', translationUr: 'پس آپ ہرگز نہ ہوں' },
       { arabic: 'مِنَ الْمُمْتَرِينَ', transliteration: 'mina al-mumtareen', translationEn: 'among the doubters', translationUr: 'شک کرنے والوں میں سے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۴۷ - وحیِ الٰہی پر غیر متزلزل یقین
+    tafseerUr: `# آیت ۱۴۷ — حق تمہارے رب کی طرف سے ہے، دل میں شک نہ آنے دو
 
-۱. 'الْحَقُّ مِن رَّبِّكَ':
-تحویلِ قبلہ اور اسلام کے تمام احکام سراسر حق ہیں اور اس پروردگار کی طرف سے ہیں جو تمام کائنات کا پالنہار اور کمالِ حکمت والا ہے۔ لہٰذا مخالفین کے شکوک و شبہات اور جھوٹے پروپیگنڈے سے کسی مومن کے دل میں ذرہ برابر تذبذب نہیں آنا چاہیے۔
+### الْحَقُّ مِن رَّبِّكَ ۖ فَلَا تَكُونَنَّ مِنَ الْمُمْتَرِينَ
 
-۲. خطاب کا رخ:
-اگرچہ خطاب رسول اللہ ﷺ سے ہے جن کے قلبِ اطہر میں شک کا گزر بھی ناممکن ہے، مگر اس تاکیدی نہی (فَلَا تَكُونَنَّ) سے دراصل کمزور ایمان والے افراد اور قیامت تک آنے والی امت کو تعلیم دینا مقصود ہے کہ مخالفین کے وسوسوں کے سامنے اپنے ایمان اور عقیدے پر چٹان کی طرح مضبوط رہیں۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 147 - Absolute Certitude in Divine Revelation
+**ترجمہ (مفہوم):**
+یہ حق تمہارے رب کی طرف سے ہے، پس تم ہرگز شک کرنے والوں میں سے نہ ہو۔
 
-1. "The Truth is from Your Lord":
-The relocation of the Qiblah and the totality of Islamic injunctions emanate from the Sovereign Sustainer of the cosmos. Because divine revelation represents ultimate truth, no earthly controversy or polemic should engender hesitation in the believer's conscience.
+![سنہری دھوپ میں پھیلے ہوئے مستحکم پہاڑ — رب کی طرف سے آنے والے حق پر پختہ یقین](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
-2. Pedagogical Function of the Prohibition:
-While the Prophet ﷺ possessed infallible faith, the emphatic command ("So never be among the doubters") serves to insulate the Muslim community against cognitive infiltration by skeptics and deceitful propagandists across history.`
+---
+
+## ایک چھوٹی سی آیت، اور چٹان جیسا سہارا
+بعض اوقات قرآن کی ایک چھوٹی سی آیت پورے طوفان کو خاموش کر دیتی ہے!
+
+جب چاروں طرف سے اعتراضات، طعنے، افواہیں اور منفی باتیں آ رہی ہوں، تو انسانی دل کبھی کبھار تھک کر ڈگمگانے لگتا ہے۔ بالکل ایسے وقت میں اللہ نے یہ پرسکون اور مضبوط جملہ اتارا:
+
+**"الْحَقُّ مِن رَّبِّكَ ۖ فَلَا تَكُونَنَّ مِنَ الْمُمْتَرِينَ"**
+*(یہ حق تمہارے رب کی طرف سے ہے—پس کبھی شک کرنے والوں میں سے مت ہونا!)*
+
+---
+
+## جب شور زیادہ ہو، تو دل کو کس بات سے سنبھالیں؟
+لفظ **"رَبِّكَ"** (*تمہارے رب کی طرف سے*) میں بے حد پیار اور اپنائیت ہے!
+
+یہ نہیں فرمایا کہ *"یہ حکم کسی اجنبی بادشاہ کا ہے۔"* فرمایا: یہ اس **رب** کا فیصلہ ہے جو تمہیں سب سے زیادہ جانتا ہے، تمہاری خیر چاہتا ہے اور تمہاری حفاظت کرتا ہے۔
+
+اگرچہ مخاطب نبی کریم ﷺ ہیں—جن کے پاک دل میں شک کا تصور بھی نہیں—مگر دراصل اللہ پاک اس انداز سے **ہر دور کے مسلمانوں** کو مضبوط کر رہا ہے کہ جب دنیا کی باتیں تمہیں الجھائیں، تو اپنا دل اللہ کے یقینی سچ پر جما لو۔
+
+[سوال: اگر میرے دل میں کبھی کوئی علمی سوال یا وسوسہ آ جائے تو کیا یہ برا ہے؟ | جواب: سچے دل سے سیکھنے کے لیے سوال پوچھنا ہرگز برا نہیں—قرآن خود سوچنے کی دعوت دیتا ہے! البتہ یہاں جس 'شک' سے منع کیا گیا ہے وہ ضد اور مخالفوں کے پروپیگنڈے سے پیدا ہونے والا وہ تذبذب ہے جو انسان کو اللہ کے واضح حکم پر عمل کرنے سے روک دے۔]
+
+---
+
+## یقین کو زندہ رکھنے کی ۳ آسان عادتیں
+1. **قرآن سے روزانہ رابطہ:** جس گھر اور دل میں قرآن زندہ ہو، وہاں شک کی دھند زیادہ دیر نہیں ٹھہر سکتی۔
+2. **ہر افواہ کو دل میں نہ بٹھائیں:** سوشل میڈیا یا لوگوں کی ہر منفی بات پر پریشان ہونے کے بجائے مضبوط علم والے لوگوں سے رہنمائی لیں۔
+3. **دعا اور عاجزی:** بار بار دل سے کہیں: *"یا اللہ! میرے دل کو اپنے حق پر مضبوط اور پرسکون رکھ۔"*
+
+[سوال: ایمان کا یقین اور ضد میں کیا فرق ہے؟ | جواب: ضد سوالوں سے ڈرتی ہے اور غصہ کرتی ہے؛ جبکہ سچا یقین پرسکون، نرمی بھرا، عاجز اور دلائل کے ساتھ جڑا ہوتا ہے۔]
+
+---
+
+# زندگی کا سبق
+**دنیا کا شور کتنا ہی اونچا کیوں نہ ہو، جب تمہارے ہاتھ میں اللہ کا واضح سچ ہو تو دل کو ڈگمگانے مت دو—جو بات تمہارے رب کی طرف سے ہے، وہی سب سے مضبوط سہارا ہے۔**`,
+    tafseerEn: `# Ayah 147 — The Truth Is From Your Lord: Anchor Your Heart
+
+### الْحَقُّ مِن رَّبِّكَ ۖ فَلَا تَكُونَنَّ مِنَ الْمُمْتَرِينَ
+
+**Translation (meaning):**
+The truth is from your Lord—so never be among those who doubt.
+
+![Steady desert ridges bathed in warm golden light — resting firmly upon unshakeable truth](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
+
+---
+
+## One Short Verse That Quiets Every Storm
+Sometimes the shortest verses in the Qur'an carry the heaviest peace.
+
+When endless criticism, cynicism, and loud voices surround you from every direction, even a sincere heart can begin to feel worn down. Right in the middle of that noise, Allah drops an anchor of pure calm:
+
+**"The truth is from your Lord—so never be among those who doubt."**
+
+---
+
+## Feel the Warmth Inside "Your Lord"
+Notice Allah didn't say *"the truth is from a distant power."* He said **"from your Lord"** (*min Rabbika*)—the One who raised you, knows your fears, sees your sincerity, and wants only your good.
+
+Of course, the Prophet Muhammad ﷺ never wavered in faith. By addressing him directly with such firmness, Allah was really speaking straight to **every believer who would ever feel shaken by critics**: when loud voices try to blur what is clearly right, stand steady on what came from your Lord.
+
+[QUESTION: Is it wrong to have genuine questions while learning about Islam? | ANSWER: Not at all! Asking sincere questions to understand deeper is healthy—the Qur'an constantly invites us to think and reflect. The "doubt" warned against here is letting stubborn mockery or propaganda pull you away from clear, unmistakable truth.]
+
+---
+
+## Three Quiet Ways to Guard Certainty
+1. **Stay close to the Qur'an:** A few honest verses a day keep your heart clearer than hours of endless scrolling.
+2. **Don't feed every rumor:** When confused by loud online voices, seek calm, knowledgeable teachers instead of panic.
+3. **Keep asking Allah for firmness:** Even the strongest heart stays steady only because Allah holds it gently in place.
+
+[QUESTION: How is calm certainty different from stubbornness? | ANSWER: Stubbornness fears questions and turns angry; true certainty stays humble, patient, open to learning, and deeply peaceful inside.]
+
+---
+
+# Life Lesson
+**No matter how loud the world becomes around you, let your peace rise from a quieter place: if it truly comes from your Lord, you have nothing to fear.**`
   },
 
   148: {
@@ -251,28 +714,88 @@ While the Prophet ﷺ possessed infallible faith, the emphatic command ("So neve
       { arabic: 'جَمِيعًا', transliteration: 'jamee\'an', translationEn: 'all together', translationUr: 'سب کو اکٹھا کر کے' },
       { arabic: 'إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ', transliteration: 'inna Allaha \'ala kulli shay\'in qadeer', translationEn: 'indeed Allah is competent over all things', translationUr: 'بے شک اللہ ہر چیز پر قادر ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۴۸ - 'فَاسْتَبِقُوا الْخَيْرَاتِ' کا سنہری انقلابی ضابطہ
+    tafseerUr: `# آیت ۱۴۸ — فَاسْتَبِقُوا الْخَيْرَاتِ: بحثوں کے بجائے نیکیوں میں آگے بڑھو!
 
-۱. قبلہ کے جھگڑوں سے اعراض:
-مختلف قوموں اور شریعتوں میں ظاہری جہات مختلف رہی ہیں۔ یہود کا قبلہ صخرہ تھا، نصاریٰ کا مشرق، اور اب مسلمانوں کا کعبہ ہے۔ اللہ تعالیٰ فرماتے ہیں کہ سمتوں کی بحثوں میں اپنی توانائیاں ضائع کرنے کے بجائے اصل توجہ نیکیوں میں آگے بڑھنے پر ہونی چاہیے۔
+### وَلِكُلٍّ وِجْهَةٌ هُوَ مُوَلِّيهَا ۖ فَاسْتَبِقُوا الْخَيْرَاتِ ۚ أَيْنَ مَا تَكُونُوا يَأْتِ بِكُمُ اللَّهُ جَمِيعًا ۚ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
 
-۲. نیکیوں میں مسابقت (فَاسْتَبِقُوا الْخَيْرَاتِ):
-اس آیت نے حیاتِ انسانی کا سب سے بڑا مقصد متعین کیا کہ مومن دنیا کی فانی دولت اور عہدوں کے پیچھے بھاگنے کے بجائے تقویٰ، اخلاص، صدقہ و خیرات اور اطاعتِ الٰہی میں دوسروں سے سبقت لے جانے کی کوشش کرے۔
+**ترجمہ (مفہوم):**
+اور ہر ایک کے لیے ایک سمت ہے جس کی طرف وہ رخ کرتا ہے، پس تم نیکیوں کی طرف ایک دوسرے سے آگے بڑھو! تم جہاں کہیں بھی ہو گے، اللہ تم سب کو اکٹھا کر لائے گا—بے شک اللہ ہر چیز پر قادر ہے۔
 
-۳. حشر و نشر کا قطعی ثبوت:
-"أَيْنَ مَا تَكُونُوا يَأْتِ بِكُمُ اللَّهُ جَمِيعًا": تم مر کر کہیں بھی بکھر جاؤ، سمندر کی گہرائیوں میں چلے جاؤ یا فضاؤں میں ذرہ ذرہ ہو جاؤ، اللہ تعالیٰ اپنی بے پایاں قدرت سے قیامت کے دن سب کو ایک میدان میں جمع فرمائے گا اور اعمال کی بنیاد پر فیصلہ صادر ہوگا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 148 - The Golden Axiom of "Fastabiqul Khayrat" (Racing Towards Virtue)
+![مکہ کی قدیم وادی کا وسیع منظر — نیکیوں کی خوبصورت دوڑ میں آگے بڑھنے کی دعوت](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
-1. Transcending Superficial Polemics:
-Different dispensations have had designated geographical focal points. Allah redirects the believers' attention away from unproductive debates over directions towards the true essence of religion: competing in moral excellence and benevolent deeds.
+---
 
-2. Competitive Righteousness:
-"Fastabiqul Khayrat": The verse instills a dynamic ethos in the Muslim consciousness. Instead of rivaling others in material accumulation or worldly status, the true believer strives to outpace others in charity, justice, worship, and social uprightness.
+## یہ آیت زندگی کا رخ بدل دینے والا نعرہ ہے!
+پچھلی آیات میں سمتوں اور قبلے پر لمبی بحثوں کا ذکر چل رہا تھا۔ پھر اللہ تعالیٰ نے ایک ایسا حسین اور توانائی بھرا جملہ فرمایا جس نے ساری بحث کا مقصد ہی بدل دیا:
 
-3. Inescapable Universal Assembly:
-"Wherever you may be, Allah will bring you forth all together": Regardless of how fragmented or scattered human remains become upon death—whether burned to ash or dispersed in the oceans—Allah's omnipotence will resurrect and gather every soul for the grand Day of Judgment.`
+**"فَاسْتَبِقُوا الْخَيْرَاتِ"**
+*(پس تم نیکیوں کی طرف دوڑو اور ایک دوسرے سے سبقت لے جاؤ!)*
+
+گویا اللہ پاک فرما رہے ہیں: ہر قوم کا ایک رخ ہوتا ہے، ایک طریقہ ہوتا ہے—**مگر تمہارا قیمتی وقت جھگڑوں میں ضائع ہونے کے لیے نہیں ہے!** اگر مقابلہ کرنا ہی ہے تو دولت، برانڈز، گاڑیوں اور شہرت میں نہیں—**رحمت، سچائی، نماز، صدقہ اور دوسروں کے کام آنے میں ایک دوسرے سے آگے بڑھو!**
+
+---
+
+## "تم جہاں کہیں بھی ہو گے، اللہ تمہیں جمع کر لے گا"
+پھر دل کو جھنجھوڑنے والی یاددہانی ہے:
+
+**"أَيْنَ مَا تَكُونُوا يَأْتِ بِكُمُ اللَّهُ جَمِيعًا"**
+چاہے تم دنیا کے کسی ملک میں رہو، کسی شہر میں بکھرے ہو، یا مر کر مٹی میں مل جاؤ—اللہ کی قدرت کے سامنے کوئی فاصلہ نہیں! ایک دن وہ سب کو اپنے سامنے جمع فرمائے گا اور ہر شخص کے پاس صرف وہی نیکی ہوگی جس کے لیے اس نے دوڑ لگائی تھی۔
+
+[سوال: میں عام مصروف انسان ہوں، میں "نیکیوں میں آگے بڑھنے" کی شروعات کیسے کروں؟ | جواب: بہت بڑے کام کا انتظار مت کیجیے! پہلے معافی مانگنا، پہلے مسکرا کر سلام کرنا، نماز کو وقت پر ادا کرنا، چپکے سے کسی ضرورت مند کی مدد کرنا، اور کسی کی غیبت روک دینا—یہی وہ چھوٹی مگر وزنی دوڑیں ہیں جو دل اور آخرت دونوں سنوار دیتی ہیں۔]
+
+---
+
+## دنیا کی دوڑ بمقابلہ نیکی کی دوڑ
+دیکھیے دونوں میں کتنا فرق ہے:
+- **دنیا کی دوڑ** میں ایک جیتتا ہے اور دوسرا ہارتا ہے—اور دل حسد اور تھکن سے بھر جاتا ہے۔
+- **نیکی کی دوڑ** میں جتنا کوئی آگے بڑھتا ہے، دوسروں کا بھی فائدہ ہوتا ہے—اور آخر میں اللہ کی رضا سب کے حصے میں آتی ہے!
+
+[سوال: کیا نیکیوں میں دوسروں سے آگے بڑھنے کا مطلب مقابلہ بازی اور تکبر ہے؟ | جواب: ہرگز نہیں! یہ دل کا وہ پیارا شوق ہے کہ "میرے اندر آج کل سے زیادہ بھلائی آ جائے"۔ اس میں دوسروں کے لیے حسد نہیں بلکہ دعا اور خوشی ہوتی ہے۔]
+
+---
+
+# زندگی کا سبق
+**بحثوں میں توانائی مت کھوؤ اور دنیاوی دکھاوے کی دوڑ سے باہر آ جاؤ۔ اگر کسی چیز میں مقابلہ کرنا ہے، تو وہ ہے: کس کا دل زیادہ نرم، کون معاف کرنے میں پہلے، اور کون اللہ کی راہ میں زیادہ آگے ہے۔**`,
+    tafseerEn: `# Ayah 148 — Fastabiqul Khayrat: Race Toward Every Kind of Good
+
+### وَلِكُلٍّ وِجْهَةٌ هُوَ مُوَلِّيهَا ۖ فَاسْتَبِقُوا الْخَيْرَاتِ ۚ أَيْنَ مَا تَكُونُوا يَأْتِ بِكُمُ اللَّهُ جَمِيعًا ۚ إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ
+
+**Translation (meaning):**
+Everyone has a direction toward which they turn. So race to all that is good! Wherever you may be, Allah will bring you all together. Indeed, Allah is fully able to do all things.
+
+![Wide sunlit valley of ancient Makkah — leaving endless arguments behind to race toward goodness](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## The Verse That Changes What You Compete For
+After pages of debates over directions and criticism, Allah drops one electric, uplifting command right into our laps:
+
+**"Fastabiqul Khayrat"** — *Race to all that is good!*
+
+It is as if Allah is gently lifting our eyes upward: yes, different communities keep their own directions and customs—**but don't burn your precious life arguing over them.** If you want to pour your energy into something worth winning, let it be **kindness, honesty, prayer, charity, mercy, and helping people when nobody is looking!**
+
+---
+
+## Wherever We Are Scattered, Allah Will Gather Us
+**"Wherever you may be, Allah will bring you all together."**
+
+Distance means nothing to the Creator. Whether we live in quiet villages or roaring cities, whether our dust settles on mountaintops or beneath oceans—one day, every soul will stand before Him together, carrying only the goodness we hurried to build.
+
+[QUESTION: With a busy daily routine, how can I actually "race toward good" without burning out? | ANSWER: Start with small, bright moments: be the first to say salam, the first to apologize, the first to forgive, quick to pray on time, quiet in giving charity, and gentle with tired people around you. Small races win big hearts!]
+
+---
+
+## Two Very Different Kinds of Races
+Compare the two competitions humans run every day:
+- **Worldly races** leave people exhausted, jealous, and lonely—for one person to win, another has to lose.
+- **Races of goodness** lift *everyone* up—the faster you run toward mercy and honesty, the brighter the world becomes around you!
+
+[QUESTION: Does racing toward good mean feeling proud or looking down on others? | ANSWER: Never! It is a joyful inner eagerness to do more good today than yesterday—filled with humility, gratitude, and cheering others on too.]
+
+---
+
+# Life Lesson
+**Stop wasting life arguing over who is right—spend your energy racing toward what is good. Be first to forgive, first to help, and first to bow before Allah.**`
   },
 
   149: {
@@ -288,28 +811,78 @@ Different dispensations have had designated geographical focal points. Allah red
       { arabic: 'وَمَا اللَّهُ بِغَافِلٍ', transliteration: 'wa ma Allahu bighafilin', translationEn: 'and Allah is not unaware', translationUr: 'اور اللہ بے خبر نہیں ہے' },
       { arabic: 'عَمَّا تَعْمَلُونَ', transliteration: '\'amma ta\'maloon', translationEn: 'of what you do', translationUr: 'ان کاموں سے جو تم کرتے ہو' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۴۹ - سفر و حضر میں استقبالِ قبلہ کی عمومیت
+    tafseerUr: `# آیت ۱۴۹ — سفر ہو یا گھر، دل کا رخ ہمیشہ اللہ کے گھر کی طرف
 
-۱. تاکیدی تکرار کی بلاغت:
-قرآن مجید میں کعبہ کی طرف رخ کرنے کا حکم مختلف پیرایوں میں تین مرتبہ دہرایا گیا ہے:
-- پہلی مرتبہ (آیت ۱۴۴): مدینہ منورہ میں موجودگی کی حالت (حضر) کے احکام۔
-- دوسری مرتبہ (آیت ۱۴۹): سفر، ہجرت اور جنگ کے لیے نکلنے کی حالت۔
-- تیسری مرتبہ (آیت ۱۵۰): تمام روئے زمین کے رہنے والوں کے لیے ہمہ گیر اور دائمی ضابطہ۔
+### وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۖ وَإِنَّهُ لَلْحَقُّ مِن رَّبِّكَ ۗ وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ
 
-۲. "وَمِنْ حَيْثُ خَرَجْتَ":
-چاہے تم مشرق میں سفر کرو یا مغرب میں، صحرا میں ہو یا سمندر میں، جب نماز کا وقت آئے تو پوری دنیا میں مسلمانوں کا مرکزِ اتحاد صرف اور صرف بیت اللہ شریف ہی رہے گا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 149 - Universality of the Qiblah in Travel and Station
+**ترجمہ (مفہوم):**
+اور تم جہاں سے بھی نکلو، اپنا رخ مسجدِ حرام کی طرف پھیر لو؛ اور بے شک یہی تمہارے رب کی طرف سے سراسر حق ہے، اور اللہ ان کاموں سے بے خبر نہیں جو تم کرتے ہو۔
 
-1. The Wisdom of Rhetorical Repetition:
-The command to face the Ka'bah is articulated three distinct times with progressive legal scope:
-- Ayah 144 addressed residents within Madinah.
-- Ayah 149 addresses travelers departing on journeys, commerce, or campaigns.
-- Ayah 150 establishes an eternal, global statute eliminating all excuses.
+![قرآنِ مجید کا پر نور منظر — ہر سفر اور ہر حال میں اللہ کی سمت اور یاد](/src/assets/images/quran_recitation_light_1794589553927.jpg)
 
-2. Global Center of Unity:
-Regardless of where a believer traverses across continents or oceans, the moment Salah commences, the entire global fraternity unifies toward one singular focal coordinate: the Ka'bah.`
+---
+
+## قبلے کا حکم تین بار کیوں دہرایا گیا؟
+آپ نے غور کیا ہوگا کہ مسجدِ حرام کی طرف رخ کرنے کا حکم چند آیات میں **تین بار** آیا ہے (آیت ۱۴۴، ۱۴۹ اور ۱۵۰)۔ قرآن میں ہر تکرار میں ایک نیا پہلو ہوتا ہے:
+
+1. **آیت ۱۴۴:** جب آپ مدینہ میں مقیم ہوں (*حالتِ حضر*)۔
+2. **آیت ۱۴۹ (یہ آیت):** جب آپ گھر سے نکلیں—چاہے **سفر، تجارت، ہجرت یا کسی مقصد** کے لیے (*حالتِ سفر*)!
+3. **آیت ۱۵۰:** قیامت تک روئے زمین کے تمام مسلمانوں کے لیے ایک مستقل اور عالمگیر قانون!
+
+---
+
+## گھر سے باہر نکل کر ایمان نہیں چھوڑا جاتا
+یہ آیت سفر اور کاروبار کے لیے ایک بڑا خوبصورت پیغام دیتی ہے۔
+
+بہت سے لوگ گھر اور مسجد میں تو نماز، حلال اور ادب کا پورا خیال رکھتے ہیں، مگر جیسے ہی **شہر سے باہر، نئے ماحول، کام یا سفر** میں نکلتے ہیں تو کہتے ہیں: *"کوئی بات نہیں، آج چھٹی ہے!"*
+
+اللہ تعالیٰ فرماتا ہے: **"وَمِنْ حَيْثُ خَرَجْتَ"** — تم جہاں سے بھی نکلو! چاہے صحرا میں ہو یا ہوائی جہاز میں، نئے شہر میں ہو یا مصروف دفتر میں—**اپنا قبلہ، اپنی نماز اور اپنا اللہ کے ساتھ رشتہ کبھی پیچھے مت چھوڑو!**
+
+اور آخر میں پھر وہی ہلکی مگر مضبوط یاددہانی: **"وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ"** — اور اللہ تمہارے اعمال سے بے خبر نہیں۔ وہ گھر کے اندر بھی دیکھ رہا ہے، اور ہزاروں میل دور کسی انجانے شہر میں بھی تمہارے ساتھ ہے!
+
+[سوال: سفر کے دوران نماز کو کیسے آسان بنایا گیا ہے؟ | جواب: اسلام سراپا آسانی ہے! طویل سفر میں چار رکعت والی فرض نمازیں دو رکعت (قصر) ہو جاتی ہیں، اور قبلہ معلوم کرنے کی پوری کوشش کر کے جس سمت غالب گمان ہو اسی طرف نماز ادا کی جا سکتی ہے۔]
+
+[سوال: کیا اس آیت میں ہمارے لیے کوئی روحانی پیغام بھی ہے؟ | جواب: جی ہاں! جس طرح جسمانی طور پر دنیا کے ہر کونے سے ہمارا رخ کعبے کی طرف رہتا ہے، اسی طرح ہر نئے قدم اور نئے سفر پر ہمارے دل کا رخ بھی ہمیشہ اللہ کی رضا کی طرف رہنا چاہیے۔]
+
+---
+
+# زندگی کا سبق
+**جگہیں بدلیں، شہر بدلیں، موسم بدلیں—مگر اپنے دل کی سمت کبھی مت بدلو۔ تم جہاں بھی ہو، اللہ کا گھر تمہارا قبلہ ہے اور اللہ کی نظر تمہارے ساتھ ہے۔**`,
+    tafseerEn: `# Ayah 149 — Wherever You Step Out, Keep Your Face Turned Toward Allah
+
+### وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۖ وَإِنَّهُ لَلْحَقُّ مِن رَّبِّكَ ۗ وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ
+
+**Translation (meaning):**
+From wherever you go out, turn your face toward the Sacred Mosque. Surely, it is the very truth from your Lord—and Allah is never unaware of what you do.
+
+![Open Qur'an glowing gently beside a warm lantern — keeping a steady direction on every journey](/src/assets/images/quran_recitation_light_1794589553927.jpg)
+
+---
+
+## Why Is the Qiblah Command Repeated Three Times?
+Notice that within just seven verses, Allah commands turning toward the Sacred Mosque **three separate times** (Ayahs 144, 149, and 150). Each time widens the lens:
+
+1. **Ayah 144:** At home, settled inside Medina.
+2. **Ayah 149 (here):** Stepping out onto the road—traveling for work, migration, or life's journeys!
+3. **Ayah 150:** For every believer across the entire earth until the end of time.
+
+---
+
+## Never Leave Your Faith Behind When You Leave Home
+It is surprisingly easy to feel spiritually steady inside familiar walls—near family, your local mosque, and your usual routine. Yet the moment we step into an airport, a new city, a stressful workplace, or a holiday trip, whispers creep in: *"It's okay to skip today."*
+
+Allah gently anchors us: **"From wherever you go out, turn your face toward the Sacred Mosque."** No matter how unfamiliar the skyline feels, your direction never gets lost.
+
+And the closing sentence is both a warning and a warm hug: **"And Allah is never unaware of what you do."** He sees you at home, and He is just as close in a foreign hotel room thousands of miles away.
+
+[QUESTION: Doesn't praying while traveling get complicated? | ANSWER: Islam actually makes travel remarkably gentle! Four-unit obligatory prayers shorten to two (*qasr*), and when finding the exact Qiblah is difficult, making your sincere best guess and praying with peace fulfills the command.]
+
+[QUESTION: Is there a spiritual metaphor hidden inside this command too? | ANSWER: Absolutely! Just as your body aligns toward one physical sanctuary from every corner of the globe, let your intentions align toward Allah's pleasure in every new chapter, move, or decision you step into.]
+
+---
+
+# Life Lesson
+**Cities change, routines shift, and roads twist—yet your inner compass stays steady. Wherever life takes you, keep your prayers alive and your heart facing Allah.**`
   },
 
   150: {
@@ -329,34 +902,149 @@ Regardless of where a believer traverses across continents or oceans, the moment
       { arabic: 'وَلِأُتِمَّ نِعْمَتِي عَلَيْكُمْ', transliteration: 'wa li\'utimma ni\'matee \'alaykum', translationEn: 'and that I may complete My favor upon you', translationUr: 'اور تاکہ میں پوری کروں اپنی نعمت تم پر' },
       { arabic: 'وَلَعَلَّكُمْ تَهْتَدُونَ', transliteration: 'wa la\'allakum tahtadoon', translationEn: 'and that you may be guided', translationUr: 'اور تاکہ تم ہدایت پاؤ' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-سورۃ البقرہ آیت ۱۵۰ - اتمامِ نعمت، حجت کا خاتمہ، اور تقویٰ کی بنیاد
+    tafseerUr: `# آیت ۱۵۰ — اتمامِ نعمت: ان سے مت ڈرو، صرف مجھ سے ڈرو!
 
-۱. تمام معترضین کی حجتوں کا خاتمہ:
-کعبہ کی طرف تحویل سے تینوں گروہوں کے ممکنہ اعتراضات ختم ہو گئے:
-- یہود کہتے تھے کہ تورات میں نبی آخر الزماں کا قبلہ کعبہ لکھا ہے، مگر یہ تو ہمارے قبلہ کی طرف رخ کرتے ہیں! کعبہ قبلہ بننے سے ان کی یہ بات ختم ہو گئی۔
-- مشرکینِ مکہ کہتے تھے کہ محمد ﷺ حضرت ابراہیم کے دین کے دعویدار ہیں مگر ابراہیم کے کعبہ کو چھوڑ کر بیت المقدس رخ کرتے ہیں! کعبہ کا رخ کرنے سے ان کا اعتراض بھی باطل ہو گیا۔
-- تاہم جو ظالم اور ہٹ دھرم تھے، وہ پھر بھی اعتراضات گھڑتے رہے۔ اللہ نے فرمایا کہ ایسے ظالموں کی پروا مت کرو۔
+### وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَيْكُمْ حُجَّةٌ إِلَّا الَّذِينَ ظَلَمُوا مِنْهُمْ فَلَا تَخْشَوْهُمْ وَاخْشَوْنِي وَلِأُتِمَّ نِعْمَتِي عَلَيْكُمْ وَلَعَلَّكُمْ تَهْتَدُونَ
 
-۲. "فَلَا تَخْشَوْهُمْ وَاخْشَوْنِي":
-مومن کو کسی انسان کی مخالفت، طعن و تشنیع یا بائیکاٹ سے نہیں ڈرنا چاہیے، بلکہ صرف اور صرف اپنے خالق و مالک کے عتاب اور نافرمانی سے ڈرنا چاہیے۔
+**ترجمہ (مفہوم):**
+اور تم جہاں سے بھی نکلو، اپنا رخ مسجدِ حرام کی طرف پھیر لو؛ اور تم جہاں کہیں بھی ہو، اپنے چہرے اسی کی طرف کرو—تاکہ لوگوں کے پاس تمہارے خلاف کوئی دلیل باقی نہ رہے، سوائے ان کے جو ان میں سے ظالم ہیں! پس تم ان سے مت ڈرو اور مجھ ہی سے ڈرو؛ اور تاکہ میں تم پر اپنی نعمت پوری کر دوں اور تاکہ تم ہدایت پا جاؤ۔
 
-۳. اتمامِ نعمت کی بشارت:
-کعبہ کی طرف رخ کرنے کا حکم دراصل فتحِ مکہ، مشرکین کے بتوں کے صفائے اور ملتِ ابراہیمی کے غلبے کی خوشخبری اور اتمامِ نعمت کا پیش خیمہ تھا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 150 - Elimination of Polemical Excuses, Divine Fear, and Completion of Favor
+![کعبہ شریف اور حرمِ مکہ کا نورانی منظر — اتحادِ امت اور اللہ کی کامل نعمت](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
-1. Precluding All Critical Objections:
-By firmly fixing the Ka'bah as the perpetual Qiblah, opposing arguments collapsed:
-- Jewish scholars could no longer claim: "Your Prophet claims to fulfill Torah prophecies, yet the Torah prophesies his Qiblah is the sanctuary of Abraham!"
-- The Quraysh could no longer charge: "He claims Abrahamic descent yet turns away from Abraham's house!"
-- Only incurable bigots ("those who commit injustice") continued complaining; believers are instructed to ignore bad-faith rhetoric.
+---
 
-2. "Fear Them Not, But Fear Me":
-Believers must never adjust divine laws to placate popular censure or imperial intimidation. Reverential awe belongs exclusively to Allah.
+## اب کسی معترض کے پاس کوئی بہانہ باقی نہ رہا
+اس آیت نے قبلے کے حکم کو قیامت تک کے لیے **مکمل اور دائمی** کر دیا—اور مخالفین کے سارے اعتراضات ہمیشہ کے لیے ختم کر دیے!
 
-3. Consummation of Divine Favor:
-Reclaiming the Ka'bah foreshadowed the imminent peaceful conquest of Makkah, the purification of the sanctuary from 360 idols, and the final perfection of Islamic worship.`
+- **اہلِ کتاب** پہلے کہتے تھے: *"ان کی اپنی کتاب میں نبی آخر الزماں کا قبلہ کعبہ لکھا ہے، پھر یہ اس طرف رخ کیوں نہیں کرتے؟"* — اب ان کی یہ بات ختم ہو گئی!
+- **مشرکینِ مکہ** کہتے تھے: *"یہ ابراہیمؑ کا نام لیتے ہیں مگر ابراہیمؑ کے کعبے کی طرف نماز نہیں پڑھتے!"* — اب ان کا یہ طعنہ بھی مٹ گیا!
+
+ہاں، جو لوگ محض **ضد اور ظلم** پر اڑے ہوئے تھے وہ پھر بھی بہانے گھڑتے رہے۔ اور اللہ نے کتنا پیارا حوصلہ دیا:
+
+**"فَلَا تَخْشَوْهُمْ وَاخْشَوْنِي"**
+*(پس تم ان سے بالکل مت ڈرو—اور صرف مجھ ہی سے ڈرو!)*
+
+---
+
+## جب دل سے لوگوں کا خوف نکل جائے
+انسان کی سب سے بڑی زنجیر **"لوگوں کا ڈر"** ہوتا ہے! کہیں کوئی ناراض نہ ہو جائے، کہیں کوئی مذاق نہ اڑائے، کہیں کوئی پیچھے نہ رہ جائے!
+
+اس آیت میں اللہ تعالیٰ ہمیں وہ چابی دیتا ہے جو ہر زنجیر کھول دیتی ہے: **اپنے دل میں صرف ایک خالق کی عظمت اور خوف بساؤ۔** جب انسان صرف اللہ کی ناراضگی سے ڈرنے لگے، تو پھر دنیا کی بڑی سے بڑی طاقت اور طعنے اس کے سامنے چھوٹے ہو جاتے ہیں۔
+
+---
+
+## "تاکہ میں تم پر اپنی نعمت پوری کر دوں"
+آخر میں اللہ نے کتنی پیاری خوشخبری دی: **"وَلِأُتِمَّ نِعْمَتِي عَلَيْكُمْ وَلَعَلَّكُمْ تَهْتَدُونَ"**۔
+
+کعبہ کو قبلہ بنانا صرف ایک حکم نہ تھا—یہ آنے والی **فتحِ مکہ، کعبہ کی بتوں سے صفائی، اور ایک متحد امت کی نعمت** کا سنہری آغاز تھا!
+
+[سوال: "لوگوں سے نہ ڈرو، مجھ سے ڈرو" کا کیا مطلب ہے—کیا ہم کسی کا ادب نہ کریں؟ | جواب: نہیں! ہم والدین، بڑوں اور تمام انسانوں کا دل سے ادب اور احترام کرتے ہیں۔ مراد یہ ہے کہ اللہ کے واضح حکم کو چھوڑ کر کسی انسان کے طعنے، دباؤ یا ناراضگی کے خوف سے غلط کام ہرگز نہ کرو۔]
+
+[سوال: اس آیت سے ہمیں امتِ مسلمہ کے اتحاد کا کیا سبق ملتا ہے؟ | جواب: رنگ، زبان، ملک اور تہذیبیں مختلف ہیں، مگر کعبہ نے دنیا بھر کے مسلمانوں کو ایک ہی سمت اور ایک ہی دل میں جوڑ رکھا ہے۔]
+
+---
+
+# زندگی کا سبق
+**انصاف پسند لوگ حق کو دیکھ کر خاموش ہو جاتے ہیں، اور ضد پر اڑے لوگ ہمیشہ نئے بہانے ڈھونڈتے ہیں۔ تم ان کے خوف کو دل سے نکال دو—صرف اپنے رب کو راضی رکھو، وہ تم پر اپنی نعمتیں پوری فرما دے گا۔**
+
+---
+
+## آیات ۱۴۶ تا ۱۵۰ کے ۵ سنہری اسباق
+1. سچ کی اصل آزمائش اسے جاننا نہیں، بلکہ جان لینے کے بعد انا اور مفاد چھوڑ کر اسے تسلیم کرنا ہے۔
+2. جب دنیا کی آوازیں الجھائیں، تو اپنا دل رب کے واضح حق پر جماؤ اور شک کی دھند سے باہر آؤ۔
+3. بے فائدہ بحثوں میں وقت ضائع کرنے کے بجائے نیکیوں، رحمت اور بھلائی میں ایک دوسرے سے آگے بڑھو (*فاستبقوا الخیرات*)۔
+4. گھر میں ہو یا سفر میں، شہر بدلیں یا حالات—اپنی نماز اور دل کا رخ ہمیشہ اللہ کے گھر کی طرف رکھو۔
+5. لوگوں کے طعنوں سے مت ڈرو؛ صرف اللہ کی عظمت دل میں رکھو، وہی اپنی نعمتیں پوری فرماتا ہے۔
+
+---
+
+## خوبصورت دعائیں جو دل میں بسائی جائیں
+1. **رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ**
+   *(اے ہمارے رب! ہمارے لیے ہمارا نور پورا فرما دے اور ہمیں بخش دے، بے شک تو ہر چیز پر قادر ہے۔)*
+2. **اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
+   *(اے اللہ! اپنے ذکر، شکر اور بہترین عبادت پر میری مدد فرما۔)*
+3. **رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ**
+   *(اے میرے رب! مجھے اور میری اولاد کو نماز قائم کرنے والا بنا، اے ہمارے رب اور میری دعا قبول فرما۔)*
+
+---
+
+## خود سے پوچھنے کے لیے چند لمحے
+- کیا کوئی ایسا سچ ہے جسے میرا دل اچھی طرح جانتا ہے، مگر میں انا یا ڈر کی وجہ سے ٹال رہا ہوں؟
+- میں اپنی توانائی بحثوں میں لگا رہا ہوں یا نیکیوں کی دوڑ میں؟
+- کیا سفر، چھٹی یا مصروفیت میں بھی میری نماز اور اللہ کا تعلق محفوظ رہتا ہے؟
+- آج کس بات میں مجھے *"لوگ کیا کہیں گے"* کا خوف نکال کر صرف اللہ کی خوشنودی چننی چاہیے؟
+
+**اللہ تعالیٰ ہمارے دلوں کو یقین، نیکیوں کے شوق، استقامتِ نماز، اور اپنی خالص محبت و نعمتوں سے بھر دے۔ آمین!**`,
+    tafseerEn: `# Ayah 150 — Completing His Favour: Fear Them Not, Fear Me
+
+### وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۚ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَيْكُمْ حُجَّةٌ إِلَّا الَّذِينَ ظَلَمُوا مِنْهُمْ فَلَا تَخْشَوْهُمْ وَاخْشَوْنِي وَلِأُتِمَّ نِعْمَتِي عَلَيْكُمْ وَلَعَلَّكُمْ تَهْتَدُونَ
+
+**Translation (meaning):**
+From wherever you go out, turn your face toward the Sacred Mosque. And wherever you all may be, turn your faces toward it—so that people will have no argument left against you, except for those among them who commit injustice. So do not fear them; fear Me alone—and so that I may complete My favour upon you, and that you may be rightly guided.
+
+![Illuminated Ka'bah at twilight — global unity and the completion of Allah's favour](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
+
+---
+
+## Leaving Critics Without an Excuse
+This verse seals the command of the Qiblah as a permanent, global gift—and gently clears away every argument opponents used to throw at the believers:
+
+- Those who read earlier scriptures could no longer say: *"Your prophecies point to Ibrahim's sanctuary, so why don't you face it?"*
+- The Meccans could no longer mock: *"You claim to follow Ibrahim, yet you turn away from his House!"*
+
+Of course, the truly stubborn—*"those who commit injustice"*—will always invent a new excuse. And so Allah gives believers one of the most liberating sentences in the entire Qur'an:
+
+**"So do not fear them; fear Me alone."**
+
+---
+
+## The Key That Breaks the Fear of People
+One of the heaviest chains human beings wear is the fear of what people will say—being mocked, left out, judged, or misunderstood.
+
+Here, Allah hands you the key that unlocks that cage: **fill your heart with healthy awe of One Creator.** The moment your deepest concern becomes pleasing Allah instead of chasing everyone else's approval, human intimidation quietly shrinks down to size.
+
+---
+
+## "So That I May Complete My Favour Upon You"
+Notice the hopeful promise closing this chapter: turning toward the Ka'bah wasn't merely a rule—it was the radiant beginning of **completing Allah's favour**, foreshadowing the peaceful return to Makkah and the birth of a united global family bound to one humble House of prayer.
+
+[QUESTION: Does "fear Me and not people" mean we shouldn't respect or care about others? | ANSWER: Not at all! Islam teaches deep kindness and respect for parents, neighbours, and all people. It simply means never letting someone else's mockery, pressure, or disapproval scare you away from obeying Allah.]
+
+[QUESTION: What does this verse show about the unity of Muslims worldwide? | ANSWER: Across languages, races, and borders, billions of hearts align toward a single humble point on earth five times a day—a living reminder that no matter how far apart we stand, we belong to one family before One Lord.]
+
+---
+
+# Life Lesson
+**Fair minds listen to truth; stubborn hearts always invent another excuse. Stop living in fear of critics—put Allah first, and watch Him complete His blessings upon your life.**
+
+---
+
+## 5 Key Lessons From Ayahs 146–150
+1. The true test of truth isn't recognizing it—it's refusing to hide or deny it once your heart sees it clearly.
+2. When noisy doubts surround you, anchor your heart firmly in what comes from your Lord.
+3. Trade endless arguments for *Fastabiqul Khayrat*—competing joyfully in mercy, charity, and goodness.
+4. Whether at home or on the road, never leave your prayers or spiritual compass behind.
+5. Let go of the fear of people; put Allah first, and trust Him to complete His favour upon you.
+
+---
+
+## Beautiful Duas to Carry in Your Heart
+1. **رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ**
+   *(Our Lord, complete our light for us and forgive us; indeed, You are able to do all things.)*
+2. **اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ**
+   *(O Allah, help me to remember You, thank You, and worship You beautifully.)*
+3. **رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِن ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ**
+   *(My Lord, make me and my children steadfast in prayer; our Lord, accept my supplication.)*
+
+---
+
+## Final Reflection: Ask Yourself
+- Is there a clear truth I already recognize—yet keep postponing because of pride or comfort?
+- Am I spending my best energy on arguments or on racing toward goodness?
+- Do my prayers and integrity travel with me when I step outside my routine?
+- Where today can I drop the fear of "what people will say" and simply choose Allah?
+
+**May Allah fill our hearts with calm certainty, eagerness for good, steady prayers wherever we go, and freedom from every fear except Him. Ameen.**`
   },
 
   151: {

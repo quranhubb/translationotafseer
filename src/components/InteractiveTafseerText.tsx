@@ -1,6 +1,20 @@
 import React, { useState } from 'react';
 import { HelpCircle, ChevronDown, ChevronUp, CheckCircle2, Sparkles } from 'lucide-react';
 
+const localAssetImages = import.meta.glob('../assets/images/*.{jpg,jpeg,png,webp}', {
+  eager: true,
+  import: 'default',
+}) as Record<string, string>;
+
+const resolveTafseerImageSrc = (rawSrc: string): string => {
+  const trimmed = rawSrc.trim();
+  if (trimmed.startsWith('/src/assets/images/')) {
+    const fileName = trimmed.slice('/src/assets/images/'.length);
+    return localAssetImages[`../assets/images/${fileName}`] || trimmed;
+  }
+  return trimmed;
+};
+
 interface InteractiveTafseerTextProps {
   content: string;
   isUrdu?: boolean;
@@ -37,6 +51,34 @@ export const InteractiveTafseerText: React.FC<InteractiveTafseerTextProps> = ({ 
       }
       if (trimmed === '---') {
         return <hr key={`${keyPrefix}-${lIdx}`} className="my-3 border-t border-[#E5E0D0]/80" />;
+      }
+      const imageMatch = trimmed.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+      if (imageMatch) {
+        const altText = imageMatch[1].trim();
+        const imgSrc = resolveTafseerImageSrc(imageMatch[2]);
+        return (
+          <figure
+            key={`${keyPrefix}-${lIdx}`}
+            className="my-4 rounded-xl overflow-hidden border border-[#E5DFCE] bg-[#F5EFE2] shadow-xs"
+          >
+            <img
+              src={imgSrc}
+              alt={altText || 'Tafseer illustration'}
+              referrerPolicy="no-referrer"
+              loading="lazy"
+              className="w-full max-h-72 object-cover block"
+            />
+            {altText && (
+              <figcaption
+                className={`px-3.5 py-2 text-xs font-medium text-[#7D6B4B] bg-[#FAF6EC] border-t border-[#E5DFCE] ${
+                  isUrdu ? 'font-urdu text-right leading-loose' : 'font-sans text-left'
+                }`}
+              >
+                {altText}
+              </figcaption>
+            )}
+          </figure>
+        );
       }
       if (trimmed.startsWith('# ')) {
         return (

@@ -1332,60 +1332,112 @@ Ayah 115 teaches us that Allah is near us everywhere—at home, at school, on a 
       { arabic: 'لَّهُ', transliteration: 'lahu', translationEn: 'to Him alone', translationUr: 'اسی کے حضور' },
       { arabic: 'قَانِتُونَ', transliteration: 'qanitoon', translationEn: 'are devoutly obedient / submissive', translationUr: 'عاجزی سے سرنگوں اور مطیع ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۶ — چودہویں رکوع کی ابتدا، شرک فی النسب کا قطعی بطلان اور توحیدِ مطلق کا ثبوت
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۶
 
-۱. شانِ نزول اور تمام مشرک فرقوں کا محاسبہ:
-چودہویں رکوع کے آغاز میں اللہ تعالیٰ نے اس دور کے تمام باطل گروہوں کے اس مشترکہ شرکیہ عقیدے کی تردید فرمائی جس میں وہ اللہ تعالیٰ کے لیے اولاد تجویز کرتے تھے:
-- نصاریٰ (عیسائی) کہتے تھے کہ حضرت عیسیٰ علیہ السلام اللہ کے بیٹے ہیں (ابن اللہ)۔
-- یہود (خصوصاً جزیرہ نمائے عرب کے یہودی) کہتے تھے کہ حضرت عزیر علیہ السلام اللہ کے بیٹے ہیں جیسا کہ سورۃ التوبہ (آیت ۳۰) میں صراحت ہے۔
-- مشرکینِ عرب کہتے تھے کہ فرشتے اللہ تعالیٰ کی بیٹیاں ہیں۔
-اللہ تعالیٰ نے ان تینوں باطل نظریات کا ایک ہی کلمے "سُبْحَانَهُ" میں مکمل قلع قمع فرما دیا۔
+### وَقَالُوا اتَّخَذَ اللَّهُ وَلَدًا ۗ سُبْحَانَهُ ۖ بَل لَّهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ كُلٌّ لَّهُ قَانِتُونَ
 
-۲. لفظ 'سُبْحَانَهُ' کا عمیق تفسیری مفہوم:
-'سبحان' کا مادہ 'سبح' ہے جس کے معنی دوری اور پاکیزگی کے ہیں۔ دینی اصطلاح میں اس کا مطلب ہے کہ اللہ تعالیٰ کی پاک ذات ہر اس عیب، نقص، کمزوری، جسمانی کثافت اور احتیاج سے بے انتہا پاک اور بلند و بالا ہے جو مخلوق میں پائی جاتی ہے۔
-اولاد کی خواہش اور ضرورت مخلوق (انسان یا حیوان) کو تین وجوہات سے ہوتی ہے:
-۱. فناء کا خوف: انسان فانی ہے، وہ چاہتا ہے کہ اس کے مرنے کے بعد اس کا نام، نسل اور جائیداد باقی رہے؛ جبکہ اللہ تعالیٰ 'الحیّ القیوم' اور ابدی و ازلی ہے جسے کبھی موت یا زوال نہیں۔
-۲. کمزوری و محتاجی: انسان کو بڑھاپے، بیماری اور ناتوانی میں سہارے اور خدمت کی ضرورت ہوتی ہے؛ جبکہ اللہ تعالیٰ تمام کمزوریوں سے پاک اور 'القویّ العزیز' ہے۔
-۳. جنسی و جسمانی رشتہ: اولاد کے لیے بیوی اور ہم جنس جوڑے کی ضرورت ہوتی ہے؛ جبکہ اللہ تعالیٰ کی نہ کوئی بیوی ہے اور نہ کوئی اس کی ہم جنس یا برابری کا ہو سکتا ہے ("لَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ")۔
+**ترجمہ:**
+**“اور وہ کہتے ہیں کہ اللہ نے (اپنے لیے) بیٹا بنا لیا ہے؛ پاک ہے اس کی ذات (اس عیب اور احتیاج سے)! بلکہ آسمانوں اور زمین میں جو کچھ ہے سب اسی کی ملکیت ہے، اور ہر ایک اسی کے سامنے عاجزی سے جھکا ہوا اور فرمانبردار ہے۔”**
 
-۳. "بَل لَّهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ" سے عقلی استدلال:
-فرمایا کہ آسمانوں اور زمین کی ایک ایک چیز اللہ کی ملکیت اور مخلوق ہے۔
-باپ اور بیٹے کا رشتہ ہم جنس اور برابری کا ہوتا ہے، جبکہ اللہ اور کائنات کا رشتہ 'خالق و مخلوق' اور 'مالک و مملوک' کا ہے۔ کوئی مملوک اپنے مالک کا بیٹا نہیں ہو سکتا اور نہ کوئی مخلوق اپنے خالق کی ہم جنس ہو سکتی ہے۔ پس حضرت عیسیٰ، حضرت عزیر اور فرشتے سب اللہ کے پیدا کردہ بندے اور اس کی ملکیت ہیں، انہیں بیٹا یا بیٹی کہنا صریح گمراہی ہے۔
+---
 
-۴. "كُلٌّ لَّهُ قَانِتُونَ" کی بلاغت:
-عربی میں 'قُنوت' کے معنی خضوع، عاجزی، مکمل اطاعت اور سر تسلیم خم کرنے کے ہیں۔
-کائنات کی ہر چیز دو طرح سے اللہ کے سامنے قانت (فرمانبردار) ہے:
-- تکوینی فرمانبرداری: کائنات کا ہر ذرہ، ستارے، سیارے، نباتات، جمادات اور خود انسان کا جسمانی نظام اللہ کے تکوینی قوانین کے تحت مجبور اور مکمل مطیع ہے۔ کسی مخلوق میں یہ طاقت نہیں کہ وہ اللہ کے مقرر کردہ طبعی نظام سے سرتابی کر سکے۔
-- تشریعی فرمانبرداری: ملائکہ اور سچے اہلِ ایمان اپنی مرضی اور اختیار سے بھی اللہ تعالیٰ کے احکام کے آگے عاجزی کے ساتھ جھکتے ہیں۔ پس جب کائنات کی ہر شے اسی کی بندگی میں سجدہ ریز ہے، تو اس کے لیے کسی اولاد کی کیا گنجائش ہو سکتی ہے؟`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 116 - Opening of Ruku 14: Absolute Refutation of Divine Progeny & Ontological Monotheism
+## وہ جھوٹا دعویٰ جس پر اللہ نے "سُبْحَانَهُ" فرمایا!
+تیرہویں رکوع کے بعد اب چودہواں رکوع ایک بہت بڑے عقیدے کی اصلاح سے شروع ہوتا ہے!
+پرانے زمانے میں تین گروہوں نے اللہ کے بارے میں ایک بہت بڑی غلط بات پھیلا رکھی تھی:
+- **عیسائی** کہتے تھے کہ حضرت عیسیٰ علیہ السلام اللہ کے بیٹے ہیں۔
+- **عرب کے کچھ یہودی** کہتے تھے کہ حضرت عزیر علیہ السلام اللہ کے بیٹے ہیں۔
+- **مکہ کے بت پرست** کہتے تھے کہ فرشتے اللہ کی بیٹیاں ہیں!
 
-1. Background of Revelation & Universal Critique of Polytheistic Claims:
-Opening the 14th Ruku of Surah Al-Baqarah, the divine discourse directly challenges the three prevailing polytheistic blasphemies regarding divine offspring:
-- The Christians asserted: "Jesus is the Son of God" (the doctrine of divine filiation).
-- Certain Jewish factions in Arabia asserted: "Uzair (Ezra) is the son of God" (Surah At-Tawbah 9:30).
-- The pagan Arabs claimed: "The angels are the daughters of Allah."
-The Almighty dissolves all three erroneous doctrines in a single transcendent exclamation: "Subhanahu" (Exalted is He far above such deficiencies!).
+اللہ تعالیٰ نے ان تینوں غلط باتوں کو صرف ایک لفظ **"سُبْحَانَهُ"** (پاک ہے وہ!) سے رد فرما دیا!
+ذرا سوچیے! آخر انسان کو بیٹے یا اولاد کی ضرورت کیوں پڑتی ہے؟ اس کی صرف **تین وجوہات** ہوتی ہیں:
+۱. **مرنے کا ڈر:** انسان بوڑھا ہو کر مر جاتا ہے، وہ چاہتا ہے کہ میرے بعد میرا نام اور کام چلانے والا کوئی بیٹا ہو۔ مگر اللہ تو **الحی القیوم** ہے، اسے کبھی موت ہی نہیں آتی!
+۲. **بڑھاپے اور کمزوری کا سہارا:** انسان بیمار یا کمزور ہو جائے تو اولاد اس کی خدمت کرتی ہے۔ مگر اللہ تو **سب سے طاقتور** ہے، اسے کسی کی مدد کی کوئی ضرورت نہیں!
+۳. **خاندان اور شریکِ حیات:** اولاد کے لیے ماں باپ کا جوڑا ضروری ہے۔ مگر اللہ یکتا ہے، نہ اس کی کوئی بیوی ہے اور نہ کوئی اس کے برابر!
 
-2. The Theological Depth of "Subhanahu":
-Rooted in 'Sabh' (transcendence, swim away from flaws), 'Subhan' denotes that Allah is completely free from every physical limitation, temporal dependency, and defect inherent to created beings.
-Biological reproduction among creatures is necessitated by three distinct human limitations:
-1. Mortality: Mortal beings reproduce so that their lineage, heritage, and names persist after death. Allah is Al-Hayy (The Ever-Living) and Al-Baqi (The Eternal), untouched by non-existence or mortality.
-2. Frailty & Need: Elderly humans depend upon offspring for physical assistance, defense, and emotional succor. Allah is Al-Ghani (The Self-Sufficient) and Al-Qawiyy (The All-Powerful), needing neither defender nor assistant.
-3. Sexual & Physical Coupling: Procreation necessitates a peer of the opposite gender. Allah is transcendent beyond biology; He has no consort, nor is there anything comparable to Him ("Lam yakun lahu kufuwan ahad").
+### سوال:
+**انسان کو اولاد کی ضرورت کن وجوہات سے ہوتی ہے، اور اللہ ان سے پاک کیوں ہے؟**
+**جواب:** انسان کو مرنے کے بعد نام باقی رکھنے، بڑھاپے میں سہارا پانے اور فطری جوڑے کے لیے اولاد کی ضرورت ہوتی ہے؛ جبکہ اللہ ہمیشہ زندہ ہے، سب سے بے نیاز و طاقتور ہے اور اس کا کوئی شریک نہیں!
 
-3. Rational Argument: Creator-Creation vs. Father-Child:
-"Rather, to Him belongs whatever is in the heavens and the earth":
-A biological child shares the same species, nature, and essence as the parent. In contrast, the relationship between Allah and the universe is strictly that of Sovereign Creator (Khaliq) to created entity (Makhluq), and Absolute Master (Malik) to servant (Mamluk).
-No created servant can share the transcendent essence of the Uncreated Lord. Jesus, Ezra, and the angels are all created servants residing within His cosmic domain; to designate any created being as "divine offspring" is an ontological impossibility.
+---
 
-4. Deconstructing "Kullun Lahu Qanitoon":
-'Qunut' signifies devout humility, involuntary submission, and sustained reverence.
-All entities in the cosmos submit to Allah on two levels:
-- Ontological (Takweeni): Every atom, celestial orbit, biological organ, and physical law moves strictly according to the divine decree. No creature can step outside the perimeter of His cosmic will.
-- Volitional (Tashri'i): Pious believers and angels bow before Him in conscious adoration and moral obedience.
-Since every entity in existence is an utterly dependent, submissive servant, attributing children to the Sovereign King is the peak of ignorance.`
+## بادشاہ اور کائنات کی ایک آسان مثال!
+ذرا تصور کیجیے ایک بہت بڑا اور عظیم بادشاہ ہو، جس کے پاس لاکھوں نوکر اور سپاہی ہوں—سب اس کے حکم پر کھڑے ہوں۔ اگر کوئی نادان شخص آ کر کسی مزدور یا سپاہی کے بارے میں کہے کہ "یہ بادشاہ کا بیٹا ہے!" تو سب ہنسیں گے کہ بھائی، مالک اور مملوک کا رشتہ الگ ہے اور باپ بیٹے کا رشتہ الگ!
+اللہ فرماتا ہے:
+**"بَل لَّهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ كُلٌّ لَّهُ قَانِتُونَ"**
+یعنی آسمانوں اور زمین کی ہر ایک چیز—سورج، چاند، ستارے، فرشتے، انسان، حضرت عیسیٰ اور حضرت عزیر—سب اللہ کے بنائے ہوئے بندے اور اس کی ملکیت ہیں!
+اور **"قَانِتُونَ"** کا مطلب ہے کہ ہر چیز دو طرح سے اللہ کے آگے جھکی ہوئی ہے:
+- **قدرتی نظام میں:** سورج وقت پر نکلتا ہے، دریا بہتے ہیں، دل دھڑکتا ہے—کوئی چیز اللہ کے قانون سے بغاوت نہیں کر سکتی!
+- **عبادت اور حکم میں:** فرشتے اور نیک بندے اپنی خوشی سے اللہ کے سامنے عاجزی سے سجدہ کرتے ہیں!
+
+### سوال:
+**آیت میں "كُلٌّ لَّهُ قَانِتُونَ" (سب اسی کے فرمانبردار ہیں) کے کیا معنی ہیں؟**
+**جواب:** یہ کہ آسمانوں اور زمین کی ہر مخلوق—چاہے بے جان چیزیں ہوں یا فرشتے اور انسان—سب اللہ کے پیدا کردہ نظام اور اس کے حکم کے آگے عاجزی سے سرنگوں ہیں!
+
+---
+
+[سوال: پرانے زمانے کے تین گروہ اللہ کے لیے اولاد کے بارے میں کیا غلط عقیدہ رکھتے تھے؟ | جواب: عیسائی حضرت عیسیٰ کو، بعض یہودی حضرت عزیر کو اللہ کا بیٹا کہتے تھے، اور مشرکینِ عرب فرشتوں کو اللہ کی بیٹیاں قرار دیتے تھے!]
+[سوال: لفظ "سُبْحَانَهُ" بولنے کا اصل مطلب کیا ہوتا ہے؟ | جواب: اس کا مطلب ہے کہ اللہ تعالیٰ ہر عیب، کمزوری، جسمانی ضرورت اور اولاد یا شریک ہونے سے بالکل پاک اور بلند و بالا ہے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۶ ہمیں خالص توحید کا سبق دیتی ہے! ہمارا رب بالکل یکتا، سب سے طاقتور اور ہر کمزوری سے پاک ہے؛ وہ کسی کا محتاج نہیں بلکہ پوری کائنات ہر لمحہ اس کی محتاج ہے۔ اس لیے جب بھی عبادت کرو تو صرف اور صرف ایک اللہ کو پکارو اور کثرت سے "سُبْحَانَ اللَّهِ" کہا کرو!
+
+### اپنے آپ سے پوچھیے:
+**کیا میں اللہ کی عظمت اور پاکیزگی کو دل سے محسوس کر کے ہر مشکل میں صرف اسی ایک اللہ سے مدد مانگتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 116
+
+### وَقَالُوا اتَّخَذَ اللَّهُ وَلَدًا ۗ سُبْحَانَهُ ۖ بَل لَّهُ مَا فِي السَّمَاوَاتِ وَالْأَرْضِ ۖ كُلٌّ لَّهُ قَانِتُونَ
+
+**Meaning:**
+**“And they say, 'Allah has taken a child!' Glory be to Him (He is far above that)! Rather, everything in the heavens and the earth belongs to Him alone, and every single thing bows obediently to Him!”**
+
+---
+
+## One Word That Shatters Three False Ideas!
+Welcome to Ruku 14! It begins by correcting one of the biggest misunderstandings about Allah in human history.
+In olden times, three different groups claimed Allah had children:
+- **Christians** claimed Prophet Isa (Jesus) was the "Son of God."
+- **Certain Jewish groups in Arabia** claimed Prophet Uzair (Ezra) was the "son of God."
+- **Idol-worshippers of Makkah** claimed the angels were "daughters of Allah."
+
+Allah wipes out all three false claims with one powerful word: **"Subhanahu!"** (*"Exalted and completely pure is He above any flaw!"*)
+Think about it honestly—why do human beings want children? There are only **three reasons**:
+1. **Because humans grow old and die:** Parents want someone to carry on their family name after they pass away. But **Allah never dies**—He is Forever Alive!
+2. **Because humans get weak:** Elderly parents need children to help and protect them. But **Allah never gets tired or weak**—He is All-Powerful!
+3. **Because humans need a partner:** You need a husband and wife to have a child. But **Allah is One and Unique**—He has no partner and nothing is equal to Him!
+
+### Question:
+**Why do humans need children, and why does none of that apply to Allah?**
+**Answer:** Humans need children to continue their family after death, get help in old age, and through a spouse—whereas Allah is Immortal, All-Powerful, Self-Sufficient, and completely Unique!
+
+---
+
+## The King and His Kingdom
+Imagine a mighty king who owns an entire country—millions of citizens, palaces, and soldiers who obey every single command. Would it make any sense to point at one of the king's loyal workers and say, "Look, he must be the king's biological child"? Of course not! Owning a kingdom is totally different from being a parent!
+That is why Allah says:
+**"Rather, everything in the heavens and the earth belongs to Him—and every single thing bows obediently to Him!"**
+Every star, ocean, mountain, angel, and prophet—including Isa and Uzair—is Allah's created servant!
+And **"Qanitoon"** means every single creation submits to Allah in two ways:
+- **By nature:** The sun rises on time, trees grow, and hearts beat—nothing in space can disobey Allah's laws!
+- **By choice:** Angels and good believers happily bow and obey Allah out of love!
+
+### Question:
+**What does "Kullun lahu qanitoon" (all bow obediently to Him) teach us about the universe?**
+**Answer:** It teaches us that everything in the heavens and earth—from galaxies and oceans to angels and prophets—is created by Allah and submits completely to His power!
+
+---
+
+[QUESTION: Which three false claims about Allah having children is Ayah 116 answering? | ANSWER: Claims that Prophet Isa is God's son, Uzair is God's son, or that angels are God's daughters!]
+[QUESTION: What do we really mean when we say "SubhanAllah" (Glory be to Allah)? | ANSWER: We declare that Allah is 100% pure and free from every weakness, human need, flaw, partner, or child!]
+
+---
+
+# Small Lesson
+Ayah 116 fills our hearts with pure awe for Allah! Nothing in the universe is equal to Him—everything belongs to Him and depends on Him every second. Love saying **"SubhanAllah"** from your heart, and never ask anyone except Allah for ultimate help!
+
+### Ask Yourself:
+**When I look at the sky and earth, do I remember that everything belongs to Allah alone and say "SubhanAllah" with wonder?**`
   },
   117: {
     arabic: 'بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ ۖ وَإِذَا قَضَىٰ أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُن فَيَكُونُ',
@@ -1404,41 +1456,104 @@ Since every entity in existence is an utterly dependent, submissive servant, att
       { arabic: 'كُن', transliteration: 'Kun', translationEn: '"Be!"', translationUr: '"ہو جا!"' },
       { arabic: 'فَيَكُونُ', transliteration: 'fayakoon', translationEn: 'and it is / and it becomes', translationUr: 'پس وہ ہو جاتا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۷ — 'بدیع' کا معجزانہ اعجاز، تخلیق بغیر مادے کے، اور 'کن فیکون' کی الٰہی شان
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۷
 
-۱. لفظ 'بَدِيع' کا لغوی اور کلامی مفہوم:
-عربی لغت میں 'ابداع' کے معنی کسی ایسی چیز کو ایجاد کرنے کے ہیں جس کی کوئی سابقہ مثال، نمونہ یا مادہ پہلے سے موجود نہ ہو۔
-مفتی محمد شفیعؒ فرماتے ہیں: دنیا کا کوئی بھی بڑے سے بڑا کاریگر، سائنسدان یا موجد درحقیقت 'خالق' یا 'بدیع' نہیں ہو سکتا۔ انسان جو کچھ بناتا ہے وہ اللہ تعالیٰ کے پیدا کردہ قدرتی مادوں کو جوڑ کر یا شکل بدل کر بناتا ہے (مثلاً مٹی سے برتن، لکڑی سے میز، لوہے اور تانبے سے مشینری)۔ اگر انسان کو مادہ نہ ملے تو وہ رائی کا ایک دانہ بھی عدم سے وجود میں نہیں لا سکتا۔
-اس کے برعکس اللہ تعالیٰ 'بدیع السماوات والارض' ہے؛ اس نے آسمانوں، زمین، کہکشاؤں اور پوری کائنات کو کسی پہلے سے موجود مادے کے بغیر، محض اپنے ارادے سے عدمِ محض سے وجود بخشا۔
+### بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ ۖ وَإِذَا قَضَىٰ أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُن فَيَكُونُ
 
-۲. نصاریٰ کے شبہے کا دندان شکن جواب:
-عیسائیوں کے ذہن میں یہ مغالطہ تھا کہ چونکہ حضرت عیسیٰ علیہ السلام بغیر باپ کے پیدا ہوئے، اس لیے وہ عام انسان نہیں ہو سکتے بلکہ خدا کے بیٹے ہیں۔
-اللہ تعالیٰ نے اس آیت میں ان کے اس فکری جھوٹ کی جڑ کاٹ دی کہ:
-"جس اللہ نے آسمانوں اور زمین جیسی عظیم الشان کائنات کو بغیر کسی ماں، باپ اور بغیر کسی سابقہ مادے کے پیدا فرما دیا، کیا اس کی قدرت میں یہ بات ناممکن تھی کہ وہ ایک انسان (حضرت عیسیٰ علیہ السلام) کو بغیر باپ کے پیدا کر دے؟"
-سورۃ آل عمران (آیت ۵۹) میں اسی حقیقت کو مزید کھول کر فرمایا: "إِنَّ مَثَلَ عِيسَىٰ عِندَ اللَّهِ كَمَثَلِ آدَمَ خَلَقَهُ مِن تُرَابٍ ثُمَّ قَالَ لَهُ كُن فَيَكُونُ" (اللہ کے نزدیک عیسیٰ کی مثال آدم کی طرح ہے جسے مٹی سے بنایا اور فرمایا ہو جا، پس وہ ہو گیا)۔
+**ترجمہ:**
+**“وہ آسمانوں اور زمین کو بغیر کسی سابقہ نمونے کے عدم سے پیدا کرنے والا ہے؛ اور جب وہ کسی کام کا فیصلہ فرما لیتا ہے تو اسے بس اتنا کہتا ہے کہ 'ہو جا!' پس وہ فوراً ہو جاتا ہے۔”**
 
-۳. "إِذَا قَضَىٰ أَمْرًا" اور 'کُن فَيَكُون' کی حقیقت:
-جب اللہ تعالیٰ کسی چیز کی پیدائش یا کسی واقعے کے رونما ہونے کا فیصلہ فرماتا ہے تو اسے اس کے لیے کسی مادی اسباب، کارخانوں، مزدوروں، وقت کی تاخیر یا محنت و مشقت کی ذرہ برابر ضرورت نہیں ہوتی۔ اس کا ارادہ فرمانا اور کلمۂ امر 'کُن' (ہو جا) فرمانا ہی اس شے کو آنکھ جھپکنے سے پہلے وجود میں لے آتا ہے۔
-مفسرین کرام فرماتے ہیں کہ آیت کا مقصد یہ سمجھانا ہے کہ اللہ تعالیٰ کے ارادے اور اس کی مراد کے درمیان ذرہ برابر بھی رکاوٹ، تاخیر یا کمزوری حائل نہیں ہو سکتی۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 117 - Divine Primordial Originator ("Badee'") & The Majestic Creative Command "Kun Fayakoon"
+---
 
-1. The Lexical and Theological Reality of "Badee'":
-In the classical Arabic lexicon, 'Ibda'' signifies originating something ex nihilo—bringing into existence that which had no precedent, prior blueprint, or pre-existing material substance.
-Grand Mufti Muhammad Shafi clarifies: Human inventors, architects, and engineers are merely re-shapers and assemblers of pre-existing materials provided by the Creator. A carpenter crafts a table from timber; a mason builds walls from clay and cement; an engineer constructs circuits from silicon and copper. If deprived of pre-existing physical elements, humanity cannot summon a single speck of dust into existence out of absolute nothingness.
-Allah alone is 'Badee'us-samawati wal-ard': He brought the staggering expanse of the cosmos, spatial dimensions, and physical matter into reality purely through His divine sovereign will without any preceding prototype or foundational material.
+## "بدیع" — دنیا کے سب سے بڑے انجینئر اور اللہ میں فرق!
+پچھلی آیت میں ہم نے سیکھا کہ کائنات کی ہر چیز اللہ کی مخلوق ہے۔ اب آیت ۱۱۷ میں اللہ کی تخلیق کی وہ شان بتائی گئی ہے جو کسی اور میں ہو ہی نہیں سکتی!
+اللہ نے اپنا ایک پیارا نام بتایا: **"بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ"**۔
+**"بدیع"** کا مطلب ہے: **بغیر کسی پرانے نمونے، بغیر کسی ماڈل اور بغیر کسی کچے مال کے، بالکل نئی چیز عدم سے بنا دینے والا!**
 
-2. Refutation of Christian Christology:
-Christian theologians fell into heresy by asserting that because Prophet Isa (Jesus) was born miraculously without an earthly human father, he must be the literal "Son of God."
-The Qur'an thoroughly undermines this premise:
-If the Almighty created the astronomical heavens, stellar bodies, and the entire terrestrial globe without father, mother, or prior material, how could bringing a human infant into being without a biological father present any difficulty?
-Surah Ali 'Imran (3:59) re-emphasizes this exact axiom: "Indeed, the example of Jesus to Allah is like that of Adam. He created him from dust; then He said to him, 'Be,' and he was." Adam had neither father nor mother, demonstrating that miraculous birth is a proof of divine omnipotence, never divine filiation.
+ذرا ایک مثال سے سمجھیے:
+دنیا کا سب سے بڑا بڑھئی بھی اگر خوبصورت میز بنائے، تو اسے پہلے اللہ کی بنائی ہوئی **لکڑی** چاہیے!
+دنیا کا سب سے بڑا سائنسدان بھی اگر تیز ترین کمپیوٹر یا روبوٹ بنائے، تو اسے اللہ کے بنائے ہوئے **لوہے، شیشے اور ریت** کی ضرورت پڑتی ہے! اگر انسان سے تمام مٹی، پانی، ہوا اور مادے لے لیے جائیں تو پوری دنیا کے سائنسدان مل کر ایک **مچھر کا پر** یا مٹی کا ایک ذرہ بھی نہیں بنا سکتے!
+مگر اللہ تعالیٰ نے اتنے بڑے آسمان، اربوں ستارے اور خوبصورت زمین—سب کچھ **بالکل صفر (عدم) سے، بغیر کسی پرانے مادے کے** پیدا فرما دیا!
 
-3. Anatomy of "Kun Fayakoon" (The Cosmic Imperative):
-"When He decrees an affair, He only says to it, 'Be,' and it is":
-Human production requires laborious exertion, specialized tools, energy consumption, and temporal progression. In contrast, the divine act of creation is completely unencumbered by temporal lag, physical mechanics, or resistance.
-When the Almighty determines the creation of an entity or historical event, He simply wills it with the cosmic imperative 'Kun' (Be), and the reality instantly materializes into being. Exegetes note that this phrase expresses the absolute, flawless immediacy of divine will.`
+### سوال:
+**اللہ کے نام "الْبَدِيع" (Badee') اور انسانی ایجادات میں کیا بنیادی فرق ہے؟**
+**جواب:** انسان صرف اللہ کی بنائی ہوئی چیزوں (لکڑی، لوہا، مٹی) کو جوڑ کر شکلیں بدلتا ہے؛ جبکہ اللہ "بدیع" ہے جس نے پوری کائنات بغیر کسی پہلے سے موجود مادے یا نمونے کے عدم سے پیدا فرمائی!
+
+---
+
+## حضرت عیسیٰ علیہ السلام کی پیدائش کا سیدھا جواب!
+اب دیکھیں کہ آیت ۱۱۶ سے اس آیت کا کیسا پیارا جوڑ ہے!
+عیسائی کہتے تھے: *"حضرت عیسیٰ علیہ السلام بغیر باپ کے پیدا ہوئے، اس لیے وہ خدا کے بیٹے ہیں!"* (نعوذ باللہ)
+اللہ نے فرمایا: ذرا سوچو تو سہی!
+جس **بدیع** اللہ نے اتنے عظیم آسمانوں اور زمین کو بغیر کسی ماں، باپ اور بغیر کسی سابقہ مادے کے صرف حکم دے کر بنا دیا، کیا اس کے لیے ایک انسان (حضرت عیسیٰ علیہ السلام) کو بغیر باپ کے پیدا کر دینا کوئی مشکل کام ہے؟
+اور قرآن میں دوسری جگہ فرمایا کہ **حضرت آدم علیہ السلام** تو نہ باپ سے پیدا ہوئے اور نہ ماں سے—بلکہ مٹی سے بنے! جب باپ نہ ہونے سے آدم خدا کے بیٹے نہیں بنے، تو عیسیٰ بھی اللہ کے پیارے بندے اور نبی ہیں، بیٹے نہیں!
+
+---
+
+## "کُن فَيَكُون" — بغیر کارخانے، بغیر تھکن کے!
+انسان کو ایک گھر بنانا ہو تو مہینوں لگتے ہیں: اینٹیں لاؤ، مزدور بلاؤ، محنت کرو، پسینہ بہاؤ، اور پھر بھی کوئی کمی رہ جاتی ہے۔
+مگر اللہ کی شان دیکھیے:
+**"وَإِذَا قَضَىٰ أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُن فَيَكُونُ"**
+جب اللہ کسی کام کا فیصلہ فرما لیتا ہے تو نہ اسے کسی کارخانے کی ضرورت ہے، نہ اوزار کی اور نہ لمبے انتظار کی—وہ بس فرماتا ہے **"کُن" (ہو جا!)** اور وہ کام پلک جھپکتے ہی ہو جاتا ہے!
+
+[سوال: عیسائیوں کے اس شبہے کا کہ حضرت عیسیٰ بغیر باپ کے پیدا ہوئے، اس آیت سے کیا جواب ملتا ہے؟ | جواب: جس اللہ نے پوری کائنات کو بغیر کسی ماں باپ اور بغیر کسی مادے کے صفر سے پیدا کر دیا، اس کے لیے حضرت عیسیٰ کو بغیر باپ کے پیدا کرنا ذرا بھی مشکل نہیں!]
+[سوال: "کُن فَيَكُون" ہمیں اللہ کی طاقت کے بارے میں کیا سکھاتا ہے؟ | جواب: یہ کہ اللہ کو کسی چیز کے پیدا کرنے میں نہ اوزار کی ضرورت ہے، نہ وقت کی مجبوری، اور نہ کوئی رکاوٹ اس کے ارادے کو روک سکتی ہے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۷ ہمارے دل میں بے پناہ امید اور توکل پیدا کرتی ہے! جب تمہاری زندگی میں کوئی مشکل بہت بڑی لگے اور ہر دروازہ بند نظر آئے، تو کبھی مایوس مت ہونا—کیونکہ تمہارا رب **"بدیع"** اور **"کن فیکون"** کا مالک ہے! وہ ایک لمحے میں ناممکن کو ممکن بنا سکتا ہے!
+
+### اپنے آپ سے پوچھیے:
+**جب کوئی کام مجھے بہت مشکل یا ناممکن لگتا ہے، تو کیا میں فوراً "کن فیکون" کے مالک اللہ سے دعا مانگ کر اس پر بھروسہ کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 117
+
+### بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ ۖ وَإِذَا قَضَىٰ أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُن فَيَكُونُ
+
+**Meaning:**
+**“He is the Originator of the heavens and the earth (who created them out of nothing)! Whenever He decides on a matter, He simply says to it, 'Be!'—and it is!”**
+
+---
+
+## "Al-Badee'" — Creating Something Out of Zero!
+Think about the smartest inventors in the world!
+- If a skilled carpenter builds a gorgeous table, he needs **wood** that already exists.
+- If top scientists build a fast smartphone, they need **metal, glass, and silicon** from the earth.
+Take away all wood, metal, water, and dust, and all the scientists in the world put together could not create even **one tiny mosquito wing** out of nothing!
+
+Now look at Allah's majestic name in Ayah 117: **"Badee'us-samawati wal-ard!"**
+**Al-Badee'** means the **Original Creator who designs and makes something from absolute zero—with NO old materials, NO blueprints, and NO helpers!** Out of total nothingness, Allah brought forth towering skies, spinning galaxies, deep oceans, and Earth itself!
+
+### Question:
+**What is the biggest difference between human inventions and Allah being "Al-Badee'"?**
+**Answer:** Humans only reshape materials Allah already placed on earth, while Allah created the entire universe from complete nothingness without any prior material or model!
+
+---
+
+## Answering the Question About Prophet Isa (Jesus)
+Look how wonderfully Ayah 117 connects back to Ayah 116!
+Some people thought: *"Wait—since Prophet Isa (Jesus) was born miraculously without an earthly father, doesn't that make him God's son?"*
+Ayah 117 answers with crystal logic:
+If Allah is **Al-Badee'**—meaning He created the giant heavens and earth with NO father, NO mother, and NO raw materials—then creating one human baby without a father is effortless for Him! Even Prophet Adam was created from dust with neither a father nor a mother! Miracles prove Allah's limitless power, not that a prophet is Allah's child.
+
+---
+
+## "Kun Fayakoon!" — No Factory, No Delay!
+When people build a house, it takes months of planning, bricks, heavy cranes, tired workers, and sweat.
+When Allah decides something should happen:
+**"He simply says to it, 'Be!'—and it is!"**
+No tools needed, no waiting in line, no getting tired, and zero obstacles can ever slow down Allah's command!
+
+[QUESTION: How does Ayah 117 answer those who got confused by Prophet Isa being born without a father? | ANSWER: The Almighty who created the entire universe from zero with no parents or materials can easily create Prophet Isa without a father—just as He created Prophet Adam from dust with no parents at all!]
+[QUESTION: What does "Kun Fayakoon" ("Be, and it is") teach us about Allah's power? | ANSWER: Allah needs no tools, assistants, or effort—when He decrees anything, His mere command brings it into reality instantly!]
+
+---
+
+# Small Lesson
+Ayah 117 is the cure for hopelessness! Whenever a problem feels huge, scary, or impossible, remember who your Lord is: **He is Al-Badee'**, the Master of **"Kun Fayakoon"**! Raise your hands to Him—He can open doors you never dreamed existed!
+
+### Ask Yourself:
+**When I face a super tough problem or test, do I panic—or do I trust Allah, the Creator of "Be, and it is," and make sincere dua?**`
   },
   118: {
     arabic: 'وَقَالَ الَّذِينَ لَا يَعْلَمُونَ لَوْلَا يُكَلِّمُنَا اللَّهُ أَوْ تَأْتِينَا آيَةٌ ۗ كَذَٰلِكَ قَالَ الَّذِينَ مِن قَبْلِهِم مِّثْلَ قَوْلِهِمْ ۘ تَشَابَهَتْ قُلُوبُهُمْ ۗ قَدْ بَيَّنَّا الْآيَاتِ لِقَوْمٍ يُوقِنُونَ',
@@ -1468,58 +1583,112 @@ When the Almighty determines the creation of an entity or historical event, He s
       { arabic: 'لِقَوْمٍ', transliteration: 'li-qawmin', translationEn: 'for a people', translationUr: 'ایسی قوم کے لیے جو' },
       { arabic: 'يُوقِنُونَ', transliteration: 'yooqinoon', translationEn: 'who are certain [in faith]', translationUr: 'یقین و بصیرت رکھنے والے ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۸ — منکرین کے بے جا مطالبات، تاریخ کی تکرار اور نشانیاں دیکھنے کی اہلیت
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۸
 
-۱. شانِ نزول اور جاہلانہ مطالبات:
-تفسیر ابن جریر اور معارف القرآن میں منقول ہے کہ رافع بن حرملہ (ایک یہودی سردار) اور مشرکینِ مکہ نے رسول اللہ ﷺ کے سامنے سرکشی سے کہا:
-"اگر آپ سچے رسول ہیں تو اللہ تعالیٰ خود ہم سے آمنے سامنے بات کیوں نہیں کرتا کہ محمد میرا سچا رسول ہے، یا ہمارے مطالبے کے مطابق آسمان سے ہمارے نام کوئی تحریری پروانہ اور معجزہ کیوں نہیں اتر آتا؟"
-قرآن مجید نے ان معاندانہ فرمائشوں کو "الَّذِينَ لَا يَعْلَمُونَ" (بے علم نادان لوگ) کا کلام قرار دیا۔
+### وَقَالَ الَّذِينَ لَا يَعْلَمُونَ لَوْلَا يُكَلِّمُنَا اللَّهُ أَوْ تَأْتِينَا آيَةٌ ۗ كَذَٰلِكَ قَالَ الَّذِينَ مِن قَبْلِهِم مِّثْلَ قَوْلِهِمْ ۘ تَشَابَهَتْ قُلُوبُهُمْ ۗ قَدْ بَيَّنَّا الْآيَاتِ لِقَوْمٍ يُوقِنُونَ
 
-۲. نبوت کے نظام کی الٰہی حکمت:
-اللہ تعالیٰ نے انسان کی آزمائش کے لیے نبوت کا مقدس سلسلہ قائم فرمایا ہے جس میں وہ اپنے برگزیدہ اور معصوم بندوں کو وحی کے لیے چنتا ہے، پھر عام انسانوں کی آزمائش اس میں ہے کہ وہ دلائل اور نبی کے اخلاق و معجزات دیکھ کر بن دیکھے (بالغیب) ایمان لائیں۔
-اگر اللہ تعالیٰ ہر ہر مغرور اور سرکش انسان سے خود براہِ راست کلام کرنے لگے یا ہر ایک کی فرمائش پر حسی پردے اٹھا دیے جائیں تو پھر ایمان بالغیب کی فضیلت ختم ہو جائے گی اور دنیا جائے امتحان رہنے کے بجائے قیامت کی طرح مشاہدے کا دن بن جائے گی جہاں توبہ کا دروازہ بند ہو جاتا ہے۔
+**ترجمہ:**
+**“اور جو لوگ علم نہیں رکھتے (ان پڑھ مشرک و نادان)، وہ کہتے ہیں کہ اللہ ہم سے خود بات کیوں نہیں کرتا یا ہمارے پاس کوئی (من چاہی) نشانی کیوں نہیں آتی؟ بالکل ایسی ہی بات ان سے پہلے کے لوگوں نے بھی کہی تھی؛ ان سب کے دل ایک جیسے ہو گئے ہیں۔ یقین کرنے والوں کے لیے تو ہم نے نشانیاں خوب کھول کر بیان کر دی ہیں!”**
 
-۳. "تَشَابَهَتْ قُلُوبُهُمْ" — سرکشی کی نفسیاتی یکسانیت:
-فرمایا کہ آج کے یہ کفار کوئی نئی بات نہیں کہہ رہے؛ پچھلی امتوں کے سرکشوں نے بھی اپنے اپنے وقت کے پیغمبروں سے یہی گستاخانہ فرمائشیں کی تھیں:
-- حضرت موسیٰ علیہ السلام کی قوم نے کہا تھا: "لَن نُّؤْمِنَ لَكَ حَتَّىٰ نَرَى اللَّهَ جَهْرَةً" (ہم اس وقت تک تم پر ایمان نہیں لائیں گے جب تک اللہ کو اپنی آنکھوں سے کھلم کھلا نہ دیکھ لیں)۔
-- قومِ ثمود نے پہاڑ کی چٹان سے مخصوص اونٹنی نکالنے کا مطالبہ کیا، مگر دیکھ کر بھی کفر پر قائم رہے۔
-- فرعون اور اس کے درباریوں نے بھی موسیٰ علیہ السلام کے کھلے معجزات دیکھ کر ہٹ دھرمی دکھائی۔
-قرآن نے ایک بلیغ جملے میں ان تمام منکرین کی نفسیات بیان کر دی: "تَشَابَهَتْ قُلُوبُهُمْ" یعنی تکبر، عناد، حسد اور نفس پرستی میں ان سب کے دل ایک دوسرے کے مشابہ ہو چکے ہیں۔ زمانے اور نام بدلتے ہیں مگر باطل کی سرکشی کا مزاج ایک ہی رہتا ہے۔
+---
 
-۴. "قَدْ بَيَّنَّا الْآيَاتِ لِقَوْمٍ يُوقِنُونَ" کی ہدایت:
-فرمایا کہ ہم نے حق کے متلاشیوں کے لیے بے شمار نشانیاں اور دلائل بالکل واضح فرما دیے ہیں:
-- قرآن مجید کا بے مثل اعجاز، اس کی فصاحت، اس کی غیبی خبریں اور اس کے حکمت بھرے احکام۔
-- رسول اللہ ﷺ کا بے داغ کردار، آپ کا صادق و امین ہونا، اور آپ کے ہاتھوں رونما ہونے والے معجزات (جیسے شق القمر وغیرہ)۔
-- کائنات کے چپے چپے میں پھیلی ہوئی وحدانیت کی نشانیاں۔
-مگر یہ نشانیاں صرف ان لوگوں کو فائدہ دیتی ہیں جو ہٹ دھرمی چھوڑ کر سچے دل سے یقین اور حق کی طلب رکھتے ہیں؛ جس کے دل پر تعصب اور انا کا تالا لگا ہو، اس کے سامنے مردے بھی زندہ ہو جائیں تب بھی وہ ایمان نہیں لائے گا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 118 - Skeptical Demands, Historical Cycles of Arrogance, & Criteria for Recognizing Divine Signs
+## ایک انوکھا بہانہ: "اللہ خود ہم سے بات کرے!"
+مکہ کے کچھ سردار اور مدینہ کا ایک شخص رافع بن حرملہ نبی کریم ﷺ کے پاس آ کر بڑی اکڑ سے کہنے لگے:
+*"اگر آپ واقعی اللہ کے سچے رسول ہیں، تو پھر اللہ خود آسمان سے ہم سب سے آمنے سامنے بات کیوں نہیں کرتا کہ ہاں محمد میرا رسول ہے؟ یا ہماری فرمائش کے مطابق کوئی انوکھا معجزہ کیوں نہیں اتار دیتا؟"*
 
-1. Occasion of Revelation & Arrogant Ultimatums:
-Recorded in Tafsir Ibn Jarir and illuminated in Ma'ariful Qur'an: Leaders among the pagan Quraysh and Jewish tribal chiefs (such as Rafi' ibn Huraymilah) approached the Prophet ﷺ with insolent ultimatums:
-"If you are indeed a genuine Messenger of God, why does Allah not address each of us directly to verify your mission? Why does He not descend from the heavens with a personalized written parchment commanding us to follow you?"
-The Qur'an characterizes those proposing these demands as "Allatheena la ya'lamoon" (those devoid of true knowledge and spiritual intellect).
+ذرا ایک اسکول کے امتحان کی مثال سے اس بات کی نادانی دیکھیے!
+فرض کریں امتحان کے ہال میں ایک شرارتی بچہ کھڑا ہو کر کہے:
+**"میں تب تک پرچہ حل نہیں کروں گا جب تک خود پرنسپل صاحب میرے سر پر کھڑے ہو کر جواب نہ بتا دیں!"**
+تو ٹیچر مسکرا کر کیا کہیں گے؟ یہی کہ **"بھائی! امتحان کا اصول ہی یہ ہے کہ کتاب پڑھ کر اور عقل استعمال کر کے خود جواب دو—اگر پرنسپل صاحب خود سامنے کھڑے ہو کر سب بتا دیں تو امتحان کا فائدہ ہی کیا رہا!"**
+بالکل یہی حال دنیا کا ہے! اللہ نے دنیا کو **امتحان گاہ** بنایا ہے جہاں انسان کی عظمت **"ایمان بالغیب"** (بن دیکھے، دلیل اور سچے نبی کی بات مان کر ایمان لانے) میں ہے۔ اگر اللہ ہر مغرور انسان سے خود سامنے آ کر بات کرنے لگے اور آسمان کے پردے کھل جائیں، تو پھر آزمائش ختم ہو جائے گی اور ہر کوئی مجبوری میں مانے گا!
 
-2. Divine Wisdom of the Prophetic Institution:
-The foundational architecture of earthly existence is designed as a moral test based on Iman bil-Ghayb (faith in the unseen).
-Allah elects refined, immaculate souls as His Messengers, equipping them with profound moral integrity, rational proofs, and undeniable miracles. The spiritual obligation of humanity is to exercise intellect and humility to accept the truth through these prophetic channels.
-If the Almighty were to converse directly with every arrogant cynic or shatter the veils of the unseen upon demand, the existential trial of faith would dissolve. The realm of testing would turn into the realm of sight (like the Day of Judgment), where repentance is no longer credited.
+### سوال:
+**اللہ تعالیٰ ہر انسان سے براہِ راست بات کرنے کے بجائے انبیاء اور کتابیں کیوں بھیجتا ہے؟**
+**جواب:** کیونکہ دنیا امتحان کی جگہ ہے جہاں اللہ کی نشانیوں اور سچے نبی کی تعلیم کو دیکھ کر "ایمان بالغیب" لانا مطلوب ہے؛ اگر ہر شخص سے براہِ راست کلام ہونے لگے تو امتحان اور آزمائش کی حکمت ختم ہو جائے گی!
 
-3. "Their Hearts Are Alike" (The Universal Psychology of Denial):
-The verse consoles the Prophet ﷺ by placing the contemporary rejection into historical perspective:
-- The Israelites insolently told Moses: "We will never believe in you until we see Allah openly with our own eyes" (Surah Al-Baqarah 2:55).
-- The people of Thamud demanded a pregnant she-camel emerge from a solid mountain boulder, yet when the sign materialized, they hamstrung her in rebellion.
-- Pharaoh and his courtiers witnessed nine monumental signs, yet dismissed them as sorcery.
-The Qur'an encapsulates this persistent malady in three words: "Tashabahat Quloobuhum" (Their hearts are identical). Across geographic landscapes and historical millennia, the anatomy of disbelief remains unchanged: arrogance, tribal narcissism, vested material interest, and spiritual blindness.
+---
 
-4. Signs Suffice for Seekers of Certainty:
-"We have certainly made clear the signs for a people who are certain":
-For sincere seekers of truth, compelling signs are already overwhelmingly present:
-- The literary and legislative miracle of the Noble Qur'an.
-- The pristine character, honesty, and verified miracles of the Prophet Muhammad ﷺ.
-- The marvelous order, cosmic equilibrium, and fine-tuning governing the universe.
-However, divine signs illuminate only receptive hearts yearning for certainty ('Yooqinoon'). For a mind enslaved to pride, no miracle in heaven or earth will ever suffice.`
+## "تَشَابَهَتْ قُلُوبُهُمْ" — صدیوں پرانا کاپی پیسٹ!
+اللہ نے پیارے نبی ﷺ کو تسلی دیتے ہوئے فرمایا کہ گھبرائیں مت، یہ کوئی نئی بات نہیں کر رہے!
+**"كَذَٰلِكَ قَالَ الَّذِينَ مِن قَبْلِهِم مِّثْلَ قَوْلِهِمْ ۘ تَشَابَهَتْ قُلُوبُهُمْ"**
+یعنی ان سے صدیوں پہلے والے سرکشوں نے بھی بالکل یہی کاپی پیسٹ الفاظ بولے تھے:
+- حضرت موسیٰ علیہ السلام کی قوم نے کہا تھا: *"جب تک ہم اللہ کو کھلی آنکھوں سے نہ دیکھ لیں، ہم نہیں مانیں گے!"*
+- قومِ ثمود نے کہا: *"اس سخت چٹان سے ہمارے سامنے اونٹنی نکالو!"* اور جب نکل آئی تو پھر بھی انکار کر کے اسے مار ڈالا!
+صدی بدل جاتی ہے، کپڑے اور زبان بدل جاتی ہے، مگر **تکبر اور ہٹ دھرمی میں ان کے دل بالکل ایک جیسے (ہوبہو) رہتے ہیں!**
+
+---
+
+## نشانیاں تو ہر طرف چمک رہی ہیں!
+اللہ فرماتا ہے: **"قَدْ بَيَّنَّا الْآيَاتِ لِقَوْمٍ يُوقِنُونَ"**
+یعنی جو شخص ضد چھوڑ کر سچے دل سے یقین چاہتا ہے، اس کے لیے نشانیاں چھپی ہوئی نہیں بلکہ دن کے سورج کی طرح روشن ہیں:
+- یہ لاجواب **قرآن مجید** جس جیسی ایک چھوٹی سورت بھی دنیا بنا کر نہیں دکھا سکی!
+- نبی کریم ﷺ کی ۴۰ سالہ **صادق و امین** زندگی اور بے شمار معجزات!
+- آسمان و زمین کا حیرت انگیز نظام!
+بس فرق دل کا ہے: سچ کا متلاشی ان نشانیوں سے ایمان پا لیتا ہے، اور ہٹ دھرم بندہ ہزار معجزے دیکھ کر بھی نئے بہانے تراشتا رہتا ہے!
+
+[سوال: "تَشَابَهَتْ قُلُوبُهُمْ" (ان کے دل آپس میں ملتے جلتے ہیں) کا کیا مطلب ہے؟ | جواب: یعنی زمانے اور قومیں بدلتی رہتی ہیں لیکن تکبر، ضد اور حق کو جھٹلانے کے بہانوں میں تمام سرکش لوگوں کی سوچ اور دل ایک جیسے ہوتے ہیں!]
+[سوال: اللہ کی نشانیاں کن لوگوں کو فائدہ دیتی ہیں؟ | جواب: ان لوگوں کو جو ضد اور تعصب چھوڑ کر سچے دل سے یقین اور حق کی تلاش رکھتے ہیں ("لقوم یوقنون")!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۸ ہمیں سکھاتی ہے کہ حق کو ماننے کے لیے صرف نئے نئے معجزوں کی شرطیں مت لگاؤ، بلکہ کھلے دل اور صاف آنکھوں سے اللہ کی موجودہ نشانیوں پر غور کرو! اور کبھی کسی کی ضد یا غلط اعتراض سن کر دل چھوٹا نہ کرو، کیونکہ سچائی ہمیشہ روشن رہتی ہے!
+
+### اپنے آپ سے پوچھیے:
+**کیا میں ضد اور بہانوں کی بجائے کھلے دل سے قرآن کی باتیں سمجھتا ہوں اور کائنات میں اللہ کی نشانیوں پر غور کرتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 118
+
+### وَقَالَ الَّذِينَ لَا يَعْلَمُونَ لَوْلَا يُكَلِّمُنَا اللَّهُ أَوْ تَأْتِينَا آيَةٌ ۗ كَذَٰلِكَ قَالَ الَّذِينَ مِن قَبْلِهِم مِّثْلَ قَوْلِهِمْ ۘ تَشَابَهَتْ قُلُوبُهُمْ ۗ قَدْ بَيَّنَّا الْآيَاتِ لِقَوْمٍ يُوقِنُونَ
+
+**Meaning:**
+**“Those who have no knowledge say, 'Why doesn't Allah speak to us directly, or send us a special sign (we ask for)?' Those before them said the exact same words! Their hearts look just alike! We have already made the signs super clear for people who want certainty!”**
+
+---
+
+## "Why Doesn't Allah Just Talk to Us Directly?"
+Some proud leaders in Makkah and a man named Rafi' in Madinah walked up to Prophet Muhammad and said arrogantly:
+*"If you're really a prophet, why doesn't Allah speak straight to us Himself and tell us 'Muhammad is My messenger'? Or drop the exact miracle we ask for right out of the sky?"*
+
+Think about a school exam!
+Imagine a stubborn student standing up during a math test and yelling:
+*"I refuse to solve a single question unless the Principal walks over to my desk and whispers all the answers!"*
+Everyone would laugh and say: *"The whole point of a test is for you to study the textbook and use your own brain! If the Principal whispered the answers, there wouldn't be a test!"*
+Life on earth is a test of **Iman bil-Ghayb**—believing in the Unseen through clear signs, wisdom, and honest prophets. If Allah spoke openly to every stubborn person and pulled back the curtain of the skies, the test of faith would be over!
+
+### Question:
+**Why does Allah guide people through Prophets and clear signs instead of speaking openly to every arrogant person?**
+**Answer:** Because earthly life is a test of sincere faith in the Unseen; if the Unseen were forced open upon demand, the whole test of choosing faith freely would end!
+
+---
+
+## "Their Hearts Look Just Alike!" — History on Repeat
+Allah gently comforted Prophet Muhammad: Don't be shocked by their rude excuse!
+**"Those before them said the exact same words! Their hearts look just alike!"**
+Stubborn people centuries earlier used the exact same copy-paste excuses:
+- Some of Bani Israel told Prophet Musa: *"We won't believe you until we see Allah right in front of our eyes!"*
+- The people of Thamud demanded a miracle camel out of solid rock—got it—and still killed her!
+Clothing, countries, and centuries change, yet proud, stubborn hearts keep repeating the exact same excuses!
+
+---
+
+## Bright Signs Are Already Everywhere!
+Allah reminds us: **"We have already made the signs super clear for people who want certainty!"**
+For anyone genuinely searching for the truth, signs shine brighter than the midday sun:
+- The **Noble Quran**, whose beauty and wisdom no human could ever imitate!
+- Prophet Muhammad's crystal-pure, truthful character!
+- The breathtaking design of every star, leaf, and beating heart!
+Miracles only help open hearts—for a closed, stubborn heart, even a thousand miracles won't be enough!
+
+[QUESTION: What does "Tashabahat quloobuhum" ("Their hearts look just alike") mean? | ANSWER: Even across different eras and countries, stubborn people who refuse the truth share the exact same attitude of pride and copy-paste excuses!]
+[QUESTION: Who truly benefits from Allah's signs? | ANSWER: Sincere seekers who want certainty ("qawmin yooqinoon"), rather than arrogant critics looking for excuses!]
+
+---
+
+# Small Lesson
+Ayah 118 teaches us not to make stubborn excuses when truth is already right in front of us! Keep your heart humble and curious—notice Allah's signs in the Quran, in nature, and in your own life, and let your faith grow stronger every day!
+
+### Ask Yourself:
+**Do I look at the Quran and the world around me with an open, thankful heart—or do I wait for excuses before doing the right thing?**`
   },
   119: {
     arabic: 'إِنَّا أَرْسَلْنَاكَ بِالْحَقِّ بَشِيرًا وَنَذِيرًا ۖ وَلَا تُسْأَلُ عَنْ أَصْحَابِ الْجَحِيمِ',
@@ -1536,26 +1705,89 @@ However, divine signs illuminate only receptive hearts yearning for certainty ('
       { arabic: 'أَصْحَابِ', transliteration: 'as-habi', translationEn: 'the companions / inmates of', translationUr: 'رہنے والوں اور ساتھیوں کے' },
       { arabic: 'الْجَحِيمِ', transliteration: 'al-jaheem', translationEn: 'the blazing Fire [Hell]', translationUr: 'دہکتی ہوئی دوزخ کے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۱۹ — رسالتِ محمدی ﷺ کا الٰہی مقصد، حضور ﷺ کے قلبِ اطہر کو تسلی، اور تبلیغ کا شرعی ضابطہ
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۱۹
 
-۱. حضور اکرم ﷺ کے قلبی حزن و ملال کا پس منظر اور الٰہی تسلی:
-رسولِ اکرم ﷺ کی ذاتِ بابرکات تمام جہانوں کے لیے سراپا رحمت تھی۔ جب کفارِ مکہ اور یہودِ مدینہ مسلسل معجزات اور دلائل دیکھنے کے باوجود ایمان نہ لاتے اور جہنم کی آگ کی طرف دوڑتے، تو آپ ﷺ کا قلبِ مبارک امت کے غم میں گھلتا اور آپ شدید رنجیدہ ہو جاتے۔ جیسا کہ سورۃ الکہف میں فرمایا: "فَلَعَلَّكَ بَاخِعٌ نَّفْسَكَ عَلَىٰ آثَارِهِمْ إِن لَّمْ يُؤْمِنُوا بِهَٰذَا الْحَدِيثِ أَسَفًا" (شاید آپ ان کے پیچھے غم کے مارے اپنی جان ہلاک کر ڈالیں گے اگر یہ اس بات پر ایمان نہ لائے)۔
-اللہ تعالیٰ نے اپنے حبیب ﷺ کو تسلی دیتے ہوئے فرمایا کہ آپ کا کام حق کو کھول کر بیان کرنا، نیکوکاروں کو جنت کی بشارت دینا اور نافرمانوں کو عذابِ الٰہی سے ڈرانا ہے۔ آپ نے اپنا فرضِ منصبی کمال اخلاص کے ساتھ پورا کر دیا ہے۔ اب جو شخص اپنی ہٹ دھرمی اور عناد کی وجہ سے جہنم کا ایندھن بنتا ہے، اس کے کفر و عذاب کا بوجھ آپ پر نہیں ہے اور نہ قیامت کے دن آپ سے ان کا کوئی مواخذہ ہوگا۔
+### إِنَّا أَرْسَلْنَاكَ بِالْحَقِّ بَشِيرًا وَنَذِيرًا ۖ وَلَا تُسْأَلُ عَنْ أَصْحَابِ الْجَحِيمِ
 
-۲. قراءت کا لطیف تفسیری نکتہ:
-اکثر متواتر قراءتوں میں "وَلَا تُسْأَلُ" صیغہ مجہول کے ساتھ ہے جس کا ترجمہ ہے: "آپ سے بازپرس نہیں کی جائے گی"۔
-اور بعض قراءتوں میں "وَلَا تَسْأَلْ" صیغہ نہی کے ساتھ ہے، جس کے معنی یہ ہیں: "آپ ان جہنمیوں کے ہولناک انجام اور دردناک عذاب کا حال نہ پوچھیے (کیونکہ وہ عذاب اتنا لرزہ خیز ہے کہ بیان سے باہر ہے)"۔ دونوں قراءتیں قرآن کے اعجازِ بلاغت کا شاہکار ہیں۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 119 - The Prophetic Mandate, Consolation to the Blessed Messenger, & Limits of Responsibility
+**ترجمہ:**
+**“بے شک ہم نے آپ کو سچائی (اور پختہ دین) کے ساتھ خوشخبری سنانے والا اور خبردار کرنے والا بنا کر بھیجا ہے؛ اور آپ سے دوزخ والوں کے بارے میں کوئی سوال (بازپرس) نہیں کیا جائے گا۔”**
 
-1. Prophetic Compassion and Divine Consolation:
-The Holy Prophet Muhammad ﷺ possessed unparalleled compassion for humanity. When the obstinate polytheists of Makkah and hypocrites of Madinah adamantly rejected the manifest truth and hurtled toward eternal perdition, his noble heart was consumed by profound grief. Surah Al-Kahf depicts this anguish: "Perhaps, [O Muhammad], you would kill yourself with grief over their footsteps, if they do not believe in this message."
-Here, the Almighty consoles His beloved Messenger: Your sacred commission is to articulate the Truth, deliver glad tidings of Paradise to the obedient, and warn transgressors of divine retribution. You have discharged your duty with transcendent fidelity. If willful rebels deliberately choose the abyss of Hellfire, no blame attaches to you, nor will you be held to account for their self-inflicted destruction on Judgment Day.
+---
 
-2. Eloquence of Qira'at (Modes of Recitation):
-In the primary canonical recitation (Qira'ah), "wa la tus'alu" is vocalized in the passive voice: "You shall not be questioned or held liable."
-In an alternative canonical reading, "wa la tas'al" functions as a prohibitive negative: "Do not even inquire about the horrifying agony of the inmates of Hell (for their punishment is too harrowing to contemplate)." Both readings enrich and expand the profound thematic depth of the verse.`
+## پیارے نبی ﷺ کا تڑپتا ہوا دل اور اللہ کی میٹھی تسلی!
+ذرا سوچیے! ہمارے پیارے نبی حضرت محمد ﷺ انسانوں سے کتنی محبت فرماتے تھے!
+جب آپ ﷺ دیکھتے کہ لوگ ضد میں آ کر سچائی کو ٹھکرا رہے ہیں اور سیدھے جہنم کی آگ کی طرف بھاگ رہے ہیں، تو آپ ﷺ کا نرم اور رحمدل سینہ غم سے بھر جاتا! آپ رات دن بے چین رہتے کہ کاش کسی طرح یہ لوگ بچ جائیں اور ایمان لے آئیں!
+نبی کریم ﷺ کی اس تڑپ کی مثال ایسی تھی جیسے ایک بہت ہی محبت کرنے والا انسان کھائی کے کنارے کھڑا ہو، اور دیکھے کہ کچھ لوگ آنکھوں پر پٹی باندھ کر آگ کی طرف بھاگ رہے ہیں—وہ ہاتھ پھیلا کر انہیں پکڑ پکڑ کر بچانے کی کوشش کرتا ہے، مگر کچھ لوگ زبردستی اس کا ہاتھ جھٹک کر آگ میں کود جائیں!
+
+تب اللہ تعالیٰ نے اپنے پیارے حبیب ﷺ کے دل کو اتنی پیاری تسلی دی:
+**"إِنَّا أَرْسَلْنَاكَ بِالْحَقِّ بَشِيرًا وَنَذِيرًا ۖ وَلَا تُسْأَلُ عَنْ أَصْحَابِ الْجَحِيمِ"**
+یعنی: **"اے میرے پیارے نبی! اتنا غم مت کیجیے! ہم نے آپ کے ذمے دو ہی کام لگائے ہیں اور آپ نے وہ دونوں کمال طریقے سے پورے کر دیے ہیں:"**
+۱. **بَشِيرًا (خوشخبری سنانے والا):** جو لوگ نیکی اور ایمان کی راہ پر چلیں، انہیں جنت اور اللہ کی رضا کی پیاری پیاری خوشخبریاں سنانا!
+۲. **نَذِيرًا (خبردار کرنے والا):** جو لوگ برائی کے راستے پر چلیں، انہیں پیار و حکمت سے آنے والے خطرے اور عذاب سے ڈرا کر ہوشیار کر دینا!
+
+### سوال:
+**اس آیت میں نبی کریم ﷺ کی کن دو عظیم ذمہ داریوں کا ذکر ہے، اور انہیں کس بات پر تسلی دی گئی؟**
+**جواب:** آپ ﷺ کی دو ذمہ داریاں نیک لوگوں کو جنت کی خوشخبری دینا ("بشیر") اور نافرمانوں کو عذاب سے خبردار کرنا ("نذیر") ہیں؛ اور تسلی یہ دی گئی کہ حق پہنچا دینے کے بعد منکرین کے جہنم میں جانے پر آپ سے کوئی بازپرس نہیں ہوگی!
+
+---
+
+## ایک خوبصورت مثال اور قراءت کا کمال!
+جس طرح ایک ہمدرد اور قابل ڈاکٹر مریض کو بیماری سے بچنے کی صحیح دوا اور پرہیز سمجھا دیتا ہے—اب اگر مریض جان بوجھ کر دوا پھینک دے، تو اس میں ڈاکٹر کی کوئی غلطی نہیں ہوتی!
+بالکل اسی طرح پیارے نبی ﷺ نے اپنا فرض پورا فرما دیا، اب جو اپنی ضد سے جہنم چنے گا اس کا ذمہ دار وہ خود ہوگا!
+اس آیت کو علماء نے دو پیارے انداز میں پڑھنے کا بیان کیا ہے:
+- **"وَلَا تُسْأَلُ"** — یعنی *"آپ سے ان کے کفر کا کوئی حساب نہیں پوچھا جائے گا، آپ اپنی ذمہ داری سے سرخرو ہیں!"*
+- **"وَلَا تَسْأَلْ"** (ایک دوسری قراءت میں) — یعنی *"ان بدبختوں کا حال پوچھیے ہی مت کہ جہنم میں ان کے ساتھ کیسا ہولناک انجام ہونے والا ہے!"*
+
+[سوال: "بَشِير" اور "نَذِير" کے کیا معنی ہیں؟ | جواب: "بشیر" کا مطلب ہے ایمان والوں کو جنت اور رحمت کی خوشخبری سنانے والا، اور "نذیر" کا مطلب ہے گمراہ لوگوں کو اللہ کے عذاب سے ڈرا کر ہوشیار کرنے والا!]
+[سوال: اس آیت سے ہمیں دوسروں کو نیکی کی دعوت دینے کا کیا اصول ملتا ہے؟ | جواب: ہمارا کام محبت، امید اور حکمت کے ساتھ سچی بات پہنچا دینا ہے؛ کسی کے دل کو زبردستی بدل دینا ہمارے اختیار میں نہیں، اس لیے نتیجے پر مایوس نہیں ہونا چاہیے!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۱۹ ہر والدین، استاد اور نیکی پھیلانے والے کے لیے ایک عظیم سبق ہے! جب کسی کو اچھی بات سمجھاؤ تو دو چیزوں کا توازن رکھو: **امید اور خوشخبری** بھی دو، اور **نقصان سے خبردار** بھی کرو! اپنا فرض پیار اور اخلاص سے ادا کر دو، اور پھر نتیجہ اللہ پر چھوڑ دو!
+
+### اپنے آپ سے پوچھیے:
+**جب میں کسی دوست یا چھوٹے بہن بھائی کو اچھی بات بتاتا ہوں، تو کیا میں پیار، امید اور نرمی کے ساتھ سمجھاتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 119
+
+### إِنَّا أَرْسَلْنَاكَ بِالْحَقِّ بَشِيرًا وَنَذِيرًا ۖ وَلَا تُسْأَلُ عَنْ أَصْحَابِ الْجَحِيمِ
+
+**Meaning:**
+**“Indeed, We have sent you with the truth as a bringer of joyful glad tidings and a clear warner! And you will NOT be questioned or blamed for the people of the blazing Hellfire!”**
+
+---
+
+## Comforting a Heart Full of Mercy
+Did you know how deeply Prophet Muhammad cared about every single human being?
+When people stubbornly rejected the truth and raced toward danger, his gentle heart felt crushed with sorrow! In another verse, Allah even said he felt so sad for them that he was hurting himself with worry. Imagine a loving lifeguard standing on a cliff, shouting and waving to stop blindfolded hikers from walking off the edge—yet some push his hands away and jump anyway!
+
+Right here in Ayah 119, Allah sends His beloved Messenger the warmest comfort:
+**"Do not break your heart with grief! We sent you with the truth for two clear roles—and you have done them both perfectly:"**
+1. **Basheer (Bringer of Glad Tidings):** Give bright hope and good news of Paradise and Allah's love to everyone who believes and does good!
+2. **Natheer (Clear Warner):** Kindly but firmly warn people before they walk into danger and Hellfire!
+
+### Question:
+**What two jobs did Allah give Prophet Muhammad in this verse, and what comfort did Allah give him?**
+**Answer:** His two roles were bringing good news ("Basheer") and warning people from danger ("Natheer"); and Allah comforted him that once he delivered the message, he would never be blamed if stubborn people chose Hellfire!
+
+---
+
+## The Caring Doctor & Two Beautiful Meanings
+Think of a caring, brilliant doctor who diagnoses an illness, explains the danger clearly, and hands the patient the exact medicine. If the patient throws the medicine in the trash, is the doctor to blame? Not at all!
+Scholars also note two touching ways the end of this verse has been recited:
+- **"Wa la tus'alu"** (*"You will not be questioned or held responsible for them"*—you fulfilled your duty!).
+- **"Wa la tas'al"** (*"Do not even ask about how terrible the fate of Hell's inmates will be!"*).
+
+[QUESTION: What do the Quranic titles "Basheer" and "Natheer" mean? | ANSWER: "Basheer" means a giver of joyful good news (about Paradise and mercy), while "Natheer" means a caring warner alerting people away from danger and punishment!]
+[QUESTION: What helpful lesson does this verse give anyone who teaches or advises others? | ANSWER: Your job is to deliver good advice gently, clearly, and sincerely—never force people, and never blame yourself if someone stubbornly refuses to listen!]
+
+---
+
+# Small Lesson
+Ayah 119 teaches us balance and peace of mind! Whenever you remind a friend or younger sibling to do good, give them **hope and encouragement** as well as a **kind warning**—and remember you are only responsible for trying your best with love, while guidance belongs to Allah!
+
+### Ask Yourself:
+**When I try to advise someone toward good, do I balance kindness and hope with honest reminders, without getting angry if they don't listen right away?**`
   },
   120: {
     arabic: 'وَلَن تَرْضَىٰ عَنكَ الْيَهُودُ وَلَا النَّصَارَىٰ حَتَّىٰ تَتَّبِعَ مِلَّتَهُمْ ۗ قُلْ إِنَّ هُدَى اللَّهِ هُوَ الْهُدَىٰ ۗ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم بَعْدَ الَّذِي جَاءَكَ مِنَ الْعِلْمِ ۙ مَا لَكَ مِنَ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ',
@@ -1585,32 +1817,95 @@ In an alternative canonical reading, "wa la tas'al" functions as a prohibitive n
       { arabic: 'مِن وَلِيٍّ', transliteration: 'min waliyyin', translationEn: 'any protector', translationUr: 'کوئی بھی دوست و حمایتی' },
       { arabic: 'وَلَا نَصِيرٍ', transliteration: 'wa la naseer', translationEn: 'nor any helper', translationUr: 'اور نہ کوئی مددگار' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۲۰ — مخالفینِ حق کی نفسیات، خوشنودی کی حدود، اور اصولی سمجھوتے کی قطعی ممانعت
+    tafseerUr: `# تفسیر — سورۃ البقرۃ، آیت ۱۲۰
 
-۱. اہل کتاب کی دشمنی کا نفسیاتی تجزیہ:
-رسول اللہ ﷺ کی دلی آرزو تھی کہ اہلِ کتاب (یہود و نصاریٰ) ایمان لے آئیں کیونکہ وہ الہامی کتابوں کے ماننے والے تھے۔ آپ ﷺ ان کی دلجوئی اور تالیفِ قلب کے لیے حد درجہ نرمی اور رواداری کا برتاؤ فرماتے تھے۔
-اس آیت میں اللہ تعالیٰ نے ایک بنیادی حقیقت کو بے نقاب فرما دیا: یہود و نصاریٰ کی مخالفت اور کفر کا سبب کوئی علمی الجھن یا حق کا مخفی ہونا نہیں ہے، بلکہ ان کی مخالفت نسلی تعصب اور ہٹ دھرمی پر مبنی ہے۔ وہ آپ سے کبھی خوش نہیں ہو سکتے جب تک کہ آپ (نعوذ باللہ) اپنا دین چھوڑ کر ان کے من گھڑت مذہب میں داخل نہ ہو جائیں۔ لہٰذا ان کی جھوٹی خوشنودی کے لیے احکامِ الٰہی میں رتی برابر لچک پیدا کرنے کی کوئی گنجائش نہیں ہے۔
+### وَلَن تَرْضَىٰ عَنكَ الْيَهُودُ وَلَا النَّصَارَىٰ حَتَّىٰ تَتَّبِعَ مِلَّتَهُمْ ۗ قُلْ إِنَّ هُدَى اللَّهِ هُوَ الْهُدَىٰ ۗ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم بَعْدَ الَّذِي جَاءَكَ مِنَ الْعِلْمِ ۙ مَا لَكَ مِنَ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ
 
-۲. "قُلْ إِنَّ هُدَى اللَّهِ هُوَ الْهُدَىٰ" — توحید اور شریعت کا اعلان:
-آپ ان کو صاف بتا دیجیے کہ سچی اور قابلِ نجات ہدایت صرف وہی ہے جو اللہ نے بذریعہ وحی نازل فرمائی ہے۔ انسانوں کے خود ساختہ مذاہب، رسومات اور خواہشات کا نام ہدایت نہیں بلکہ گمراہی ہے۔
+**ترجمہ:**
+**“اور یہودی اور عیسائی آپ سے کبھی راضی نہیں ہوں گے جب تک کہ آپ ان کے طریقے (مذہب) کی پیروی نہ کر لیں! آپ صاف فرما دیجیے: بے شک اللہ کی ہدایت ہی اصل ہدایت ہے! اور اگر (بالفرض) آپ کے پاس سچا علم آ جانے کے بعد بھی آپ نے ان کی خواہشات کی پیروی کی، تو اللہ کے مقابلے میں نہ آپ کا کوئی دوست و حمایتی ہوگا اور نہ کوئی مددگار!”**
 
-۳. "وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم..." — امتِ مسلمہ کو قیامت تک کے لیے تنبیہ:
-بظاہر خطاب نبی کریم ﷺ سے ہے، لیکن رسول اللہ ﷺ کا تو معصوم عن الخطاء ہونا اجماعی عقیدہ ہے؛ آپ ﷺ سے باطل کی پیروی کا صدور محال اور ناممکن ہے۔ درحقیقت یہ خطاب تمام مسلمانوں اور امت کے اربابِ اقتدار و علماء کے لیے ایک سخت ترین قرآنی وارننگ ہے:
-اگر مسلمانوں نے غیر مسلم طاقتوں، کفار اور لابیوں کی خوشنودی حاصل کرنے کی خاطر اپنے اسلامی احکام، قرآنی حدود اور شرعی اصولوں پر سمجھوتہ کیا، تو یاد رکھو کہ اللہ کے عذاب اور پکڑ کے سامنے دنیا کی کوئی طاقت، معاہدہ یا فوج تمہیں نہیں بچا سکے گی۔ عزت اور فلاح صرف اور صرف اللہ کی اطاعت میں ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 120 - The Anatomy of Partisan Hostility, Limits of Compromise, & An Unyielding Warning to the Ummah
+---
 
-1. Psychological Realism: The Impossibility of Sectarian Appeasement:
-The Prophet Muhammad ﷺ harbored an earnest longing for the People of the Book to embrace Islam, demonstrating profound magnanimity, patience, and goodwill toward them.
-Allah reveals the unvarnished reality: Their obstinacy does not stem from a deficiency in evidence, but from sectarian supremacism. No degree of concession, diplomacy, or kindness will ever satisfy the hostile factions of the Jews or Christians until Muslims forfeit their divinely revealed faith and assimilate unconditionally into their doctrines. Courting their approval by diluting divine revelation is therefore futile.
+## جب لوگ چاہیں کہ تم اپنا دین بدل دو!
+پیارے نبی ﷺ کا دل اتنا بڑا تھا کہ آپ ہر طرح سے نرمی اور محبت دکھا کر یہ چاہتے تھے کہ کاش یہود و نصاریٰ راضی ہو کر ایمان لے آئیں! وہ کبھی کوئی نئی شرط رکھتے، کبھی کہتے کہ قبلہ بدل کر ہمارا والا رکھ لیں، کبھی دین میں اپنی مرضی کی تبدیلیاں مانگتے!
+تب اللہ تعالیٰ نے ایک صاف اور کھری حقیقت کھول کر سامنے رکھ دی:
+**"وَلَن تَرْضَىٰ عَنكَ الْيَهُودُ وَلَا النَّصَارَىٰ حَتَّىٰ تَتَّبِعَ مِلَّتَهُمْ"**
+یعنی: **"اے نبی! یہ لوگ آپ کی نرمی سے کبھی مطمئن نہیں ہوں گے! اگر آپ ان کی خوشی کے لیے اپنے دین کے اصولوں میں تھوڑی تھوڑی تبدیلی کرتے چلے جائیں، تب بھی ان کا مطالبہ ختم نہیں ہوگا—یہ صرف اس وقت خوش ہوں گے جب آپ اپنا سچا دین چھوڑ کر پورا کا پورا ان کے طریقے پر آ جائیں!"**
 
-2. "Allah's Guidance is the Only Guidance":
-The Prophet is instructed to declare that true salvation belongs solely to the primordial Guidance revealed by Allah through continuous revelation, culminating in the Holy Qur'an, rather than human alterations and sectarian passions.
+ذرا آج کے دور کی ایک مثال سوچیے!
+فرض کریں ایک اچھا مسلمان بچہ کسی نئے گروپ یا دوستوں میں جاتا ہے۔ وہ کہتے ہیں:
+- پہلے کہتے ہیں: *"یار نماز چھوڑ دو، کون دیکھ رہا ہے!"*
+- پھر کہتے ہیں: *"تھوڑا سا جھوٹ یا غلط کام کر لو، بس آج کے لیے!"*
+- اگر وہ بچہ انہیں خوش کرنے کے لیے اپنے اصول توڑتا جائے، تو کیا وہ دوست کبھی راضی ہوں گے؟ نہیں، وہ اس سے مزید غلط کام کروائیں گے جب تک وہ اپنی پہچان بالکل نہ کھو دے!
+یاد رکھیے: اسلام ہمیں **ہر انسان سے حسنِ سلوک، انصاف اور اچھے اخلاق** کا حکم دیتا ہے—لیکن **لوگوں کو خوش کرنے کے لیے اپنے دین، نماز اور اللہ کے حکم پر سمجھوتہ کرنے** سے سختی سے منع فرماتا ہے!
 
-3. "If You Follow Their Desires...": A Perpetual Warning to the Community:
-Syntactically addressed to the Prophet, but rhetorically aimed at the entire Muslim Ummah until the end of time. Prophetic infallibility ('Ismah) guarantees that the Prophet would never deviate; hence, this severe hypothetical serves as an ironclad warning to all subsequent Muslim leaders, scholars, and societies:
-Surrendering Islamic principles, compromising moral boundaries, or altering divine jurisprudence to appease dominant worldly powers will inevitably sever the divine shield of protection, leaving the community utterly defenseless against divine retribution.`
+### سوال:
+**اس آیت میں یہودیوں اور عیسائیوں کے راضی نہ ہونے کے بارے میں کیا حقیقت بتائی گئی ہے؟**
+**جواب:** یہ کہ جو گروہ ضد اور تعصب رکھتے ہیں وہ دین میں چھوٹے موٹے سمجھوتے کرنے سے کبھی خوش نہیں ہوں گے؛ ان کی اصل چاہت یہی ہوتی ہے کہ مسلمان اپنا سچا دین چھوڑ کر ان کے طریقے پر چل پڑیں!
+
+---
+
+## "إِنَّ هُدَى اللَّهِ هُوَ الْهُدَىٰ" — سچا قطب نما!
+اللہ نے فرمایا کہ جھجھک کے بغیر صاف اعلان کر دو:
+**"اصل اور سچی ہدایت صرف وہی ہے جو اللہ نے نازل فرمائی ہے!"**
+دنیا کے فیشن اور لوگوں کی پسند ناپسند موسم کی طرح ہر سال بدلتی رہتی ہے؛ لیکن **اللہ کی کتاب اور رسول ﷺ کی سنت** وہ مضبوط قطب نما (Compass) ہے جو کبھی غلط سمت نہیں دکھاتا!
+
+اور آخر میں پوری امتِ مسلمہ کو قیامت تک کے لیے ایک زبردست تنبیہ فرمائی:
+اگرچہ بظاہر خطاب نبی کریم ﷺ سے ہے—جو معصوم ہیں اور کبھی باطل کی پیروی نہیں کر سکتے—مگر اصل پیغام **تمام مسلمانوں** کو ہے کہ اگر تم نے حق جانتے بوجھتے صرف دنیا کی طاقتوں یا لوگوں کو خوش کرنے کے لیے اللہ کے احکام چھوڑے، تو یاد رکھنا: اللہ کی پکڑ کے وقت کوئی دنیاوی دوست یا طاقت تمہیں نہیں بچا سکے گی!
+
+[سوال: کیا اس آیت کا مطلب یہ ہے کہ ہم غیر مسلموں کے ساتھ برا سلوک کریں؟ | جواب: ہرگز نہیں! قرآن نے اچھے اخلاق، انصاف اور حسنِ سلوک کا حکم دیا ہے؛ یہ آیت صرف یہ سکھاتی ہے کہ کسی کو خوش کرنے کے لیے اپنے عقیدے اور اللہ کے احکام پر سمجھوتہ مت کرو!]
+[سوال: آیت کے آخر میں "نہ کوئی ولی ہوگا اور نہ کوئی نصیر" کی تنبیہ اصل میں کس کے لیے ہے؟ | جواب: نبی کریم ﷺ تو معصوم ہیں، اس لیے یہ سخت تنبیہ قیامت تک کی پوری امتِ مسلمہ کے لیے ہے کہ وہ دنیا والوں کو خوش کرنے کے لیے قرآن و سنت کے اصول نہ بدلیں!]
+
+---
+
+# چھوٹا سبق
+آیت ۱۲۰ ہمیں عزتِ نفس اور دین پر مضبوطی سکھاتی ہے! سب کے ساتھ اخلاق، مسکراہٹ اور انصاف سے پیش آؤ—لیکن اگر کوئی دوستی یا فیشن تم سے تمہاری نماز، حیا، سچائی یا حلال حرام چھڑوانا چاہے، تو ہمت سے کہو کہ **"میرے لیے اللہ کی ہدایت ہی سب سے پیاری ہے!"**
+
+### اپنے آپ سے پوچھیے:
+**کیا میں لوگوں کی واہ واہ یا دوستی بچانے کے لیے کبھی اللہ کے کسی حکم کو چھوڑ دیتا ہوں، یا ہمت سے حق پر قائم رہتا ہوں؟**`,
+    tafseerEn: `# Tafseer — Surah Al-Baqarah, Ayah 120
+
+### وَلَن تَرْضَىٰ عَنكَ الْيَهُودُ وَلَا النَّصَارَىٰ حَتَّىٰ تَتَّبِعَ مِلَّتَهُمْ ۗ قُلْ إِنَّ هُدَى اللَّهِ هُوَ الْهُدَىٰ ۗ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم بَعْدَ الَّذِي جَاءَكَ مِنَ الْعِلْمِ ۙ مَا لَكَ مِنَ اللَّهِ مِن وَلِيٍّ وَلَا نَصِيرٍ
+
+**Meaning:**
+**“And the Jews and Christians will never be truly pleased with you until you follow their religion! Say: 'Surely, Allah's guidance is the ONLY true guidance!' And if you were ever to follow their wishes after the knowledge that has come to you, you would have no protector and no helper against Allah!”**
+
+---
+
+## Don't Trade Your Values Just to Fit In!
+Prophet Muhammad was so kind and hopeful that he kept showing extra patience, thinking maybe hostile groups among the Jews and Christians would soften their hearts and accept the truth. Instead, they kept moving the goalpost: *"Change this rule... accept our way... change your Qiblah..."*
+
+So Allah gently opened the curtain and told His Prophet the honest truth:
+**"Even if you bend a little here and a little there, stubborn groups still won't be satisfied! Their real wish is only satisfied if you give up Islam completely and follow their way!"**
+
+Think about peer pressure today!
+Suppose a young Muslim starts hanging out with a crowd that pushes bad habits:
+- First they tease: *"Come on, skip prayer just today!"*
+- Next they push: *"Why follow halal/haram rules? Just be like us!"*
+If you keep sacrificing your values bit by bit just to make people clap for you, will they ever say "Okay, that's enough"? No—you end up losing your faith and self-respect!
+Of course, Islam commands us to be **super polite, kind, fair, and helpful to everyone of every background**—but **never to compromise our beliefs or Allah's commands** just to chase popularity!
+
+### Question:
+**Does Ayah 120 tell Muslims to be rude or unfriendly to non-Muslims?**
+**Answer:** Not at all! Islam teaches kindness, honesty, and fairness to all people. This verse simply teaches us never to water down our faith or break Allah's laws just to win approval!
+
+---
+
+## "Allah's Guidance Is the Only Guidance!"
+Trends and opinions flip every single year—what people praise today, they mock tomorrow! But **"Allah's guidance is the ONLY real guidance"**—like a steady North Star that never changes!
+
+Notice also the powerful ending: Even though the warning says *"if you were to follow their wishes..."*, we know Prophet Muhammad would never disobey Allah! That warning is really an urgent alarm bell for **all of us (the Ummah)**: if we throw away Allah's rules just to please powerful crowds, no worldly friend (**Wali**) or ally (**Naseer**) can rescue us before Allah!
+
+[QUESTION: Why did Allah warn the Prophet about following people's wishes when a Prophet never disobeys Allah? | ANSWER: Because it is a serious warning meant for the entire Muslim Ummah after him—never to alter Islam's clear principles just to please worldly powers or trends!]
+[QUESTION: What does "Hudallahi huwal-huda" mean for a Muslim's confidence? | ANSWER: It means you never need to feel embarrassed about praying, dressing modestly, or following Islam—Allah's guidance is already the finest standard on earth!]
+
+---
+
+# Small Lesson
+Ayah 120 gives us backbone and quiet confidence! Be the kindest, most respectful person in the room to everyone—and at the exact same time, stand tall and proud of your faith! Never trade Allah's pleasure for temporary popularity!
+
+### Ask Yourself:
+**Have I ever hidden or skipped a good Islamic habit just because I felt shy around friends—and how can I stand more confidently for Allah's guidance?**`
   },
   121: {
     arabic: 'الَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَتْلُونَهُ حَقَّ تِلَاوَتِهِ أُولَٰئِكَ يُؤْمِنُونَ بِهِ ۗ وَمَن يَكْفُرْ بِهِ فَأُولَٰئِكَ هُمُ الْخَاسِرُونَ',
@@ -1633,34 +1928,116 @@ Surrendering Islamic principles, compromising moral boundaries, or altering divi
       { arabic: 'هُمُ', transliteration: 'humu', translationEn: 'they are', translationUr: 'جو بذاتِ خود' },
       { arabic: 'الْخَاسِرُونَ', transliteration: 'al-khasiroon', translationEn: 'the ultimate losers', translationUr: 'سب سے بڑے خسارہ والے ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۲۱ — کلامِ الٰہی کا 'حقِ تلاوت'، صحابہ کرام اور مخلص اہلِ کتاب کی مدح، اور انکار کا انجام
+    tafseerUr: `# آیت ۱۲۱ — قرآن کو اس کا صحیح حق دو
 
-۱. 'حَقَّ تِلَاوَتِهِ' (تلاوت کا حقیقی حق) کیا ہے؟
-حضرت عبداللہ بن مسعود رضی اللہ عنہ فرماتے ہیں: "اس ذات کی قسم جس کے قبضے میں میری جان ہے! قرآن کی تلاوت کا حق یہ ہے کہ انسان اس کے حلال کو حلال مانے، اس کے حرام کو حرام جانے، اس کے محکم احکام پر صدقِ دل سے عمل کرے، اس کے متشابہات پر ایمان لائے، اور اس میں اپنی خواہش سے کوئی تحریف نہ کرے۔"
-امام حسن بصری رحمہ اللہ فرماتے ہیں: "حقِ تلاوت یہ ہے کہ جب انسان عذاب کی آیت پڑھے تو لرز کر اللہ کی پناہ مانگے، جب رحمت کی آیت پر پہنچے تو اللہ کا شکر ادا کر کے اس کا فضل طلب کرے، اور جب اوامر و نواہی آئیں تو فوری طور پر سرِ تسلیم خم کر دے۔"
-حضرت عمر فاروق رضی اللہ عنہ نے سورۃ البقرہ کو تقریباً بارہ سالوں میں اس کے تمام معانی و احکام کو سیکھ کر اور ان پر عمل کر کے مکمل فرمایا۔
+### الَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَتْلُونَهُ حَقَّ تِلَاوَتِهِ أُولَٰئِكَ يُؤْمِنُونَ بِهِ ۗ وَمَن يَكْفُرْ بِهِ فَأُولَٰئِكَ هُمُ الْخَاسِرُونَ
 
-۲. آیت کے مصداق:
-مفتی محمد شفیعؒ فرماتے ہیں کہ اس آیت کے اولین مصداق صحابہ کرام رضی اللہ عنہم ہیں جنہوں نے قرآنِ مجید کے ایک ایک حرف کا حق ادا کیا، اور اہلِ کتاب کے وہ سلیم الفطرت مخلص علماء ہیں جنہوں نے تورات و انجیل کو تحریف کے بغیر انصاف کے ساتھ پڑھا تو رسولِ اکرم ﷺ کی صفات اور بشارات کو پہچان کر بلا جھجک اسلام قبول کر لیا، جیسے حضرت عبداللہ بن سلامؓ، نجاشی شاہِ حبشہ اور حضرت سلمان فارسیؓ۔
+**ترجمہ (مفہوم):**
+**“جن لوگوں کو ہم نے کتاب دی ہے وہ اس کی تلاوت کرتے ہیں جیسا کہ تلاوت کرنے کا حق ہے۔ یہی لوگ اس پر سچا ایمان رکھتے ہیں۔ اور جو اس کا انکار کرے، تو وہی لوگ گھاٹے میں رہنے والے ہیں۔”**
 
-۳. "فَأُولَٰئِكَ هُمُ الْخَاسِرُونَ" — ابدی خسارہ:
-دنیاوی مال یا کاروبار کا نقصان عارضی ہوتا ہے، لیکن جس بد نصیب کے پاس اللہ کی سچی کتاب آئی اور اس نے دنیا کے حقیر مفادات یا تعصب کی خاطر اس کا انکار کر دیا، اس نے اپنی ابدی آخرت کا سودا کر کے اپنا سب کچھ گنوا دیا، وہی سب سے بڑا گھاٹے والا ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 121 - Fulfilling the True Recitation (Haqqa Tilawatih), Praise of the Companions, & Absolute Spiritual Loss
+![قرآن مجید کی روشنی اور تلاوتِ حق — کتابِ الٰہی کو صرف پڑھنے کے بجائے سمجھنے، غور کرنے اور عمل میں لانے کی علامت](/src/assets/images/quran_recitation_light_1794589553927.jpg)
 
-1. Defining "Haqqa Tilawatih" (The True Right of Recitation):
-Abdullah ibn Mas'ud (r.a.) swore by Allah and explained: "The true recitation of the Book means holding its Halal as lawful, its Haram as unlawful, practicing its explicit injunctions, believing in its allegorical verses, and never distorting its words from their intended context."
-Al-Hasan al-Basri noted: "It entails pausing with trepidation and seeking refuge upon reciting verses of punishment, yearning for divine grace upon reciting verses of mercy, and immediately submitting to every moral command."
-The Companions did not merely vocalize words; they absorbed and embodied every passage. Umar ibn al-Khattab dedicated over a decade to internalizing Surah Al-Baqarah in knowledge and application.
+---
 
-2. Identifiers of the Faithful:
-This accolade directly honors:
-- The noble Companions of the Prophet ﷺ who preserved, illuminated, and lived every verse of the Qur'an.
-- The sincere and unbiased scholars among the People of the Book who studied the Torah and Gospel with intellectual honesty; upon recognizing the prophecies concerning Muhammad ﷺ, they embraced Islam without prejudice—such as Abdullah ibn Salam (r.a.) and the Negus of Abyssinia.
+## مفصل تفسیر
+اس آیت میں اللہ تعالیٰ ان لوگوں کا ذکر فرماتا ہے جنہیں کتاب دی گئی اور وہ اسے اس طرح پڑھتے ہیں جس طرح اسے پڑھنے کا حق ہے۔
 
-3. The Reality of Cosmic Bankruptcy ("Al-Khasiroon"):
-Worldly economic loss is fleeting and repairable; but forfeiting divine revelation for petty tribal prestige or ephemeral material gain results in catastrophic, irreversible bankruptcy on the Day of Judgment.`
+پچھلی آیات میں ان لوگوں کا تذکرہ ہوا تھا جو محض ظاہری نسبتوں اور تعصب میں الجھے ہوئے تھے۔ اب اللہ تعالیٰ سچے اہلِ ایمان اور کتاب کے حقیقی قدر دانوں کی پہچان بیان فرماتا ہے۔
+
+مگر قرآن کو اس کا صحیح حق دینے کا اصل مطلب کیا ہے؟
+کیا اس کا مطلب صرف خوبصورت آواز میں پڑھ لینا ہے؟ کیا اس کا مطلب صرف قرآن کے کئی دور مکمل کر لینا ہے؟
+نہیں۔ اس کا مطلب اس سے کہیں بڑھ کر ہے۔
+
+علمائے کرام اور مفسرین (جیسے حضرت عبداللہ بن مسعودؓ اور حضرت عمرؓ) فرماتے ہیں کہ **'حق تلاوتہ'** کے پانچ بنیادی ستون ہیں:
+- **اسے صحیح پڑھنا:** اس کے الفاظ کو درست ادا کرنا، تجوید کا خیال رکھنا اور تلاوت کے آداب و وقار کا احترام کرنا۔
+- **اسے سمجھنا:** محض الفاظ دہرا کر گزر جانے کے بجائے یہ سمجھنے کی کوشش کرنا کہ اللہ ہمیں کیا بتا رہا ہے۔
+- **اس پر غور و فکر کرنا:** یہ سوچنا کہ اس کا پیغام ہماری اپنی زندگی، ہمارے دل اور ہمارے حالات سے کیسے جڑتا ہے۔
+- **اس کی پیروی کرنا:** اللہ جن باتوں کا حکم دیتا ہے ان پر عمل کرنا، اس کے حلال کو حلال جاننا اور اس کے حرام سے رک جانا۔
+- **سچائی کو قبول کرنا:** جب ہمیں اللہ کی ہدایت واضح ہو جائے، تو اپنی خواہشات، ماحول یا ذاتی پسند کی وجہ سے اسے رد نہ کرنا، اور نہ ہی اپنے مطلب کے مطابق آیتوں کی تاویل کرنا۔
+
+---
+
+## صحابہ کرامؓ کا طرزِ عمل
+صحابہ کرامؓ قرآن کو ختم کرنے کی دوڑ میں نہیں لگتے تھے؛ وہ قرآن کو جینے کے لیے پڑھتے تھے۔
+حضرت عبداللہ بن مسعودؓ فرماتے ہیں کہ ہم جب دس آیات سیکھتے تھے تو اس وقت تک آگے نہیں بڑھتے تھے جب تک ان کے معنی سمجھ نہ لیں اور ان پر عمل شروع نہ کر دیں۔
+اسی لیے ان کے دلوں میں قرآن اترتا تھا، اور قرآن نے ان کی پوری دنیا بدل دی۔
+
+---
+
+## حقیقی زندگی کی ایک مثال
+ذرا سوچیے کہ ہم اپنے کسی پیارے کے پیغامات کتنے دھیان سے پڑھتے ہیں۔ اگر کسی عزیز یا والدین کا ایک مختصر پیغام بھی آئے تو ہم اسے بار بار پڑھتے ہیں تاکہ کوئی باریکی رہ نہ جائے، اور فوراً اس پر عمل کرتے ہیں۔
+
+لیکن بعض اوقات جب ہم قرآن کھولتے ہیں، تو ہماری ساری توجہ صرف چند صفحات تیزی سے پورے کرنے پر ہوتی ہے۔
+
+ہم خود سے یہ بنیادی سوالات پوچھنا بھول جاتے ہیں:
+- اللہ مجھے اس رکوع یا آیت میں کیا فرما رہا ہے؟
+- کیا میری زندگی، زبان یا معاملات میں کوئی ایسی بات ہے جسے مجھے آج ہی بدلنے کی ضرورت ہے؟
+- جو میں پڑھ رہا ہوں کیا میں واقعی اس پر عمل بھی کر رہا ہوں؟
+
+قرآن صرف ختم کرنے کی کتاب نہیں ہے۔ یہ ایک زندہ رہنما ہے جو ہماری زندگیوں کو اندر سے سنوارنے کے لیے آیا ہے۔ اور جو لوگ اس رہنمائی کو جھٹلا دیتے ہیں یا اس سے منہ موڑ لیتے ہیں، وہی حقیقی خسارے میں ہیں کیونکہ دنیا کا ہر نفع آخرت کے نقصان کے مقابلے میں بے معنی ہے۔
+
+[سوال: 'تلاوت' کا اصل لغوی مفہوم کیا ہے اور اس میں عمل کیسے شامل ہوتا ہے؟ | جواب: عربی میں 'تلا' کے معنی ہیں کسی کے پیچھے چلنا اور پیروی کرنا؛ اس لیے تلاوت کا حقیقی حق تب ادا ہوتا ہے جب زبان کے ساتھ انسان کے قدم بھی قرآن کی پیروی میں چلنے لگیں۔]
+
+---
+
+# زندگی کا سبق
+**قرآن کو صرف اپنی روزمرہ کی روٹین کا حصہ نہ بنائیں۔ اسے اپنے کردار، اپنے فیصلوں اور اپنے طرزِ زندگی کا حصہ بنائیں۔ روزانہ کم از کم چند آیات ترجمہ اور غور و فکر کے ساتھ پڑھنے کی عادت ڈالیں۔**`,
+    tafseerEn: `# Ayah 121 — Give the Qur’an the Right It Deserves
+
+### الَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَتْلُونَهُ حَقَّ تِلَاوَتِهِ أُولَٰئِكَ يُؤْمِنُونَ بِهِ ۗ وَمَن يَكْفُرْ بِهِ فَأُولَٰئِكَ هُمُ الْخَاسِرُونَ
+
+**Translation (meaning):**
+**“Those to whom We have given the Book recite it with its true recitation. They are the ones who truly believe in it. And whoever rejects it, they are the losers.”**
+
+![Illuminated open Qur'an on a wooden rehal beside warm lantern light, symbolizing giving Allah's Book its true right](/src/assets/images/quran_recitation_light_1794589553927.jpg)
+
+---
+
+## Detailed Tafseer
+In this ayah, Allah describes the sincere believers who were given the Book and who read it in the way it truly deserves to be read.
+
+After addressing groups who clung to pride and stubbornness in earlier verses, Allah shines a spotlight on the people of genuine faith—those who honour revelation with sincerity, humility, and action.
+
+But what does it actually mean to give the Qur’an its rightful place?
+
+Does it simply mean reading it with a beautiful voice? Does it mean completing the Qur’an rapidly several times a year?
+
+No. It means much more than that.
+
+Classical scholars and Companions—such as Abdullah ibn Mas'ud and Umar ibn al-Khattab (may Allah be pleased with them)—explained that giving the Qur’an its due rights (**Haqqa Tilawatihi**) rests on five essential pillars:
+- **Reading it correctly:** Pronouncing its words properly, respecting its rules of recitation (Tajweed), and approaching the Mushaf with reverence and focus.
+- **Understanding it:** Trying sincerely to understand what Allah is telling us instead of letting our eyes pass over words without meaning.
+- **Reflecting upon it:** Pausing to think about how its verses connect to our daily struggles, habits, hearts, and relationships.
+- **Following it:** Practising what Allah commands us to do, declaring halal what He made halal, and stepping away from what He forbade.
+- **Accepting the truth:** When we understand Allah's guidance clearly, we should never twist its meaning or reject it simply because it challenges our personal desires, ego, or cultural habits.
+
+---
+
+## How the Companions Approached the Qur'an
+The Companions did not treat the Qur’an as a race to finish pages. They treated every verse as personal guidance from their Creator.
+
+Abdullah ibn Mas'ud (r.a.) famously shared that whenever they learned ten verses from the Prophet ﷺ, they would not move on to the next ten until they understood their meanings and put them into practice. That is why their hearts changed, and why they changed the world around them.
+
+---
+
+## A Real-Life Example
+Think about how carefully we read messages from someone we deeply love or respect. When an important message arrives, we read every word slowly, re-read it to be sure we caught the tone, and act upon it right away.
+
+Yet sometimes, when we open the Qur’an, our entire attention is fixed only on finishing a certain number of pages before closing the book.
+
+We forget to pause and ask ourselves:
+- What is Allah telling me right here in this passage?
+- Is there an attitude, habit, or relationship in my life that I need to fix?
+- Am I actually living out what I am reciting?
+
+The Qur’an is not just a book to be completed for barakah alone. It is a living guide meant to transform our hearts and lives. And whoever rejects its guidance—or turns away from its truth—suffers the ultimate loss, because no worldly success can ever make up for losing eternal guidance.
+
+[QUESTION: What does the Arabic root of 'Tilawah' teach us about how to read the Qur'an? | ANSWER: The root 'Tala' literally means 'to follow closely behind.' True recitation means letting your heart and footsteps follow behind the words you read!]
+
+---
+
+# Life Lesson
+**Don't make the Qur’an only a part of your daily routine. Make it a part of your character, decisions, and lifestyle—set aside even five mindful minutes daily to read a few verses with translation and reflection.**`
   },
   122: {
     arabic: 'يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ',
@@ -1678,24 +2055,112 @@ Worldly economic loss is fleeting and repairable; but forfeiting divine revelati
       { arabic: 'عَلَى', transliteration: '\'ala', translationEn: 'over', translationUr: 'اوپر' },
       { arabic: 'الْعَالَمِينَ', transliteration: 'al-\'alameen', translationEn: 'all the worlds [nations]', translationUr: 'تمام جہان والوں پر' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۲۲ — بنی اسرائیل پر اتمامِ حجت اور کلام کا حسین قرآنی اختتامیہ (رد العجز علی الصدر)
+    tafseerUr: `# آیت ۱۲۲ — اللہ کی نعمتوں کو یاد رکھو
 
-۱. بلاغتِ قرآنی کا شاہکار:
-سورۃ البقرہ کے چھٹے رکوع کی آیت ۴۰ اور ۴۷ میں بعینہٖ اسی آیت کے ساتھ بنی اسرائیل سے تفصیلی خطاب کا آغاز ہوا تھا جس میں ان پر کی گئی تاریخی نعمتوں، انبیاء کی بعثت، من و سلویٰ اور فرعون سے نجات کا ذکر فرمایا گیا۔ اب چودہویں رکوع کے اختتام پر، بنی اسرائیل کے تمام بہانوں اور جرائم کو طشت از بام کرنے کے بعد، اللہ تعالیٰ نے کلام کا اختتام بھی انہی الفاظ پر فرمایا۔
-عربی علمِ بلاغت میں اس صنعت کو "رد العجز علی الصدر" کہتے ہیں، یعنی کلام کے آخری حصے کو اس کے ابتدائی حصے کے ساتھ ایسا جوڑ دینا کہ پوری بحث ایک محکم، ناقابلِ انکار دائروی دلیل کی صورت اختیار کر لے۔
+### يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ
 
-۲. فضیلت کا دائرہ اور زوال کا سبب:
-"وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ" کا مطلب یہ ہے کہ جب تک بنی اسرائیل توحید اور شریعت پر قائم رہے، اللہ تعالیٰ نے انہیں ان کے زمانے کی تمام مشرک قوموں پر برتری اور امامت عطا فرمائی۔ لیکن جب انہوں نے احکامِ الٰہی کو پامال کیا، کتابوں میں تحریف کی اور آخری رسول ﷺ کی نبوت کا عناد کی بنا پر انکار کیا، تو وہ منصبِ امامت ان سے ہمیشہ کے لیے سلب کر کے امتِ محمدیہ ﷺ کو سونپ دیا گیا: "كُنتُمْ خَيْرَ أُمَّةٍ أُخْرِجَتْ لِلنَّاسِ"۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 122 - Concluding Address to the Israelites: Eloquence of "Radd al-'Ajz 'ala as-Sadr"
+**ترجمہ (مفہوم):**
+**“اے بنی اسرائیل! میری اس نعمت کو یاد کرو جو میں نے تم پر انعام فرمائی اور یہ کہ میں نے تمہیں تمام جہان والوں پر فضیلت عطا کی۔”**
 
-1. Masterpiece of Rhetorical Closure:
-This verse mirrors the foundational address in Ayahs 40 and 47 that commenced the extensive narrative addressed to the Children of Israel in Ruku 6. Over nine consecutive sections (Rukus 6 through 14), the Qur'an exhaustively surveyed their historical privileges, repeated deliverances from bondage, sacred covenants, and subsequent transgressions.
-In classical Arabic rhetoric, this symmetric technique is celebrated as "Radd al-'Ajz 'ala as-Sadr" (uniting the conclusion with the inception), sealing the discourse with undeniable logical and emotional completion.
+![بنجر صحرا میں کھجوروں کا نخلستان، چشمہ اور سنہری دھوپ — اللہ کی بے شمار نعمتوں اور شکرگزاری کی یاددہانی](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
-2. Scope of Historical Privilege vs. Moral Accountability:
-The phrase "preferred you over the worlds" was chronologically contextual: As long as the Israelites upheld monotheism and preserved the prophetic Torah, they were the vanguard of divine guidance above contemporary idolatrous nations. However, when they murdered prophets, altered divine texts, and rejected the Final Prophet Muhammad ﷺ, the mandate of universal spiritual stewardship was irrevocably transferred to the Muslim Ummah: "You are the best nation produced [as an example] for mankind."`
+---
+
+## مفصل تفسیر
+اللہ تعالیٰ بنی اسرائیل کو وہ بے شمار نعمتیں یاد دلاتا ہے جو اس نے انہیں عطا فرمائی تھیں۔
+پہلے پارے کے اس مقام پر جب بنی اسرائیل کا طویل تذکرہ اپنے اختتام کے قریب پہنچتا ہے، تو اللہ تعالیٰ ایک آخری اور نہایت پیاری نصیحت فرماتا ہے—اور بالواسطہ ہم سب مسلمانوں کو بھی یہی پیغام دیتا ہے۔
+
+ان نعمتوں میں یہ عظیم احسانات شامل تھے:
+- اللہ نے ان میں بہت سے جلیل القدر انبیاء بھیجے۔
+- اس نے ان پر آسمانی کتابیں اور ہدایت نازل فرمائیں۔
+- اس نے انہیں فرعون کے صدیوں پرانے ظلم اور غلامی سے نجات دی۔
+- اس نے ان کے بچ نکلنے کے لیے سمندر کو چیر کر راستہ بنا دیا۔
+- اس نے صحرا کی تپتی دھوپ میں بادلوں کا سایہ کیا اور من و سلویٰ کے ذریعے انہیں رزق عطا فرمایا۔
+- اس نے انہیں ان کے زمانے کی بہت سی قوموں پر نمایاں مقام اور عزت عطا کی۔
+
+لیکن پھر کیا ہوا؟
+ان میں سے کچھ لوگوں نے بے شمار نعمتیں پائیں، مگر وہ اللہ کے شکر گزار اور فرماں بردار رہنے میں ناکام رہے۔ انہوں نے انعامات کو اپنا پیدائشی حق سمجھ لیا اور ذمہ داری کو بھول گئے۔
+
+یہ آیت ہمیں ایک نہایت اہم اور گہری حقیقت سکھاتی ہے:
+**نعمتیں ملنے کا یہ مطلب ہرگز نہیں کہ ہم سب کچھ ٹھیک کر رہے ہیں۔ نعمتوں کے ساتھ ذمہ داریاں بھی آتی ہیں۔**
+کبھی اللہ کسی کو نعمت اس کے تقویٰ کی وجہ سے دیتا ہے، اور کبھی مہلت اور آزمائش کے طور پر دیتا ہے تاکہ دیکھے کہ بندہ شکر کرتا ہے یا تکبر۔
+
+---
+
+## اپنی زندگی کے بارے میں سوچیں
+اللہ نے ہمیں بھی کتنی ہی نعمتیں عطا فرمائی ہیں جن کا ہم روزانہ استعمال کرتے ہیں مگر کم ہی سوچتے ہیں:
+- ہماری بینائی، سماعت اور بولنے کی صلاحیت۔
+- ہماری صحت اور چلنے پھرنے کی طاقت۔
+- ہمارے والدین، بچے اور خاندان کا سہارا۔
+- پینے کا صاف پانی، کھانا اور محفوظ گھر۔
+- نماز پڑھنے کی توفیق اور سجدے کی لذت۔
+- قرآن پڑھنے، سمجھنے اور سیکھنے کا سنہرا موقع۔
+
+لیکن ہم واقعی کتنی بار دل سے ان چیزوں پر اللہ کا شکر ادا کرتے ہیں؟
+بعض اوقات ہم اللہ سے وہ کچھ مانگنے میں اتنے مصروف ہو جاتے ہیں جو ہمارے پاس نہیں ہے، کہ جو کچھ ہمارے پاس پہلے سے موجود ہے اس کی قدر کرنا بھول جاتے ہیں۔
+
+ذرا تصور کریں کہ کبھی آپ نے جن چیزوں کی رات دن دعا مانگی تھی وہ سب مل جائیں، لیکن جس نے یہ سب عطا کیا اسی کو بھول جائیں۔ کیسی ناقدری ہوگی!
+اسی لیے اسلام میں شکرگزاری کی اتنی بڑی اہمیت ہے۔ حقیقی شکر تین چیزوں سے ادا ہوتا ہے: دل سے اللہ کا احسان ماننا، زبان سے الحمدللہ کہنا، اور ان نعمتوں کو اللہ کی نافرمانی کے بجائے اس کی اطاعت میں خرچ کرنا۔
+
+[سوال: یہاں 'تمہیں تمام جہان والوں پر فضیلت دی' سے کیا مراد ہے؟ | جواب: اس سے مراد ان کے اپنے دور کی دیگر اقوام پر فضیلت ہے، کیونکہ اس وقت توحید، نبوت اور آسمانی کتاب کا پرچم انہی کے پاس تھا—جبکہ بعد میں یہ شرف اور ذمہ داری امتِ محمدیہ ﷺ کو سونپ دی گئی۔]
+
+---
+
+# زندگی کا سبق
+**اللہ سے صرف مزید نعمتیں ہی نہ مانگیں۔ جو نعمتیں آپ کے پاس پہلے سے موجود ہیں ان کی قدر کرنا بھی سیکھیں، اور ہر رات سونے سے پہلے کم از کم تین نعمتیں یاد کر کے دل سے 'الحمدللہ' کہیں۔**`,
+    tafseerEn: `# Ayah 122 — Remember Allah's Blessings
+
+### يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُمْ وَأَنِّي فَضَّلْتُكُمْ عَلَى الْعَالَمِينَ
+
+**Translation (meaning):**
+**“O Children of Israel! Remember My favour which I bestowed upon you and that I gave you excellence over the worlds.”**
+
+![A serene desert oasis with date palms and radiant golden sunbeams piercing the clouds, reminding us of Allah's countless blessings](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
+
+---
+
+## Detailed Tafseer
+Allah reminds the Children of Israel of the countless blessings He had given them.
+
+As this section of Surah Al-Baqarah approaches its closing appeal to the Children of Israel, Allah issues a warm yet serious reminder—one that speaks just as directly to us today as it did to them.
+
+Among these extraordinary blessings were:
+- Allah sent many Prophets among them to guide every generation.
+- He revealed divine scriptures and sacred laws to them.
+- He saved them from the generational oppression and slavery of Pharaoh.
+- He parted the sea right before their eyes for their miraculous escape.
+- He shaded them in the desert and provided them with ready food through Manna and Salwa.
+- He granted them distinction and leadership over many nations of their time.
+
+But what happened?
+Some of them received countless blessings yet failed to remain grateful and obedient to Allah. They began treating Allah's favours as an entitlement rather than a trust.
+
+This ayah teaches us something extremely important:
+**Receiving blessings does not automatically mean that we are doing everything right. Blessings also come with responsibilities.**
+Sometimes Allah showers blessings as a reward, and sometimes as a test to see whether we respond with humility and gratitude—or with pride and carelessness.
+
+---
+
+## Think About Your Own Life
+Allah has given us so many quiet, everyday blessings that we barely pause to notice:
+- Our eyesight, hearing, and ability to speak.
+- Our health, heartbeat, and energy to walk and work.
+- Our parents, children, and loving family.
+- Clean water, daily food, and a safe roof over our heads.
+- The ability to bow and stand in prayer.
+- The precious opportunity to open and read the Qur’an freely.
+
+But how often do we actually thank Allah from the bottom of our hearts for these things?
+Sometimes we become so busy asking Allah for what we don't have—a bigger income, a solved problem, an answered wish—that we completely forget to appreciate what we already hold in our hands.
+
+Imagine praying tirelessly for something, receiving everything you once begged for, and then forgetting the One who gave it all to you! That is why gratitude (**Shukr**) sits at the very heart of Islamic faith. True gratitude has three parts: recognizing the favour in your heart, praising Allah with your tongue, and using that blessing in ways that please Him.
+
+[QUESTION: Does 'excellence over the worlds' mean superiority by race forever? | ANSWER: No! Classical scholars explain it meant excellence over the nations of their own era while they upheld Allah's guidance—spiritual honour always depends on faith and obedience, not ancestry.]
+
+---
+
+# Life Lesson
+**Don't only ask Allah for more blessings. Learn to appreciate the blessings you already have—and before sleeping tonight, name three blessings you enjoyed today and sincerely say Alhamdulillah.**`
   },
   123: {
     arabic: 'وَاتَّقُوا يَوْمًا لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا عَدْلٌ وَلَا تَنفَعُهَا شَفَاعَةٌ وَلَا هُمْ يُنصَرُونَ',
@@ -1716,31 +2181,100 @@ The phrase "preferred you over the worlds" was chronologically contextual: As lo
       { arabic: 'وَلَا هُمْ', transliteration: 'wa la hum', translationEn: 'nor will they', translationUr: 'اور نہ وہ' },
       { arabic: 'يُنصَرُونَ', transliteration: 'yunsaroon', translationEn: 'be helped', translationUr: 'مدد کیے جائیں گے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۲۳ — چودہویں رکوع کا اختتام: قیامت کے دن چار باطل سہاروں کا ابطال اور شخصی احتساب
+    tafseerUr: `# آیت ۱۲۳ — وہ دن جب اللہ کی رحمت کے سوا کوئی آپ کو بچا نہیں سکے گا
 
-۱. دنیاوی نجات کے چار ذرائع اور ان کا الٰہی ابطال:
-دنیا کی عدالتوں یا مصائب میں کسی مجرم کو سزا سے چھڑانے کے چار ہی ذرائع ہوتے ہیں، اللہ تعالیٰ نے اس آیت میں چاروں کو قیامت کے دن قطعی طور پر باطل قرار دیا ہے:
-- پہلا ذریعہ (شخصی عوض): کوئی رشتہ دار، دوست یا وکیل مجرم کی جگہ پیش ہو جائے؛ فرمایا: "لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا" یعنی کوئی جان کسی دوسری جان کے ادنیٰ کام بھی نہیں آ سکے گی۔
-- دوسرا ذریعہ (مالی فدیہ یا تاوان): بھاری رقم یا رشوت دے کر چھٹکارا پا لیا جائے؛ فرمایا: "وَلَا يُقْبَلُ مِنْهَا عَدْلٌ" یعنی اگر زمین بھر کر سونا بھی فدیہ میں دیا جائے تب بھی ذرہ برابر قبول نہ ہوگا۔
-- تیسرا ذریعہ (سفارش و رسوخ): کسی با اثر اور مقرب شخصیت کی سفارش لگوا لی جائے؛ فرمایا: "وَلَا تَنفَعُهَا شَفَاعَةٌ" یعنی کافروں اور بے ایمانوں کے حق میں کسی کی کوئی سفارش قبول نہیں ہوگی، اور نہ اللہ کی اذن و اجازت کے بغیر کوئی کلام کر سکے گا۔
-- چوتھا ذریعہ (عسکری یا سیاسی طاقت): کوئی قبیلہ یا فوج زبردستی حملہ کر کے چھڑا لے جائے؛ فرمایا: "وَلَا هُمْ يُنصَرُونَ" یعنی اللہ کے قہر اور فرشتوں کے سامنے کوئی طاقت ان کی مدد نہیں کر سکے گی۔
+### وَاتَّقُوا يَوْمًا لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا عَدْلٌ وَلَا تَنفَعُهَا شَفَاعَةٌ وَلَا هُمْ يُنصَرُونَ
 
-۲. یہود کے زعمِ باطل اور شفاعت کی شرائط:
-یہود کا عقیدہ تھا کہ چونکہ ہم حضرت ابراہیم، اسحاق اور یعقوب علیہم السلام کے پوتے پڑپوتے ہیں، اس لیے وہ انبیاء ہمیں اللہ کے عذاب سے بخشوا لیں گے۔ قرآن نے اس آیت سے واضح کر دیا کہ اخروی نجات کا دارومدار کسی خاندانی رشتے یا نسب پر نہیں ہے بلکہ انسان کے اپنے ذاتی ایمان اور عملِ صالح پر ہے۔ کافر کے لیے انبیاء کی قرابت بھی نفع بخش نہیں ہوتی، جیسا کہ حضرت نوح علیہ السلام کا بیٹا اور حضرت ابراہیم علیہ السلام کا باپ کفر کی وجہ سے عذاب میں مبتلا ہوئے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 123 - Conclusion of Ruku 14: Demolishing Four False Worldly Crutches & Absolute Solitude of Judgment
+**ترجمہ (مفہوم):**
+**“اس دن سے ڈرو جب کوئی جان کسی دوسری جان کے ذرا برابر کام نہ آئے گی، نہ اس سے کوئی معاوضہ قبول کیا جائے گا، نہ اللہ کی اجازت کے بغیر کوئی سفارش اسے فائدہ دے گی، اور نہ کسی کی مدد کی جائے گی۔”**
 
-1. Systematic Annihilation of Worldly Defense Mechanisms:
-In human jurisprudence and worldly trials, an accused person typically relies on one of four avenues of escape. The Qur'an systematically dismantles all four before the divine tribunal:
-- Vicarious Liability / Proxy Defense: A relative or companion suffering in one's stead. Dismantled: "No soul will avail another soul in anything."
-- Financial Ransom ('Adl): Paying massive indemnities, bail, or bribes. Dismantled: "Nor will any compensation be accepted from it," even if one possessed the Earth filled with gold.
-- Arbitrary Intercession (Shafa'ah): Leveraging political or spiritual influence. Dismantled: "Nor will any intercession benefit it." For unrepentant disbelievers, no intercession is accepted; and for believers, it occurs solely by divine permission.
-- Military or Armed Rescue: An alliance forcefully liberating the prisoner. Dismantled: "Nor will they be helped."
+![تپتی اور چٹخی ہوئی زمین پر بادلوں سے نکلتی سورج کی کرنیں — آخرت کی جوابدہی اور اللہ کے سامنے تنہا کھڑے ہونے کی یاددہانی](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
-2. Refuting Hereditary Delusions:
-The Israelites held the superstitious belief that their illustrious forebears—Prophets Abraham, Isaac, and Jacob—would unilaterally shield them from divine wrath on the Day of Resurrection regardless of their personal sins.
-The Qur'an clarifies that salvation before Allah is uncompromisingly individual and grounded exclusively in personal faith and righteous conduct. Lineage to a prophet provides zero immunity in the absence of faith, precisely as Noah's son and Abraham's father suffered divine punishment due to disbelief.`
+---
+
+## مفصل تفسیر
+یہ آیت ہمیں قیامت کے اس عظیم اور ہولناک دن کی یاد دلاتی ہے جس کا سامنا ہر انسان کو کرنا ہے۔
+
+اس دنیا میں ہم کتنی ہی باتوں میں لوگوں اور دنیاوی سہاروں پر انحصار کرتے ہیں۔
+جب کوئی مشکل آتی ہے، تو ہم سوچتے ہیں:
+- میرے والدین میری مدد کریں گے اور مجھے سنبھال لیں گے۔
+- میرے بہن بھائی اور خاندان والے میرے ساتھ کھڑے ہوں گے۔
+- میرے بااثر دوست میرا سہارا بنیں گے۔
+- میرا پیسہ، عہدہ اور تعلقات میرے سارے مسائل حل کر دیں گے۔
+
+لیکن قیامت کے دن دنیاوی رشتے، شہرت اور دولت کسی کو بھی اللہ کے عدل و فیصلے سے نہیں بچا سکیں گے۔
+اس دن ہر شخص تنہا اللہ کے حضور کھڑا ہوگا اور خود اپنے اعمال کا ذمہ دار اور جواب دہ ہوگا۔
+
+اللہ تعالیٰ اس دن کی چار اہم حقیقتوں کا ذکر فرماتا ہے تاکہ ہمارے دلوں سے ہر جھوٹا بھرم نکل جائے:
+- **کوئی جان دوسرے کے کام نہ آئے گی:** کوئی بھی شخص دوسرے کے گناہوں کا بوجھ نہیں اٹھا سکتا اور نہ ہی اپنے نیک اعمال کسی کو مفت میں دے کر بچا سکتا ہے۔
+- **کوئی فدیہ یا معاوضہ قبول نہ ہوگا:** اگر کسی انسان کے پاس زمین بھر سونا بھی ہو اور وہ جہنم سے بچنے کے لیے بطور تاوان پیش کر دے، تب بھی قبول نہیں کیا جائے گا۔
+- **بغیر اذن کوئی سفارش فائدہ نہ دے گی:** کوئی شخص اپنی مرضی سے کسی کو نہیں چھڑا سکے گا۔
+- **کوئی بیرونی مددگار نہ ہوگا:** اللہ کے فیصلے کے مقابلے میں کوئی لشکر، قبیلہ یا طاقت کسی کو نہیں بچا سکتی۔
+
+یہ بات سمجھنا بھی نہایت ضروری ہے کہ قرآن دیگر مقامات پر اس بات کی تصدیق کرتا ہے کہ اللہ کی اجازت اور اس کی خوشنودی کے ساتھ شفاعت ہوگی—جیسے ہمارے پیارے نبی ﷺ کی شفاعت۔ لہٰذا یہ آیت ان لوگوں کے باطل خیال کی نفی کرتی ہے جو سمجھتے ہیں کہ بزرگ یا سفارش کرنے والے اللہ کی مرضی کے بغیر زبردستی بخشش کروا لیں گے؛ یہ آیت اس شفاعت کی نفی نہیں کرتی جس کی اجازت خود اللہ عطا فرمائے۔
+
+---
+
+## ایک گہرا غور و فکر
+ذرا چند لمحے آنکھیں بند کر کے تصور کریں کہ آپ اللہ کے سامنے کھڑے ہیں—نہ کوئی دنیاوی رتبہ ہے، نہ بینک بیلنس، نہ شہرت، نہ سفارش، اور نہ کوئی بہانہ۔
+
+اس نازک لمحے میں کون سی چیز کام آئے گی؟
+آپ کا خالص ایمان، آپ کے آنسو اور سچی توبہ، آپ کے چھپ کر کیے گئے نیک اعمال، حقوق العباد کی ادائیگی، اور سب سے بڑھ کر اللہ کی بے پایاں رحمت۔
+
+اس آیت کا یہ مطلب ہرگز نہیں کہ ہم اپنے خاندان سے محبت کرنا یا دنیا میں لوگوں کی مدد کرنا چھوڑ دیں—اسلام تو صلہ رحمی اور مدد کا حکم دیتا ہے۔ بلکہ اس کا اصل پیغام یہ ہے کہ ہم کسی اور کی نیکی یا خاندانی نسبت کے سہارے اپنی آخرت سے غافل نہ ہو جائیں۔
+
+[سوال: اگر والدین یا بچے نیک ہوں تو کیا ان کی دعائیں کام آتی ہیں؟ | جواب: جی ہاں، نیک اولاد کی دعا اور صدقہ جاریہ اللہ کی رحمت سے کام آتا ہے، لیکن اس آیت میں تنبیہ یہ ہے کہ کوئی شخص صرف کسی اور کے ایمان کے بھروسے خود گناہوں میں نہ ڈوبا رہے۔]
+
+---
+
+# زندگی کا سبق
+**اللہ کے ساتھ ایسا مضبوط اور ذاتی تعلق بنائیں جو اس وقت بھی آپ کی رہنمائی کرے جب کوئی اور آپ کے آس پاس نہ ہو، اور آج ہی ان حقوق و معاملات کو صاف کر لیں جن کا کل جواب دینا ہے۔**`,
+    tafseerEn: `# Ayah 123 — The Day When Nobody Can Save You Except Allah's Mercy
+
+### وَاتَّقُوا يَوْمًا لَّا تَجْزِي نَفْسٌ عَن نَّفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا عَدْلٌ وَلَا تَنفَعُهَا شَفَاعَةٌ وَلَا هُمْ يُنصَرُونَ
+
+**Translation (meaning):**
+**“Fear the Day when no soul will benefit another soul in anything, no compensation will be accepted from it, no intercession will benefit it without Allah's permission, and no one will be helped.”**
+
+![Dramatic sunbeams over a cracked desert landscape under warm evening clouds, evoking reflection on the Day of Judgement](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
+
+---
+
+## Detailed Tafseer
+This ayah reminds us about the Day of Judgement—the day every single human being will walk toward alone.
+
+In this world, we depend on people and worldly safety nets in so many ways. Whenever trouble knocks at our door, we instinctively think:
+- My parents will step in and help me.
+- My siblings and family will stand beside me.
+- My friends and contacts will support me.
+- My money, status, and connections will solve my problems.
+
+But on the Day of Judgement, worldly relationships, popularity, and wealth will not save anyone from Allah's judgement. Every person will stand personally accountable for their own choices and actions.
+
+Allah mentions four stark realities about that Day to strip away every false sense of security:
+- **Nobody can carry another person's deeds:** No friend or relative can step in to pay for your sins or take over your accountability.
+- **No amount of money or compensation can buy forgiveness:** Even if someone owned an earth full of gold and offered it as ransom, it would be rejected.
+- **Nobody can intercede without Allah's permission:** No figure, saint, or angel can rescue someone independently against Allah's will.
+- **Nobody can overpower Allah's decision:** No group, tribe, or worldly alliance can come to anyone's rescue.
+
+It is important to understand that the Qur’an also confirms in other verses that intercession (**Shafa'ah**) will indeed take place—such as the blessed intercession of Prophet Muhammad ﷺ—strictly **by Allah's permission** and for those whom He approves. So this ayah rejects independent, forceful intercession claimed by people who rely on ancestry or intermediaries while ignoring Allah's commands; it does not reject the intercession Allah Himself permits.
+
+---
+
+## A Deep Reflection
+Imagine standing before Allah with no worldly title, no wealth, no social status, no popularity, and no excuses.
+
+What will matter in that stillness?
+Your sincere faith, your heartfelt repentance, the secret good deeds nobody else saw, the kindness you showed His creation, and above all, Allah's infinite mercy.
+
+This doesn't mean we should stop loving our families, serving our parents, or helping people in this world—Islam commands deep love and unity. Rather, we must remember that we cannot lean passively on someone else's piety to secure our own success in the Hereafter.
+
+[QUESTION: If we cannot rely on others on Judgement Day, why does Islam encourage praying for one another? | ANSWER: Praying for others is an act of love whose acceptance rests purely with Allah's mercy—this ayah warns against neglecting your own faith while assuming someone else's righteousness will automatically shield you.]
+
+---
+
+# Life Lesson
+**Build a personal relationship with Allah that is strong enough to guide and anchor you even when nobody else is around—and settle any wrongs with people today before that Day arrives.**`
   },
   124: {
     arabic: 'وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ ۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا ۖ قَالَ وَمِن ذُرِّيَّتِي ۖ قَالَ لَا يَنَالُ عَهْدِي الظَّالِمِينَ',
@@ -1766,42 +2300,115 @@ The Qur'an clarifies that salvation before Allah is uncompromisingly individual 
       { arabic: 'عَهْدِي', transliteration: '\'ahdee', translationEn: 'My covenant [leadership]', translationUr: 'میرا یہ عہد (امامت)' },
       { arabic: 'الظَّالِمِينَ', transliteration: 'ath-thalimeen', translationEn: 'the wrongdoers / unjust', translationUr: 'ظالموں اور نافرمانوں کو' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۲۴ — پندرہویں رکوع کا آغاز، حضرت ابراہیم علیہ السلام کے عظیم الشان امتحانات، امامتِ عامہ اور نسلی برتری کے فریب کا خاتمہ
+    tafseerUr: `# آیت ۱۲۴ — اطاعت کی سب سے بڑی مثال: حضرت ابراہیم علیہ السلام
 
-۱. 'بِکَلِمَاتٍ' سے کیا مراد ہے اور 'فَأَتَمَّهُنَّ' کا اعجاز:
-حضرت عبداللہ بن عباس رضی اللہ عنہما فرماتے ہیں کہ کلمات سے مراد وہ تمام احکام اور سخت ترین آزمائشیں ہیں جن سے سیدنا ابراہیم علیہ السلام کو گزارا گیا:
-- آتشِ نمرود میں بغیر کسی خوف کے کود جانا۔
-- اللہ کے دین کی خاطر اپنے باپ، خاندان اور آبائی وطن کو خیرباد کہہ کر ہجرت کرنا۔
-- اپنی اہلیہ حضرت ہاجرہ اور دودھ پیتے معصوم بچے اسماعیل کو مکہ کے بے آب و گیاہ ریگستان میں تن تنہا چھوڑ دینا۔
-- خواب میں اشارہ پاتے ہی اپنے بڑھاپے کے اکلوتے چہیتے لختِ جگر حضرت اسماعیل کے گلے پر چھری چلانے کے لیے تیار ہو جانا۔
-- نیز سننِ فطرت کے دس احکام (مونچھیں پست کرنا، مسواک، کلی، ناک کی صفائی، ختنہ، ناخن تراشنا وغیرہ)۔
-'فَأَتَمَّهُنَّ': حضرت ابراہیم نے ان تمام احکام کو ایسی کامل وفا، سرشاری اور اخلاص کے ساتھ پورا فرمایا کہ ربِ ذوالجلال نے خود سورۃ النجم میں سند عطا فرمائی: "وَإِبْرَاهِيمَ الَّذِي وَفَّىٰ" (اور ابراہیم جس نے پورا پورا حق ادا کر دیا)۔
+### وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ ۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا ۖ قَالَ وَمِن ذُرِّيَّتِي ۖ قَالَ لَا يَنَالُ عَهْدِي الظَّالِمِينَ
 
-۲. امامتِ عامہ کا الٰہی تاج:
-اس بے مثال قربانی اور مکمل تسلیم و رضا کے صلے میں اللہ نے فرمایا: "إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا" یعنی میں تمہیں قیامت تک کے تمام انسانوں کا مقتدا اور پیشوا بناتا ہوں۔ اسی لیے آج روئے زمین کے تمام اہل کتاب (مسلمان، عیسائی اور یہودی) حضرت ابراہیم علیہ السلام کو اپنا پیشوا اور بزرگ تسلیم کرتے ہیں۔
+**ترجمہ (مفہوم):**
+**“اور یاد کرو جب ابراہیم کو ان کے رب نے چند احکام سے آزمایا، تو انہوں نے انہیں پورا کر دکھایا۔ اللہ نے فرمایا: 'بے شک میں تمہیں لوگوں کا امام (رہنما) بنانے والا ہوں۔' ابراہیم نے پوچھا: 'اور میری اولاد میں سے بھی؟' اللہ نے فرمایا: 'میرا عہد ظالموں کو شامل نہیں کرتا۔'”**
 
-۳. "لَا يَنَالُ عَهْدِي الظَّالِمِينَ" — امامت کا الٰہی ضابطہ اور نسل پرستی کا خاتمہ:
-جب حضرت ابراہیم علیہ السلام نے اپنی اولاد کے لیے بھی امامت کا سوال کیا، تو اللہ تعالیٰ نے یہ اصولی ضابطہ بیان فرمایا کہ: نبوت، امامت، خلافت اور دینی پیشوائی کوئی موروثی جائیداد یا خاندانی استحقاق نہیں ہے کہ باپ سے بیٹے کو بغیر کسی استحقاق کے منتقل ہو جائے۔
-مفتی محمد شفیعؒ فرماتے ہیں: اس فیصلے سے یہودِ مدینہ، نصاریٰ اور قریشِ مکہ تینوں کے اس نسلی گھمنڈ کی جڑ کٹ گئی جس پر وہ ناز کرتے تھے کہ "ہم ابراہیم اور انبیاء کی اولاد ہیں، اس لیے ہم اللہ کے لاڈلے ہیں"۔ اللہ تعالیٰ نے دو ٹوک فرما دیا کہ اگر اولاد ظالم، مشرک یا گناہگار ہوگی تو وہ ہمارے فضل اور امامت کی حقدار نہیں ہو سکتی۔ اللہ کے ہاں معیارِ نجات صرف ایمان، تقویٰ اور عملِ صالح ہے۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 124 - Opening of Ruku 15: The Crucible of Abraham, Universal Leadership, & Demolishing Hereditary Privilege
+![مکہ کی قدیم وادی اور پہاڑوں کے درمیان سنہری صبح — حضرت ابراہیم علیہ السلام کی آزمائشوں، صبر اور روحانی پیشوائی کا منظر](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
-1. Decoding the "Kalimat" (Divine Commands) & "Fa-Atammahunna":
-Ibn Abbas (r.a.) explains that "Kalimat" refers to the comprehensive battery of monumental trials and divine injunctions imposed upon Abraham:
-- Stepping resolutely into Nimrod's blazing inferno with unflinching reliance on God alone.
-- Abandoning biological family, ancestral idols, and native Mesopotamia into lifelong exile for the cause of monotheism.
-- Abandoning his wife Hagar and nursing infant Ishmael in the parched, desolate valley of Makkah without provisions.
-- Complying with the divine vision to sacrifice his cherished elder son Ishmael with his own hands.
-- In addition to observing the ten primordial rites of human nature (Fitrah)—such as trimming the mustache, oral hygiene via Siwak, circumcision, and clipping nails.
-"Fa-Atammahunna": Abraham fulfilled every mandate with consummate perfection, earning the supreme divine accolade in Surah An-Najm: "And Abraham, who perfectly fulfilled [all obligations]."
+---
 
-2. Bestowal of Universal Leadership (Imam):
-As a reward for absolute surrender, Allah proclaimed: "Indeed, I will make you a leader for all humanity." Consequently, Abraham remains universally venerated as the foundational patriarch of monotheism across Judaism, Christianity, and Islam.
+## مفصل تفسیر
+یہ آیت ہمارا تعارف اسلامی تاریخ کی سب سے متاثر کن شخصیتوں میں سے ایک سے کراتی ہے: **حضرت ابراہیم علیہ السلام**۔
+یہودی، عیسائی اور عرب کے مشرکین سب خود کو حضرت ابراہیمؑ سے جوڑتے تھے، اس لیے قرآن ہمیں بتاتا ہے کہ انہیں یہ عظیم مقام کیسے ملا—صرف نام سے نہیں، بلکہ کڑی آزمائشوں میں مکمل اطاعت کے ذریعے۔
 
-3. "My Covenant Does Not Extend to the Wrongdoers":
-When Abraham affectionately petitioned for his progeny, Allah established an immutable cosmic decree: Spiritual eminence, prophethood, and sacred leadership are not hereditary heirlooms or genetic entitlements.
-Mufti Muhammad Shafi illustrates that this verdict irrevocably dismantled the racial arrogance of the Jews of Madinah and the pagan Quraysh, who rested their salvation entirely upon ancestral bloodlines. Lineage is nullified by iniquity; salvation before God is predicated solely upon personal faith and moral righteousness.`
+اللہ تعالیٰ نے انہیں مختلف احکام اور آزمائشوں سے گزارا، اور انہوں نے بغیر کسی شکایت یا تاخیر کے وہ سب کامیابی کے ساتھ پوری کر دکھائیں۔
+
+ان چند عظیم مشکلات کے بارے میں سوچیں جن کا انہوں نے سامنا کیا:
+- وہ بتوں کی پوجا کرنے والے پورے معاشرے کے خلاف اکیلے کھڑے ہوئے۔
+- انہوں نے اپنے والد اور اپنی قوم کے باطل عقائد کو حکمت اور جرات سے چیلنج کیا۔
+- انہیں ان کے ایمان کی وجہ سے بادشاہ نمرود کی دہکتی آگ میں پھینک دیا گیا، مگر انہوں نے صبر و توکل کا دامن نہ چھوڑا۔
+- انہوں نے اللہ کی خاطر اپنا وطن اور خاندان چھوڑ کر ہجرت کی۔
+- انہوں نے اپنی اہلیہ اور ننھے بیٹے اسماعیلؑ کو اللہ کے بھروسے مکہ کی بے آب و گیاہ وادی میں بسایا۔
+- اور جب خواب میں اپنے پیارے بیٹے کو قربان کرنے کا حکم ملا، تو وہ اللہ کی راہ میں اپنی سب سے پیاری چیز قربان کرنے کے لیے بھی تیار ہو گئے۔
+
+ان تمام سختیوں کے باوجود انہوں نے کبھی اپنا ایمان نہیں چھوڑا۔ انہوں نے ہمیشہ اپنی ذاتی خواہشات، آرام اور جذبات کے مقابلے میں اللہ کے حکم کو ترجیح دی۔
+اس کے انعام کے طور پر اللہ تعالیٰ نے انہیں پوری انسانیت کا رہنما اور امام بننے کا شرف عطا فرمایا۔
+
+---
+
+## حضرت ابراہیمؑ کی اپنی اولاد کے لیے خوبصورت فکر
+جب اللہ نے انہیں یہ بلند مقام عطا فرمایا، تو حضرت ابراہیمؑ نے فوراً پوچھا کہ کیا ان کی اولاد کو بھی یہ نعمت اور پیشوائی ملے گی۔
+
+ذرا اس پر غور کریں! اتنا بڑا مرتبہ پانے کے بعد بھی وہ اپنے بچوں کے مستقبل اور ایمان کے بارے میں سوچ رہے تھے۔ وہ چاہتے تھے کہ ان کا خاندان نسل در نسل اللہ سے جڑا رہے۔
+
+لیکن اللہ نے ایک واضح اور دو ٹوک اصول بیان فرمایا: **"میرا عہد ظالموں کو شامل نہیں کرتا۔"**
+اس کا مطلب ہے کہ دینی پیشوائی اور اللہ کا یہ خاص عہد صرف اس وجہ سے نہیں مل جاتا کہ کوئی کسی معزز یا دینی خاندان سے تعلق رکھتا ہے۔ اگر کسی نبی کی اولاد میں بھی کوئی شخص ظلم، شرک یا نافرمانی کی راہ اختیار کر لے، تو وہ اس اعزاز کا حقدار نہیں رہتا۔ انسان کے اندر ذاتی ایمان، نیکی اور فرماں برداری ہونا ضروری ہے۔
+
+---
+
+## یہ بات ہمیں کیا سکھاتی ہے؟
+بعض اوقات لوگ اس بات پر فخر محسوس کرتے ہیں کہ وہ ایک دیندار خاندان سے تعلق رکھتے ہیں۔ وہ سوچتے ہیں: *"میرے والدین دیندار ہیں، میرا خاندان عزت دار ہے، اور میں ایک اچھے ماحول سے آیا ہوں، اس لیے سب ٹھیک ہے۔"*
+
+لیکن اللہ ہمیں سکھاتا ہے کہ صرف ہمارا خاندانی پس منظر یا بزرگوں کی نیکیاں ہماری کامیابی کی ضمانت نہیں بن سکتیں۔ آپ کو خود اللہ کے ساتھ اپنا ذاتی تعلق مضبوط بنانا ہوگا اور اپنے کردار کا حساب خود دینا ہوگا۔
+
+[سوال: آیت میں جن 'کلمات' سے آزمائش کا ذکر ہے ان سے کیا مراد ہے؟ | جواب: مفسرین کے مطابق اس میں عقیدے کی کڑی آزمائشیں (جیسے آگ اور ہجرت) بھی شامل ہیں اور پاکیزگی و فطرت کے احکام بھی—اور حضرت ابراہیمؑ ہر امتحان میں صد فیصد کامیاب رہے۔]
+
+---
+
+# زندگی کا سبق
+**ایک اچھے خاندان میں پیدا ہونا اللہ کی نعمت ہے، لیکن ایک اچھا انسان بننا آپ کی اپنی ذمہ داری ہے۔ آج ہی کسی ایک ایسے حکم پر عمل شروع کریں جسے آپ ٹالتے آ رہے تھے۔**`,
+    tafseerEn: `# Ayah 124 — The Greatest Example of Obedience: Prophet Ibrahim (AS)
+
+### وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ ۖ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا ۖ قَالَ وَمِن ذُرِّيَّتِي ۖ قَالَ لَا يَنَالُ عَهْدِي الظَّالِمِينَ
+
+**Translation (meaning):**
+**“And remember when Ibrahim was tested by his Lord with certain commands, and he fulfilled them. Allah said, 'Indeed, I will make you a leader for the people.' Ibrahim asked, 'And from my descendants?' Allah said, 'My covenant does not include the wrongdoers.'”**
+
+![Golden sunrise over the ancient valley and mountains of Makkah, reflecting Prophet Ibrahim's trials and spiritual legacy](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## Detailed Tafseer
+This ayah introduces us to one of the most inspiring personalities in Islamic history: Prophet Ibrahim (AS).
+
+Because different communities all claimed honour through Prophet Ibrahim (AS), the Qur’an reminds us how he actually earned his unmatched rank—not through empty slogans, but through unwavering obedience across life's hardest tests.
+
+Allah tested him with different commands and trials (**Kalimat**), and he successfully fulfilled every single one without hesitation or complaint.
+
+Think about some of the extraordinary challenges he faced:
+- He stood alone against an entire society that worshipped idols.
+- He challenged his father's and people's false beliefs with courage and wisdom.
+- He was thrown into a huge raging fire because of his faith, yet trusted Allah completely.
+- He left his homeland and comfort behind purely for Allah's sake.
+- He settled his wife and infant son Ismail in the barren valley of Makkah by Allah's command.
+- He was even willing to sacrifice his own beloved son—what was most precious to him—when tested by revelation.
+
+Despite all these difficulties, he never abandoned his faith. He always chose Allah's command over his personal desires, comfort, and emotions.
+
+As a reward, Allah gave him the honour of becoming a spiritual leader (**Imam**) for humanity across generations.
+
+---
+
+## Ibrahim's Beautiful Concern for His Children
+When Allah gave him this extraordinary honour, Ibrahim (AS) immediately asked whether his descendants would also receive this blessing.
+
+Think about it! Even in the moment of receiving such a high position, he was thinking about the spiritual future of his children. He wanted his family to remain connected to Allah.
+
+But Allah established an unshakeable principle:
+**"My covenant does not include the wrongdoers."**
+
+This means that divine leadership and this special covenant are not inherited automatically simply because someone belongs to a noble or prophetic family. Even within a great lineage, anyone who chooses injustice, disobedience, or sin forfeits that honour. Every person must earn closeness to Allah through faith, righteousness, and obedience.
+
+---
+
+## What Does This Teach Us?
+Sometimes people feel proud or overly relaxed because they belong to a religious family.
+
+They think:
+*"My parents are religious, my family is respected, and I come from a good background—so I am fine."*
+
+But Allah teaches us that our family background alone cannot guarantee our success. You must develop your own sincere relationship with Allah, guard your own prayers, and take ownership of your own character.
+
+[QUESTION: Why does Allah mention that Ibrahim 'fulfilled them completely' (Fa-atammahunna)? | ANSWER: To show that true faith is not selective obedience—Prophet Ibrahim (AS) obeyed Allah in easy moments and heartbreaking trials alike, setting the standard for wholehearted surrender.]
+
+---
+
+# Life Lesson
+**Being born into a good family is a blessing, but becoming a good person is your responsibility. Choose one command of Allah you have been delaying and fulfil it sincerely today.**`
   },
   125: {
     arabic: 'وَإِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِّلنَّاسِ وَأَمْنًا وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ۖ وَعَهِدْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ أَن طَهِّرَا بَيْتِيَ لِلطَّائِفِينَ وَالْعَاكِفِينَ وَالرُّكَّعِ السُّجُودِ',
@@ -1829,42 +2436,127 @@ Mufti Muhammad Shafi illustrates that this verdict irrevocably dismantled the ra
       { arabic: 'وَالرُّكَّعِ', transliteration: 'war-rukka\'i', translationEn: 'and those who bow', translationUr: 'اور رکوع کرنے والوں' },
       { arabic: 'السُّجُودِ', transliteration: 'as-sujood', translationEn: 'and those who prostrate', translationUr: 'اور سجدہ ریز ہونے والوں کے لیے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۲۵ — بیت اللہ کی روحانی مقناطیسیت، حرم کا امن، مقامِ ابراہیم کی فضیلت اور مساجد کی تطہیر کے احکام
+    tafseerUr: `# آیت ۱۲۵ — خانہ کعبہ: امن اور عبادت کی جگہ
 
-۱. 'مَثَابَةً لِّلنَّاسِ' کی مسحور کن حقیقت:
-'مَثَابَہ' کا مادہ 'ثوب' ہے جس کے معنی بار بار لوٹ کر آنے کے ہیں۔ اللہ تعالیٰ نے خانہ کعبہ میں ایسی روحانی کشش اور مقناطیسیت رکھی ہے کہ ایک مسلمان چاہے زندگی میں پچاس بار بھی حج یا عمرہ کر لے، اس کا دل کبھی نہیں بھرتا۔ وہ جب بھی وہاں سے رخصت ہوتا ہے، اس کے دل میں دوبارہ حاضر ہونے کی تڑپ، رقت اور پیاس پہلے سے کہیں زیادہ بڑھ جاتی ہے۔ دنیا کا کوئی سیاحتی یا پرکشش مقام ایسا نہیں ہے جہاں بار بار جانے سے انسان اکتا نہ جائے، سوائے کعبۃ اللہ کے!
+### وَإِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِّلنَّاسِ وَأَمْنًا وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ۖ وَعَهِدْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ أَن طَهِّرَا بَيْتِيَ لِلطَّائِفِينَ وَالْعَاكِفِينَ وَالرُّكَّعِ السُّجُودِ
 
-۲. حرمِ مکہ کا امن:
-اللہ تعالیٰ نے بیت اللہ اور حدودِ حرم کو ایسا محفوظ گہوارہ بنایا کہ زمانۂ جاہلیت میں جب پورے جزیرہ عرب میں قتل و غارت گری اور قبائلی جنگوں کا بازار گرم تھا، اس وقت بھی حرم کے اندر کسی پر ہاتھ اٹھانا حرام تھا۔ یہاں تک کہ اگر کسی شخص کو اپنے باپ یا بھائی کا قاتل بھی حرم میں طواف کرتا ہوا نظر آ جاتا تو وہ اس پر ہاتھ نہیں اٹھاتا تھا۔ حتیٰ کہ حرم کے پرندوں اور جانوروں کو ستانا یا شکار کرنا بھی شرعاً ممنوع ہے۔
+**ترجمہ (مفہوم):**
+**“اور یاد کرو جب ہم نے اس گھر (خانہ کعبہ) کو لوگوں کے لوٹ کر آنے کی جگہ اور امن کا مقام بنایا۔ اور مقامِ ابراہیم کو نماز کی جگہ بناؤ۔ اور ہم نے ابراہیم اور اسماعیل کو حکم دیا کہ میرے گھر کو طواف کرنے والوں، اعتکاف میں ٹھہرنے والوں اور رکوع و سجدہ کرنے والوں کے لیے پاک صاف رکھو۔”**
 
-۳. 'مَقَامِ إِبْرَاهِيمَ' کا تاریخی معجزہ اور نماز:
-وہ مبارک پتھر جس پر کھڑے ہو کر حضرت ابراہیم علیہ السلام کعبہ کی دیواریں چنتے تھے، وہ پتھر معجزانہ طور پر دیوار کی اونچائی کے مطابق خود بخود اوپر اٹھتا اور نیچے اترتا تھا، اور اس پر حضرت ابراہیمؑ کے دونوں مبارک پاؤں کے نشانات نرم موم کی طرح نقش ہو گئے۔ صدیوں گزرنے اور لاکھوں ہاتھوں کے چھونے کے باوجود یہ نشانات آج بھی شیشے کی سنہری جالی میں محفوظ ہیں۔
-طواف کے سات چکر مکمل کرنے کے بعد مقامِ ابراہیم کے پیچھے یا مطاف میں دو رکعت 'واجب الطواف' ادا کرنا رسول اللہ ﷺ کی سنتِ مؤکدہ ہے۔
+![مسجد الحرام کے پُرسکون صحن میں خانہ کعبہ کا روح پرور منظر — امن، عبادت اور باطنی و ظاہری پاکیزگی کا مرکز](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
-۴. "طَهِّرَا بَيْتِيَ" — مساجد کو پاک رکھنے کا شرعی ضابطہ:
-اللہ تعالیٰ نے دو جلیل القدر اولوالعزم پیغمبروں کو خانہ کعبہ کی صفائی اور خدمت کا حکم فرمایا۔
-تطہیر کے دو پہلو ہیں:
-- ظاہری طہارت: مساجد کو ہر قسم کی نجاست، گندگی، کوڑے کرکٹ اور ناگوار بدبو (جیسے کچا پیاز، لہسن، تمباکو یا پسینے کی بدبو) سے پاک رکھنا اور خوشبو سے معطر کرنا۔
-- باطنی طہارت: مساجد کو شرک، کفر، بدعت، ریاکاری، دنیاوی جھگڑوں، گانے بجانے، خرید و فروخت اور لغو گفتگو سے پاک رکھنا تاکہ عبادت گزار مکمل یکسوئی سے طواف، اعتکاف اور نماز ادا کر سکیں۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 125 - The Spiritual Magnetism of the Ka'bah, The Sanctuary of Peace, Maqam Ibrahim & Cleansing the House
+---
 
-1. The Unquenchable Pull of "Mathabah":
-Derived from the Arabic root 'Thawb' (to return repeatedly). Allah embedded within the Ka'bah an extraordinary spiritual gravity: No matter how frequently a believer performs Hajj or 'Umrah, their heart is never saturated. Upon every departure, the yearning to return burns with even greater intensity. While all worldly landscapes eventually induce monotony upon repeated visits, the Ka'bah alone perpetually intensifies the soul's longing.
+## مفصل تفسیر
+اس آیت میں اللہ تعالیٰ خانہ کعبہ کے شرف، روحانی کشش اور اس کی اہمیت کو بیان فرماتا ہے۔
+کعبہ محض پتھروں سے بنی ایک عمارت نہیں ہے۔ یہ پوری امتِ مسلمہ کا روحانی مرکز اور روئے زمین پر توحید کا سب سے پہلا گھر ہے۔
 
-2. An Inviolate Sanctuary of Peace:
-Allah consecrated the perimeter of Makkah as a sanctuary of absolute immunity. Even throughout the violent, blood-feud-ridden era of pagan Jahiliyyah, bloodshed within the sanctuary was strictly forbidden. A man could encounter his father's murderer circumambulating the Ka'bah yet would restrain his sword. Hunting game, terrorizing animals, or uprooting natural vegetation within the Haram remain religiously prohibited.
+اللہ اسے **'مَثَابَةً لِّلنَّاسِ'**—یعنی ایک ایسی جگہ کے طور پر بیان فرماتا ہے جہاں لوگ بار بار شوق اور محبت سے لوٹ کر آتے ہیں۔
+ذرا سوچیے! دنیا کے مختلف ملکوں، زبانوں، نسلوں اور ثقافتوں سے لوگ صرف اس ایک جگہ کی زیارت کے لیے سفر کرتے ہیں۔
+- کچھ لوگ حج یا عمرہ کرنے کے لیے سالوں تھوڑا تھوڑا کر کے پیسے جمع کرتے ہیں۔
+- کچھ لوگ جب پہلی بار کعبہ کو دیکھتے ہیں تو بے اختیار آنسوؤں سے رو پڑتے ہیں۔
+- کچھ واپس گھر لوٹ آتے ہیں لیکن دل وہیں چھوڑ آتے ہیں اور ساری زندگی دوبارہ آنے کی تمنا میں گزارتے ہیں۔
+حیرت کی بات یہ ہے کہ دنیا کے بڑے سے بڑے سیاحتی مقام پر انسان ایک یا دو بار جا کر سیر ہو جاتا ہے، مگر کعبہ وہ واحد گھر ہے جہاں جتنی بار جائیں دل کی پیاس اور بڑھتی جاتی ہے۔ یہ اللہ کے گھر کی خاص برکت ہے۔
 
-3. The Miracle of "Maqam Ibrahim":
-The sacred stone upon which Abraham stood while erecting the elevated masonry of the Ka'bah. By divine dispensation, the boulder miraculously ascended and descended like a dynamic platform to match his reach, yielding under his blessed feet like soft clay. Despite thousands of years, these authentic footprints remain visibly preserved in crystalline glass before the Ka'bah.
-Following the completion of the seven circumambulations (Tawaf), offering two Rak'ahs of prayer behind Maqam Ibrahim is an established Sunnah of the Prophet Muhammad ﷺ.
+---
 
-4. "Purify My House": The Sacred Protocol for Masjids:
-Allah directly tasked two paramount prophets with sanctifying the House for three elite cohorts of worshippers: those making Tawaf, those performing secluded devotion (I'tikaf), and those bowing/prostrating in Salah.
-Jurists extract the rule that all mosques must be rigorously purified:
-- Physically: Cleansed of all impurities, refuse, and foul odors (such as raw garlic, onions, or smoke), perfumed with incense.
-- Spiritually: Guarded against idolatry, sectarian hostility, loud worldly gossip, trade transactions, and ostentation.`
+## اسے امن کی جگہ کیوں کہا گیا ہے؟
+اللہ تعالیٰ نے اس حرمِ پاک کو خصوصی تحفظ اور تقدس عطا فرمایا ہے۔
+صدیوں سے یہ ایسی محفوظ پناہ گاہ رہا ہے جہاں خون خرابے، لڑائی جھگڑے، ظلم اور حتیٰ کہ بے ضرر پرندوں اور درختوں کو نقصان پہنچانے کی بھی ممانعت ہے۔ اس کے قوانین اس کی حرمت، وقار اور امن کو برقرار رکھتے ہیں تاکہ عبادت گزار پُرسکون دل سے اپنے رب کی طرف متوجہ ہو سکیں۔
+
+## مقامِ ابراہیم کیا ہے؟
+مقامِ ابراہیم وہ معزز پتھر ہے جو حضرت ابراہیم علیہ السلام سے منسوب ہے، جس پر کھڑے ہو کر انہوں نے خانہ کعبہ کی اونچی دیواریں تعمیر فرمائی تھیں اور ان کے قدموں کے نشان اس پر ثبت ہو گئے۔
+اللہ تعالیٰ ایمان والوں کو حکم دیتا ہے کہ وہ مقامِ ابراہیم کو نماز کی جگہ بنائیں—اسی لیے طواف مکمل کرنے کے بعد حاجی اور معتمر مقامِ ابراہیم کے پیچھے دو رکعت نفل نماز ادا کرتے ہیں۔
+
+---
+
+## ابراہیم اور اسماعیل (علیہما السلام) کو کعبہ پاک رکھنے کا حکم کیوں دیا گیا؟
+اللہ نے انہیں حکم دیا کہ اس کے گھر کو ان چار قسم کے عبادت گزاروں کے لیے پاک صاف رکھیں جو:
+- کعبہ کے گرد طواف کرتے ہیں۔
+- اللہ کی یاد اور عبادت کے لیے اعتکاف میں بیٹھتے ہیں۔
+- نماز میں رکوع کرتے ہیں۔
+- عاجزی سے سجدہ کرتے ہیں۔
+
+اس پاکیزگی میں گھر کو ظاہری گندگیوں سے پاک رکھنے کے ساتھ ساتھ ہر اس چیز سے پاک رکھنا شامل ہے جو اس کے مقدس مقصد کے خلاف ہو—خاص طور پر شرک، بت پرستی، جھگڑے اور ریاکاری۔
+
+---
+
+## ایک خوبصورت سبق
+ہم اپنے کمرے، کپڑے، گاڑیاں، گھر اور آس پاس کی جگہیں صاف کرنے میں کتنا وقت اور محنت لگاتے ہیں۔ ہر دھبہ صاف کرتے ہیں۔
+
+لیکن ہمارے دلوں کا کیا حال ہے؟
+کیا ہمارے دل حسد، تکبر، نفرت، کینے اور غرور سے پاک ہیں؟
+اگر ہم اللہ کے قریب ہونا چاہتے ہیں، تو ہمیں ظاہری صفائی اور باطنی پاکیزگی دونوں پر محنت کرنی ہوگی، کیونکہ اللہ کی نظر انسان کے کپڑوں پر نہیں بلکہ اس کے صاف اور مخلص دل پر ہوتی ہے۔
+
+[سوال: طواف، اعتکاف اور رکوع و سجدہ میں کیا خوبصورت ربط ہے؟ | جواب: طواف کا تعلق صرف کعبہ سے ہے، اعتکاف دنیا کی تمام مساجد میں ہو سکتا ہے، اور رکوع و سجدہ یعنی نماز پوری زمین پر کہیں بھی ادا کی جا سکتی ہے—گویا کعبہ عالمگیر عبادت کا مرکز ہے۔]
+
+---
+
+# زندگی کا سبق
+**جس طرح اللہ کا گھر ظاہری و باطنی پاکیزگی کا حقدار ہے، اسی طرح ہمارے دل بھی پاکیزہ ہونے کے حقدار ہیں۔ آج اپنے دل سے کسی ایک پرانی ناراضی یا حسد کو معاف کر کے نکال دیں۔**`,
+    tafseerEn: `# Ayah 125 — The Ka'bah: A Place of Peace and Worship
+
+### وَإِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِّلنَّاسِ وَأَمْنًا وَاتَّخِذُوا مِن مَّقَامِ إِبْرَاهِيمَ مُصَلًّى ۖ وَعَهِدْنَا إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ أَن طَهِّرَا بَيْتِيَ لِلطَّائِفِينَ وَالْعَاكِفِينَ وَالرُّكَّعِ السُّجُودِ
+
+**Translation (meaning):**
+**“And remember when We made the House (Ka'bah) a place of return for people and a place of security. And take the standing place of Ibrahim as a place of prayer. And We commanded Ibrahim and Ismail to purify My House for those who perform Tawaf, those who stay in devotion, and those who bow and prostrate.”**
+
+![Serene architectural view of the Holy Ka'bah courtyard at twilight with glowing sanctuary lanterns, reflecting peace and purity](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
+
+---
+
+## Detailed Tafseer
+In this ayah, Allah explains the honour, magnetic beauty, and spiritual importance of the Ka'bah.
+
+The Ka'bah is not just a stone building. It is the spiritual centre of the Muslim Ummah and the first house established on earth for the pure worship of the One God.
+
+Allah describes it as **Mathabatan lin-nas**—a place to which people return again and again with longing.
+
+Think about it. People travel from completely different countries, languages, cultures, and backgrounds just to stand before this one place:
+- Some save small amounts of money for years just to perform Hajj or Umrah once.
+- Some burst into tears the very first moment their eyes see the Ka'bah.
+- Some return home yet feel they left a piece of their heart behind, spending the rest of their lives wishing to visit again.
+
+Notice how people grow tired after visiting any worldly landmark once or twice—yet the more times you visit the Ka'bah, the deeper your longing grows. This is a living miracle and blessing of Allah's House.
+
+---
+
+## Why Is It Called a Place of Security?
+Allah made the Sacred Sanctuary a place with special protection, peace, and sanctity.
+
+Across centuries, its sacred boundary has prohibited bloodshed, hostility, and even harming harmless wildlife or uprooting trees—ensuring worshippers can turn to Allah in deep tranquillity without fear.
+
+## What Is Maqam Ibrahim?
+Maqam Ibrahim is the honoured stone associated with Prophet Ibrahim (AS), upon which he stood while raising the upper walls of the Ka'bah, leaving the imprint of his blessed feet preserved upon it.
+
+Allah commands believers to take the standing place of Ibrahim as a place of prayer—which is why pilgrims perform two rak'ahs of prayer behind Maqam Ibrahim after completing Tawaf.
+
+---
+
+## Why Were Ibrahim and Ismail (AS) Told to Purify the Ka'bah?
+Allah commanded them to keep His House pure for four kinds of devotion:
+- Those who perform **Tawaf** around the Ka'bah.
+- Those who stay in **I'tikaf** (seclusion for worship and remembrance).
+- Those who perform **Ruku** (bowing in humility).
+- Those who perform **Sujood** (prostration in complete closeness to Allah).
+
+This purification includes keeping the House spotless from physical dirt and impurities, as well as free from anything that contradicts its sacred purpose—especially shirk (associating partners with Allah), idols, disputes, and showing off.
+
+---
+
+## A Beautiful Lesson
+We spend so much time cleaning our rooms, ironing our clothes, washing our cars, and tidying our homes before guests arrive.
+
+But what about our hearts? Are they clean from jealousy, arrogance, hatred, grudges, and pride?
+
+If we want to draw closer to Allah, we must care for both outward cleanliness and inward purity—because Allah does not look at our outer appearance; He looks directly into our hearts.
+
+[QUESTION: Why are Tawaf, I'tikaf, and Ruku/Sujood mentioned in that specific order? | ANSWER: Tawaf belongs uniquely to the Ka'bah, I'tikaf takes place in any mosque, and Ruku and Sujood (prayer) can be offered anywhere on earth—showing how the Ka'bah radiates worship outward to the whole world!]
+
+---
+
+# Life Lesson
+**Just as Allah's House deserves purity, our hearts deserve purification too. Let go of one old grudge or speck of envy today so your heart becomes a cleaner place for Allah's remembrance.**`
   },
   126: {
     arabic: 'وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَٰذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ مَنْ آمَنَ مِنْهُم بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۖ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُ قَلِيلًا ثُمَّ أَضْطَرُّهُ إِلَىٰ عَذَابِ النَّارِ ۖ وَبِئْسَ الْمَصِيرُ',
@@ -1899,36 +2591,94 @@ Jurists extract the rule that all mosques must be rigorously purified:
       { arabic: 'وَبِئْسَ', transliteration: 'wa bi\'sa', translationEn: 'and wretched is', translationUr: 'اور وہ بہت ہی برا ہے' },
       { arabic: 'الْمَصِيرُ', transliteration: 'al-maseer', translationEn: 'the final destination', translationUr: 'لوٹ کر جانے کا ٹھکانہ' }
     ],
-    tafseerUr: `تفسیر معارف القرآن (مفتی محمد شفیع رحمہ اللہ):
-مقام و ربط: سورۃ البقرہ آیت ۱۲۶ — مکہ مکرمہ کے لیے دعائے خلیل، رزق کا معجزہ، اور دنیاوی رزق بمقابلہ اخروی نجات کا فرق
+    tafseerUr: `# آیت ۱۲۶ — مکہ مکرمہ کے لیے حضرت ابراہیمؑ کی دعا
 
-۱. مکہ کا جغرافیائی پس منظر اور دو بنیادی انسانی ضرورتیں:
-مکہ کی وادی ایک بے آب و گیاہ، خشک اور پتھریلا ریگستان تھی جہاں نہ کوئی چشمہ تھا اور نہ کھیتی باڑی۔ حضرت ابراہیم علیہ السلام نے جب اپنے لختِ جگر اسماعیل اور اہلیہ ہاجرہ کو وہاں چھوڑا، تو بارگاہِ الٰہی میں دو بنیادی دعائیں فرمائیں: اول 'امن' اور دوم 'پھلوں کا رزق'۔
-مفتی محمد شفیعؒ فرماتے ہیں: انسانی تمدن، آبادی اور معیشت کی بقا کے لیے یہی دو چیزیں بنیادی ہیں: امن و امان (جان و مال کا تحفظ) اور رزق (بھوک کا خاتمہ)۔ اللہ تعالیٰ نے سورۃ قریش میں بھی اس احسان کو یاد دلایا: "الَّذِي أَطْعَمَهُم مِّن جُوعٍ وَآمَنَهُم مِّنْ خَوْفٍ"۔
+### وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَٰذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ مَنْ آمَنَ مِنْهُم بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۖ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُ قَلِيلًا ثُمَّ أَضْطَرُّهُ إِلَىٰ عَذَابِ النَّارِ ۖ وَبِئْسَ الْمَصِيرُ
 
-۲. مکہ کی منڈیوں میں پھلوں کا معجزہ:
-حضرت خلیل اللہ کی دعا کی برکت سے مکہ مکرمہ میں تاریخ کا ایک عظیم معاشی معجزہ برپا ہوا۔ جس بنجر وادی میں گھاس کا تنکا نہیں اگتا تھا، وہاں صدیوں سے لے کر آج تک دنیا بھر کے تمام ممالک، خطوں اور موسموں کے تازہ ترین پھل، ترکاریاں، غلہ اور اناج ہر وقت وافر مقدار میں دستاب رہتے ہیں۔ سورۃ القصص میں فرمایا: "يُجْبَىٰ إِلَيْهِ ثَمَرَاتُ كُلِّ شَيْءٍ" (ہر قسم کے پھل اس کی طرف کھنچے چلے آتے ہیں)۔
+**ترجمہ (مفہوم):**
+**“اور یاد کرو جب ابراہیم نے کہا: اے میرے رب! اس شہر کو امن والا بنا دے اور اس کے ایمان لانے والے باشندوں کو پھلوں کا رزق عطا فرما۔ اللہ نے فرمایا: اور جو کفر کرے گا، میں اسے بھی تھوڑے عرصے تک فائدہ اٹھانے دوں گا، پھر اسے آگ کے عذاب کی طرف دھکیل دوں گا، اور وہ کیسا برا ٹھکانہ ہے!”**
 
-۳. حضرت ابراہیم علیہ السلام کی احتیاط اور الٰہی وضاحت:
-آیت ۱۲۴ میں جب ابراہیم علیہ السلام نے اولاد کے لیے امامت مانگی تھی تو اللہ نے فرمایا تھا: "میرا عہد ظالموں کو نہیں پہنچتا"۔ حضرت ابراہیم نے اس تنبیہ کے بعد بڑی احتیاط سے کام لیتے ہوئے رزق کی دعا میں عرض کیا کہ "صرف ان لوگوں کو پھلوں کا رزق دے جو اللہ اور آخرت پر ایمان لائیں" تاکہ کافروں کے لیے رزق کی دعا نہ ہو جائے۔
-مگر اللہ تعالیٰ نے جواب میں ایک عظیم حکمت بیان فرمائی کہ:
-دینی پیشوائی اور آخرت کی نجات کا اصول اور ہے، جبکہ دنیاوی رزق اور معیشت کا اصول اور ہے۔
-دنیا دار الامتحان ہے، یہاں اللہ تعالیٰ اپنی صفتِ 'رحمٰن' کے تحت اپنے ماننے والوں کو بھی رزق دیتا ہے اور اپنے منکرین، کافروں اور نافرمانوں کو بھی رزق دیتا ہے۔ اگر کفر کی وجہ سے دنیا کا رزق بند کر دیا جاتا تو کوئی کافر زندہ نہ رہتا۔ البتہ کافر کا یہ نفع محض عارضی (قلیل) ہے، آخرت میں اسے دردناک عذاب کا سامنا کرنا پڑے گا۔`,
-    tafseerEn: `Ma'ariful Qur'an Comprehensive Exegesis (Grand Mufti Muhammad Shafi r.a.):
-Surah Al-Baqarah Ayah 126 - Supplication for Makkah, The Economic Miracle of Desert Sustenance, & Worldly Provision vs. Eternal Salvation
+![پہاڑوں سے گھری مکہ کی پرامن وادی اور سرسبز نخلستان — امن و امان اور وافر رزق کی دعائے خلیل کی قبولیت](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
-1. Dual Pillars of Human Civilization: Peace and Sustenance:
-Makkah was a desiccated canyon surrounded by jagged volcanic peaks, devoid of water aquifers, cultivation, or grazing pastures. When Abraham settled his wife and infant son there, he anchored his supplication to humanity's two existential needs: Security (Amn) and Sustenance (Rizq).
-Physical security safeguards life, while material sustenance sustains life. Centuries later, Surah Quraysh directly commemorated this dual divine endowment: "[He] who fed them against hunger and made them secure against fear."
+---
 
-2. The Continuous Economic Miracle of Makkah:
-Through the efficacy of Abraham's prayer, Makkah became a miraculous global hub. Despite maintaining zero indigenous agricultural output, Makkah's marketplaces have historically enjoyed an uninterrupted, lavish influx of fresh fruits, grains, and produce transported from every climate across the globe. As declared in Surah Al-Qasas: "To which are brought fruits of all things."
+## مفصل تفسیر
+مکہ کے لیے حضرت ابراہیم علیہ السلام کی دعا پر گہرائی سے غور کریں۔ جب انہوں نے اپنے خاندان کو اس سنگلاخ و بے آب و گیاہ صحرا میں چھوڑا جہاں نہ کوئی کھیتی تھی نہ بازار، تو انہوں نے دو بڑی نعمتیں مانگیں:
+1. **امن اور سلامتی**
+2. **رزق اور معاش (پھلوں کی فراوانی)**
 
-3. Abraham's Reverent Caution and the Divine Distinction:
-In Ayah 124, when Abraham had requested leadership for his progeny, Allah had cautioned that spiritual covenants exclude wrongdoers. Exercising extreme prophetic etiquette, Abraham meticulously qualified his prayer for fruit provisions: "...those of them who believe in Allah and the Last Day."
-However, the Almighty clarified a sublime cosmic theology:
-Spiritual rank and salvation are conditional upon righteousness; but worldly sustenance is an unconditional manifestation of divine Lordship (Rububiyyah) and Mercy (Rahmaniyyah).
-In this mortal realm, Allah feeds the believer and disbeliever alike, the saint and the rebel. Withholding bread based on disbelief would collapse the trial of human free will. However, the disbeliever's enjoyment is strictly ephemeral ("qaleelan")—a brief respite preceding inescapable divine justice in the Fire.`
+ذرا اس ترتیب پر غور کریں کہ انہوں نے سب سے پہلے دولت، سونا چاندی یا عیش و عشرت نہیں مانگی۔ انہوں نے سب سے پہلے **امن و امان** مانگا۔
+
+کیوں؟
+کیونکہ امن اور سلامتی کے بغیر کوئی بھی شخص زندگی کی کسی نعمت سے لطف اندوز نہیں ہو سکتا۔
+ذرا تصور کریں کہ ایک انسان کے پاس خوبصورت محل، مہنگی گاڑیاں اور بے شمار دولت ہو، لیکن وہ ہر وقت جنگ، لوٹ مار یا خوف کے سائے میں جی رہا ہو۔ کیا وہ کبھی واقعی پُرسکون نیند سو سکے گا یا کھانے کا مزہ لے سکے گا؟ ہرگز نہیں!
+امن و سلامتی زندگی کی سب سے بڑی نعمتوں میں سے ایک ہے۔ اور آج تک مکہ مکرمہ کا معجزہ دیکھیں کہ جہاں خود کوئی بڑی کھیتی باڑی نہیں ہوتی، وہاں دعاِ ابراہیمؑ کی برکت سے دنیا کے ہر خطے کے تازہ ترین پھل اور نعمتیں سارا سال میسر رہتی ہیں۔
+
+---
+
+## اللہ نے کفر کرنے والوں کا ذکر کیوں فرمایا؟
+پچھلی آیت (۱۲۴) میں جب اللہ نے فرمایا تھا کہ "میرا عہد ظالموں کو نہیں پہنچتا"، تو حضرت ابراہیم علیہ السلام نے ادب اور احتیاط سے کام لیتے ہوئے اس دعا میں خاص طور پر صرف **ایمان لانے والوں** کے لیے رزق مانگا۔
+
+لیکن اللہ تعالیٰ نے ایک عظیم الٰہی قانون کی وضاحت فرمائی کہ دنیاوی رزق کا معاملہ آخرت کی پیشوائی سے مختلف ہے: کفر کرنے والوں کو بھی عارضی دنیاوی رزق اور آسائشیں ملتی ہیں۔ دنیا امتحان کی جگہ ہے؛ یہاں اللہ تعالیٰ اپنی صفتِ رحمانیت کے تحت سب کو رزق عطا فرماتا ہے، چاہے کوئی شکر کرے یا ناشکری۔
+
+کبھی کبھی ہم دیکھ کر حیران ہوتے ہیں کہ اللہ سے دور رہنے والے لوگوں کے پاس اتنے بڑے گھر، مہنگی گاڑیاں، کامیاب کاروبار اور پُرآسائش طرزِ زندگی کیوں ہوتے ہیں، جبکہ ایک نیک اور نمازی انسان مالی تنگی سے گزر رہا ہوتا ہے۔
+یہ آیت ہمارے دل کے اس وسوسے کو ہمیشہ کے لیے دور کرتی ہے:
+- دنیاوی دولت اس بات کی علامت نہیں ہے کہ اللہ کسی سے زیادہ محبت کرتا ہے یا اس سے راضی ہے۔
+- رزق میں کشادگی اور تنگی اللہ کی حکمت اور آزمائشوں کا حصہ ہے، اور دنیا کا ہر فائدہ محض چند روزہ ('قلیلاً') ہے، جبکہ اصل اور ہمیشہ رہنے والا ٹھکانہ آخرت ہے۔
+
+[سوال: اگر کافروں کو بھی دنیا میں رزق اور آسائش ملتی ہے تو ایک مومن کو کیا خاص فائدہ ہے؟ | جواب: کافر کا دنیاوی عیش موت کے ساتھ ختم ہو کر عذاب پر منتج ہوتا ہے، جبکہ مومن کا تھوڑا یا زیادہ رزق شکر و صبر کی وجہ سے اس کے لیے جنت کی دائمی نعمتوں کا زینہ بن جاتا ہے۔]
+
+---
+
+# زندگی کا سبق
+**اس بات سے یہ اندازہ نہ لگائیں کہ اللہ کس سے کتنی محبت کرتا ہے کہ کسی کے پاس کتنا پیسہ ہے۔ اصل کامیابی آخرت کی کامیابی ہے—اور جب گھر میں امن، صحت اور حلال رزق میسر ہو تو سمجھیں آپ کو بہت بڑی دولت مل چکی ہے۔**`,
+    tafseerEn: `# Ayah 126 — Prophet Ibrahim's Dua for Makkah
+
+### وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَٰذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ مَنْ آمَنَ مِنْهُم بِاللَّهِ وَالْيَوْمِ الْآخِرِ ۖ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُ قَلِيلًا ثُمَّ أَضْطَرُّهُ إِلَىٰ عَذَابِ النَّارِ ۖ وَبِئْسَ الْمَصِيرُ
+
+**Translation (meaning):**
+**“And remember when Ibrahim said, "My Lord, make this city secure and provide its believing inhabitants with fruits." Allah said, "And whoever disbelieves, I will grant him enjoyment for a little while, then I will force him to the punishment of the Fire, and what a terrible destination!"”**
+
+![Sunlight over the peaceful valley of Makkah nestled among rugged desert hills and palms, echoing Ibrahim's dua for security and sustenance](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## Detailed Tafseer
+Look closely at Prophet Ibrahim's (AS) heartfelt dua for Makkah when he settled his family in an arid, barren valley surrounded by rocky hills.
+
+He asked for two major blessings:
+1. **Peace and security**
+2. **Provision and sustenance (abundant fruits)**
+
+Notice the order of his prayer: he did not ask for wealth, palaces, or luxury first. Before asking for food or prosperity, he asked for **safety and security**.
+
+Why? Because without peace and security, nobody can truly enjoy anything in life.
+
+Think about a person who owns a beautiful house, expensive cars, and unlimited money, yet lives in constant fear of violence, instability, or loss. Will they ever truly feel peaceful or enjoy a meal? No.
+
+Security is one of life's greatest blessings. And look at the living miracle of Makkah across centuries: despite having almost no farmland of its own, fresh fruits and provisions from every corner of the globe arrive there every day in answer to Ibrahim's prayer.
+
+---
+
+## Why Did Allah Mention Disbelievers?
+Because Allah had just reminded him in Ayah 124 that leadership does not belong to wrongdoers, Ibrahim (AS) showed deep humility and restricted his prayer for provision specifically to the **believers**.
+
+Yet Allah clarified an essential truth about how this world operates: disbelievers also receive temporary worldly provision.
+
+This world is a testing ground where Allah's mercy sustains everyone—believer and disbeliever alike—so people are free to choose gratitude or denial.
+
+Sometimes we look around and wonder why people who are far from Allah have huge houses, expensive cars, booming businesses, and luxurious lifestyles, while a righteous believer struggles financially.
+
+This ayah resets our perspective:
+- Worldly wealth is not the ultimate measure of Allah's love or pleasure.
+- Financial ease or hardship is part of Allah's wisdom and tests; worldly enjoyment is brief (**Qaleelan**), whereas the true and permanent destination is the Hereafter.
+
+[QUESTION: If both believers and disbelievers receive worldly provision, what separates them? | ANSWER: Worldly comfort for a disbeliever ends abruptly at death, whereas even modest halal provision for a grateful believer becomes a source of blessing now and eternal reward in Jannah.]
+
+---
+
+# Life Lesson
+**Don't measure Allah's love by how much money someone has. True success is success in the Hereafter—and if you have peace in your home and halal food on your table, thank Allah for an immense treasure.**`
   },
   127: {
     arabic: 'وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ',
@@ -1949,147 +2699,108 @@ In this mortal realm, Allah feeds the believer and disbeliever alike, the saint 
       { arabic: 'السَّمِيعُ', transliteration: 'as-Samee\'u', translationEn: 'the All-Hearing', translationUr: 'سب دعائیں خوب سننے والا' },
       { arabic: 'الْعَلِيمُ', transliteration: 'al-\'Aleemu', translationEn: 'the All-Knowing', translationUr: 'دلوں کی نیتیں جاننے والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۲۷ — خانہ کعبہ کی تعمیرِ نو کا ایمان افروز منظر، باپ بیٹے کی مقدس رفاقت، اور "رَبَّنَا تَقَبَّلْ مِنَّا" میں اخلاص و عاجزی کا ابدی قرآنی فلسفہ
+    tafseerUr: `# آیت ۱۲۷ — خانہ کعبہ کی تعمیر کے دوران مانگی گئی خوبصورت دعا
 
-یہ آیتِ مبارکہ روئے زمین کے سب سے مقدس ترین گھر یعنی کعبۃ اللہ کی تعمیر اور اس کی بنیادیں اٹھانے کا زندہ منظر پیش کرتی ہے۔ دو جلیل القدر اولوالعزم پیغمبروں کی محنت، عاجزی، اور ان کے دل کی پاکیزگی کو قرآن نے ایسے الفاظ میں ہمیشہ کے لیے محفوظ کر دیا ہے جو قیامت تک ہر عبادت گزار کے لیے مشعلِ راہ ہیں۔ اس کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مفہوم یہ ہے:
-"اور وہ ایمان افروز منظر یاد کرو جب حضرت ابراہیم علیہ السلام اور ان کے ساتھ ان کے فرمانبردار فرزند حضرت اسماعیل علیہ السلام بیت اللہ (خانہ کعبہ) کی بنیادیں اور دیواریں اٹھا رہے تھے (پتھر جوڑتے جاتے تھے اور رو رو کر اپنے رب کے حضور یہ التجا کر رہے تھے:)
-'اے ہمارے پروردگار! تو ہماری طرف سے یہ معمولی سی محنت اور خدمت اپنی بارگاہ میں قبول فرما لے؛
-بے شک تو ہی سب کی دعاؤں کو خوب سننے والا ہے، اور سب کی نیتوں اور باطن کے حال کو خوب جاننے والا ہے!'"
+**ترجمہ (مفہوم):**
+**“اور یاد کرو جب ابراہیم اور اسماعیل اس گھر (خانہ کعبہ) کی بنیادیں اٹھا رہے تھے، اور دعا کر رہے تھے: اے ہمارے رب، ہم سے یہ قبول فرما لے۔ بے شک تو ہی سب کچھ سننے والا، سب کچھ جاننے والا ہے۔”**
 
---------------------------------------------------
-۲. کعبۃ اللہ کی تعمیرِ نو کا تاریخی منظر (صحیح بخاری کی روشنی میں):
---------------------------------------------------
-صحیح بخاری میں حضرت عبداللہ بن عباس رضی اللہ عنہما سے کعبہ کی تعمیر کا نہایت دلنشین واقعہ منقول ہے:
-طوفانِ نوح کے بعد بیت اللہ کی بنیادیں ریت اور مٹی میں دب چکی تھیں اور ایک ٹیلے کی شکل میں تھیں۔ جب حضرت اسماعیلؑ جوان ہوئے تو حضرت ابراہیمؑ نے آ کر فرمایا: "اے اسماعیل! اللہ نے مجھے ایک عظیم کام کا حکم دیا ہے، کیا تم میرا ساتھ دو گے؟" اسماعیلؑ نے بلا جھجھک عرض کیا: "ابا جان! اللہ کے حکم کی تعمیل کیجیے، میں آپ کی مکمل مدد کروں گا"۔
-چنانچہ دونوں باپ بیٹا کام میں لگ گئے۔ حضرت ابراہیم علیہ السلام اپنے مبارک ہاتھوں سے دیواروں کی چنائی فرماتے تھے اور حضرت اسماعیل علیہ السلام پہاڑوں سے وزنی پتھر اٹھا اٹھا کر لاتے اور اپنے والدِ محترم کو تھماتے تھے۔ جب دیواریں انسان کے قد سے اونچی ہو گئیں تو اسماعیلؑ وہ تاریخی پتھر لائے جس پر ابراہیمؑ کھڑے ہو کر اوپر کی چنائی فرماتے تھے (اسی کو 'مقامِ ابراہیم' کہا جاتا ہے جو آج بھی کعبہ کے سامنے محفوظ ہے)۔
+![پُرسکون شام میں روشن قندیلوں کے ساتھ خانہ کعبہ — عاجزی، محنت اور قبولیتِ عمل کی دعا کی علامت](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'وَإِذْ يَرْفَعُ' (اور جب اٹھا رہے تھے): یہاں ماضی (رفع) کے بجائے مضارع (یرفع) کا صیغہ لایا گیا ہے تاکہ سننے والے کے سامنے وہ سارا منظر یوں گھوم جائے جیسے ابھی لائیو چل رہا ہو۔
-- 'الْقَوَاعِدَ': 'قاعدۃ' کی جمع ہے، جس کا معنی بنیاد اور بنیادی ستون ہے۔ یعنی وہ بنیادی پتھر جن پر عمارت کا بوجھ قائم ہوتا ہے۔
-- 'مِنَ الْبَيْتِ': یعنی کعبۃ اللہ، جسے اللہ نے شرف بخشتے ہوئے "میرا گھر" قرار دیا ہے۔
-- 'وَإِسْمَاعِيلُ': یعنی اسماعیل بھی ساتھ ساتھ برابر محنت اور دعا میں شریک تھے۔
-- 'رَبَّنَا تَقَبَّلْ مِنَّا': قبولیت کی التجا، یعنی اس عمل کو ضائع ہونے سے بچا اور اپنی رضا کا ذریعہ بنا۔
-- 'السَّمِيعُ الْعَلِيمُ': پکار سننے والا، اور دل کا اخلاص جاننے والا۔
+---
 
---------------------------------------------------
-۴. "الْقَوَاعِدَ" کا تحقیقی مفہوم: بنیادیں پہلے سے موجود تھیں:
---------------------------------------------------
-قرآن نے یہ نہیں فرمایا کہ "انہوں نے کعبہ کی بنیاد رکھی"، بلکہ فرمایا "یَرْفَعُ الْقَوَاعِدَ" یعنی انہوں نے بنیادوں کو اٹھایا اور بلند کیا۔
-اس سے اکثر مفسرین (جیسے ابن کثیر اور قرطبی) نے یہ نتیجہ نکالا ہے کہ کعبہ کی اصل بنیادیں حضرت آدم علیہ السلام کے زمانے سے زمین میں موجود تھیں جو طوفانِ نوح میں مٹ گئی تھیں۔ اللہ تعالیٰ نے وحی یا بادل کے سائے کے ذریعے حضرت ابراہیمؑ کو ان قدیم بنیادوں کی نشاندہی فرمائی، اور ابراہیمؑ و اسماعیلؑ نے انہی پرانی بنیادوں کے اوپر دوبارہ دیواریں کھڑی کیں۔
+## مفصل تفسیر
+یہ قرآن کے سب سے زیادہ دل کو چھو لینے والے مناظر میں سے ایک ہے۔
 
---------------------------------------------------
-۵. "رَبَّنَا تَقَبَّلْ مِنَّا" — عملِ صالح کے بعد اخلاص و عاجزی کا ابدی قانون:
---------------------------------------------------
-ذرا اس مقام پر ٹھہر کر دل کی آنکھوں سے سوچیے:
-کون سا کام ہو رہا ہے؟ کائنات کے سب سے مقدس گھر کی تعمیر!
-کون بنا رہا ہے؟ کائنات کے دو معصوم اولوالعزم پیغمبر!
-کس کے حکم پر؟ اللہ تعالیٰ کے صریح حکم پر!
-اور اس قدر عظیم کام کے مکمل ہونے پر ان کی زبان پر کیا ہے؟
-کوئی فخر نہیں، کوئی دعویٰ نہیں کہ "ہم نے کتنا بڑا کارنامہ سرانجام دیا ہے"، نہ کوئی مادی اجرت مانگی! بلکہ دونوں بزرگ ہستیاں رو رو کر کہہ رہی ہیں: "اے ہمارے رب! تو اس حقیر سی خدمت کو اپنی رحمت سے قبول فرما لے!"
-مفتی محمد شفیعؒ فرماتے ہیں: یہ آیت ہر مسلمان کے دل پر یہ نقش کرتی ہے کہ کوئی انسان جتنی بھی بڑی نمازیں پڑھ لے، حج کر لے، زکوٰۃ یا صدقہ دے لے، یا مدرسہ و مسجد بنا لے—اسے کبھی اپنی نیکی پر فخر یا تکبر نہیں کرنا چاہیے، بلکہ ہمیشہ لرزتے دل سے اللہ سے قبولیت کی بھیک مانگنی چاہیے۔ کیونکہ اصل نیکی وہ نہیں جو انسان نے کی، بلکہ وہ ہے جسے اللہ نے اپنے کرم سے قبول فرما لیا!
+تصور کریں: ایک بوڑھے باپ حضرت ابراہیم علیہ السلام اور ان کے جوان، فرمانبردار بیٹے حضرت اسماعیل علیہ السلام مکہ کی دھوپ میں پتھر اٹھا اٹھا کر اللہ کا گھر تعمیر کر رہے ہیں۔ بیٹا پتھر لاتا ہے اور باپ دیواروں کی چنائی فرماتا ہے۔
+یہ کوئی معمولی کام نہیں تھا۔ یہ عبادت کا ایک غیر معمولی اور تاریخی عمل تھا جو قیامت تک کروڑوں اربوں لوگوں کے لیے قبلہ بننے والا تھا۔
 
---------------------------------------------------
-۶. باپ اور بیٹے کی مثالی رفاقت:
---------------------------------------------------
-اس آیت میں خاندان کی تربیت کا عظیم راز پنہاں ہے۔
-حضرت ابراہیم علیہ السلام اکیلے بھی یہ کام کر سکتے تھے، لیکن انہوں نے اپنے جوان بیٹے کو ساتھ شریک کیا۔ اس سے معلوم ہوا کہ نیک کاموں، مساجد کی خدمت اور خیر کے کاموں میں اپنی اولاد کو ساتھ لگانا چاہیے تاکہ ان کے اندر بچپن سے ہی دین کی خدمت اور اللہ کے گھر سے سچی محبت پیدا ہو۔
+تاہم، ذرا ان کی زبان پر جاری دعا سنیے:
+انہوں نے یہ نہیں کہا، "اے اللہ! ہم نے ایک شاندار کارنامہ سرانجام دیا ہے۔ ہمیں اس کا بڑا اجر عطا فرما!"
+نہ انہوں نے عمارت پر اپنا نام لکھوایا اور نہ کوئی فخر کیا۔
+بلکہ کام کرتے ہوئے دونوں باپ بیٹے عاجزی سے دعا کر رہے تھے:
+**"اے ہمارے رب، ہم سے یہ قبول فرما لے۔ بے شک تو ہی سب کچھ سننے والا، سب کچھ جاننے والا ہے۔"**
 
---------------------------------------------------
-۷. "السَّمِيعُ الْعَلِيمُ" پر دعا کا اختتام:
---------------------------------------------------
-حضرت ابراہیم اور اسماعیل علیہما السلام نے اپنی دعا کو اللہ کے دو صفاتی ناموں پر ختم فرمایا:
-- 'السمیع': تو خوب سنتا ہے۔ یعنی مکہ کے اس ویرانے اور سناٹے میں جب دور دور تک کوئی سننے والا نہیں تھا، اس وقت تو ہماری اس دھیمی دھیمی دعا کو اپنے عرش پر صاف سن رہا ہے۔
-- 'العلیم': تو خوب جانتا ہے۔ یعنی تو خوب جانتا ہے کہ ہم یہ عمارت کسی دنیاوی نام، شہرت، نمائش، یا لوگوں کی واہ واہ کے لیے نہیں بنا رہے، بلکہ ہمارے دلوں میں صرف اور صرف تیری خوشنودی کی تڑپ ہے۔
+انہیں اس بات کی فکر تھی کہ آیا اللہ ان کی یہ کاوش اپنی بارگاہ میں قبول فرمائے گا یا نہیں۔
+اور انہوں نے دعا کے آخر میں اللہ کے دو خوبصورت نام لیے: **السمیع** (تو اس ویران وادی میں ہماری دھیمی دعا سن رہا ہے) اور **العلیم** (تو ہمارے دلوں کا اخلاص جانتا ہے کہ یہ سب صرف تیری رضا کے لیے ہے، کسی نام و نمود کے لیے نہیں)۔
 
---------------------------------------------------
-۸. احادیثِ نبویہ ﷺ کی روشنی میں عمل کی قبولیت کا خوف:
---------------------------------------------------
-۱. ام المؤمنین حضرت عائشہ رضی اللہ عنہا نے رسول اللہ ﷺ سے سورۃ المؤمنون کی آیت ("اور وہ لوگ جو دیتے ہیں جو کچھ دیتے ہیں اور ان کے دل کانپ رہے ہوتے ہیں") کے بارے میں پوچھا کہ: "یا رسول اللہ! کیا یہ وہ لوگ ہیں جو شراب پیتے اور چوری کرتے ہیں؟"
-رسول اللہ ﷺ نے فرمایا: "نہیں اے صدیق کی بیٹی! بلکہ یہ وہ لوگ ہیں جو روزے رکھتے ہیں، نمازیں پڑھتے ہیں اور صدقہ دیتے ہیں، مگر اس کے باوجود ان کے دل اس خوف سے کانپ رہے ہوتے ہیں کہ کہیں ان کے اعمال رد نہ ہو جائیں اور قبولیت سے محروم نہ رہ جائیں!"
-۲. حضرت علی رضی اللہ عنہ نے فرمایا: "عمل سے زیادہ عمل کی قبولیت کی فکر کیا کرو، کیا تم نے ابراہیم و اسماعیلؑ کو نہیں سنا کہ وہ تعمیرِ کعبہ کے بعد کیا کہہ رہے تھے: رَبَّنَا تَقَبَّلْ مِنَّا!"
+---
 
---------------------------------------------------
-۹. عصرِ حاضر کے خادمینِ دین کے لیے تربیتی پیغام:
---------------------------------------------------
-آج کل مساجد، مدارس یا فلاحی اداروں میں کام کرنے والے بعض لوگ چاہتے ہیں کہ ان کے نام کی تختیاں لگیں، اخبارات میں خبریں آئیں، اور لوگ ان کی تعریف کریں۔ اگر تعریف نہ ملے تو ناراض ہو جاتے ہیں۔
-آیت ۱۲۷ ہر خادمِ دین کو آئینہ دکھاتی ہے: کعبہ کے معماروں نے اپنا نام نہیں لکھوایا، بلکہ عاجزی کے آنسو بہائے۔ خلوصِ نیت کے بغیر بڑے سے بڑا کارنامہ بھی آخرت میں ردی کی ٹوکری میں پھینک دیا جائے گا۔
+## ہم اس سے کیا سیکھ سکتے ہیں؟
+کبھی کبھی ہم کوئی چھوٹی سی نیکی کرتے ہیں:
+- شاید ایک نفل نماز پڑھ لی۔
+- شاید تھوڑا سا صدقہ دے دیا۔
+- شاید کسی کی معمولی سی مدد کر دی یا کوئی دینی پروگرام منظم کر دیا۔
+اور فوراً ہم خود کو بہت بڑا نیک، سخی اور اہم سمجھنے لگتے ہیں۔ بعض اوقات دل چاہتا ہے کہ لوگ ہماری تعریف کریں یا ہمارا نام یاد رکھیں۔
 
---------------------------------------------------
-۱۰. سوالات و جوابات اور اگلی آیات سے تسلسل:
---------------------------------------------------
-سوال: حضرت اسماعیل علیہ السلام کا ذکر بعد میں "وَإِسْمَاعِيلُ" کے الفاظ کے ساتھ اکیلا کیوں آیا؟
-جواب: عربی بلاغت میں جب اصل معمار اور امام کی برتری واضح کرنی ہو تو اسے پہلے ذکر کیا جاتا ہے (حضرت ابراہیم)، پھر معاون کے طور پر دوسرے کا عطف کیا جاتا ہے (حضرت اسماعیل)، تاکہ دونوں کی باہمی نسبت اور ادب محفوظ رہے۔
-اگلی آیت (۱۲۸) سے ربط: قبولیت کی دعا مانگنے کے بعد انہوں نے فورا اگلی آیت میں استقامت اور اپنی نسل میں سے امتِ محمدیہ کے وجود کی دعا شروع کر دی!`,
-    tafseerEn: `Comprehensive Architectural, Spiritual, & Theological Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 127 — The Elevation of the Ka'bah's Foundations, The Inter-Generational Prophetic Partnership, and The Eternal Paradigm of "Rabbana Taqabbal Minna"
+لیکن ذرا حضرت ابراہیم اور اسماعیل علیہما السلام کی طرف دیکھیں۔ انہوں نے خود خانہ کعبہ کی دیواریں اٹھائیں، اور پھر بھی کانپتے دل اور عاجزی سے اللہ کے سامنے گڑگڑائے کہ وہ ان کا یہ عمل قبول فرما لے۔
+حضرت علیؓ فرمایا کرتے تھے: *"عمل کرنے سے زیادہ اس کے قبول ہونے کی فکر کیا کرو!"* کیونکہ نیکی کرنا اہم ہے، لیکن اس کا اخلاص کے ساتھ اللہ کے ہاں قبول ہو جانا اس سے بھی زیادہ اہم ہے۔
 
-This sublime verse captures the living, dynamic scene of the reconstruction of the earthly epicenter of monotheism—the Holy Ka'bah in Mecca. Through the synchronized devotion of Patriarch Abraham and his loyal son Ishmael, the Qur'an establishes the foundational spiritual grammar for all righteous human action until the end of time. Below is an exhaustive analytical exploration presented across ten comprehensive modules:
+---
 
-1. Accessible Core Synthesis:
-The verse recreates a watershed moment in sacred human history:
-"And visualize with reverence when Abraham was elevating the primordial foundations and raising the walls of the Sanctified House (the Ka'bah) together with Ishmael, their hearts trembling in profound humility as they wept and supplicated:
-'Our Sovereign Lord and Cherisher! Accept graciously from us this humble service;
-Verily, You alone are the All-Hearing (who captures every whisper of our tongues), the All-Knowing (who witnesses the unblemished sincerity of our inward intentions)!'"
+## اپنی نیکیوں کے بعد یہ دعا ضرور مانگیں
+جب بھی آپ نماز پڑھیں، قرآن کی تلاوت کریں، صدقہ دیں، والدین کی خدمت کریں، یا کوئی بھی اچھا کام کریں، تو دل سے اللہ سے یہ دعا ضرور کریں: **رَبَّنَا تَقَبَّلْ مِنَّا** (اے ہمارے رب، ہم سے یہ قبول فرما لے)۔
+آپ کبھی نہیں جانتے کہ کون سی چھوٹی سی نیکی اللہ اپنے کرم سے قبول فرما کر آپ کی بخشش کا ذریعہ بنا دے، اور کس بڑی نیکی میں ریاکاری یا سستی کی وجہ سے استغفار کی ضرورت ہو۔
 
-2. The Historical Reality of the Construction (Sahih al-Bukhari):
-Imam al-Bukhari documents the exhaustive, authentic narration transmitted by Ibn Abbas (r.a.) regarding the re-establishment of the Ka'bah:
-Following the cosmic Deluge of Noah, the primordial sanctuary lay submerged beneath millennia of shifting sands, reduced to a subtle earthen knoll.
-When Ishmael reached robust manhood, Abraham arrived in Mecca by divine decree and disclosed: "O Ishmael! My Lord has charged me with a monumental command; will you assist me?" Ishmael responded with instant filial devotion: "Execute what your Lord has commanded, my father; you shall find me your steadfast helper."
-Abraham laid the stone courses with his own venerable hands, while young Ishmael quarried and carried the heavy granite rocks from the surrounding hills of Mecca. As the walls ascended beyond human height, Ishmael placed beneath his father's feet the miraculous boulder—the 'Maqam Ibrahim'—which served as a dynamic, elevation-adjusting scaffold.
+[سوال: آیت میں 'تعمیرِ کعبہ' کے لیے 'بنیادیں اٹھانے' (یرفع القواعد) کے الفاظ کیوں استعمال ہوئے؟ | جواب: اکثر مفسرین کے مطابق کعبہ کی اصل بنیادیں حضرت آدمؑ کے وقت سے زمین میں موجود تھیں؛ حضرت ابراہیم اور اسماعیلؑ نے اللہ کی رہنمائی سے انہی پرانی مقدس بنیادوں پر دیواریں بلند فرمائیں۔]
 
-3. Detailed Linguistic & Syntactic Analysis:
-- 'Wa-Ith Yarfa'u' (And when he was raising): The Qur'an utilizes the imperfect present tense verb ('Yarfa'u') instead of the past tense ('Rafa'a') to activate rhetorical enargeia—vividly transporting the audience across time to witness the construction as an ongoing, live cinematic spectacle.
-- 'Al-Qawa'id': Plural of 'Qa'idah'—the bedrock, foundations, and primary pillars upon which an entire structural superstructure rests.
-- 'Minal-Bayti': Referring explicitly to the Sanctified Ka'bah, termed 'The House' by divine honorific attribution.
-- 'Wa-Isma'eelu': Syntactic conjunction indicating that Ishmael was not a detached observer, but an active, indispensable partner in physical labor and spiritual pleading.
-- 'Taqabbal Minna': The imperative plea for divine acceptance; imploring that the mortal offering be shielded from corruption and granted eternal spiritual fruition.
-- 'As-Samee'u al-'Aleem': The divine epithets uniting auditory omniscience with cognitive insight.
+---
 
-4. Exegetical Investigation: The Primordial Foundations of the Sanctuary:
-Notice that the Qur'an states: "raising the foundations" ('Yarfa'ul-Qawa'id') rather than "initiating the foundations".
-Classical scholars (Ibn Kathir, Qurtubi, Tabari) emphasize that the original foundations were laid during the dawn of human existence under Prophet Adam. After the Great Flood dispersed humanity and leveled monuments, the exact perimeter was re-demarcated by divine revelation. Abraham and Ishmael did not invent the location; they excavated and elevated the primordial cosmic footprint of divine worship.
+# زندگی کا سبق
+**کبھی بھی اپنی نیکیوں کی وجہ سے غرور میں مبتلا نہ ہوں۔ ہر نماز، صدقے اور نیک کام کے بعد عاجزی سے اللہ سے دعا کریں کہ وہ اسے قبول فرمائے۔**`,
+    tafseerEn: `# Ayah 127 — The Beautiful Dua During the Construction of the Ka'bah
 
-5. "Rabbana Taqabbal Minna" — The Annihilation of Devotional Arrogance:
-Pause and reflect upon the spiritual magnitude of this moment:
-- The Action: Erecting the absolute focal point of global monotheism.
-- The Actors: Two infallible, towering arch-prophets of God.
-- The Mandate: Executing an explicit, direct command of the Almighty.
-Yet, what fell from their lips as the final stones were sealed?
-Zero self-congratulation. Zero demands for celestial wages. Zero boasts of sacrificial heroism!
-Instead, with tears streaming down their weathered faces, they trembled before the Majesty of God, pleading: "Our Lord, accept from us!"
-Mufti Muhammad Shafi formulates this as the supreme spiritual axiom of Islam: A servant's righteousness is never verified by the physical volume of their deeds, but by the depth of their humble realization that mortal efforts can never equal the infinite majesty of the Divine. The true mark of acceptance is an aching fear of deficiency paired with burning hope in divine mercy.
+### وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَإِسْمَاعِيلُ رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ
 
-6. The Exemplary Father-Son Collaboration:
-Ayah 127 models the ultimate archetype for Islamic family dynamics and parental legacy.
-Abraham did not relegate his son to frivolous worldly pursuits while reserving the honor of the sacred sanctuary for himself. He intentionally integrated his youth into sacred labor. Engaging one's children in religious charity, community service, and masjid guardianship plants indelible seeds of devotion, ensuring the inter-generational continuity of the faith.
+**Translation (meaning):**
+**“And remember when Ibrahim and Ismail were raising the foundations of the House, saying, "Our Lord, accept this from us. Indeed, You are the All-Hearing, the All-Knowing."”**
 
-7. The Sublime Duality of "As-Samee'u al-'Aleem":
-The supplication is sealed with two perfectly balanced divine attributes:
-- 'As-Samee' (The All-Hearing): In the empty, silent expanses of the ancient desert, where no human crowds existed to applaud their labor, Allah was hearing every quiet, breathless plea uttered between masonry strokes.
-- 'Al-'Aleem' (The All-Knowing): Allah possessed absolute omniscience regarding their inner motivations; He knew that no shadow of vanity, politics, or worldly prestige contaminated their hearts.
+![The Sacred Ka'bah standing in serene twilight peace, commemorating Ibrahim and Ismail raising its foundations with humble prayer](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
-8. Prophetic Traditions on the Fear of Rejection:
-1. The Hadith of Aisha (r.a.) (Jami' at-Tirmidhi):
-Umm al-Mu'mineen Aisha asked the Prophet ﷺ concerning the verse: "And those who give what they give while their hearts are trembling with fear" (23:60)—"Are these people who commit adultery, drink alcohol, and steal?"
-The Messenger of Allah ﷺ replied: "No, O daughter of As-Siddiq! Rather, they are those who fast, establish regular prayers, and spend lavishly in charity, yet their hearts tremble with fear that their deeds might not be accepted from them!"
-2. The Statement of Ali ibn Abi Talib (r.a.):
-"Be more intensely concerned with the acceptance of your deeds than with the performance of the deeds themselves. Did you not hear the two greatest prophets supplicate after building the Ka'bah: 'Rabbana taqabbal minna'?"
+---
 
-9. The Moral Blueprint for Contemporary Servants of Religion:
-In modern religious life, human vanity often infiltrates holy work: benefactors demand their names inscribed in gold upon marble plaques, and organizers seek public acclaim. If their efforts go unacknowledged, resentment flares.
-Ayah 127 stands as an unyielding mirror: The architects of the Ka'bah inscribed no signatures upon its black stones. Sincere devotion requires utter anonymity before the Creator.
+## Detailed Tafseer
+This is one of the most heart-touching scenes in the entire Qur’an.
 
-10. Harmonious Convergence & Structural Nexus to Ayah 128:
-- Syntactic Nuance: The isolated placement of "Wa Isma'eelu" honors the hierarchical leadership of Abraham as the elder messenger, while fully enfolding Ishmael in the joint reward.
-- Structural Nexus to Ayah 128: Having secured the acceptance of their manual endeavor, their prophetic vision leaps instantly from the physical stones to the human souls who will inhabit this space. Ayah 128 follows immediately with their supplication for spiritual perseverance and the emergence of the Muslim Ummah!`
+Picture the scene: an aging father, Prophet Ibrahim (AS), and his devoted young son, Prophet Ismail (AS), lifting heavy stones together under the desert sun to raise the walls of Allah's House. The son carries stone after stone; the father sets them carefully in place.
+
+This was not an ordinary task. It was an extraordinary act of worship that would become the Qiblah for billions of believers across the centuries.
+
+Yet, listen to their dua as they worked:
+They did not say, "We have done something amazing. Reward us!" They did not carve their names on the walls or boast of their sacrifice.
+
+Instead, they whispered with trembling humility:
+**"Our Lord, accept this from us. Indeed, You are the All-Hearing, the All-Knowing."**
+
+They were deeply concerned about whether Allah would accept their effort. By calling upon Allah as **As-Samee'** (the All-Hearing) and **Al-'Aleem** (the All-Knowing), they acknowledged that He heard their quiet prayer in that remote valley and knew the pure sincerity inside their hearts.
+
+---
+
+## What Can We Learn From This?
+Sometimes we do a small good deed:
+- Maybe one extra prayer.
+- Maybe a little charity.
+- Maybe helping someone or organizing a good effort.
+And immediately we feel proud, generous, or eager for people to notice and praise us.
+
+But look at Ibrahim and Ismail (AS). They physically built the Ka'bah by Allah's direct command, and they still begged Allah to accept their deed!
+
+Ali ibn Abi Talib (r.a.) used to advise believers: *"Be more concerned about whether your deed is accepted than about doing the deed itself."* Doing good deeds is important, but having them accepted by Allah with pure sincerity is even more important.
+
+---
+
+## Make This Dua After Your Good Deeds
+Whenever you finish praying, reading the Qur’an, giving charity, serving your parents, or doing anything good, make it a habit to whisper: **Rabbana taqabbal minna** ("Our Lord, accept this from us").
+
+You never know which small, sincere deed Allah accepts and treasures for your salvation, and which big effort needs forgiveness for hidden shortcomings or pride.
+
+[QUESTION: Why does the ayah say 'raising the foundations' rather than 'laying foundations for the first time'? | ANSWER: Classical scholars note that the Ka'bah's original footprint existed since the time of Adam (AS); Allah guided Ibrahim and Ismail (AS) to uncover and raise the walls upon those ancient foundations.]
+
+---
+
+# Life Lesson
+**Never become arrogant because of your good deeds. Make 'Our Lord, accept this from us' your quiet habit after every act of worship and kindness.**`
   },
   128: {
     arabic: 'رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ',
@@ -2114,154 +2825,99 @@ Ayah 127 stands as an unyielding mirror: The architects of the Ka'bah inscribed 
       { arabic: 'التَّوَّابُ', transliteration: 'at-Tawwabu', translationEn: 'the Accepter of repentance', translationUr: 'سب سے بڑھ کر توبہ قبول فرمانے والا' },
       { arabic: 'الرَّحِيمُ', transliteration: 'ar-Raheemu', translationEn: 'the Most Merciful', translationUr: 'نہایت رحم فرمانے والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۲۸ — استقامت علی الاسلام، امتِ محمدیہ ﷺ کی ولادت کی تاریخی دعا، ارکانِ حج (مناسک) کی تعلیم، اور عملِ صالح کے بعد توبہ و استغفار کا نبوی اسلوب
+    tafseerUr: `# آیت ۱۲۸ — اللہ سے دعا کریں کہ وہ آپ کو سچا فرماں بردار بنا دے
 
-یہ آیتِ مبارکہ سیدنا ابراہیم اور سیدنا اسماعیل علیہما السلام کی ان دعاؤں کا تسلسل ہے جو انہوں نے کعبۃ اللہ کی دیواریں اٹھاتے ہوئے گریہ و زاری کے ساتھ مانگی تھیں۔ اس میں دین پر ہمیشگی، اپنی اولاد میں سے امتِ محمدیہ ﷺ کے قیام، حج کے احکام اور ہر بڑی نیکی کے بعد عاجزی کے ساتھ توبہ مانگنے کی عظیم الشان تعلیم دی گئی ہے۔ اس کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مفہوم یہ ہے:
-"اے ہمارے پالنے والے رب! ہم دونوں باپ بیٹے کو ہمیشہ ہمیشہ کے لیے خالص اپنا سچا، مطیع اور فرماں بردار بندہ بنائے رکھنا،
-اور ہماری آنے والی نسلوں اور اولاد میں سے بھی ایک ایسی زبردست اور عظیم الشان جماعت (امت) پیدا فرمانا جو دل و جان سے صرف اور صرف تیری ہی بندگی اور اطاعت کرے،
-اور ہمیں اس بیت اللہ کے حج اور عبادت کے طریقے (مناسک) عملاً دکھا اور سکھا دے،
-اور ہماری طرف اپنی رحمت و مغفرت کے ساتھ متوجہ ہو جا اور ہماری کوتاہیوں کو معاف فرما؛
-بے شک تو ہی وہ مہربان پروردگار ہے جو بار بار توبہ قبول فرمانے والا اور بے پایاں رحم و کرم کرنے والا ہے!"
+**ترجمہ (مفہوم):**
+**“اے ہمارے رب، ہمیں اپنا فرماں بردار بنا، اور ہماری اولاد میں سے بھی ایک ایسی امت بنا جو تیری فرماں بردار ہو۔ ہمیں ہماری عبادت کے طریقے سکھا اور ہماری توبہ قبول فرما۔ بے شک تو ہی بہت توبہ قبول کرنے والا، نہایت رحم فرمانے والا ہے۔”**
 
---------------------------------------------------
-۲. شانِ نزول اور روحانی پس منظر:
---------------------------------------------------
-حضرت ابراہیم اور حضرت اسماعیل علیہما السلام مکہ کے تپتے ہوئے صحرا میں بیت اللہ کی تعمیر میں مصروف تھے۔ پچھلی آیت (۱۲۷) میں انہوں نے اپنی اس محنت کو قبول کرنے کی التجا فرمائی ("رَبَّنَا تَقَبَّلْ مِنَّا")، اور پھر فورا اگلی سانس میں اپنے ذاتی ایمان کی سلامتی، مستقبل کی نسلوں کی ہدایت اور اس مقدس گھر میں عبادت کے طور طریقوں کے لیے یہ جامع دعا فرمائی۔
-یہ دعا بتاتی ہے کہ ایک مومن جب بھی کوئی بڑا کام کرے تو اسے صرف حال پر نظر نہیں رکھنی چاہیے، بلکہ اپنی آنے والی نسلوں اور امت کے مستقبل کی فکر بھی کرنی چاہیے۔
+![پُرسکون اسلامی صحن میں دھوپ اور کھلی کتابِ حکمت — فرماں برداری، نسلوں کی ہدایت اور توبہ کی دعا کا منظر](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ': 'مسلمین' عربی میں تثنیہ (دو افراد) کا صیغہ ہے یعنی ہم دونوں باپ بیٹے کو۔ اور 'مسلم' کا مطلب ہے اپنی مرضی کو خدا کی مرضی کے آگے مکمل طور پر جھکا دینے والا۔
-- 'مِن ذُرِّيَّتِنَا': 'ذریت' نسل اور اولاد کو کہتے ہیں۔ یعنی ہماری پیٹھ سے پیدا ہونے والے بچے اور نسلیں۔
-- 'أُمَّةً مُّسْلِمَةً لَّكَ': 'امت' ایک ایسے عظیم الشان گروہ کو کہتے ہیں جن کا عقیدہ، قبلہ اور راستہ ایک ہو۔
-- 'وَأَرِنَا مَنَاسِكَنَا': 'مناسک' منسک کی جمع ہے، جس کا لغوی معنی قربانی اور عبادت کی خاص جگہیں اور طریقے ہیں۔ اصطلاح میں اس سے مراد حج اور عمرے کے ارکان ہیں۔
-- 'وَتُبْ عَلَيْنَا': 'تاب یتوب' کا معنی ہوتا ہے رجوع کرنا۔ بندے کی توبہ یہ ہے کہ گناہ سے خدا کی طرف لوٹے، اور اللہ کی توبہ یہ ہے کہ وہ غضب کے بجائے بندے پر رحمت کی نظر فرمائے۔
-- 'التَّوَّابُ الرَّحِيمُ': بار بار اور کثرت سے معاف فرمانے والا، اور رحمتیں برسانے والا۔
+---
 
---------------------------------------------------
-۴. علمی اشکال اور اس کا بصیرت افروز جواب:
---------------------------------------------------
-سوال: حضرت ابراہیم اور حضرت اسماعیل علیہم السلام تو پہلے ہی معصوم، جلیل القدر پیغمبر اور کامل ترین مسلم تھے، پھر انہوں نے "ہم دونوں کو اپنا مسلم بنا" کیوں فرمایا؟
-جواب (مفتی محمد شفیعؒ):
-اس کے تین نہایت خوبصورت جوابات ہیں:
-۱. استقامت کی دعا: اس کا مطلب یہ ہے کہ "اے اللہ! جو اسلام اور بندگی تو نے ہمیں عطا فرمائی ہے، موت کی آخری ہچکی تک ہمیں اسی پر قائم و دائم رکھنا اور کبھی پھسلنے نہ دینا"۔
-۲. قرب اور درجات میں اضافے کی دعا: اللہ تعالیٰ کی معرفت اور بندگی کے درجات لامتناہی ہیں۔ جیسے جیسے انسان کا درجہ بلند ہوتا ہے، وہ مزید اونچے مقام کا پیاسا ہوتا ہے۔
-۳. تواضع اور عاجزی: اللہ کے سچے عاشق کبھی اپنے تقوے اور عمل پر مطمئن ہو کر غرور میں نہیں آتے، بلکہ ہمیشہ اپنے آپ کو محتاج اور عاجز سمجھتے ہیں۔
+## مفصل تفسیر
+یہ دعا ہمیں بتاتی ہے کہ ایک سچا مومن نہ صرف اپنے ذاتی ایمان اور عمل کی فکر کرتا ہے، بلکہ اپنی اولاد اور آنے والی نسلوں کے ایمان کی بھی فکر کرتا ہے۔
 
---------------------------------------------------
-۵. امتِ محمدیہ ﷺ کے قیام اور ولادت کی تاریخی دعا:
---------------------------------------------------
-"وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ":
-حضرت ابراہیم علیہ السلام کی نسل سے دو بڑی شاخیں چلی تھیں:
-- پہلی شاخ حضرت اسحاقؑ اور حضرت یعقوبؑ کی نسل سے چلی جنہیں 'بنی اسرائیل' کہا گیا، جن میں حضرت موسیٰ، داؤد، سلیمان اور عیسیٰ علیہم السلام آئے۔
-- دوسری شاخ حضرت اسماعیل علیہ السلام کی چلی جو مکہ میں آباد ہوئی، اور انہی کی نسلِ پاک سے خاتم الانبیاء حضرت محمد مصطفیٰ ﷺ اور آپ کی "امتِ مسلمہ" وجود میں آئی۔
-حضرت ابراہیم علیہ السلام نے کعبہ کی بنیادیں رکھتے ہوئے صدیوں پہلے قیامت تک قائم رہنے والی اسی عظیم امتِ محمدیہ ﷺ کے لیے یہ دعا فرمائی تھی جو اللہ کے فضل سے حرف بہ حرف قبول ہوئی۔
+اس جامع دعا میں چار عظیم گزارشات شامل ہیں جو ہر مسلمان کی زندگی کا نقشہ بناتی ہیں:
 
---------------------------------------------------
-۶. 'مَنَاسِک' کی تعلیم اور حج کی الٰہی تاریخ:
---------------------------------------------------
-"وَأَرِنَا مَنَاسِكَنَا":
-جب کعبہ کی تعمیر مکمل ہو گئی تو حضرت ابراہیم علیہ السلام نے عرض کیا: اے پروردگار! اب اس گھر کا طواف اور عبادت کیسے کی جائے؟
-مفسرین لکھتے ہیں کہ اللہ تعالیٰ نے حضرت جبرائیل علیہ السلام کو اتارا۔ حضرت جبرائیلؑ نے ابراہیمؑ کا ہاتھ پکڑا اور انہیں حرمِ مکہ کی حدود دکھائی اور پتھر لگوائے، صفا اور مروہ کی سعی کرائی، منیٰ لے جا کر کنکریاں مارنا اور قربانی کرنا سکھایا، مزدلفہ کی رات دکھائی، اور ۹ ذوالحجہ کو اس عظیم الشان کھلے میدان میں لے گئے جہاں آج دنیا بھر کے حاجی جمع ہوتے ہیں۔
-وہاں پہنچ کر حضرت جبرائیلؑ نے پوچھا: "أَعَرَفْتَ؟" (کیا آپ نے ان تمام طریقوں کو پہچان لیا؟)، تو حضرت ابراہیم علیہ السلام نے فرمایا: "عَرَفْتُ" (ہاں، میں نے سب پہچان لیا!)۔ اسی مناسبت سے اس میدان کا نام 'عرفات' پڑ گیا!
+### ۱. "اے ہمارے رب، ہمیں اپنا فرماں بردار بنا"
+ذرا غور کریں کہ انبیاء کرام—جو پہلے ہی اللہ کے سب سے زیادہ فرماں بردار بندے تھے—انہوں نے بھی اللہ سے استقامت اور اطاعت و فرماں برداری کی دعا مانگی۔
+کیوں؟
+کیونکہ ہم کبھی بھی اپنی اطاعت، نیکی یا ہدایت کو معمولی یا یقینی سمجھ کر غافل نہیں ہو سکتے۔ دل بدلنے میں دیر نہیں لگتی؛ ہمیں ہر دن اور ہر سانس میں اللہ کی مدد کی ضرورت ہے تاکہ ہم آخری سانس تک اس کے مطیع رہیں۔
 
---------------------------------------------------
-۷. عظیم نیکی کے بعد "توبہ و استغفار" کا قرآنی فلسفہ:
---------------------------------------------------
-"وَتُبْ عَلَيْنَا إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ":
-اس جملے میں پوری انسانیت کے لیے روحانیت کا سب سے بڑا سبق پوشیدہ ہے:
-سوچئے! دنیا کے دو سب سے بڑے اور معصوم پیغمبر، اللہ کے حکم سے، کائنات کی سب سے مقدس مسجد (کعبہ) بنا رہے ہیں، اور جب عمارت تیار ہو جاتی ہے تو اپنی اس تاریخی نیکی پر جشن منانے، غرور کرنے یا بدلہ مانگنے کے بجائے اللہ کے سامنے رو کر کہتے ہیں: "اے اللہ! ہم پر توبہ فرما اور ہمیں معاف کر دے!"
-کیوں؟ اس لیے کہ اللہ کی شان اتنی بلند اور بے مثال ہے کہ کائنات کا کوئی انسان، خواہ وہ کتنا ہی بڑا عبادت گزار یا شہید کیوں نہ ہو، اللہ کی بندگی کا حق ادا نہیں کر سکتا۔ نیکی کے بعد استغفار کرنا دراصل گھمنڈ کو جڑ سے اکھاڑ پھینکتا ہے۔
+### ۲. "ہماری اولاد میں سے بھی ایک ایسی امت بنا جو تیری فرماں بردار ہو"
+والدین کے لیے یہ ایک نہایت طاقتور اور دل جھنجھوڑ دینے والا سبق ہے۔
+والدین اپنے بچوں کے لیے دنیا کی بہت سی چیزوں کی فکر کرتے ہیں اور محنت کرتے ہیں:
+- اچھی اور مہنگی تعلیم
+- کامیاب کیریئر اور بڑا عہدہ
+- بہتر روزگار اور بینک بیلنس
+- آرام دہ اور محفوظ زندگی
 
---------------------------------------------------
-۸. احادیثِ مبارکہ کی روشنی میں نبوی اسلوب:
---------------------------------------------------
-۱. اسی ابراہیمی سنت کی پیروی میں ہمارے پیارے نبی حضرت محمد ﷺ جب بھی نماز مکمل فرما کر سلام پھیرتے تھے، تو سب سے پہلا کلمہ جو آپ ﷺ کی مبارک زبان سے نکلتا تھا وہ تین مرتبہ "أَسْتَغْفِرُ اللهَ، أَسْتَغْفِرُ اللهَ، أَسْتَغْفِرُ اللهَ" ہوتا تھا۔
-۲. اسی طرح جب حج کا فریضہ مکمل ہوتا ہے تو اللہ تعالیٰ نے قرآن میں حکم فرمایا: "ثُمَّ أَفِيضُوا مِنْ حَيْثُ أَفَاضَ النَّاسُ وَاسْتَغْفِرُوا اللَّهَ" (پھر جہاں سے سب لوٹتے ہیں وہیں سے لوٹو اور اللہ سے استغفار مانگو)۔
-۳. حضور اکرم ﷺ نے اپنی امت کے بارے میں فرمایا: "میری امت وہ امتِ مرحومہ ہے جس پر اللہ نے رحمت کی ہے"۔
+یہ چیزیں اپنی جگہ اہم ہیں، لیکن ہم کتنی بار تہجد یا دعاؤں میں سچے دل سے رو کر دعا مانگتے ہیں کہ ہمارے بچے اللہ کے سچے فرماں بردار بندے بن جائیں؟
+سب سے بڑا تحفہ اور وراثت جو والدین اللہ سے اپنی اولاد کے لیے مانگ سکتے ہیں، وہ اللہ کی اطاعت و فرماں برداری ہے۔
+حقیقی طور پر کامیاب اولاد صرف وہ نہیں جو پیسہ کمائے، بلکہ وہ ہے جو اللہ کو یاد رکھے، والدین اور دوسروں کا احترام کرے، حلال کمائے اور نیکی کی زندگی گزارے—جو والدین کے بعد ان کے لیے صدقہ جاریہ بنے۔
 
---------------------------------------------------
-۹. عصرِ حاضر کے والدین اور خاندانوں کے لیے تربیتی لائحہ عمل:
---------------------------------------------------
-آج کا مسلمان اپنے بچوں کے لیے اعلیٰ اسکول، کالج، بینک بیلنس اور جائیداد کی فکر تو رات دن کرتا ہے، لیکن کیا کبھی اس نے تہجد میں یا سجدے میں رو کر اپنی اولاد کے ایمان کے لیے دعا مانگی؟
-حضرت ابراہیم علیہ السلام کا اسوہ یہ سکھاتا ہے کہ سب سے بڑی فکر یہ ہونی چاہیے کہ میری موت کے بعد میرے بچے سچے مسلم بن کر رہیں، بے دینی، الحاد اور گناہوں کی دلدل میں نہ پھنسیں۔ اپنے بچوں کو دیندار بنانے کا نسخہ یہ ہے کہ ان کے لیے روزانہ "رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ" کا ورد کیا جائے۔
+### ۳. "ہمیں ہماری عبادت کے طریقے سکھا"
+نیک خواہش اور اچھے جذبے کے ساتھ صحیح علم بھی ضروری ہے۔ حضرت ابراہیمؑ نے دعا کی کہ اے اللہ ہمیں حج اور عبادت کے درست طریقے ('مناسک') خود سکھا دے۔ ہمیں اندازوں، رسوم یا تقلیدِ محض کے بجائے اپنے دین، نماز اور عبادات کو قرآن و سنت سے صحیح طریقے سے سیکھنا چاہیے۔
 
---------------------------------------------------
-۱۰. سوالات و جوابات اور اگلی آیت (۱۲۹) سے باہمی ربط:
---------------------------------------------------
-سوال: آیت میں 'التواب' اور 'الرحیم' دونوں نام اکٹھے کیوں لائے گئے؟
-جواب: 'التواب' بتاتا ہے کہ اللہ گناہوں کو دھو کر سزا سے بچاتا ہے، اور 'الرحیم' بتاتا ہے کہ صرف معافی ہی نہیں دیتا بلکہ اپنی رحمتوں اور نعمتوں کے دروازے بھی کھول دیتا ہے۔
-اگلی آیت سے ربط: جب حضرت ابراہیمؑ نے اپنی نسل میں ایک مسلم امت کی دعا مانگی تو اب سوال یہ تھا کہ وہ امت دین کیسے سیکھے گی؟ چنانچہ اگلی آیت (۱۲۹) میں فورا اس امت کے لیے معلمِ اعظم رسول اللہ ﷺ کی تشریف آوری کی دعا مانگی کہ "اے اللہ! اس امت میں انہی میں سے ایک رسول بھیج جو انہیں کتاب اور حکمت سکھائے"! سبحان اللہ، کیسا بے نظیر ربط ہے۔`,
-    tafseerEn: `Comprehensive Theological, Pedagogical, & Historical Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 128 — Spiritual Steadfastness, The Inception of the Ummah of Muhammad ﷺ, The Codification of Hajj Rites (Manasik), and The Theology of Post-Devotional Repentance
+### ۴. "ہماری توبہ قبول فرما"
+کعبہ جیسی عظیم عبادت مکمل کرنے کے بعد بھی انبیاء کا توبہ مانگنا ہر انسان کو بے پناہ امید دلاتا ہے اور غرور سے بچاتا ہے۔
+ہم سب سے روزانہ غلطیاں ہوتی ہیں۔ ہم کبھی لوگوں کا دل دکھا دیتے ہیں، کبھی نمازوں میں سستی کر جاتے ہیں، اور کبھی نفس کے ہاتھوں گناہوں میں پڑ جاتے ہیں۔
+لیکن اللہ **التواب** ہے — وہ جو بار بار بندے کی طرف رحمت سے متوجہ ہوتا ہے اور توبہ قبول فرماتا ہے۔ جب ہم ندامت اور سچے دل سے اس کی طرف لوٹتے ہیں تو وہ ہماری توبہ قبول کر کے ہمیں نیا آغاز عطا کرتا ہے۔ اس لیے کبھی ناامید نہ ہوں۔
 
-This immortal verse records the second foundational petition articulated by Patriarch Abraham and his son Ishmael as the structural elevation of the Ka'bah approached completion. It outlines the ultimate trajectory of spiritual perseverance, petitions the Almighty for the emergence of the final prophetic community, initiates the sacred geography of Hajj, and models the absolute eradication of spiritual arrogance through post-devotional repentance. Below is an exhaustive analytical exploration in ten structured modules:
+[سوال: ایک بڑا نیک کام مکمل کرنے کے بعد توبہ مانگنے میں کیا حکمت ہے؟ | جواب: اس سے دل میں عبادت کا غرور پیدا نہیں ہوتا اور انسان کو احساس رہتا ہے کہ وہ جتنی بھی کوشش کر لے، اللہ کی عظمت کے لائق بندگی کا حق پوری طرح ادا نہیں ہو سکتا—اسی لیے نبی کریم ﷺ بھی ہر نماز کے بعد تین بار استغفار فرماتے تھے۔]
 
-1. Accessible Core Synthesis:
-The verse articulates the multi-generational vision of the patriarchs of monotheism:
-"Our Cherishing Lord and Sustainer! Make us both perpetually submissive, sincere, and fully resigned unto You alone;
-And raise up from our future progeny and descendants an exalted nation (the Ummah) that remains completely submissive to Your divine sovereignty;
-And unveil, instruct, and demonstrate unto us the sacred rites of our pilgrimage and worship (our Manasik);
-And turn unto us in perpetual mercy and pardon our human deficiencies;
-Verily, You alone are the Supreme Accepter of Repentance, the Dispenser of Infinite Grace!"
+---
 
-2. Contextual & Spatial Resonance:
-Standing under the scorching sun of the barren Meccan valley, with bruised hands lifting granite stones, Abraham and Ishmael looked beyond their immediate historical moment. Having pleaded in Ayah 127 for the acceptance of their manual labor ("Taqabbal Minna"), they immediately elevated their supplication in Ayah 128 from physical stones to spiritual immortality: the preservation of pristine monotheism in their bloodline until the end of time.
+# زندگی کا سبق
+**اللہ سے صرف اپنی زندگی سنوارنے کی ہی دعا نہ کریں، بلکہ روزانہ اپنے والدین، شریکِ حیات، بچوں اور آنے والی نسلوں کی ہدایت اور ایمان پر استقامت کی دعا بھی مانگیں۔**`,
+    tafseerEn: `# Ayah 128 — Ask Allah to Make You Truly Obedient
 
-3. Detailed Linguistic & Semantic Nuance:
-- 'Waj'alna Muslimayni Laka' (Make us both submissive to You): 'Muslimayn' is the dual form of 'Muslim'—one who surrenders all autonomy, self-will, and desire to the transcendent will of the Creator.
-- 'Wa Min Dhurriyyatina' (And from our progeny): 'Dhurriyyah' refers to the genetic lineage carrying biological and spiritual inheritance down through centuries.
-- 'Ummatan Muslimatan Laka' (A community submissive to You): 'Ummah' denotes an ideological collective bound by a common creed, spiritual nexus, and shared moral destination.
-- 'Wa Arina Manasikana' (And show us our rites): Root N-S-K, designating sacrificial devotion and prescribed rituals. In Islamic jurisprudence, it specifically denotes the temporal and spatial rites of Hajj.
-- 'Wa Tub 'Alayna' (And accept our repentance): Root T-W-B, meaning to turn back. When applied to the human servant, it means turning away from sin to God; when applied to God ('Tub 'Alayna'), it signifies the divine return from wrath to compassionate acceptance.
-- 'At-Tawwabu ar-Raheem' (The Accepter of Repentance, The Most Merciful): Emphatic divine epithets illustrating endless pardon followed by active benevolence.
+### رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ
 
-4. Exegetical Resolution: Why Did Sinless Prophets Ask to Be Made 'Muslims'?
-In classical theology, Abraham and Ishmael were already infallible (Ma'sum) messengers of God. Why did they plead, "Make us both Muslims"?
-Grand Mufti Muhammad Shafi and Imam al-Razi outline three profound theological answers:
-1. Supplication for Perpetual Steadfastness (Istiqamah): The petition seeks unshakeable preservation in faith until their final breath, teaching humanity that no mortal should ever assume their spiritual safety.
-2. Incessant Ascent in Divine Proximity: In Islamic theology, the stations of divine love, gnosis (Ma'rifah), and surrender (Tasleem) are limitless. A prophet constantly aspires toward higher celestial degrees of submission.
-3. The Annihilation of Vanity: A true lover of God feels perpetually deficient in the presence of the Infinite, maintaining the mindset of an utterly dependent servant.
+**Translation (meaning):**
+**“Our Lord, make us submissive to You, and from our descendants a nation submissive to You. Show us our rites of worship and accept our repentance. Indeed, You are the Accepter of Repentance, the Most Merciful.”**
 
-5. The Genesis of the Ummah of Islam:
-"And from our descendants a nation submissive to You":
-Patriarch Abraham's lineage branched into two historic tributaries:
-- The Isaac-Jacob line: Propagating the Twelve Tribes of Israel, culminating in towering prophets like Moses, David, Solomon, and Jesus (peace be upon them all).
-- The Ishmael line: Established in the arid sanctuary of Mecca. It was from this distinct Ishmaelite branch that Abraham prayed for the advent of an unshakeable, universal monotheistic community.
-Centuries later, this prayer bore its definitive fruit in the advent of Prophet Muhammad ﷺ and the establishment of the global Muslim Ummah.
+![A serene sunlit Islamic courtyard with carved limestone arches and an open book of wisdom, reflecting devotion, family guidance, and learning](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
-6. The Archangelic Initiation of Hajj Rites (Manasik):
-"And show us our rites of worship":
-Upon the Ka'bah's completion, Abraham inquired how this sanctuary ought to be venerated.
-Classical historical traditions (Ibn Kathir, Tabari) document that Archangel Jibreel descended in human form, taking Abraham by the hand. Jibreel demarcated the exact boundaries of the Haram, demonstrated the Tawaf around the Ka'bah, led the Sa'i between Safa and Marwah, guided him to the tent-city of Mina, the rocky encampment of Muzdalifah, and finally to the vast desert plain of Arafat.
-At each station, Jibreel asked: "Arafta?" (Have you recognized and mastered this rite?), to which Abraham affirmed: "Araftu!" (I have recognized it!). Hence, the plain was immortalized as 'Arafat', and the 9th of Dhul-Hijjah was established as the pivot of Islamic worship.
+---
 
-7. The Philosophy of Post-Devotional Repentance:
-"And accept our repentance; indeed You are the Accepter of Repentance, the Merciful":
-This clause contains one of the most transformative psychological and spiritual paradigms in the Qur'an:
-Two towering prophets complete the most sacred architectural construction in terrestrial history, yet their immediate reaction is neither self-congratulation, triumphalism, nor celebration. Instead, they prostrate and weep, begging for repentance!
-Why? Because human endeavor can never match the absolute majesty, purity, and holiness of God. By concluding worship with Istighfar, the poison of spiritual arrogance (Ujb) and self-righteousness is permanently neutralized.
+## Detailed Tafseer
+This timeless dua teaches us that a true believer does not only care about their own personal faith, but deeply cares about the faith of their children and future generations.
 
-8. Prophetic Traditions on Post-Worship Istighfar:
-Embodying this precise Abrahamic template, the Holy Prophet Muhammad ﷺ instituted eternal Sunnahs:
-1. Post-Salah Istighfar (Sahih Muslim): Immediately upon concluding each obligatory prayer, the Prophet ﷺ would utter three times: "Astaghfirullah, Astaghfirullah, Astaghfirullah" (I seek the forgiveness of Allah).
-2. Post-Hajj Istighfar: The Qur'an itself mandates (Surah Al-Baqarah 2:199): "Then depart from the place from where all the people depart and ask forgiveness of Allah; indeed Allah is Forgiving and Merciful."
-3. The Blessed Ummah: The Prophet ﷺ declared: "This nation of mine is a nation upon whom mercy has been shown (Ummah Marhoomah)."
+Look closely at the four powerful requests woven inside this single ayah:
 
-9. Pedagogical Directives for Modern Families:
-In our contemporary era, parents obsess obsessively over their children's worldly careers, elite schooling, and material inheritances, while largely neglecting the spiritual salvation of their offspring.
-Patriarch Abraham teaches that the greatest legacy a father or mother can bequeath is a heart anchored in monotheism. Pious parents must regularly plead for the faith of their lineage: "Our Lord, make our descendants a community submissive unto You!"
+### 1. "Our Lord, make us submissive to You."
+Even towering Prophets—who were already completely devoted to Allah—still asked Allah to keep them obedient and steadfast. Why? Because we can never take obedience or guidance for granted. Human hearts fluctuate easily, and we need Allah's help every single day to stay sincere until our last breath.
 
-10. Harmonious Convergence & Structural Nexus to Ayah 129:
-- Semantic Harmony: Notice the beautiful dual pairing of 'At-Tawwab' (who forgives faults and removes punishment) with 'Ar-Raheem' (who showers positive blessings and spiritual intimacy).
-- Nexus to Ayah 129: Having asked for a submissive nation from their progeny, Abraham and Ishmael immediately realize that a community cannot remain guided without a living divine teacher! Thus, Ayah 129 immediately follows with their legendary petition: "Our Lord, and raise up among them a Messenger from themselves who will teach them the Book and Wisdom and purify them!"`
+### 2. "Make our descendants a nation submissive to You."
+This is a deeply moving lesson for parents. Parents naturally worry and sacrifice for many things for their children:
+- Good education and degrees
+- A successful career
+- A comfortable income
+- A safe, happy life
+
+Those things matter, yet how often do we sincerely raise our hands in prayer and plead for our children to become true believers who love and obey Allah?
+
+The greatest gift and inheritance parents can ask Allah for is their children's obedience to Him. A truly successful child is not only one who earns money, but one who remembers Allah, respects elders, stays honest, and lives righteously—becoming an ongoing charity (**Sadaqah Jariyah**) long after their parents pass away.
+
+### 3. "Show us our rites of worship."
+Guide us to the exact, authentic ways of worshipping You. Good intentions and enthusiasm also need sound knowledge; rather than guessing or blindly imitating cultural customs, we should learn how to pray, fast, and worship according to authentic guidance.
+
+### 4. "Accept our repentance."
+Ending such a monumental act of worship with a plea for repentance gives hope to every single human being and protects the heart from pride.
+
+We all make mistakes. We lose our temper, hurt people's feelings, become careless with our prayers, and stumble into sins.
+
+But Allah is **At-Tawwab**—the One who repeatedly turns in mercy and accepts repentance. When we return to Him with genuine regret and sincerity, He welcomes us back and wipes our slate clean. Never lose hope in His mercy.
+
+[QUESTION: Why did Ibrahim and Ismail (AS) ask for repentance right after building the Ka'bah? | ANSWER: Because no human effort can ever match Allah's infinite majesty—ending good deeds with Istighfar guards the heart from spiritual pride, which is why Prophet Muhammad ﷺ also said 'Astaghfirullah' three times after every prayer!]
+
+---
+
+# Life Lesson
+**Ask Allah not only to improve your own life, but make it a daily habit to pray by name for your children, family, and future generations to remain steadfast in faith.**`
   },
   129: {
     arabic: 'رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ ۚ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ',
@@ -2285,148 +2941,114 @@ Patriarch Abraham teaches that the greatest legacy a father or mother can bequea
       { arabic: 'الْعَزِيزُ', transliteration: 'al-\'Azeezu', translationEn: 'the All-Mighty', translationUr: 'زبردست غلبے والا' },
       { arabic: 'الْحَكِيمُ', transliteration: 'al-Hakeemu', translationEn: 'the All-Wise', translationUr: 'کمال حکمت والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۲۹ — دعائے خلیلؑ، بعثتِ ختمی مرتبت حضرت محمد مصطفیٰ ﷺ اور مقاصدِ رسالت کے چار زریں ستون (پندرہویں رکوع کا پُروقار اختتام)
+    tafseerUr: `# آیت ۱۲۹ — نبی کریم ﷺ کی بعثت کے لیے دعا
 
-یہ آیتِ مبارکہ قرآنِ مجید کی ان عظیم ترین اور تاریخی آیات میں سے ہے جس میں انسانیت کے سب سے بڑے محسن، خاتم النبیین سیدنا محمد مصطفیٰ ﷺ کی دنیا میں تشریف آوری کی دعا اور آپ کے منصبِ نبوت کے بنیادی فرائض کو ہمیشہ کے لیے درج کر دیا گیا ہے۔ پندرہویں رکوع کے اختتام پر حضرت ابراہیم اور حضرت اسماعیل علیہما السلام کی یہ دعا بارگاہِ الٰہی میں شرفِ قبولیت پا کر دنیا کے لیے رحمتِ کل بن گئی۔ اس کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ ۚ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"اے ہمارے پالنہار اور پروردگار! جب یہ کعبہ بن کر تیار ہو گیا ہے تو اب تو اس بستی (مکہ) کے لوگوں اور ہماری اس اولاد میں خاص انہی کی قوم میں سے ایک ایسا عظیم الشان اور باکمال رسول مبعوث فرما جو:
-۱. ان کے سامنے تیری نازل کردہ آیتوں کی باقاعدہ تلاوت فرمائے،
-۲. اور انہیں تیری آسمانی کتاب (قرآن) کی گہری سمجھ بوجھ اور احکام سکھائے،
-۳. اور انہیں حکمت (سنت، دانائی اور فقہ) کی عملی تعلیم دے،
-۴. اور ان کے دلوں، اخلاق اور باطن کو برائیوں، شرک اور گناہوں کی میل کچیل سے پاک صاف ستھرا کرے؛
-اے اللہ! بے شک تو ہی سب پر غالب ہے جس کے ارادے کو کوئی نہیں روک سکتا، اور تو ہی ہر کام کو حکمت اور مناسب وقت پر انجام دینے والا ہے!"
+**ترجمہ (مفہوم):**
+**“اے ہمارے رب، ان میں خود انہی میں سے ایک رسول بھیج جو ان پر تیری آیات کی تلاوت کرے، انہیں کتاب اور حکمت سکھائے، اور ان کا تزکیہ (پاکیزگی) کرے۔ بے شک تو ہی زبردست، کمال حکمت والا ہے۔”**
 
---------------------------------------------------
-۲. دعائے خلیل اور بعثتِ سید المرسلین ﷺ کا تاریخی پس منظر:
---------------------------------------------------
-مسند احمد، سنن دارمی اور مستدرک حاکم میں صحیح سند کے ساتھ روایت ہے کہ صحابہ کرام نے رسول اللہ ﷺ سے عرض کیا: "یا رسول اللہ! آپ اپنے معاملے کی ابتدا ہمیں بتائیے"۔ آپ ﷺ نے فرمایا:
-"أَنَا دَعْوَةُ أَبِي إِبْرَاهِيمَ، وَبُشْرَى عِيسَى، وَرُؤْيَا أُمِّي الَّتِي رَأَتْ حِينَ وَلَدَتْنِي أَنَّهُ خَرَجَ مِنْهَا نُورٌ أَضَاءَتْ لَهُ قُصُورُ الشَّامِ"
-(میں اپنے جدِ امجد حضرت ابراہیم علیہ السلام کی وہ دعا ہوں جو انہوں نے کعبہ کی تعمیر کے وقت مانگی تھی، اور میں اپنے بھائی حضرت عیسیٰ علیہ السلام کی وہ خوشخبری ہوں جو انہوں نے انجیل میں دی تھی، اور میں اپنی والدہ ماجدہ حضرت آمنہ کا وہ مبارک خواب ہوں جو انہوں نے میری پیدائش کے وقت دیکھا کہ ان سے ایسا نور چمکا جس سے شام کے محلات روشن ہو گئے)۔
-حضرت ابراہیمؑ نے مکہ کے اس بیابان میں کھڑے ہو کر دولت یا حکومت نہیں مانگی، بلکہ آنے والی نسلوں کی ہدایت کے لیے کامل ترین ہادی مانگا۔
+![علم و حکمت اور روحانی تربیت کا روشن ماحول — نبی کریم ﷺ کی تعلیمِ کتاب، سنت اور تزکیہ نفس کی علامت](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'وَابْعَثْ فِيهِمْ' (اور تو مبعوث فرما انہی کے اندر): بعثت کا معنی ہوتا ہے مردہ قوم میں جان ڈالنا اور اللہ کا پیغمبر بھیجنا۔
-- 'رَسُولًا مِّنْهُمْ' (ایک رسول انہی میں سے): انہی کی زبان، قوم اور نسل سے، تاکہ وہ اس کے اخلاق، سچائی اور حسب و نسب سے پہلے سے واقف ہوں اور اس کی زبان آسانی سے سمجھ سکیں۔
-- 'يَتْلُو عَلَيْهِمْ آيَاتِكَ' (جو ان پر تیری آیتیں پڑھے): 'تلاوت' کا معنی ہوتا ہے کسی عبارت کو ترتیل اور احترام کے ساتھ پے در پے پڑھنا۔
-- 'الْكِتَابَ' (کتاب): قرآنِ مجید، جو تمام قوانین اور شریعت کا منبع ہے۔
-- 'الْحِكْمَةَ' (حکمت): سنتِ نبوی، فہمِ دین اور زندگی کے اسرار و رموز۔
-- 'وَيُزَكِّيهِمْ' (اور ان کا تزکیہ کرے): 'زکوٰۃ' سے ہے، یعنی میل کچیل نکال کر دل کو پاکیزہ بنانا اور نیک صفات سے پروان چڑھانا۔
+---
 
---------------------------------------------------
-۴. مقصدِ نبوت کا پہلا ستون: "يَتْلُو عَلَيْهِمْ آيَاتِكَ":
---------------------------------------------------
-رسول اللہ ﷺ کا پہلا فریضہ یہ تھا کہ وہ اللہ کے کلام کو من و عن امت تک پہنچائیں اور اپنے مبارک لہجے میں پڑھ کر سنائیں۔
-اس سے مفسرین نے ایک زبردست علمی نکتہ ثابت کیا ہے کہ:
-"قرآنِ مجید کے مبارک الفاظ کی زبانی تلاوت کرنا بذاتِ خود ایک عظیم عبادت اور ثواب ہے، خواہ انسان اس وقت اس کے تمام معنی نہ بھی سمجھ رہا ہو"۔ کیونکہ تلاوت کا ذکر تعلیمِ کتاب سے الگ اور پہلے فرمایا گیا ہے۔ ہر ہر حرف پر دس نیکیاں ملتی ہیں۔
+## مفصل تفسیر
+یہ حضرت ابراہیم علیہ السلام کی وہ تاریخی دعا ہے جس میں انہوں نے خاتم الانبیاء حضرت محمد ﷺ کی آمد کی التجا کی، جو ان کے بیٹے حضرت اسماعیلؑ کی نسل میں سے مبعوث فرمائے گئے۔
+اور اللہ تعالیٰ نے صدیوں بعد اپنے حبیب ﷺ کو مکہ مکرمہ میں مبعوث فرما کر یہ دعا حرف بہ حرف قبول فرمائی۔ اسی لیے پیارے نبی ﷺ نے خود فرمایا: *"میں اپنے باپ ابراہیم کی دعا ہوں۔"*
 
---------------------------------------------------
-۵. دوسرا ستون: "وَيُعَلِّمُهُمُ الْكِتَابَ" (تعلیمِ کتاب):
---------------------------------------------------
-محض الفاظ پڑھ دینا کافی نہیں تھا، بلکہ امت کو قرآن کے احکام، حلال و حرام کی حدود، عبادات و معاملات کی گہرائی اور شریعت کے قوانین کی باقاعدہ تفہیم دینا رسول اللہ ﷺ کا منصبی فریضہ تھا۔ اس سے معلوم ہوا کہ دین بغیر معلم اور استاد کے نہیں سیکھا جا سکتا۔
+یہ آیت ایک رسول کی چار بنیادی اور عظیم ذمہ داریاں بیان کرتی ہے:
 
---------------------------------------------------
-۶. تیسرا ستون: "وَالْحِكْمَةَ" (سنتِ نبوی کی ناگزیریت):
---------------------------------------------------
-امام شافعیؒ اور تمام جمہور مفسرین کا متفقہ فیصلہ ہے کہ قرآن میں جہاں کتاب کے بعد 'حکمت' کا لفظ آئے، اس سے مراد "رسول اللہ ﷺ کی سنت اور احادیثِ مبارکہ" ہیں۔
-اس نکتہ سے منکرینِ حدیث کے اس گمراہ کن نظریے کی جڑ کٹ جاتی ہے جو کہتے ہیں کہ "ہمیں صرف قرآن کافی ہے اور حدیث کی ضرورت نہیں"۔
-اگر صرف کتاب کافی ہوتی تو اللہ تعالیٰ "وَالْحِكْمَةَ" کا الگ ذکر نہ فرماتا! قرآن میں نماز کا حکم ہے مگر فجر کی دو اور ظہر کی چار رکعتیں سنت نے بتائیں؛ قرآن میں زکوٰۃ کا حکم ہے مگر ساڑھے باون تولے چاندی کا نصاب سنت نے مقرر فرمایا۔ سنت کے بغیر قرآن پر عمل ناممکن ہے۔
+### ۱. اللہ کی آیات کی تلاوت کرنا
+آپ کا پیغام لوگوں تک من و عن پہنچانے کے لیے وحی کی آیات پڑھ کر سنانا تاکہ دل اللہ کے کلام کی روشنی سنیں اور بیدار ہوں۔
 
---------------------------------------------------
-۷. چوتھا ستون: "وَيُزَكِّيهِمْ" (تزکیۂ نفس اور باطنی پاکیزگی):
---------------------------------------------------
-صرف علم اور کتاب پڑھ لینے سے انسان کامل نہیں بنتا جب تک کہ اس کے دل سے تکبر، حسد، لالچ، ریاکاری، کینہ، اور دنیا پرستی کی بیماریاں نہ نکلیں۔
-رسول اللہ ﷺ نے صحابہ کرام کی ایسی روحانی تربیت فرمائی کہ اونٹ چرانے والے اور آپس میں خون بہانے والے بدو دنیا کے سب سے زیادہ بااخلاق، عادل، مخلص اور پاکباز انسان بن گئے جن پر فرشتے بھی رشک کرتے تھے۔ یہی مقامِ احسان اور علمِ تصوف کی بنیاد ہے۔
+### ۲. کتاب کی تعلیم دینا
+محض الفاظ پڑھ کر سنا دینا کافی نہیں، بلکہ لوگوں کو قرآن، اس کے معانی، اس کے احکام، حلال و حرام کی حدود اور اس کی رہنمائی سمجھانا۔
 
---------------------------------------------------
-۸. بلاغتی لطیفہ: ترتیب میں فرق کی الٰہی حکمت:
---------------------------------------------------
-اگر آپ قرآنِ مجید کی دیگر آیات (جیسے سورۃ الجمعہ اور آل عمران) پر غور کریں تو وہاں اللہ تعالیٰ نے فرمایا: "يُزَكِّيهِمْ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ" یعنی تزکیہ کا ذکر تعلیم سے پہلے فرمایا؛ لیکن حضرت ابراہیم علیہ السلام کی اس دعا میں تزکیہ کا ذکر سب سے آخر میں آیا ہے۔
-اس کا علمی راز یہ ہے کہ:
-- دعا مانگنے کے فطری اصول کے تحت حضرت ابراہیمؑ نے مادی ترتیب کا لحاظ رکھا کہ پہلے کتاب پڑھی جائے گی، پھر سمجھی جائے گی، پھر حکمت آئے گی اور اس کا حتمی نتیجہ دل کی صفائی (تزکیہ) نکلے گا۔
-- لیکن جب اللہ تعالیٰ نے اس دعا کو قبول فرما کر اپنا احسان جتایا تو تزکیہ کو پہلے لائے تاکہ معلوم ہو کہ اللہ کے نزدیک اصل مقصود انسان کے دل اور اخلاق کی پاکیزگی ہے!
+### ۳. حکمت سکھانا
+علماء اور ائمہ کرام وضاحت کرتے ہیں کہ یہاں **حکمت** میں نبی کریم ﷺ کی سنت اور دین کی گہری و درست سمجھ بوجھ شامل ہے۔ قرآن اصول دیتا ہے اور سنت اس پر عمل کر کے دکھاتی ہے کہ نماز کیسے پڑھنی ہے، اخلاق کیسا رکھنا ہے اور زندگی کیسے گزارنی ہے۔
 
---------------------------------------------------
-۹. "إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ" پر پندرہویں رکوع کا اختتام:
---------------------------------------------------
-حضرت ابراہیمؑ نے دعا کا اختتام ان دو خوبصورت ناموں پر فرمایا:
-- 'العزیز': وہ زبردست غالب ہستی جس کے فیصلے اور امر کو کوئی دنیاوی طاقت بدل نہیں سکتی۔
-- 'الحکیم': وہ دانائے مطلق جو ہر کام کو اس کے بالکل صحیح ترین وقت اور حکمت کے مطابق انجام دیتا ہے۔
-چنانچہ اس دعا اور رسول اللہ ﷺ کی ولادت کے درمیان ہزاروں سال کا فاصلہ آیا، کیونکہ اللہ کی حکمت جانتی تھی کہ دنیا میں فتنہ و فساد اور گمراہی جب اپنے عروج پر پہنچ جائے گی، تب اس آفتابِ نبوت کو طلوع کیا جائے گا تاکہ وہ ہمیشہ کے لیے اندھیروں کو مٹا دے۔
+### ۴. لوگوں کا تزکیہ (پاکیزہ بنانا)
+ایمان اور علم کا سب سے خوبصورت نتیجہ دلوں اور کرداروں کی تبدیلی ہے۔
+جب نبی کریم ﷺ نے لوگوں کی تربیت اور تزکیہ فرمایا، تو صحرا کے جھگڑالو لوگ دنیا کے بہترین انسان بن گئے:
+- شرک خالص توحید میں بدل گیا۔
+- بے ایمانی سچائی، امانت اور دیانت داری میں بدل گئی۔
+- تکبر عاجزی اور خاکساری میں بدل گیا۔
+- ناانصافی عدل و انصاف میں بدل گئی۔
+- ظلم رحم دلی اور شفقت میں بدل گیا۔
+- نفرت اور بدلہ معافی اور درگزر میں بدل گیا۔
 
---------------------------------------------------
-۱۰. سوالات و جوابات اور امت کے لیے عملی پیغام:
---------------------------------------------------
-سوال: کیا نبی کریم ﷺ صرف مکہ اور عرب کے لیے رسول بن کر آئے تھے؟ کیونکہ آیت میں "فِيهِمْ" (ان میں) آیا ہے؟
-جواب: مکہ کے لوگ ابتدائی مخاطب اور مرکز تھے تاکہ وہاں سے پوری دنیا میں اسلام کا نور پھیلے۔ قرآن نے دیگر مقامات پر واضح فرما دیا: "وَمَا أَرْسَلْنَاكَ إِلَّا رَحْمَةً لِّلْعَالَمِينَ" اور "كَافَّةً لِّلنَّاسِ" یعنی آپ ﷺ تمام زمانوں اور تمام انسانوں کے ابدی پیغمبر ہیں۔
-عملی سبق: ہر مسلمان پر لازم ہے کہ وہ اپنے اندر ان چاروں اوصاف کو زندہ کرے: تلاوتِ قرآن کو معمول بنائے، شریعت کی تعلیم حاصل کرے، سنتِ نبوی پر دل و جان سے عمل کرے، اور اپنے دل کو برائیوں سے پاک رکھے۔`,
-    tafseerEn: `Comprehensive Prophetic & Pedagogical Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 129 — The Historic Petition of Abraham, The Advent of the Final Messenger ﷺ, and the Four Essential Pillars of the Prophetic Office (Conclusion of Ruku 15)
+---
 
-This landmark verse represents the theological climax of Patriarch Abraham's architectural and spiritual devotion at the Ka'bah, marking the triumphant conclusion of the fifteenth Ruku of Surah Al-Baqarah. It articulates the exact spiritual manifesto that materialized millennia later in the advent of the Master of all Prophets, Muhammad ﷺ. Below is an exhaustive analytical exploration in ten definitive modules:
+## آج ہمارے لیے اس کا کیا مطلب ہے؟
+ذرا تصور کریں کہ ایک شخص روزانہ باقاعدگی سے قرآن پڑھتا ہے اور دینی محفلوں میں بھی بیٹھتا ہے، لیکن:
+- وہ کاروبار یا گھر میں جھوٹ بولتا ہے۔
+- وہ لوگوں کی غیبت کرتا اور ان کی برائیاں ڈھونڈتا ہے۔
+- وہ اپنی زبان یا رویے سے لوگوں کا دل دکھاتا ہے۔
+- وہ اپنے علم یا نیکی پر غرور اور تکبر سے پیش آتا ہے۔
 
-1. Accessible Core Synthesis:
-The verse encapsulates the supreme petition for human civilizational and spiritual restoration:
-"Our Sovereign Lord and Creator! Having constructed this Holy Sanctuary, now send forth among the inhabitants of this valley and our future generations an extraordinary, exalted Messenger chosen from among their own people, who will:
-1. Recite unto them Your revealed verses in pristine linguistic perfection,
-2. Impart unto them the deep comprehension of the Divine Book (the Qur'an) and its legal ordinances,
-3. Teach them profound wisdom (the Sunnah and spiritual insight),
-4. And thoroughly cleanse and sanctify their hearts, souls, and conduct from the toxins of idolatry, pride, and moral decay!
-Verily, You alone are the All-Mighty (irresistible in sovereign power) and the All-Wise (flawless in cosmic timing and design)!"
+اس شخص کو قرآن کی اصل روح اور تعلیمات پر عمل کرنے کی فوری ضرورت ہے۔ اللہ کی ہدایت کا مقصد ہمیں صرف معلومات اور دلائل میں بڑھانا نہیں، بلکہ ہمارے باطن کو صاف کر کے ہمیں بہتر، شفیق اور سچا انسان بنانا ہے۔
 
-2. The Fulfillment of the Ancient Abrahamic Covenant:
-Imam Ahmad, ad-Darimi, and al-Hakim record with authentic chains of transmission that the Companions queried the Holy Prophet ﷺ regarding the origins of his historical appearance. He replied:
-"I am the realized supplication of my forefather Abraham, the joyful glad tidings heralded by my brother Jesus, and the luminous prophetic dream of my mother Aminah at the hour of my birth, when a celestial light emanated from her that illuminated the distant palaces of Syria."
-While standing amidst the arid wilderness of Mecca, Abraham solicited neither imperial hegemony nor dynastic riches; his sole, consummate prayer was the descent of the universal Teacher and Redeemer of mankind.
+[سوال: دعا کے آخر میں 'العزیز الحکیم' (زبردست اور حکمت والا) کیوں فرمایا گیا؟ | جواب: 'العزیز' بتاتا ہے کہ اللہ اس دعا کو پورا کرنے کی پوری قدرت رکھتا ہے، اور 'الحکیم' بتاتا ہے کہ اس نے اپنی حکمت کے عین مطابق ہزاروں سال بعد سب سے مناسب وقت پر نبی کریم ﷺ کو مبعوث فرمایا۔]
 
-3. Detailed Linguistic & Morphological Breakdown:
-- 'Wab'ath Feehim' (And raise up within them): The verb 'Ba'ath' signifies dispatching an emissary with supreme urgency, resurrecting a spiritually dormant population into vibrant life.
-- 'Rasoolan Minhum' (A Messenger from themselves): Originating from their own genealogy, native tongue, and geographical context. This guaranteed that the people were intimately acquainted with his unblemished character, honesty (As-Sadiq), and integrity (Al-Ameen) prior to his claim of prophethood.
-- 'Yatloo 'Alayhim Ayatika' (Reciting unto them Your verses): Root T-L-W, meaning sequential vocal recitation executed with reverence and melodic cadence.
-- 'Al-Kitab' (The Book): The codified divine legislation and primordial revelation (the Holy Qur'an).
-- 'Al-Hikmah' (The Wisdom): The inner discernment, practical application, and lived prophetic tradition (Sunnah).
-- 'Wa Yuzakkeehim' (And purifies them): Root Z-K-W, denoting purgation from impurities and the moral growth of the human soul.
+---
 
-4. The First Pillar of Prophethood: Vocal Recitation (Tilawat-ul-Ayat):
-The transmission began with the oral recitation of the exact, verbatim words revealed through Angel Gabriel.
-Jurists and theologians extract a crucial principle: The vocal recitation of the Qur'anic phonetics is in itself an autonomous act of supreme worship, conferring ten spiritual rewards per letter, independent of whether the reciter instantly grasps the complex semantic depths. The sacred sound itself carries therapeutic and transformative grace.
+# زندگی کا سبق
+**قرآن کو صرف سیکھنے یا پڑھنے پر اکتفا نہ کریں۔ قرآن کو اپنے رویے، اپنی زبان، اپنی شخصیت اور دوسروں کے ساتھ اپنے تعلقات کو سنوارنے دیں۔**`,
+    tafseerEn: `# Ayah 129 — The Dua for Prophet Muhammad ﷺ
 
-5. The Second Pillar: Exposition of Divine Law (Ta'leem-ul-Kitab):
-Merely reciting the text was insufficient; the Prophet ﷺ was divinely commissioned to teach its intricate meanings, legal injunctions, prohibitions, and doctrinal imperatives. Faith cannot be sustained through unguided, autonomous individual readings; it demands authoritative, prophetic pedagogical transmission.
+### رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ ۚ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ
 
-6. The Third Pillar: The Prophetic Sunnah (Ta'leem-ul-Hikmah):
-Imam al-Shafi'i, Imam Malik, and the consensus of classical exegetes affirm that 'Al-Hikmah' in this context explicitly refers to the Prophetic Sunnah and Hadith.
-This completely shatters the modern erroneous doctrine of Hadith-rejection:
-If the revealed Scripture were comprehensively self-interpreting, why would the Almighty explicitly mandate the teaching of 'Hikmah' as a separate, indispensable prophetic obligation?
-The Qur'an mandates prayer, but the Sunnah provides the physical postures, timings, and rak'ahs; the Qur'an commands Zakah, but the Sunnah establishes the thresholds of Nisab; the Qur'an prescribes Hajj, but the Sunnah illustrates the rituals from Safa to Arafat. Without the Sunnah, the practical execution of Islam is mathematically impossible.
+**Translation (meaning):**
+**“Our Lord, send among them a Messenger from themselves who will recite Your verses to them, teach them the Book and wisdom, and purify them. Indeed, You are the Almighty, the All-Wise.”**
 
-7. The Fourth Pillar: Spiritual Purification (Tazkiyah):
-Cognitive knowledge without character purification produces arrogant hypocrites and cruel tyrants.
-The Prophet's ﷺ crowning mission was 'Tazkiyah'—cleansing the human ego from pride, envy, malice, hypocrisy, and material addiction, while adorning the soul with humility, sincere charity, and unconditional love for God. Through this alchemy, illiterate desert tribesmen were transformed into the most morally radiant, just, and compassionate civilization history has ever known.
+![A serene courtyard of classical Islamic scholarship with an open book in warm sunlight, representing Prophet Muhammad's mission of teaching and purification](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
-8. The Rhetorical & Thematic Placement of 'Tazkiyah':
-In Surah Al-Baqarah Ayah 129, Abraham lists 'Tazkiyah' as the final result of recitation and instruction.
-Conversely, in Surah Al-Jumu'ah and Surah Aal 'Imran, Allah narrates the fulfillment of this prayer by placing 'Tazkiyah' BEFORE teaching the Book and Wisdom ("Yuzakkeehim wa yu'allimuhum...").
-The profound theological reconciliation:
-- In human pedagogical logic (Abraham's perspective), purification is the ultimate fruit that emerges after study and practice.
-- In the divine hierarchy of values (Allah's perspective), a purified, humble heart is the essential prerequisite before divine wisdom can truly take root!
+---
 
-9. The Majestic Climax of Ruku 15: "Al-'Azeez al-Hakeem":
-Abraham seals his architectural legacy by invoking two sublime attributes:
-- 'Al-'Azeez' (The Sovereign All-Mighty): Whose decrees can never be resisted by temporal emperors or polytheistic conspiracies.
-- 'Al-Hakeem' (The All-Wise): Who orchestrates all cosmic events according to flawless timing.
-Centuries passed between Abraham's plea and Muhammad's ﷺ birth in 570 CE. Divine Wisdom delayed the sunrise until the entire globe—from the collapsing Persian and Byzantine empires to Arabia's tribal darkness—had reached the utter depths of spiritual bankruptcy, ensuring the Qur'an would shine as the definitive cure for all human history.
+## Detailed Tafseer
+This is the historic dua in which Prophet Ibrahim (AS) asked for Prophet Muhammad ﷺ to be sent among his descendants in Makkah.
 
-10. Pragmatic Directives & Resolution of Objections:
-- Objection: Does "fee-him" imply Muhammad ﷺ was sent only to Arabs?
-- Resolution: Mecca was the epicentral launching pad; the Qur'an elsewhere confirms his universal jurisdiction: "And We have not sent you except as a mercy unto all the worlds" (21:107) and "to humanity in its entirety" (34:28).
-- Practical Mandate for Believers: Every follower of the Prophet ﷺ must embody this fourfold curriculum: establish daily Qur'anic recitation, master Islamic jurisprudence, adhere strictly to the Prophetic Sunnah, and constantly purify the heart through introspective repentance.`
+And centuries later, Allah answered this dua by sending our beloved Prophet ﷺ. Prophet Muhammad ﷺ himself joyfully reminded his companions: *"I am the supplication of my forefather Ibrahim."*
+
+This ayah outlines four essential responsibilities of the Final Messenger:
+
+### 1. Reciting Allah's verses
+To recite Allah's revelations faithfully and communicate His message clearly so hearts awaken to the sound of truth.
+
+### 2. Teaching the Book
+Not just reading words aloud, but teaching people the Qur’an, its deeper meanings, its commands, and its practical guidance for daily life.
+
+### 3. Teaching wisdom
+Classical scholars explain that **Hikmah** (wisdom) includes the **Sunnah** of the Prophet ﷺ and sound understanding of the religion. The Qur’an gives universal principles, while the Prophet's living example shows us how to pray, treat family, earn honestly, and navigate real-life challenges.
+
+### 4. Purifying people
+The most beautiful result of true faith and knowledge is transforming hearts and characters (**Tazkiyah**).
+
+When Prophet Muhammad ﷺ taught and nurtured the early Muslims:
+- Shirk changed into pure Tawheed.
+- Dishonesty changed into unshakeable honesty and trustworthiness.
+- Arrogance changed into genuine humility.
+- Injustice changed into fairness even toward enemies.
+- Cruelty changed into deep kindness and mercy.
+- Hatred and tribal revenge changed into forgiveness and brotherhood.
+
+---
+
+## What Does This Mean for Us Today?
+Imagine someone who reads the Qur’an every single morning and knows many religious facts, yet:
+- Lies in business or at home
+- Backbites and mocks others
+- Hurts family members with harsh words
+- Acts arrogantly toward people who know less
+
+That person has not yet let the Qur’an reach their heart. Allah's guidance is meant to purify our character and make us gentler, kinder, and more truthful human beings—not merely increase information in our heads.
+
+[QUESTION: Why did Ibrahim (AS) end this dua with 'Al-Azeez, Al-Hakeem' (The Almighty, The All-Wise)? | ANSWER: 'Al-Azeez' affirms Allah has absolute power to send such a Messenger, while 'Al-Hakeem' honours His perfect wisdom in choosing the exact time in history when humanity needed the Prophet ﷺ most!]
+
+---
+
+# Life Lesson
+**Don't just learn the Qur’an. Let the Qur’an improve your behaviour, soften your tongue, purify your heart, and heal your relationships with others.**`
   },
   130: {
     arabic: 'وَمَن يَرْغَبُ عَن مِّلَّةِ إِبْرَاهِيمَ إِلَّا مَن سَفِهَ نَفْسَهُ ۚ وَلَقَدِ اصْطَفَيْنَاهُ فِي الدُّنْيَا ۖ وَإِنَّهُ فِي الْآخِرَةِ لَمِنَ الصَّالِحِينَ',
@@ -2448,146 +3070,182 @@ Centuries passed between Abraham's plea and Muhammad's ﷺ birth in 570 CE. Divi
       { arabic: 'فِي الْآخِرَةِ', transliteration: 'fil-akhirati', translationEn: 'in the Hereafter', translationUr: 'آخرت میں بھی' },
       { arabic: 'لَمِنَ الصَّالِحِينَ', transliteration: 'lamina-saliheen', translationEn: 'will be among the righteous', translationUr: 'یقیناً اعلیٰ نیکوکاروں اور مقربین میں سے ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۰ — سولہویں (۱۶) رکوع کی ابتدا، ملتِ ابراہیمی کی حقانیت، منکرین کی خود فریبی اور حماقت کا پردہ چاک
+    tafseerUr: `# آیت ۱۳۰ — حضرت ابراہیم (علیہ السلام) کے دین سے کون منہ موڑے گا؟
 
-یہ آیتِ مبارکہ سورۃ البقرہ کے ۱۶ ویں رکوع کی پہلی آیت ہے، جس میں تمام انسانوں، بالخصوص مکہ کے مشرکین اور مدینہ کے اہل کتاب (یہود و نصاریٰ) کے باطل دعوؤں کا مدلل محاسبہ کیا گیا ہے۔ اس کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### وَمَن يَرْغَبُ عَن مِّلَّةِ إِبْرَاهِيمَ إِلَّا مَن سَفِهَ نَفْسَهُ ۚ وَلَقَدِ اصْطَفَيْنَاهُ فِي الدُّنْيَا ۖ وَإِنَّهُ فِي الْآخِرَةِ لَمِنَ الصَّالِحِينَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"اور بھلا بتاؤ تو سہی! حضرت ابراہیم علیہ السلام کے سیدھے، سچے اور پاکیزہ راستے (دینِ توحید) سے کون منہ موڑ سکتا ہے سوائے اس بدنصیب شخص کے جس نے خود اپنی ہی عقل کو کھو دیا ہو اور اپنی ہی جان کو پرلے درجے کی حماقت و جہالت میں جھونک دیا ہو؟
-اور حقیقت یہ ہے کہ ہم نے ابراہیم کو اس دنیا میں بھی رسالت، امامت اور اپنی دوستی (خلت) کے لیے چن لیا تھا، اور وہ آخرت میں بھی یقیناً ہمارے سب سے زیادہ مقرب، برگزیدہ اور اعلیٰ درجے کے نیکوکاروں میں سے ہوں گے!"
+**ترجمہ (مفہوم):**
+**“اور ابراہیم کے دین سے کون منہ موڑے گا سوائے اس کے جس نے خود کو بے وقوف بنا لیا ہو؟ بے شک ہم نے اسے دنیا میں چن لیا تھا، اور آخرت میں وہ یقیناً نیکوکاروں میں سے ہوں گے۔”**
 
---------------------------------------------------
-۲. شانِ نزول اور تاریخی پس منظر:
---------------------------------------------------
-عرب کے مشرکین، مدینہ کے یہودی اور نجران کے عیسائی—یہ تینوں باہم سخت اختلاف کے باوجود ایک بات پر متفق تھے، اور وہ یہ کہ وہ سب کے سب حضرت ابراہیم علیہ السلام کی عظمت کے قائل تھے اور فخر سے کہتے تھے کہ "ہم ابراہیم کے طریقے پر ہیں"۔
-مگر جب نبی آخر الزماں حضرت محمد مصطفیٰ ﷺ نے عین اسی ابراہیم علیہ السلام کے دینِ توحید (اسلام) کی طرف بلایا، تو ان تینوں گروہوں نے اپنے تعصب، انا اور ہٹ دھرمی کی وجہ سے انکار کر دیا۔
-چنانچہ اللہ تعالیٰ نے اس آیت میں ان کے تضاد پر کاری ضرب لگائی کہ: اگر تم واقعی ابراہیم علیہ السلام کو مانتے ہو، تو پھر ان کے دین سے منہ کیوں موڑتے ہو؟ ان کے راستے کو چھوڑنا کھلی بے وقوفی ہے۔
+![مکہ کی قدیم وادی پر پھیلی سنہری روشنی — حضرت ابراہیم علیہ السلام کے سیدھے اور سچے راستے پر ثابت قدم رہنے کی یاددہانی](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'وَمَن يَرْغَبُ عَن' (اور کون ہے جو بے رغبتی کرے): عربی میں جب لفظِ 'رغب' کے ساتھ 'عَن' آئے تو اس کا مطلب ہوتا ہے کسی چیز کو حقیر سمجھ کر اس سے دور بھاگنا اور نفرت کرنا۔
-- 'مِّلَّةِ إِبْرَاهِيمَ' (ابراہیم کا طریقہ و دین): ملت اس اجتماعی نظامِ حیات اور عقیدے کو کہتے ہیں جس پر کوئی پیغمبر اپنی امت کو چلاتا ہے۔
-- 'إِلَّا مَن سَفِهَ نَفْسَهُ' (مگر وہ جس نے اپنی جان کو بے وقوف بنا دیا): 'سَفَہ' کا لغوی معنی ہے عقل کا ہلکا پن، نادانی، اور نقصان کو نفع سمجھ لینا۔
-- 'اصْطَفَيْنَاهُ' (ہم نے انہیں منتخب فرما لیا): خاص الخاص مرتبے کے لیے چھانٹ لینا۔
-- 'الصَّالِحِينَ' (اعلیٰ درجے کے نیکوکار): جن کے عقائد، اخلاق اور اعمال مکمل طور پر درست اور پاکیزہ ہوں۔
+---
 
---------------------------------------------------
-۴. بلاغتی اعجاز: "رَغِبَ فِي" اور "رَغِبَ عَن" کا قرآنی فرق:
---------------------------------------------------
-قرآنِ مجید کی بلاغت دیکھیے:
-- اگر عربی میں کہا جائے "رَغِبَ فِي الشَّيء" تو اس کا معنی ہوتا ہے: اس نے فلاں چیز کو دل سے چاہا اور اس پر فریفتہ ہوا۔
-- لیکن جب کہا جائے "رَغِبَ عَنِ الشَّيء" تو اس کا معنی ہوتا ہے: اس نے اس چیز سے منہ موڑ لیا اور بیزار ہو گیا۔
-قرآن پوچھتا ہے کہ اتنے خوبصورت، فطری اور باوقار دین سے بھلا کون بیزار ہو سکتا ہے؟ عقلِ سلیم رکھنے والا کوئی بھی انسان اس راستے سے دور نہیں بھاگ سکتا۔
+## مفصل تفسیر
+اس آیت میں اللہ تعالیٰ ایک نہایت طاقتور اور دل کو جھنجھوڑ دینے والا سوال اٹھاتا ہے:
+خالص ایمان، سچی عبادت، وقار اور اللہ کی فرماں برداری پر مبنی حضرت ابراہیم (علیہ السلام) کے اس خوبصورت اور فطری راستے سے آخر کون منہ موڑے گا، سوائے اس شخص کے جو خود اپنی ہی جان کو بیوقوف بناتا ہو اور اپنے آپ کو نقصان پہنچاتا ہو؟
 
---------------------------------------------------
-۵. "سَفِهَ نَفْسَهُ" کا نفسیاتی اور روحانی تجزیہ:
---------------------------------------------------
-قرآن مجید نے دینِ حق سے منہ موڑنے والے کو دنیا کا سب سے بڑا "احمق" (بے وقوف) قرار دیا ہے۔ کیوں؟
-اس لیے کہ حقیقی سمجھدار وہ ہے جو چند روزہ عارضی زندگی اور معمولی فائدے کے لیے اپنی ابدی اور نہ ختم ہونے والی زندگی کو برباد نہ کرے۔
-جو شخص سچے خدا کی بندگی چھوڑ کر پتھروں کے بتوں، فانی انسانوں، یا اپنے پیٹ اور نفس کی خواہشات کا غلام بن جائے، وہ بظاہر کتنا ہی بڑا فلسفی، سائنسدان یا تاجر کیوں نہ ہو، حقیقت میں وہ اپنی روح کے ساتھ سب سے بڑا ظلم اور حماقت کر رہا ہے۔
+یہاں عربی میں **'سَفِهَ نَفْسَهُ'** کا لفظ استعمال ہوا ہے، جس کا مطلب ہے اپنی عقل کو ہلکا اور بے وقوف بنا لینا۔ سوچیں: جو شخص چند روزہ دنیاوی فائدے یا لوگوں کی واہ واہ کے بدلے اپنی ابدی جنت اور اپنے خالق کی خوشنودی بیچ دے، اس سے بڑھ کر خود اپنے ساتھ ناانصافی کون کر سکتا ہے؟
 
---------------------------------------------------
-۶. دنیا میں حضرت ابراہیم علیہ السلام کا انتخاب:
---------------------------------------------------
-"وَلَقَدِ اصْطَفَيْنَاهُ فِي الدُّنْيَا":
-اللہ تعالیٰ نے دنیا کی زندگی ہی میں حضرت ابراہیم علیہ السلام کو وہ بے مثل اعزازات بخشے جن پر دنیا رشک کرتی ہے:
-۱. انہیں 'خلیل اللہ' (اللہ کا گہرا اور جگری دوست) بنایا۔
-۲. تمام انسانیت کی امامت اور پیشوائی عطا فرمائی۔
-۳. نبوت اور آسمانی کتابوں کے تمام سلسلوں کو ان کی نسل میں مقید فرما دیا۔
-۴. کعبۃ اللہ کی تعمیر اور حج جیسی عالمی عبادت کا بانی بنایا۔
-۵. دنیا کا ہر مذہب اور ملت آج تک ان کے نام کا احترام کرنے پر مجبور ہے۔
+## حضرت ابراہیم (علیہ السلام) کا دین کیا تھا؟
+ان کا دین—جسے قرآن **ملتِ ابراہیم** کہتا ہے—چند واضح اور خوبصورت اصولوں پر قائم تھا:
+- صرف ایک اللہ کی عبادت کرنا اور دل کو اس کی محبت کا مرکز بنانا
+- ہر قسم کے شرک، توہم پرستی اور بت پرستی کا دو ٹوک انکار کرنا
+- اللہ کے احکامات کی بلا جھجھک پیروی کرنا
+- مشکل ترین حالات میں بھی اللہ پر مکمل بھروسہ (توکل) رکھنا
+- اپنے ایمان کی خاطر قیمتی سے قیمتی قربانی دینے کے لیے تیار رہنا
+- ساری دنیا کی مخالفت کے باوجود حق پر چٹان کی طرح ثابت قدم رہنا
 
---------------------------------------------------
-۷. آخرت میں حضرت ابراہیم علیہ السلام کا بلند مقام:
---------------------------------------------------
-"وَإِنَّهُ فِي الْآخِرَةِ لَمِنَ الصَّالِحِينَ":
-دنیا کے انعامات کے ساتھ ساتھ آخرت میں بھی حضرت ابراہیم علیہ السلام کو انبیاء و رسل کے اعلیٰ ترین مقامات میں جگہ ملے گی، وہ اللہ کے عرش کے سائے تلے مقربین کی صفِ اول میں ہوں گے۔ اس سے یہ بھی معلوم ہوا کہ اصل کامیابی وہ ہے جو دنیا اور آخرت دونوں کو سمیٹ لے۔
+اللہ تعالیٰ نے فرمایا کہ اس نے حضرت ابراہیم (علیہ السلام) کو دنیا میں چن لیا—انہیں 'خلیل اللہ' (اللہ کا دوست) اور تمام انسانیت کا پیشوا بنایا—اور وہ آخرت میں بھی یقیناً سب سے بلند درجے کے نیکوکاروں میں سے ہوں گے، کیونکہ ان کی پوری زندگی مکمل اطاعت و تسلیم کی روشن مثال تھی۔
 
---------------------------------------------------
-۸. احادیثِ نبویہ ﷺ کی روشنی میں ملتِ ابراہیمی:
---------------------------------------------------
-۱. مسند احمد اور صحیح بخاری میں ہے کہ رسول اللہ ﷺ صبح و شام یہ دعا پڑھا کرتے تھے:
-"أَصْبَحْنَا عَلَى فِطْرَةِ الإِسْلاَمِ، وَعَلَى كَلِمَةِ الإِخْلاَصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ ﷺ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ"
-(ہم نے صبح کی اسلام کی فطرت پر، کلمۂ اخلاص پر، اپنے نبی محمد ﷺ کے دین پر، اور اپنے باپ ابراہیم کی ملت پر جو باطل سے منہ موڑ کر صرف ایک اللہ کی طرف یکسو تھے اور کبھی مشرکوں میں سے نہ تھے)۔
-۲. رسول اللہ ﷺ نے فرمایا: "میرے سب سے زیادہ مشابہ حضرت ابراہیم علیہ السلام ہیں"۔
+---
 
---------------------------------------------------
-۹. عصرِ حاضر کے انسان کے لیے فکری اور عملی رہنمائی:
---------------------------------------------------
-آج کا ماڈرن انسان جو لبرل ازم، مادیت پرستی، اور دہریت (Atheism) کے پیچھے بھاگ کر دینِ حق کا مذاق اڑاتا ہے، وہ درحقیقت "سَفِهَ نَفْسَهُ" کا تازہ ترین مصداق ہے۔
-انسان نے چاند پر کمندیں ڈال لیں اور ٹیکنالوجی کی دنیا بدل دی، لیکن اگر وہ اپنے خالق کو نہ پہچان سکا اور اپنی موت کے بعد کے انجام سے غافل رہا، تو اس کی تمام سائنسی ترقیاں محض ایک روشن حماقت ہیں۔
+## ہماری روزمرہ زندگی کے لیے ایک سبق
+کبھی کبھی لوگ صحیح کام کرنے سے صرف اس لیے ہچکچاتے ہیں کہ وہ لوگوں کی آراء اور طعنوں سے ڈرتے ہیں۔
+وہ اپنے دل میں کہتے ہیں:
+- "میرے دوست کیا کہیں گے اگر میں نے یہ غلط کام چھوڑا یا وقت پر نماز پڑھی؟"
+- "معاشرہ اور رشتہ دار میرے بارے میں کیا سوچیں گے؟"
+- "اگر میں اللہ کے حکم پر چلوں تو شاید کچھ لوگ مجھے پسند نہ کریں یا پرانے زمانے کا سمجھیں۔"
 
---------------------------------------------------
-۱۰. سوالات و جوابات اور اگلی آیت (۱۳۱) سے تسلسل:
---------------------------------------------------
-سوال: جب حضرت ابراہیم علیہ السلام اتنے جلیل القدر پیغمبر تھے تو اللہ نے یہاں ان کے لیے "لَمِنَ الصَّالِحِينَ" (نیکوکاروں میں سے) کا لفظ کیوں فرمایا؟
-جواب: قرآن کی اصطلاح میں 'صالح' معمولی نیکی کرنے والے کو نہیں کہتے، بلکہ یہ کمالِ بندگی اور اللہ کے انتہائی مقرب بندوں کا وہ بلند ترین لقب ہے جس کی تمنا خود انبیاء (جیسے حضرت سلیمان اور حضرت یوسف) مانگا کرتے تھے۔
-اگلی آیت (۱۳۱) میں فوراً واضح فرمایا کہ ابراہیمؑ کو یہ مقام اس لیے ملا کہ جب ان کے رب نے فرمایا "سر جھکا دو" تو انہوں نے فورا "أَسْلَمْتُ" کہہ کر سر تسلیم خم کر دیا!`,
-    tafseerEn: `Comprehensive Theological & Psychological Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 130 — Opening of Ruku 16: The Universality of the Abrahamic Creed, The Diagnosis of Spiritual Folly, and Cosmic Divine Election
+لیکن یہ آیت ہمیں بڑی محبت اور مضبوطی سے یاد دلاتی ہے:
+کبھی بھی لوگوں کی عارضی خوشنودی یا واہ واہ کے لیے اللہ کے ساتھ اپنا قیمتی تعلق قربان نہ کریں۔
+لوگوں کی آراء اور فیشن ہر چند سال میں بدل جاتے ہیں—جو لوگ آج آپ پر تنقید کرتے ہیں کل وہ خود بدل جائیں گے—لیکن اللہ کی سچائی، اس کا عدل اور اس کی محبت ہمیشہ قائم رہتی ہے۔
 
-This monumental verse inaugurates the sixteenth Ruku of Surah Al-Baqarah, launching a devastating critique against the sectarian bigotry of the Meccan polytheists, the Jewish rabbis of Medina, and the Christian trinitarians. Below is an exhaustive analytical exploration structured into ten distinct modules:
+[سوال: قرآن میں جہاں 'صالحین' (نیکوکاروں) کا ذکر آتا ہے تو حضرت ابراہیمؑ جیسے عظیم نبی کو بھی 'صالحین' میں کیوں شمار کیا گیا؟ | جواب: قرآن کی زبان میں 'صالح' کوئی معمولی تعریف نہیں بلکہ روحانی کمال کا بلند ترین مقام ہے، جس کی دعا خود حضرت یوسفؑ اور حضرت سلیمانؑ جیسے پیغمبروں نے بھی مانگی تھی۔]
 
-1. Accessible Core Synthesis:
-The Almighty exposes the absurdity of rejecting Prophet Muhammad's ﷺ pure monotheism:
-"And who could ever turn away in disgust and aversion from the pristine religion and worldview of Abraham, except one who has degraded his own soul into reckless foolishness and spiritual bankruptcy?
-For We certainly chose and purified Abraham in this temporal world for universal prophethood and leadership; and in the eternal Hereafter, he shall surely reside among the most elevated and exalted ranks of the righteous!"
+---
 
-2. Historical Context & The Shared Abrahamic Dilemma:
-The three contending religious factions of Arabia—the pagan Quraysh guarding the Ka'bah, the learned Jewish scholars of Yathrib, and the Christian delegations of Najran—all vehemently competed to trace their spiritual lineage back to Patriarch Abraham.
-Yet, when the final Prophet, Muhammad ﷺ, arrived with the unadulterated Abrahamic creed (Islam), all three rejected him out of tribal chauvinism and wounded pride.
-The Qur'an exposes their catastrophic contradiction: How can you profess absolute devotion to Abraham while despising the very core of his theological message?
+# زندگی کا سبق
+**اصل کامیابی ہر کسی کو خوش کرنا نہیں ہے۔ اصل کامیابی اس طرح زندگی گزارنا ہے جس سے اللہ راضی ہو۔**
 
-3. Detailed Linguistic & Semantic Nuance:
-- 'Wa Man Yarghabu 'An' (And who turns away with aversion?): Rhetorical interrogative expressing impossibility for any rational mind.
-- 'Millati Ibraheem' (The Creed of Abraham): 'Millah' denotes an overarching ideological, social, and spiritual way of life championed by a messenger.
-- 'Illa Man Safiha Nafsahu' (Except he who fools his own soul): 'Safah' in Classical Arabic denotes intellectual shallowness, extreme recklessness, and the inability to discern long-term peril from fleeting gratification.
-- 'Istafaynahu fid-Dunya' (We selected him in this world): Derived from 'Safwa' (pure extraction), signifying that Allah handpicked Abraham as His intimate friend (Khalilullah).
-- 'Laminas-Saliheen' (Among the Righteous): In Qur'anic lexicon, 'Salah' at the prophetic level denotes total spiritual perfection and unbroken intimacy with the Divine.
+---
 
-4. The Rhetorical Masterpiece: "Raghaba Fee" vs. "Raghaba 'An":
-In Arabic syntax, prepositions completely invert the meaning of the root verb 'Raghaba':
-- 'Raghaba Fee': To yearn for, intensely desire, and fall deeply in love with something.
-- 'Raghaba 'An': To turn away with contempt, disgust, and arrogant aversion.
-The Qur'an asks: What kind of spiritually sound intellect could look upon Abraham's radiant life of truth, integrity, and communion with God, and feel aversion ('An') rather than yearning ('Fee')?
+## آیات ۱۲۱ تا ۱۳۰ کے ۱۰ سب سے اہم اسباق
+1. قرآن کو صرف ختم کرنے کے لیے نہ پڑھیں؛ اسے صحیح پڑھیں، سمجھیں، اس پر غور کریں اور اس پر عمل کریں۔
+2. اللہ کی پہلے سے دی ہوئی نعمتوں کے لیے دل اور عمل سے اس کا شکر ادا کریں۔
+3. قیامت کے دن کوئی عہدہ، رشتہ یا دولت کام نہ آئے گی؛ صرف آپ کے اعمال، ایمان اور اللہ کی رحمت ہی آپ کو بچا سکیں گے۔
+4. ایک اچھے اور دینی خاندان سے تعلق ہونا جنت کی ضمانت نہیں دیتا؛ ہر انسان کو خود اطاعت و فرمانبرداری کرنی ہوگی۔
+5. عبادت کے لیے اپنی ظاہری زندگی اور اپنے دل دونوں کو حسد، تکبر اور گندگیوں سے پاک صاف رکھیں۔
+6. پیسہ اور دنیاوی آسائش اس بات کی علامت نہیں ہے کہ اللہ کسی سے کتنا راضی ہے؛ حقیقی عزت آخرت کی کامیابی ہے۔
+7. کوئی بھی نیکی کرنے کے بعد فخر کرنے کے بجائے عاجزی کے ساتھ اللہ سے قبولیت کی دعا کریں۔
+8. اپنی ذات کے ساتھ ساتھ اپنے بچوں اور آنے والی نسلوں کی ہدایت کے لیے بھی روزانہ دعا مانگیں۔
+9. علمِ دین کو محض معلومات نہ بنائیں، بلکہ اسے اپنے اخلاق، زبان اور کردار میں تبدیلی کا ذریعہ بننے دیں۔
+10. کبھی بھی لوگوں کی باتوں یا ماحول کے دباؤ کے خوف سے حق کا راستہ نہ چھوڑیں۔
 
-5. "Safiha Nafsahu" — The Psychology of Spiritual Suicide:
-The Qur'an diagnoses those who reject divine revelation not merely as mistaken, but as perpetrators of absolute self-harm:
-A truly intelligent person prioritizes eternal salvation over fleeting worldly convenience.
-He who trades the infinite paradise of God for the petty, temporary praise of mortal men, or who prostrates before stones, politicians, or his own base desires, has committed the supreme act of intellectual degradation. No matter how many academic diplomas or billions of dollars he amasses, his soul is bankrupt.
+---
 
-6. Abraham's Cosmic Election in this World:
-"We chose him in this world":
-The Almighty bestowed upon Abraham distinctions unmatched in human history:
-1. The unique title of 'Khalilullah' (The Intimate Friend of God).
-2. Universal spiritual leadership (Imamah) over all mankind.
-3. The miraculous preservation of all subsequent monotheistic scriptures (Torah, Gospel, Qur'an) exclusively through his biological lineage.
-4. Architecting the global sanctuary of the Ka'bah and establishing the rites of Hajj.
-5. Unanimous universal reverence across every major world civilization.
+## ان آیات سے ماخوذ خوبصورت دعائیں
+1. **رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ**
+   *(اے ہمارے رب! ہم سے قبول فرما، بے شک تو سب کچھ سننے والا، سب کچھ جاننے والا ہے۔)* — آیت ۱۲۷
+2. **رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ**
+   *(اے ہمارے رب! ہمیں اپنا فرماں بردار بنا اور ہماری اولاد میں سے بھی ایک ایسی امت بنا جو تیری فرماں بردار ہو۔)* — آیت ۱۲۸
+3. **وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ**
+   *(اور ہماری توبہ قبول فرما، بے شک تو بہت توبہ قبول کرنے والا، نہایت رحم والا ہے۔)* — آیت ۱۲۸
+4. **رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ**
+   *(اے ہمارے رب! ان میں انہی میں سے ایک رسول بھیج جو انہیں تیری آیات پڑھ کر سنائے، انہیں کتاب اور حکمت سکھائے اور انہیں پاکیزہ بنائے۔)* — آیت ۱۲۹
 
-7. Abraham's Cosmic Station in the Hereafter:
-"And in the Hereafter he is among the righteous":
-While worldly honor often fades or turns to ashes, Abraham's earthly glory is merely an infinitesimal prologue to his eternal station. On the Day of Resurrection, he will be clothed in celestial garments beneath the Throne of the Most Merciful, reigning among the paramount elect.
+---
 
-8. Prophetic Traditions on the Abrahamic Identity:
-1. The Daily Supplication (Musnad Ahmad & Sahih Bukhari):
-The Holy Prophet ﷺ taught his companions to proclaim every morning and evening: "We have entered the morning upon the primordial nature of Islam, upon the word of sincere faith, upon the religion of our Prophet Muhammad ﷺ, and upon the creed of our father Abraham—who was upright, Muslim, and never among the polytheists."
-2. The Physical Likeness:
-Prophet Muhammad ﷺ observed: "Among all people, the one who resembles Abraham most closely is myself."
+## آخری غور و فکر: خود سے یہ سوالات پوچھیں
+- کیا میں قرآن صرف ثواب و تلاوت کے لیے پڑھتا ہوں، یا سمجھنے اور عمل کرنے کے لیے بھی پڑھتا ہوں؟
+- کیا میں اللہ کی موجودہ نعمتوں پر اس کا شکر گزار ہوں، یا صرف ان چیزوں کے شکوے میں لگا ہوں جو میرے پاس نہیں؟
+- کیا میں اپنی اولاد اور خاندان کی ہدایت کے لیے دل سے دعا کرتا ہوں؟
+- کیا میری عبادت میرے اخلاق، صبر اور کردار کو بہتر بنا رہی ہے؟
+- کیا میں اپنے نیک اعمال کے بعد عاجزی سے اللہ سے ان کی قبولیت کی دعا بھی مانگتا ہوں؟
 
-9. Direct Relevance for Modern Humanity:
-In our 21st-century civilization, secular materialism, aggressive atheism, and narcissistic individualism are frequently celebrated as intellectual enlightenment.
-Ayah 130 delivers an uncompromising verdict: Any civilization or individual that conquers outer space, builds quantum supercomputers, yet remains ignorant of its Creator and indifferent to the soul's destiny, has fulfilled the tragic prophecy of "Safiha Nafsahu"—drowning in self-inflicted cosmic folly.
+حضرت ابراہیم (علیہ السلام) کو بار بار آزمایا گیا۔ انہیں کڑی مشکلات کا سامنا کرنا پڑا۔ وہ اللہ کی خاطر اکیلے کھڑے رہے۔ اور آخرکار اللہ نے انہیں دنیا میں بھی بے مثال عزت بخشی اور آخرت میں بھی اعلیٰ مقام عطا فرمایا۔
 
-10. Classical Inquiries & Structural Nexus to Ayah 131:
-- Scholarly Inquiry: Why is Abraham referred to as being among the 'Righteous' (Saliheen), a term also applied to ordinary believers?
-- Exegetical Resolution: 'Salah' is the ultimate spiritual station coveted even by royal prophets; Joseph and Solomon both prayed to be joined with the 'Saliheen'. At the station of Abraham, it represents the absolute zenith of sanctification.
-- Ayah 131 immediately unveils the secret behind Abraham's selection: His instant, unreserved response ("Aslamtu!") when his Lord commanded him to submit!`
+جب ہم خود کو سچے دل سے اللہ کے حوالے کر دیتے ہیں، تو ہم کبھی کچھ نہیں کھوتے۔ ہم سب کچھ پا لیتے ہیں۔
+
+**اے اللہ، ہمیں ان لوگوں میں شامل فرما جو تیری کتاب کی تلاوت اس کے حق کے ساتھ کرتے ہیں، تیری نعمتوں کا شکر ادا کرتے ہیں، سچے دل سے تیری اطاعت کرتے ہیں، اور ہمیشہ تیرے ہاں قبولیت کی دعا مانگتے رہتے ہیں۔ آمین۔**`,
+    tafseerEn: `# Ayah 130 — Who Would Turn Away From the Religion of Ibrahim (AS)?
+
+### وَمَن يَرْغَبُ عَن مِّلَّةِ إِبْرَاهِيمَ إِلَّا مَن سَفِهَ نَفْسَهُ ۚ وَلَقَدِ اصْطَفَيْنَاهُ فِي الدُّنْيَا ۖ وَإِنَّهُ فِي الْآخِرَةِ لَمِنَ الصَّالِحِينَ
+
+**Translation (meaning):**
+**“And who would turn away from the religion of Ibrahim except one who makes a fool of himself? We certainly chose him in this world, and in the Hereafter he will surely be among the righteous.”**
+
+![Golden sunrise illuminating the sacred valley of Makkah, symbolizing standing firm upon the pure path of Prophet Ibrahim (AS)](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## Detailed Tafseer
+In this ayah, Allah asks a powerful, thought-provoking question:
+Who would reject the beautiful path of Ibrahim (AS)—a path of sincere worship, dignity, submission, and pure faith—except someone who fools and harms their own soul?
+
+The Qur’an uses the striking phrase **Safiha nafsahu**, meaning to degrade one's own intellect into foolishness. Think about it: anyone who trades eternal peace and the pleasure of their Creator for fleeting worldly applause or temporary desires is committing the greatest unfairness against themselves.
+
+## What Was the Religion of Ibrahim (AS)?
+His way—known in the Qur’an as **Millat-e-Ibrahim**—stood upon clear, noble pillars:
+- Worshipping only one Allah with an undivided heart
+- Rejecting every form of shirk, superstition, and idol worship
+- Obeying Allah's commands wholeheartedly without delay
+- Trusting Allah completely even in the darkest storms
+- Being willing to sacrifice what is dearest for the sake of faith
+- Remaining firm upon truth despite family or societal opposition
+
+Allah tells us that He chose Ibrahim (AS) in this world—honouring him as **Khalilullah** (the Intimate Friend of Allah) and a leader for all nations—and that he will surely be among the highest ranks of the righteous in the Hereafter, because his life was a living monument of complete submission.
+
+---
+
+## A Lesson for Our Daily Lives
+Sometimes people avoid doing what is right simply because they fear people's opinions, laughter, or disapproval.
+
+They whisper to themselves:
+- "What will my friends say if I step out to pray or give up this wrong habit?"
+- "What will society or relatives think of me?"
+- "Maybe people won't like me if I stick strictly to Allah's commands."
+
+But this ayah reminds us with clarity and strength:
+Never sacrifice your relationship with Allah for the temporary approval of people. People's opinions, trends, and applause shift constantly—but Allah's truth, justice, and love remain forever.
+
+[QUESTION: Why is a towering prophet like Ibrahim (AS) described as being among the 'Righteous' (Saliheen)? | ANSWER: In Qur'anic language, 'As-Saliheen' is not an ordinary compliment—it is one of the highest ranks of spiritual perfection, a station that even Prophets like Yusuf and Sulayman (AS) earnestly prayed to attain.]
+
+---
+
+# Life Lesson
+**Real success is not pleasing everyone. Real success is living in a way that pleases Allah.**
+
+---
+
+## The 10 Most Important Lessons From Ayahs 121–130
+1. Read the Qur’an with care, understand it, reflect upon it, and follow it in daily life.
+2. Be genuinely grateful to Allah for the blessings He has already placed in your life.
+3. On the Day of Judgement, no status, connection, or wealth will avail—only your deeds, faith, and Allah's mercy will help you.
+4. Belonging to a good or religious family does not guarantee Jannah; personal faith and obedience are required.
+5. Keep both your outer life and your inner heart pure for Allah's worship.
+6. Money and worldly luxury are not a sign of Allah's pleasure; true honour lies in the Hereafter.
+7. Never boast of your good deeds—ask Allah humbly to accept them.
+8. Pray earnestly for your children's and future generations' guidance as well as your own.
+9. Let religious knowledge transform your character, speech, and behaviour.
+10. Never leave the path of truth out of fear of people's opinions or social pressure.
+
+---
+
+## Beautiful Duas From These Ayahs
+1. **رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ**
+   *(Our Lord, accept this from us. Indeed, You are the All-Hearing, the All-Knowing.)* — Ayah 127
+2. **رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَا أُمَّةً مُّسْلِمَةً لَّكَ**
+   *(Our Lord, make us submissive to You, and from our descendants a nation submissive to You.)* — Ayah 128
+3. **وَتُبْ عَلَيْنَا ۖ إِنَّكَ أَنتَ التَّوَّابُ الرَّحِيمُ**
+   *(And accept our repentance. Indeed, You are the Accepter of Repentance, the Most Merciful.)* — Ayah 128
+4. **رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِّنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ**
+   *(Our Lord, send among them a Messenger from themselves who will recite Your verses to them, teach them the Book and wisdom, and purify them.)* — Ayah 129
+
+---
+
+## Final Reflection: Ask Yourself These Questions
+- Do I read the Qur’an only to finish pages, or to understand and live by it?
+- Am I grateful for the blessings Allah has already given me, or consumed by what I lack?
+- Do I pray sincerely for the guidance of my family and future generations?
+- Is my worship improving my patience, honesty, and character?
+- Do I ask Allah to accept my deeds, or do I take them for granted?
+
+Prophet Ibrahim (AS) was tested. He was challenged. He stood alone for Allah. And in the end, Allah honoured him in this world and in the Hereafter.
+
+When we surrender ourselves sincerely to Allah, we never lose anything. We gain everything.
+
+**May Allah make us among those who recite His Book with its due right, remain grateful for His blessings, obey Him sincerely, and continuously ask for His acceptance. Ameen.**`
   },
   131: {
     arabic: 'إِذْ قَالَ لَهُ رَبُّهُ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ الْعَالَمِينَ',
@@ -2603,141 +3261,128 @@ Ayah 130 delivers an uncompromising verdict: Any civilization or individual that
       { arabic: 'لِرَبِّ', transliteration: 'li-Rabbi', translationEn: 'to the Lord', translationUr: 'اس رب کے حضور' },
       { arabic: 'الْعَالَمِينَ', transliteration: 'al-\'alameen', translationEn: 'of all creation / worlds', translationUr: 'جو تمام جہانوں کا پالنہار ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۱ — حقیقتِ اسلام کا جوہر، خلیل اللہ کا غیر مشروط سرِ تسلیم اور تسلیم و رضا کا عظیم ترین نمونہ
+    tafseerUr: `# آیت ۱۳۱ — جب رب نے کہا: سر جھکا دو، تو دل فوراً جھک گیا
 
-یہ آیتِ مبارکہ اسلام کی روح، اس کی اصل تعریف اور ایک سچے مومن کے اصل مقام کو چند نہایت جامع اور سحر انگیز کلمات میں سموئے ہوئے ہے۔ یہ بتاتی ہے کہ حضرت ابراہیم علیہ السلام کو اللہ تعالیٰ نے دنیا اور آخرت میں تمام انسانوں کا امام کیوں بنایا۔ اس کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### إِذْ قَالَ لَهُ رَبُّهُ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ الْعَالَمِينَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"یاد کرو اس عظیم الشان لمحے کو جب ابراہیم کے مالک و پروردگار نے ان سے فرمایا: 'اے ابراہیم! اپنے آپ کو مکمل طور پر ہمارے سپرد کر دو، ہر ضد اور خواہش کو چھوڑ کر ہمارے سامنے سر جھکا دو!'
-تو انہوں نے بغیر کسی سوچ بچار، شک، تذبذب یا لمحہ بھر کی تاخیر کے فوراً عرض کیا: 'اے میرے مالک! میں نے تمام جہانوں کے پروردگار کے حضور اپنا سرِ تسلیم خم کر دیا اور اپنی جان، مال اور مرضی سب کچھ آپ کے حوالے کر دیا!'"
+**ترجمہ (مفہوم):**
+جب ان کے رب نے ان سے فرمایا: "فرمانبردار ہو جاؤ!" تو انہوں نے فوراً کہا: "میں نے تمام جہانوں کے رب کے آگے سر تسلیم خم کر دیا۔"
 
---------------------------------------------------
-۲. شانِ نزول اور پچھلی آیات سے باہمی ربط:
---------------------------------------------------
-پچھلی آیت (۱۳۰) میں اللہ تعالیٰ نے فرمایا تھا کہ "ہم نے ابراہیم کو دنیا میں بھی چن لیا اور آخرت میں بھی وہ نیکوکاروں میں سے ہیں"۔
-اب اس آیت (۱۳۱) میں بتایا جا رہا ہے کہ انہیں یہ بلند ترین مقام کس خوبی کی وجہ سے ملا؟ وہ خوبی تھی: "کامل سپردگی" (Absolute Submission)۔
-جب اللہ نے فرمایا "سر جھکا دو"، تو انہوں نے یہ نہیں پوچھا کہ "کیوں جھکاؤں؟ مجھے اس سے کیا ملے گا؟"، بلکہ فوراً اپنے خالق و مالک کے حضور گردن جھکا دی۔
+![مکہ کی قدیم وادی کا سنہرا منظر — ابراہیم علیہ السلام کی تسلیم و قربانی کی یادگار](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'إِذْ قَالَ لَهُ رَبُّهُ' (جب فرمایا ان سے ان کے رب نے): 'رب' وہ ہستی ہے جو محبت اور تدریج کے ساتھ کسی چیز کو پال پوس کر کمال تک پہنچائے۔
-- 'أَسْلِمْ' (سر جھکا دے / اسلام قبول کر): یہ لفظ 'سلم' یا 'سلامت' سے نکلا ہے جس کا معنی ہے اپنے آپ کو کسی کے حوالے کر دینا، امن میں آ جانا، اور اطاعتِ کاملہ اختیار کرنا۔
-- 'قَالَ أَسْلَمْتُ' (انہوں نے کہا میں نے سر جھکا دیا): فعل ماضی کا صیغہ ہے، یعنی میں نے بات مکمل ہونے کے ساتھ ہی یہ کام کر ڈالا۔
-- 'لِرَبِّ الْعَالَمِينَ' (تمام جہانوں کے رب کے لیے): اپنے آپ کو کسی انسان یا بت کے آگے نہیں بلکہ تمام کائنات کے خالق اور پروردگار کے آگے جھکایا۔
+---
 
---------------------------------------------------
-۴. "أَسْلِمْ" کا الٰہی حکم اور اسلام کی اصل روح:
---------------------------------------------------
-عام لوگ سمجھتے ہیں کہ اسلام شاید صرف چند دعاؤں، مخصوص رسومات اور نماز روزے کے ظاہری احکام کا نام ہے۔
-لیکن اس آیت سے معلوم ہوا کہ اسلام کی اصل روح کا نام "اپنے ارادے کو اللہ کے ارادے کے تابع کر دینا" ہے۔ انسان کی اپنی کوئی خود ساختہ مرضی باقی نہ رہے؛ جہاں اللہ کا حکم آ جائے وہاں عقل کے گھوڑے دوڑانے اور بہانے تلاش کرنے کے بجائے سر جھکا دینے کا نام اسلام ہے۔
+## اسلام کا اصل مطلب صرف دو لفظوں میں
+اگر کوئی آپ سے پوچھے کہ پورے اسلام کی روح کیا ہے، تو یہ آیت صرف دو لفظوں میں جواب دیتی ہے: **"أَسْلِمْ"** (سر جھکا دو) اور **"أَسْلَمْتُ"** (میں نے سر جھکا دیا)۔
 
---------------------------------------------------
-۵. بلا تاخیر جواب: "قَالَ أَسْلَمْتُ":
---------------------------------------------------
-غور فرمائیے کہ جب اللہ نے حکم دیا، تو درمیان میں کوئی مہلت یا وقفہ نہیں آیا۔
-جیسے ہی حکم ملا، فوراً زبان اور دل نے گواہی دی کہ "میں مطیع ہو گیا"۔
-ایک سچے غلام اور عاشق کا شیوہ یہی ہوتا ہے کہ جب آقا کا فرمان جاری ہو جائے، تو وہ نفع نقصان کا حساب کتاب نہیں لگاتا بلکہ فدائیت کے ساتھ عمل کے میدان میں کود پڑتا ہے۔
+پچھلی آیت میں اللہ تعالیٰ نے فرمایا تھا کہ ہم نے حضرت ابراہیم علیہ السلام کو دنیا میں بھی چن لیا اور آخرت میں بھی وہ نیکوکاروں میں سے ہیں۔ اب یہاں اس راز سے پردہ اٹھایا گیا ہے کہ آخر وہ کون سی صفت تھی جس نے ابراہیم علیہ السلام کو یہ عظیم مقام بخشا؟
 
---------------------------------------------------
-۶. "لِرَبِّ الْعَالَمِينَ" — عقیدۂ توحید کی معراج:
---------------------------------------------------
-حضرت ابراہیم علیہ السلام نے یہ نہیں فرمایا کہ "میں نے آپ کے آگے سر جھکایا"، بلکہ صفت کے ساتھ پکارا: "تمام جہانوں کے پالنے والے کے آگے!"
-اس میں یہ حکمت پوشیدہ ہے کہ:
-"اے مالک! آپ ہی نے فرشتوں، انسانوں، چرند پرند، ستاروں اور کہکشاؤں کو وجود بخشا اور آپ ہی سب کو رزق دے رہے ہیں۔ جب پوری کائنات آپ کی فرمانبردار ہے، تو میں کائنات کا ایک ادنیٰ ذرہ ہو کر آپ کی نافرمانی کیسے کر سکتا ہوں؟"
+وہ صفت تھی: **بغیر کسی تاخیر اور شرط کے مکمل سپردگی۔**
 
---------------------------------------------------
-۷. خلیل اللہ کی زندگی — تسلیم و رضا کا عملی شاہکار:
---------------------------------------------------
-حضرت ابراہیم علیہ السلام کا یہ کلمہ صرف زبانی دعویٰ نہیں تھا، بلکہ ان کی پوری ۹۰ سالہ سے زائد زندگی اس کلمے کا جیتا جاگتا ثبوت تھی:
-۱. آگ کی بھٹی میں کودنا: نمرود نے دہکتی آگ میں پھینکا تو فرشتے جبرائیلؑ نے مدد کی پیشکش کی، لیکن خلیل اللہ نے فرمایا: "میرا رب مجھے دیکھ رہا ہے، وہی میرے لیے کافی ہے!"
-۲. وطن اور والدین سے جدائی: سچائی کی خاطر اپنا گھر بار اور وطن چھوڑ کر صحراؤں کی خاک چھانی۔
-۳. بیوی بچے کو بے آب و گیاہ وادی میں چھوڑنا: مکہ کی وادی میں جہاں نہ پانی کا قطرہ تھا نہ انسان کا سایہ، بی بی ہاجرہ اور دودھ پیتے اسماعیلؑ کو اللہ کے اشارے پر تنہا چھوڑ دیا۔
-۴. اکلوتے بیٹے کی قربانی: بڑھاپے کے چہیتے بیٹے کے گلے پر چھری رکھ دی، صرف اس لیے کہ رب کا خواب میں اشارہ ہو چکا تھا۔
+جب اللہ کا حکم آیا تو حضرت ابراہیم علیہ السلام نے یہ نہیں کہا:
+- "پہلے مجھے سوچنے کا وقت دیں۔"
+- "اس میں میرا فائدہ کیا ہوگا؟"
+- "لوگ میرے بارے میں کیا کہیں گے؟"
 
---------------------------------------------------
-۸. احادیثِ نبویہ ﷺ کی روشنی میں تسلیم و رضا کی فضیلت:
---------------------------------------------------
-۱. صحیح مسلم کی روایت میں نبی کریم ﷺ نے فرمایا:
-"ذَاقَ طَعْمَ الإِيمَانِ مَنْ رَضِيَ بِاللَّهِ رَبًّا، وَبِالإِسْلاَمِ دِينًا، وَبِمُحَمَّدٍ رَسُولاً"
-(اس شخص نے ایمان کا اصل ذائقہ چکھ لیا جو اللہ کے رب ہونے، اسلام کے دین ہونے اور محمد ﷺ کے رسول ہونے پر دل و جان سے راضی ہو گیا)۔
-۲. حضرت ابن عباسؓ سے مروی ہے کہ حضور ﷺ نے فرمایا: "جب تم سوال کرو تو صرف اللہ سے کرو، اور جب مدد چاہو تو صرف اللہ سے مدد مانگو"۔
+حکم مکمل ہوتے ہی زبان اور دل نے ایک ساتھ گواہی دی: **"میں نے تمام جہانوں کے رب کے آگے سر جھکا دیا۔"**
 
---------------------------------------------------
-۹. ہماری روزمرہ زندگی کے لیے عملی محاسبہ:
---------------------------------------------------
-ہم ہر روز دعویٰ کرتے ہیں کہ ہم مسلمان ہیں، لیکن ہمارا عمل کیا ہے؟
-- جب نماز کا وقت ہوتا ہے اور ہماری نیند یا کاروبار میں خلل پڑتا ہے، تو کیا ہم "أَسْلَمْتُ" کہہ کر مسجد کی طرف دوڑتے ہیں؟
-- جب سود، جھوٹ، رشوت اور حرام روزی کا موقع آتا ہے، تو کیا ہم اپنے نفس کی خواہش کو اللہ کے حکم پر قربان کرتے ہیں؟
-- جب آزمائش یا بیماری آتی ہے، تو کیا ہم شکوے کرتے ہیں یا اللہ کے فیصلے پر راضی رہتے ہیں؟
-اگر ہم ابراہیم علیہ السلام کے ماننے والے ہیں، تو ہمیں بھی اپنی خواہشات کے بتوں کو پاش پاش کر کے مکمل مطیع بننا ہوگا۔
+---
 
---------------------------------------------------
-۱۰. سوالات و جوابات اور اگلی آیت (۱۳۲) سے جوڑ:
---------------------------------------------------
-سوال: کیا حضرت ابراہیم علیہ السلام نبوت سے پہلے اسلام پر نہیں تھے جو انہیں "أَسْلِمْ" کا حکم دیا گیا؟
-جواب: حضرت ابراہیمؑ پیدائشی طور پر موحد اور معصوم تھے۔ یہاں "أَسْلِمْ" کا مطلب یہ ہے کہ اپنے اسلام پر قائم رہیے اور تسلیم و رضا کے مزید اعلیٰ ترین مدارج طے کیجیے۔
-اسی لازوال تسلیم کی بنیاد پر انہوں نے اگلی آیت (۱۳۲) میں اپنی اولاد کو وصیت فرمائی کہ دنیا میں اسلام سے بڑی کوئی دولت نہیں، لہٰذا مرتے دم تک اس پر قائم رہنا!`,
-    tafseerEn: `Comprehensive Monotheistic & Existential Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 131 — The Essence of Islam: Unconditional Surrender (Tasleem), The Crucible of Abraham, and Cosmic Divine Sovereignty
+## صرف "رب" نہیں، "ربِّ العالمین" کیوں کہا؟
+ذرا غور کیجیے کہ حضرت ابراہیم علیہ السلام نے صرف یہ نہیں کہا کہ "میں آپ کا فرمانبردار ہو گیا"، بلکہ فرمایا **"لِرَبِّ الْعَالَمِينَ"** — تمام جہانوں کے پالنے والے کے لیے!
 
-This majestic verse crystallizes the very definition and soul of the Islamic worldview in a few peerless words. It unveils the spiritual mechanism that transformed Prophet Abraham (peace be upon him) into the eternal Patriarch of Monotheism and Imam of humanity. Below is an exhaustive analytical exploration structured into ten distinct modules:
+یہ الفاظ دل کو سکون اور یقین سے بھر دیتے ہیں۔ گویا وہ کہہ رہے ہوں: جب سورج، چاند، زمین، آسمان اور پوری کائنات آپ کے حکم کے سامنے جھکی ہوئی ہے، تو میں اس کائنات کا ایک بندہ ہو کر آپ کی نافرمانی کیسے کر سکتا ہوں؟
 
-1. Accessible Core Synthesis:
-The Almighty highlights the decisive moment that defined Abraham's cosmic stature:
-"Recall when his Lord and Sustainer commanded him: 'Surrender completely! Yield your entire will, intellect, and physical existence unto Me!'
-Without an instant of philosophical hesitation, bargaining, doubt, or delay, Abraham immediately responded: 'I have surrendered unconditionally unto the Lord, Sustainer, and Nourisher of all the Worlds!'"
+یہ صرف زبان کا اقرار نہ تھا—یہ ان کی پوری زندگی کی کہانی تھی:
 
-2. Historical Context & Organic Theological Linkage:
-In the preceding verse (130), Allah announced that He elevated and chose Abraham in this world and guaranteed him the highest ranks among the righteous in the Hereafter.
-Ayah 131 immediately explains the theological basis of that divine selection: It was not based on arbitrary favoritism or genetic lineage, but on his radical, pure, and absolute willingness to submit ('Aslim') without the slightest reluctance.
+- نمرود کی بھڑکتی آگ سامنے تھی، مگر ایمان نہ چھوڑا۔
+- وطن اور اپنا گھر چھوڑنا پڑا، مگر شکوہ نہ کیا۔
+- بیوی اور معصوم بیٹے کو بے آب و گیاہ صحرا میں ٹھہرانا پڑا، مگر رب کے بھروسے پر دل مضبوط رکھا۔
+- بڑھاپے کی دعا سے ملے ہوئے بیٹے کی قربانی کا حکم آیا، تو دل نے پھر کہا: "میں نے سر جھکا دیا۔"
 
-3. Detailed Linguistic & Semantic Nuance:
-- 'Ith Qala Lahu Rabbuhu' (When his Lord said to him): The usage of 'Rabb' (Nourisher, Provider, Supreme Sustainer) signifies that the command comes from the One who fashioned him with boundless love and cosmic care.
-- 'Aslim' (Submit / Surrender / Enter Peace): Root S-L-M. Signifies total abdication of ego, submitting to divine authority, achieving profound inner serenity through divine obedience.
-- 'Qala Aslamtu' (He said, 'I have submitted'): Past tense verb expressing finality, instant execution, and resolute certitude. There is no conditional phrase ("I will submit if...").
-- 'Li-Rabbil-'Alameen' (Unto the Lord of the Universe): He did not merely say "I submit to You", but invoked the cosmic attribute of universal dominion.
+[سوال: حضرت ابراہیم علیہ السلام تو پہلے ہی مومن اور نبی تھے، پھر انہیں "أَسْلِمْ" کیوں کہا گیا؟ | جواب: مفسرین فرماتے ہیں کہ یہاں "أَسْلِمْ" کا مطلب اسلام شروع کرنا نہیں بلکہ اسلام کے اعلیٰ ترین درجات پر پہنچنا اور ہر آنے والی آزمائش میں اسی کامل اطاعت پر ثابت قدم رہنا ہے۔]
 
-4. The Deconstruction of "Aslim": What is True Islam?
-Pop culture and shallow theology often mistake religion for a set of ritualized gestures, dogmatic folklore, or cultural inheritance.
-Ayah 131 completely reclaims religion as radical existential surrender: aligning the micro-will of the individual human being with the macro-will of the Sovereign Creator. When a divine command is unveiled, the true believer ceases debate and embraces submission.
+---
 
-5. Unhesitating Immediacy: "Qala Aslamtu":
-Between the divine imperative "Aslim" and the Abrahamic response "Aslamtu", there is zero grammatical or psychological gap.
-This illustrates the purest lover of Truth: when the call of God reaches his ears, self-interest, fear of social ostracization, and worldly calculations instantly evaporate.
+## آج کی زندگی میں میرا "أَسْلَمْتُ" کہاں ہے؟
+ہم دن میں کئی بار خود کو مسلمان کہتے ہیں، لیکن حقیقت کا امتحان تب آتا ہے جب **اللہ کا حکم اور میری خواہش** آمنے سامنے کھڑے ہوں:
 
-6. "To the Lord of all Worlds" — Cosmological Alignment:
-Why did Abraham address Allah as "Rabb al-'Alameen" rather than simply "Rabb" or "Allah"?
-Because Abraham recognized that the stars, moon, sun, oceans, galaxies, and angels are already in effortless, rhythmic submission to their Maker. By declaring "Aslamtu li-Rabbil-'Alameen", Abraham voluntarily harmonized his moral freedom with the grand cosmic chorus of universal worship!
+- صبح آنکھ نہیں کھلتی مگر فجر کی اذان ہو جاتی ہے—تب میرا جواب کیا ہوتا ہے؟
+- غصہ سر پر چڑھا ہو مگر اللہ معاف کرنے اور زبان سنبھالنے کو کہے—تب میں کیا کرتا ہوں؟
+- کاروبار میں جھوٹ یا حرام نفع کا موقع ملے مگر اللہ ایمانداری کا حکم دے—تب میں کس کی بات مانتا ہوں؟
+- زندگی میں کوئی تکلیف یا نقصان آ جائے—تب کیا میرا دل شکوہ کرتا ہے یا رب کے فیصلے پر راضی رہتا ہے؟
 
-7. The Living Crucible: Abraham's Four Historic Sacrifices:
-Abraham's declaration was not cheap rhetoric; it was authenticated through unprecedented trials that shook the heavens:
-1. The Roaring Furnace of Nimrod: Hurled into the fire, he refused angelic intervention, stating: "Allah is sufficient for me, and He is the best Disposer of affairs."
-2. Severing Blood Ties: He endured exile and expulsion by his idolatrous father Azar and his native society.
-3. Desert Abandonment: Commanded to abandon Lady Hagar and his newborn baby Ishmael in the scorching, waterless wilderness of Paran (Makkah), he walked away without a single complaint.
-4. The Altar of Mount Moriah: When commanded through a divine vision to sacrifice his eldest, deeply cherished son Ishmael, he laid his son upon the stone with a steady hand and an unyielding heart.
+صحیح مسلم میں رسول اللہ ﷺ نے کتنی پیاری بات فرمائی:
 
-8. Prophetic Traditions on Sweetness of Faith and Submission:
-1. Tasting the Sweetness of Faith (Sahih Muslim):
-The Holy Prophet Muhammad ﷺ affirmed: "He has tasted the sweetness of faith who is content with Allah as his Lord, with Islam as his religion, and with Muhammad as his Messenger."
-2. Absolute Reliance (Sunan at-Tirmidhi):
-Ibn Abbas (r.a.) reported that the Messenger of Allah ﷺ counselled: "When you ask, ask of Allah; when you seek assistance, seek it from Allah alone."
+**"اس شخص نے ایمان کا ذائقہ چکھ لیا جو اللہ کے رب ہونے، اسلام کے دین ہونے اور محمد ﷺ کے رسول ہونے پر دل سے راضی ہو گیا۔"**
 
-9. Practical Self-Audit for the Contemporary Believer:
-Every day, billions claim Muslim identity, yet their daily choices tell a different story:
-- When the Adhan echoes and sleep or commercial profit beckons, do we respond with "Aslamtu" and rush to prayer?
-- When illicit wealth, bribery, interest, or unethical business tempts us, do we sacrifice our greed on the altar of divine law?
-- When calamity, illness, or loss strikes, do we murmur in resentment, or do we surrender to divine decree with serene contentment?
-Emulating Abraham demands smashing the idols of our own desires and ego.
+[سوال: اسلام میں 'تسلیم' کا مطلب کیا صرف بے بسی سے صبر کرنا ہے؟ | جواب: ہرگز نہیں! تسلیم کا مطلب اللہ کی محبت، اعتماد اور حکمت پر بھروسا کرتے ہوئے اپنی مرضی کو اس کی مرضی کے حوالے کرنا ہے۔ اس سے انسان کمزور نہیں بلکہ اندر سے بے خوف اور پرسکون ہو جاتا ہے۔]
 
-10. Classical Inquiries & Structural Continuity:
-- Scholarly Question: Was Abraham not a believer before this command?
-- Answer: Abraham was pure in faith from the moment of his creation. "Aslim" here represents a call to continually elevate into higher echelons of spiritual proximity, perfect surrender, and unwavering steadfastness.
-- Having attained this peak of spiritual glory, Abraham immediately looked to the future, ensuring in Ayah 132 that his children and grandchildren would preserve this identical legacy for all generations to come.`
+---
+
+# زندگی کا سبق
+**سچا اسلام وہ نہیں جب اللہ کا حکم ہماری مرضی کے مطابق ہو۔ سچا اسلام وہ لمحہ ہے جب ہماری مرضی پیچھے ہٹ جائے اور اللہ کا حکم آگے آ جائے۔**`,
+    tafseerEn: `# Ayah 131 — When His Lord Said "Submit!", He Answered Instantly
+
+### إِذْ قَالَ لَهُ رَبُّهُ أَسْلِمْ ۖ قَالَ أَسْلَمْتُ لِرَبِّ الْعَالَمِينَ
+
+**Translation (meaning):**
+When his Lord said to him, "Submit!", he said, "I have submitted to the Lord of all the worlds."
+
+![Ancient valley of Makkah at golden dawn — echoing Ibrahim's life of surrender](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## The Heart of Islam in Two Moments
+If someone asked you to describe the entire soul of Islam in a single breath, this ayah gives the answer: **"Aslim"** (*Submit!*) and **"Aslamtu"** (*I have submitted!*).
+
+In the ayah right before this one, Allah told us He chose Prophet Ibrahim (AS) in this world and honoured him among the righteous in the Hereafter. Here, He gently reveals **why**.
+
+It wasn't fame. It wasn't wealth. It was **immediate, wholehearted surrender**.
+
+When Allah's command came, Ibrahim (AS) did not pause to bargain or ask for guarantees:
+- He didn't say, *"Let me think about it."*
+- He didn't ask, *"What will this cost me?"*
+- He didn't worry, *"What will people think of me?"*
+
+There isn't even a gap in the verse between the command and the reply. His heart answered instantly: **"I have submitted to the Lord of all the worlds."**
+
+---
+
+## Why "Lord of All the Worlds"?
+Notice Ibrahim's exact choice of words. He didn't simply say *"I submit to You."* He said **"to the Lord of all the worlds."**
+
+It is a breathtaking thought: the stars, the oceans, the wind, the mountains, and the angels are already living in quiet obedience to their Creator. By saying *"I submit to the Lord of all the worlds,"* Ibrahim (AS) chose to bring his own free will into harmony with the entire universe.
+
+And those words weren't poetry—they were proved across a lifetime of unimaginable trials:
+
+- Facing a roaring fire without abandoning faith.
+- Leaving his home and homeland when truth demanded it.
+- Placing his wife and infant son in a barren desert valley, trusting Allah to care for them.
+- Being ready to sacrifice the very child he had prayed decades to hold.
+
+[QUESTION: Wasn't Ibrahim (AS) already a believer and a prophet before this command? | ANSWER: Yes! Classical scholars explain that "Aslim" here does not mean entering faith for the first time—it means rising to the highest possible level of trust, surrender, and steadfastness across every test life brought him.]
+
+---
+
+## Where Is My "Aslamtu" in Daily Life?
+Most of us love the idea of submitting to Allah when life feels easy. The real test arrives in ordinary moments when **Allah's command collides with our comfort**:
+
+- The alarm rings for Fajr on a cold morning—what does my heart say?
+- Anger rises in my throat, and Allah asks me to forgive or hold my tongue—how do I respond?
+- A shortcut promises easy money, and Allah asks for honesty—which voice wins?
+- Pain or loss arrives unannounced—do I spiral in bitterness, or rest in trust?
+
+In Sahih Muslim, the Prophet Muhammad ﷺ beautifully captured the peace hidden inside surrender:
+
+**"He has tasted the sweetness of faith who is pleased with Allah as his Lord, Islam as his religion, and Muhammad as his Messenger."**
+
+[QUESTION: Does surrendering to Allah make a person weak or passive? | ANSWER: Just the opposite! When you stop fearing people, trends, and outcomes—because your trust is anchored in the Lord of all the worlds—you become calmer, braver, and deeply free inside.]
+
+---
+
+# Life Lesson
+**True submission isn't proved when Allah's command matches your wishes. It is proved in the quiet moment you let go of your wishes and choose Allah instead.**`
   },
   132: {
     arabic: 'وَوَصَّىٰ بِهَا إِبْرَاهِيمُ بَنِيهِ وَيَعْقُوبُ يَا بَنِيَّ إِنَّ اللَّهَ اصْطَفَىٰ لَكُمُ الدِّينَ فَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ',
@@ -2757,137 +3402,129 @@ Emulating Abraham demands smashing the idols of our own desires and ego.
       { arabic: 'إِلَّا وَأَنتُم', transliteration: 'illa wa antum', translationEn: 'except while you are', translationUr: 'مگر اس حالت میں کہ تم سب' },
       { arabic: 'مُّسْلِمُونَ', transliteration: 'muslimoon', translationEn: 'Muslims [in submission]', translationUr: 'مسلمان (مطیع و فرماں بردار) ہو' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۲ — انبیاء کی مقدس وصیت، دینِ اسلام کا الٰہی انتخاب اور خاتمہ بالخیر کا ابدی راز
+    tafseerUr: `# آیت ۱۳۲ — انبیاء کی سب سے قیمتی وصیت: مسلمان بن کر جینا اور مرنا
 
-یہ آیتِ مبارکہ خاندانی زندگی، تربیتِ اولاد، اور مومن کے آخری انجام (خاتمہ بالخیر) کے لیے قرآنِ مجید کے سب سے زیادہ اثر انگیز اور روح پرور ارشادات میں سے ہے۔ اس میں سیدنا حضرت ابراہیم اور سیدنا حضرت یعقوب علیہم السلام کی وصیت کا سنہری تذکرہ فرمایا گیا ہے۔ اس کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### وَوَصَّىٰ بِهَا إِبْرَاهِيمُ بَنِيهِ وَيَعْقُوبُ يَا بَنِيَّ إِنَّ اللَّهَ اصْطَفَىٰ لَكُمُ الدِّينَ فَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"اور اسی توحید اور اطاعتِ الٰہی (اسلام) کی پکی وصیت حضرت ابراہیم علیہ السلام نے اپنے بیٹوں (حضرت اسماعیل اور حضرت اسحاق) کو فرمائی، اور اسی کی وصیت حضرت یعقوب علیہ السلام نے بھی اپنے بارہ بیٹوں کو فرمائی کہ:
-'اے میرے پیارے بچو! خوب سمجھ لو کہ کائنات کے مالک اللہ تعالیٰ نے تمہارے لیے دنیا بھر کے طریقوں میں سے اسی دینِ اسلام کو منتخب اور پسند فرمایا ہے۔ پس اپنی زندگی میں کبھی اس دین سے غافل نہ ہونا، اور دیکھنا! تمہیں کسی بھی حالت میں موت نہ آئے مگر اس حالت میں کہ تم پکے سچے مسلمان (اللہ کے فرماں بردار) بن کر زندگی گزار رہے ہو!'"
+**ترجمہ (مفہوم):**
+اور اسی کی ابراہیم نے اپنے بیٹوں کو وصیت کی، اور یعقوب نے بھی، کہ: "اے میرے بیٹو! بے شک اللہ نے تمہارے لیے یہ دین چن لیا ہے، پس تم ہرگز نہ مرنا مگر اس حال میں کہ تم فرمانبردار (مسلمان) ہو۔"
 
---------------------------------------------------
-۲. تاریخی پس منظر اور انبیائی وصیت کی معنویت:
---------------------------------------------------
-عربی زبان میں 'وصیت' ان آخری، قیمتی اور دل کی گہرائیوں سے نکلے ہوئے کلمات کو کہتے ہیں جو کوئی شفیق انسان اپنے مرنے سے پہلے اپنے سب سے پیاروں کو بطورِ امانت سونپتا ہے۔
-دنیا کے بادشاہ اور امراء مرتے وقت اپنی اولاد کے لیے جائیدادوں، جاگیروں، خزانوں اور محلات کی تقسیم کے پروانے لکھتے ہیں۔ لیکن اللہ کے سب سے لاڈلے خلیل حضرت ابراہیم اور ان کے پوتے حضرت یعقوب علیہم السلام نے اپنی اولاد کے لیے سونے چاندی کی نہیں، بلکہ ایمان، توحید، اور اللہ کی بندگی کی لازوال وصیت چھوڑی، کیونکہ مال تو چند دن بعد ختم ہو جاتا ہے لیکن ایمان روح کو ابدی جنت کا وارث بناتا ہے۔
+![صحرا اور پہاڑوں پر ڈھلتے سورج کی کرنیں — زندگی کے اختتام اور آخری وراثت کی یاددہانی](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'وَوَصَّىٰ بِهَا' (اور اس کی وصیت فرمائی): 'بِھَا' کی ضمیر اسی دینِ اسلام اور پچھلی آیت میں مذکور "أَسْلَمْتُ لِرَبِّ الْعَالَمِينَ" (رب العالمین کے آگے سر جھکا دینے) کے کلمے کی طرف پھرتی ہے۔
-- 'يَا بَنِيَّ' (اے میرے پیارے بیٹو): یہ محبت و شفقت کا صیغہ ہے، یعنی پیار سے دل جیت کر نصیحت فرمائی۔
-- 'اصْطَفَىٰ' (چھانٹ لیا / منتخب فرما لیا): 'صَفْو' سے ہے، جس کا مطلب ہوتا ہے کسی چیز کی میل کچیل نکال کر اس کا خالص جوہر چن لینا۔
-- 'الدِّينَ' (اس دین کو): یعنی دینِ اسلام کو، جو تمام انبیاء کا مشترکہ دین ہے۔
-- 'فَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ' (پس ہرگز نہ مرنا مگر مسلمان ہونے کی حالت میں): یہ تاکیدی نہی ہے جس میں نونِ ثقیلہ (پکا ارادہ) آیا ہے۔
+---
 
---------------------------------------------------
-۴. "إِنَّ اللَّهَ اصْطَفَىٰ لَكُمُ الدِّينَ" کی عظمت و برکت:
---------------------------------------------------
-اللہ تعالیٰ فرماتا ہے کہ یہ دینِ حق کوئی معمولی چیز نہیں ہے، بلکہ یہ خود پروردگارِ عالم کا "شاہکار انتخاب" ہے۔
-اللہ نے انسانوں کے لیے لاتعداد نعمتیں بنائیں: سورج، چاند، ہوا، پانی، باغات اور رزق؛ لیکن ان تمام نعمتوں میں سب سے بڑی، قیمتی اور نایاب نعمت "اسلام کا راستہ" ہے جسے اللہ نے خاص اپنے کرم سے ہمارے لیے چن لیا ہے۔ اس لیے اس نعمت کی قدردانی یہ ہے کہ انسان کبھی اس سے روگردانی نہ کرے۔
+## دنیا کے باپ کیا چھوڑتے ہیں، اور انبیاء نے کیا چھوڑا؟
+وصیت وہ آخری، سب سے سچی اور قیمتی نصیحت ہوتی ہے جو ایک شفیق انسان اپنے پیاروں کے لیے دل کی گہرائیوں سے چھوڑ جاتا ہے۔
 
---------------------------------------------------
-۵. ایک نازک علمی سوال اور اس کا خوبصورت جواب:
---------------------------------------------------
-سوال: انسان کی موت تو اس کے اپنے بس میں نہیں ہے کہ وہ کب مرے، کہاں مرے اور کس حالت میں مرے؛ تو پھر قرآن نے یہ کیوں فرمایا کہ "تم اسلام کے سوا ہرگز نہ مرنا"؟
-جواب (مفتی محمد شفیعؒ اور مفسرینِ کرام):
-اس کا مطلب یہ ہے کہ موت کا وقت کسی کو معلوم نہیں، وہ بچپن، جوانی، بڑھاپے، صحت یا بیماری کسی بھی لمحے اچانک دستک دے سکتی ہے۔ اس لیے اسلام کی حالت میں مرنے کی صرف اور صرف ایک ہی تدبیر ممکن ہے:
-"اور وہ یہ کہ انسان اپنی زندگی کا ہر لمحہ، ہر دن، ہر گھڑی اور ہر سانس اسلام کی اطاعت میں گزارے! جب انسان ہر وقت نماز، سچائی، حلال روزی اور خوفِ خدا کے ساتھ جیے گا، تو ملک الموت جس سیکنڈ بھی تشریف لائیں گے، انسان لازمی طور پر حالتِ اسلام ہی میں پایا جائے گا!"
+عام طور پر دنیا کے لوگ آخر وقت میں زمین، بینک بیلنس، جائیداد اور کاروبار کی فکر کرتے ہیں۔ لیکن حضرت ابراہیم اور ان کے پوتے حضرت یعقوب علیہم السلام نے اپنی اولاد کے لیے سونے چاندی کی نہیں، بلکہ **ایمان کی وصیت** فرمائی!
 
---------------------------------------------------
-۶. انسان جس پر جیتا ہے اسی پر مرتا ہے:
---------------------------------------------------
-اسلامی اخلاقیات اور صوفیاء کا متفقہ مشاہدہ ہے کہ انسان کی زبان سے نزع کے وقت وہی کلمہ نکلتا ہے جس کے ساتھ اس نے اپنی زندگی گزاری ہو:
-- جس کا دل دنیا، دولت، گانے بجانے یا فریب میں لگا رہا، مرتے وقت اس کی زبان پر وہی لغو باتیں آتی ہیں۔
-- اور جس نے اپنی جوانی اور بڑھاپا "لا الہ الا اللہ" اور اللہ کے احکام کی فرماں برداری میں گزارا، اللہ کا کرم اس کے ساتھ ہوتا ہے اور مرتے دم اس کی زبان پر کلمۂ شہادت جاری ہو جاتا ہے!
+وہ جانتے تھے کہ مال ایک دن ختم ہو جاتا ہے، گھرانے بدل جاتے ہیں، طاقتیں مٹ جاتی ہیں—لیکن اگر بچے کے سینے میں اللہ کی محبت اور فرمانبرداری زندہ رہے، تو اس کا دنیا اور آخرت دونوں سنور جاتے ہیں۔
 
---------------------------------------------------
-۷. احادیثِ نبویہ ﷺ کی روشنی میں حسنِ خاتمہ:
---------------------------------------------------
-۱. صحیح مسلم کی روایت میں نبی کریم ﷺ نے ارشاد فرمایا: "يُبْعَثُ كُلُّ عَبْدٍ عَلَى مَا مَاتَ عَلَيْهِ" (ہر بندہ قیامت کے دن اسی حالت پر دوبارہ زندہ کیا جائے گا جس حالت پر اس کی موت واقع ہوئی تھی)۔
-۲. مسند احمد اور ترمذی میں آتا ہے کہ رسول اللہ ﷺ اکثر یہ دعا مانگا کرتے تھے:
-"يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ" (اے دلوں کو پھیرنے والے میرے رب! میرے دل کو اپنے دین پر مضبوطی سے جما دے)۔
-۳. حضرت یوسف علیہ السلام نے بھی دعا مانگی تھی: "تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ" (اے اللہ! مجھے حالتِ اسلام پر موت دے اور نیک بندوں کے ساتھ ملا دے)۔
+**"يَا بَنِيَّ"** — *(اے میرے پیارے بیٹو!)*
+اس لفظ میں کتنا پیار، کتنی نرمی اور کتنی تڑپ چھپی ہے! یہ حکم غصے یا سختی سے نہیں، بلکہ ٹوٹ کر محبت کرنے والے باپ کی زبان سے نکلا ہے۔
 
---------------------------------------------------
-۸. آج کے والدین کے لیے تازیانۂ عبرت:
---------------------------------------------------
-اس آیت کو پڑھ کر ہر مسلمان باپ اور ماں کو اپنا جائزہ لینا چاہیے:
-- ہم اپنے بچوں کے لیے کیا چھوڑ کر جا رہے ہیں؟
-- کیا ہم صرف ان کے اسکول کے امتحانات، ان کی ڈگریوں، ان کے ویزوں اور ان کی نوکریوں کی فکر کرتے ہیں؟
-- یا کبھی ہم نے حضرت ابراہیم اور یعقوب علیہما السلام کی طرح پیار سے اپنے بچوں کو گلے لگا کر یہ بھی پوچھا کہ "بیٹا! کیا تم اللہ کے سچے بندے بن رہے ہو؟ کیا تم کبھی نماز اور سچائی کو نہیں چھوڑو گے؟"
-جو ماں باپ اپنی اولاد کو دین سکھا کر نہیں جاتے، قیامت کے دن وہی اولاد اللہ کے سامنے اپنے والدین کا گریبان پکڑ لے گی۔
+---
 
---------------------------------------------------
-۹. عملی زندگی کے لیے سنہری ہدایات:
---------------------------------------------------
-۱. گناہوں کی عادت سے فوری توبہ کریں: کیونکہ گناہ کرتے ہوئے اچانک موت آ گئی تو بدترین خاتمہ ہو سکتا ہے۔
-۲. ہمیشہ باوضو اور ذکرِ الٰہی میں رہنے کی کوشش کریں تاکہ فرشتۂ اجل آئے تو ہم اللہ کے ذکر میں مصروف ہوں۔
-۳. اپنے گھروں میں قرآنی تربیت اور اسلامی ماحول قائم رکھیں تاکہ نسلیں دینِ اسلام پر قائم رہیں۔
+## اللہ کا خاص انتخاب: "اصْطَفَىٰ"
+قرآن فرماتا ہے: **"إِنَّ اللَّهَ اصْطَفَىٰ لَكُمُ الدِّينَ"** — اللہ نے تمہارے لیے اس دین کو چن لیا ہے۔
 
---------------------------------------------------
-۱۰. اگلی آیت (۱۳۳) کے ساتھ بے نظیر ربط:
---------------------------------------------------
-اس آیت (۱۳۲) میں عمومی طور پر ابراہیم اور یعقوب علیہما السلام کی وصیت کا ذکر فرمایا، اور اگلی ہی آیت (۱۳۳) میں خاص طور پر حضرت یعقوب علیہ السلام کی وفات کا لرزہ خیز اور ایمان افروز واقعہ تفصیل کے ساتھ بیان فرمایا گیا کہ انہوں نے کیسے اپنے بیٹوں سے اس وصیت پر پکا عہد لیا تھا۔`,
-    tafseerEn: `Comprehensive Patriarchal & Eschatological Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 132 — The Sacred Testament of the Patriarchs, Divine Election of Islam, and the Architecture of a Righteous Ending (Husn al-Khatimah)
+عربی میں **"اصْطَفَىٰ"** کا مطلب صرف پسند کرنا نہیں، بلکہ کسی چیز کا خالص ترین جوہر چن لینا ہے۔ گویا اللہ نے انسان کو بے شمار نعمتیں دیں—آنکھیں، رزق، صحت، رشتے—مگر ان سب میں سب سے نایاب تحفہ **ایمان اور اسلام کا راستہ** ہے!
 
-This sublime verse captures the pinnacle of prophetic parenting, generational mentorship, and spiritual vigilance. It unveils the identical testamentary bequest articulated by both Prophet Abraham and his grandson Prophet Jacob (peace be upon them both). Below is an exhaustive analytical exploration structured into ten definitive modules:
+---
 
-1. Accessible Core Synthesis:
-The Almighty reveals the timeless spiritual legacy left by the foundational patriarchs:
-"And Abraham solemnly bequeathed this very testament unto his sons (Ishmael and Isaac), and likewise did Jacob unto his twelve sons, saying:
-'O my beloved sons! Verily, Allah—in His supreme wisdom and benevolence—has handpicked and purified for you this pristine Religion (Islam). Therefore, guard your faith with your very lives, and never allow death to overtake you unless you are in a state of complete, unwavering submission unto Him as Muslims!'"
+## موت تو ہمارے ہاتھ میں نہیں، پھر یہ حکم کیوں؟
+یہاں دل میں ایک بڑا خوبصورت سوال پیدا ہوتا ہے: موت کا وقت تو کسی کو معلوم نہیں۔ انسان سو کر نہ اٹھے، سفر میں ہو یا اچانک بیمار پڑ جائے—تو پھر قرآن یہ کیوں فرماتا ہے کہ *"تم مسلمان ہونے کے سوا ہرگز نہ مرنا"*؟
 
-2. Historical Depth & The Sanctity of a Prophet's Will (Wasiyyah):
-In classical Semitic tradition, a 'Wasiyyah' is the solemn, sacred bequest imparted by a dying parent at the ultimate precipice of earthly existence.
-While worldly monarchs, chieftains, and merchants assemble their heirs to distribute real estate, gold reserves, and political power, the friends of God (Abraham and Jacob) gathered their progeny to bequeath the only currency that survives the grave: pure monotheistic faith (Tawheed) and joyful surrender to the divine will.
+مفسرین نے اس کا بڑا گہرا اور آسان جواب دیا ہے:
 
-3. Detailed Linguistic & Morphological Breakdown:
-- 'Wa Wassa Biha' (And he enjoined it): The intensified verb 'Wassa' conveys emphatic, persistent, and solemn counsel. The pronoun 'ha' points back to the eternal declaration in the preceding verse: "Aslamtu li-Rabbil-'Alameen" (I have surrendered to the Lord of all the Worlds).
-- 'Ya Baniyya' (O my sons!): A tender diminutive vocative in Arabic expressing overflowing parental love, compassionate intimacy, and deep spiritual concern.
-- 'Istafa' (Has handpicked / selected): Derived from 'Safwa' (the purest, unblemished essence extracted from raw matter). Allah selected Islam as the supreme, perfected paradigm of guidance for mankind.
-- 'Ad-Deen' (The Religion): Prefaced with the definite article 'Al', denoting the singular, primordial, divinely approved worldview and code of life.
-- 'Fala Tamootunna illa wa Antum Muslimoon': Emphatic energetic negative prohibition ("Do not ever die..."), commanding absolute, uninterrupted persistence upon Islam.
+**کیونکہ موت اچانک آتی ہے، اس لیے مسلمان بن کر مرنے کا واحد طریقہ یہ ہے کہ ہر دن مسلمان بن کر جیو!**
 
-4. The Incomparable Gift of "Istafa lakum ad-Deen":
-The Almighty created countless cosmic favors for human sustenance—sunlight, oceans, oxygen, and nourishment; yet among all cosmic endowments, the selection of the straight path of Islam is designated as the apex of divine grace. Recognizing this election demands that believers cherish their faith above wealth, status, and physical life itself.
+ہم اپنی زندگی کا ہر لمحہ نماز، سچائی، حلال رزق اور توبہ کے ساتھ گزاریں، تاکہ زندگی کی شام جب بھی آئے، فرشتہِ اجل ہمیں اللہ کی اطاعت ہی میں پائے۔
 
-5. Resolving the Theological Paradox: Control over the Moment of Death:
-A perennial philosophical and theological dilemma is presented: Death is an involuntary physiological occurrence whose timing, locale, and circumstance are totally beyond human control. How, then, can the Qur'an issue an imperative command: "Do not die except as Muslims"?
-Grand Mufti Muhammad Shafi and classical commentators resolve this with profound psychological insight:
-Because death is an unpredictable intruder that can strike in childhood, youth, health, or sudden catastrophe, the only mathematically guaranteed method to die in a state of Islam is to LIVE every single day, hour, and breath within the fortress of Islam. When a servant habitually sleeps, speaks, trades, and prays in complete obedience to Allah, whenever the Angel of Death arrives, he will inevitably find that soul enveloped in Islam!
+اسی لیے رسول اللہ ﷺ اکثر یہ دعا مانگا کرتے تھے:
 
-6. "A Human Being Dies Upon What They Lived":
-It is an established spiritual and psychological reality that at the harrowing moment of agonizing physical transition (Naza'), the conscious mind loses control, and the subconscious heart pours forth whatever dominated the individual's life:
-- Those who lived for vanity, wealth, lust, or rebellion expire babbling worldly trivia or cursing.
-- Those whose veins resonated with remembrance of Allah and righteous deeds depart this world with the Kalimah Shahadah effortlessly flowing from their lips.
+**"يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ"**
+*(اے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر ثابت قدم رکھ۔)*
 
-7. Prophetic Traditions on a Blessed Ending (Husn al-Khatimah):
-1. Resurrection Mirroring Death (Sahih Muslim):
-The Messenger of Allah ﷺ declared: "Every servant shall be resurrected on Judgment Day in the exact state upon which they died."
-2. The Supplication for Steadfastness (Jami' at-Tirmidhi):
-Umm Salamah (r.a.) narrated that the Prophet ﷺ constantly supplicated: "Ya Muqallib al-quloob, thabbit qalbi 'ala deenik" (O Turner of the hearts, keep my heart firm upon Your religion!).
-3. The Plea of Prophet Joseph (Surah Yusuf 12:101):
-Even after ruling Egypt, Patriarch Joseph prayed: "Cause me to die as a Muslim, and unite me with the righteous!"
+[سوال: کیا انسان جس عادت پر جیتا ہے، عموماً اسی پر مرتا ہے؟ | جواب: جی ہاں! صحیح مسلم کی حدیث ہے کہ ہر بندہ قیامت کے دن اسی حال پر اٹھایا جائے گا جس پر اس کی موت آئی۔ جب انسان اپنی زندگی اللہ کی یاد اور نیک کاموں میں گزارتا ہے، تو اللہ کے فضل سے اس کا خاتمہ بھی خیر پر ہی ہوتا ہے۔]
 
-8. A Penetrating Mirror for Contemporary Parents:
-This ayah presents an urgent moral audit for modern families:
-- What legacy are we preparing for our children?
-- Do we obsess endlessly over Ivy League admissions, corporate salaries, and property portfolios, while remaining blissfully indifferent to their prayers, moral character, and theological grounding?
-Parents who leave behind wealthy atheists or corrupt careerists have failed the Abrahamic test; true success is raising children who can carry the torch of Islam into future generations.
+---
 
-9. Pragmatic Daily Directives:
-1. Immediate Repentance (Tawbah): Never postpone repentance, for a sudden death in unrepented sin seals a catastrophic eternity.
-2. Cultivate Constant Remembrance: Guard daily prayers, recite morning and evening Adhkar, and ensure that your daily routine is an unbroken act of worship.
-3. Family Study Circles: Foster regular spiritual dialogue within the household, following the exact patriarchal method of Abraham and Jacob.
+## آج کے والدین کے لیے ایک نرم مگر گہرا آئینہ
+ذرا ایک لمحہ رک کر سوچیے:
 
-10. Seamless Organic Nexus to Ayah 133:
-Ayah 132 introduces the testamentary injunctions of Abraham and Jacob in general terms; and immediately, Ayah 133 presents the actual, dramatic deathbed dialogue of Jacob with his sons, recording their unanimous promise to uphold this legacy until the end of time.`
+- ہم اپنے بچوں کے امتحانات، کالجوں، کیریئر اور مستقبل کے لیے کتنی نیندیں قربان کرتے ہیں!
+- کیا ہم کبھی اتنی ہی محبت اور تڑپ کے ساتھ انہیں پاس بٹھا کر ان کے دل میں اللہ کی محبت، نماز کی پابندی اور حلال و حرام کا احساس بھی جگاتے ہیں؟
+
+یاد رکھیے: **بچوں کو بہترین ڈگریاں دلانا اچھی بات ہے، مگر انہیں ایسا دل دے کر جانا جو اللہ کو پہچانے—یہ سب سے بڑی کامیابی ہے۔**
+
+[سوال: اگر کسی انسان سے زندگی میں بہت سی غلطیاں ہو چکی ہوں تو کیا وہ اچھے خاتمے کی امید رکھ سکتا ہے؟ | جواب: بالکل! اللہ کی رحمت ہر گناہ سے بڑی ہے۔ سچی توبہ، استغفار اور آج سے نماز و خیر کا راستہ تھام لینا انسان کا انجام بدل سکتا ہے۔ اصل چیز یہ ہے کہ ہم کس راستے پر لوٹ آئے ہیں۔]
+
+---
+
+# زندگی کا سبق
+**ہم اپنی موت کا دن نہیں چن سکتے، لیکن ہم اپنی زندگی کا راستہ چن سکتے ہیں۔ آج اللہ کے ساتھ جیو، تاکہ آخری سانس بھی اسی کی رضا میں نکلے۔**`,
+    tafseerEn: `# Ayah 132 — The Greatest Legacy Any Parent Can Leave
+
+### وَوَصَّىٰ بِهَا إِبْرَاهِيمُ بَنِيهِ وَيَعْقُوبُ يَا بَنِيَّ إِنَّ اللَّهَ اصْطَفَىٰ لَكُمُ الدِّينَ فَلَا تَمُوتُنَّ إِلَّا وَأَنتُم مُّسْلِمُونَ
+
+**Translation (meaning):**
+And Ibrahim instructed his sons with the same, and so did Yaqub: "O my sons! Indeed, Allah has chosen this religion for you; so do not die except as Muslims."
+
+![Golden sunset casting soft rays across desert peaks — reflecting on life's final legacy](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
+
+---
+
+## What Parents Usually Leave Behind—And What Prophets Left
+A testament (*wasiyyah*) is the most honest advice a loving heart gives before leaving this world.
+
+When ordinary people think about what they will leave their children, their minds race toward houses, savings, land, and security. Yet when Prophet Ibrahim (AS) and his grandson Prophet Yaqub (AS) gathered their sons, they left behind a treasure no bank can hold: **unbroken devotion to Allah.**
+
+They knew wealth fades, status shifts, and empires crumble—yet a child whose heart loves and obeys Allah carries a light that outlasts this entire world.
+
+Listen to the tenderness in **"Ya baniyya"**—*"O my dear sons!"* This wasn't a harsh lecture. It was the pleading whisper of fathers who loved their children enough to care about their eternity.
+
+---
+
+## Chosen Especially for You: "Istafa"
+Allah says: **"Indeed, Allah has chosen this religion for you."**
+
+The Arabic word **"Istafa"** means selecting the purest, finest essence of something. Out of every blessing Allah placed on earth—health, sight, warmth, family—the rarest gift of all is being guided to the straight path of surrender to One God.
+
+---
+
+## We Can't Control When We Die—So What Does This Command Mean?
+Here is a question almost every thoughtful reader asks: death is beyond our control. It can arrive in youth, in sleep, or without warning. How, then, can Allah command us: *"Do not die except as Muslims"*?
+
+Classical scholars answer with stunning simplicity:
+
+**Because you never know which day will be your last, the only way to die as a Muslim is to live every single day as one.**
+
+When you guard your prayers, speak truthfully, earn honestly, and repent quickly whenever you slip—whenever death arrives, it will find you already wrapped in Islam.
+
+That is why even the Prophet Muhammad ﷺ constantly prayed:
+
+**"Ya Muqallib al-quloob, thabbit qalbi 'ala deenik."**
+*(O Turner of the hearts, keep my heart firm upon Your religion.)*
+
+[QUESTION: Is it true that people usually die upon the way they lived? | ANSWER: Yes. In Sahih Muslim, the Prophet ﷺ taught that every servant will be resurrected in the exact state upon which they passed away. The habits that fill our ordinary days quietly shape the closing moments of our lives.]
+
+---
+
+## A Gentle Mirror for Modern Families
+Pause for a quiet moment and reflect:
+
+- We lose sleep over our children's exams, degrees, jobs, and bank accounts.
+- Do we carry even half that passion for their prayers, their honesty, their compassion, and their bond with Allah?
+
+Giving your children a good education is wonderful. Giving them a heart that remembers Allah long after you are gone is unforgettable.
+
+[QUESTION: If someone has spent years making mistakes, is it too late to hope for a righteous ending? | ANSWER: Never. Allah's mercy is far bigger than any past mistake. What matters is the direction you turn today—one sincere repentance, one kept prayer, one steady step back to Him.]
+
+---
+
+# Life Lesson
+**You cannot choose the hour of your death, but you can choose the direction of your life. Walk closely with Allah today, and trust Him with your final breath.**`
   },
   133: {
     arabic: 'أَمْ كُنتُمْ شُهَدَاءَ إِذْ حَضَرَ يَعْقُوبَ الْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِن بَعْدِي قَالُوا نَعْبُدُ إِلَٰهَكَ وَإِلَٰهَ آبَائِكَ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ إِلَٰهًا وَاحِدًا وَنَحْنُ لَهُ مُسْلِمُونَ',
@@ -2915,154 +3552,112 @@ Ayah 132 introduces the testamentary injunctions of Abraham and Jacob in general
       { arabic: 'وَنَحْنُ لَهُ', transliteration: 'wa nahnu lahu', translationEn: 'and to Him we', translationUr: 'اور ہم خاص اسی کے حضور' },
       { arabic: 'مُسْلِمُونَ', transliteration: 'muslimoon', translationEn: 'are Muslims [submitting unconditionally]', translationUr: 'سر تسلیم خم کرنے والے مسلمان ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۳ — حضرت یعقوب علیہ السلام کی وفات، نزع کے وقت اولاد سے توحید کا عہد اور یہود کے من گھڑت دعوے کی تردید
+    tafseerUr: `# آیت ۱۳۳ — آخری سانسوں میں ایک باپ کا سب سے بڑا سوال
 
-یہ آیتِ مبارکہ تربیتِ اولاد، خاندانی عقیدے کے تحفظ اور اسلام کے آفاقی ہونے کی ایک ایسی لازوال مثال پیش کرتی ہے جو پتھر کے دلوں کو بھی پگھلا دیتی ہے۔ اس میں حضرت یعقوب علیہ السلام (جن کا لقب اسرائیل تھا) کے آخری لمحات کا تاریخی منظر پیش کیا گیا ہے۔ اس کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### أَمْ كُنتُمْ شُهَدَاءَ إِذْ حَضَرَ يَعْقُوبَ الْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِن بَعْدِي قَالُوا نَعْبُدُ إِلَٰهَكَ وَإِلَٰهَ آبَائِكَ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ إِلَٰهًا وَاحِدًا وَنَحْنُ لَهُ مُسْلِمُونَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"اے مدینہ کے یہودیو! تم جو جھوٹا دعویٰ کرتے ہو کہ حضرت یعقوب نے اپنی وفات کے وقت اپنی اولاد کو یہودیت کی وصیت کی تھی، تو کیا تم خود اس وقت وہاں حاضر اور عینی شاہد تھے جب یعقوب علیہ السلام کی وفات کا وقت آن پہنچا تھا؟
-اس نازک اور آخری وقت میں انہوں نے اپنے تمام بیٹوں کو اپنے پاس بلایا اور پوچھا: 'اے میرے پیارے بیٹو! میرے بعد تم کس کی عبادت کرو گے؟'
-ان کے تمام بیٹوں (جو بنی اسرائیل کے بارہ قبائل کے بانی تھے) نے ایک زبان ہو کر عرض کیا: 'ابا جان! آپ بالکل مطمئن رہیے، ہم صرف آپ کے سچے معبود اور آپ کے محترم بزرگوں—ابراہیم، اسماعیل اور اسحاق—کے ایک ہی اکیلے معبود کی عبادت کریں گے، اور ہم سب اسی کے آگے سر تسلیم خم کرنے والے سچے مسلمان ہیں!'"
+**ترجمہ (مفہوم):**
+کیا تم اس وقت موجود تھے جب یعقوب کو موت آئی؟ جب انہوں نے اپنے بیٹوں سے پوچھا: "میرے بعد تم کس کی عبادت کرو گے؟" انہوں نے کہا: "ہم آپ کے معبود اور آپ کے آباء ابراہیم، اسماعیل اور اسحاق کے معبود کی عبادت کریں گے، جو ایک ہی معبود ہے، اور ہم اسی کے فرمانبردار ہیں۔"
 
---------------------------------------------------
-۲. شانِ نزول اور یہودی پروپیگنڈے کا رد:
---------------------------------------------------
-مدینہ کے یہودی رسول اللہ ﷺ اور صحابہ سے کہتے تھے کہ "حضرت یعقوب (اسرائیل) نے مرتے دم اپنے بیٹوں کو وصیت کی تھی کہ خبردار! یہودی مذہب کے سوا کوئی دوسرا دین مت اپنانا، لہٰذا اصل دین تو یہودیت ہی ہے"۔
-قرآنِ مجید نے اس آیت میں گرجدار اور چیلنجنگ انداز میں پوچھا: "أَمْ كُنتُمْ شُهَدَاءَ" (کیا تم خود وہاں موجود تھے؟)
-تمہاری اپنی پرانی کتابوں اور تاریخ میں بھی اس کا کہیں نام و نشان نہیں ہے! یہ تمہارا محض اپنے دل سے گھڑا ہوا سفید جھوٹ ہے۔ حقیقت تو یہ ہے کہ یعقوبؑ نے توحید کا عہد لیا تھا اور ان کے بیٹوں نے اعلان کیا تھا کہ ہم "مسلم" (اللہ کے تابع دار) ہیں۔
+![کلاسیکی اسلامی صحن میں حکمت اور کتاب کا پرسکون منظر — نسل در نسل منتقل ہونے والا ایمان](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'أَمْ' (کیا): استفہامِ انکاری ہے، یعنی تم ہرگز وہاں موجود نہیں تھے۔
-- 'شُهَدَاءَ' (حاضر و عینی گواہ): 'شاہد' کی جمع ہے، جو اپنی آنکھوں سے منظر دیکھنے والے کو کہا جاتا ہے۔
-- 'إِذْ حَضَرَ يَعْقُوبَ الْمَوْتُ' (جب یعقوب کے پاس موت آ پہنچی): یعنی جب زندگی کے آخری لمحات اور نزع کی گھڑی شروع ہوئی۔
-- 'مَا تَعْبُدُونَ مِن بَعْدِي' (میرے بعد تم کس کی بندگی کرو گے): انہوں نے مال یا جائیداد کی تقسیم کا نہیں بلکہ عقیدے کی استقامت کا سوال پوچھا۔
-- 'إِلَٰهًا وَاحِدًا' (اکیلا ایک ہی معبود): جس کا کوئی شریک نہیں، نہ کوئی بیٹا ہے اور نہ کوئی باپ۔
-- 'وَنَحْنُ لَهُ مُسْلِمُونَ' (اور ہم اسی کے فرمانبردار مسلمان ہیں): انہوں نے 'ہود' یا 'نصاریٰ' کا لفظ نہیں کہا بلکہ 'مسلمون' کا لفظ استعمال کیا۔
+---
 
---------------------------------------------------
-۴. نزع کے وقت ایک جلیل القدر باپ کی فکرمندی:
---------------------------------------------------
-غور کیجیے کہ جب انسان پر موت کی سختی طاری ہوتی ہے، ہوش و حواس جواب دے رہے ہوتے ہیں اور روح قبض ہونے کا وقت قریب ہوتا ہے، اس وقت عام دنیا دار باپ کو کیا فکر ہوتی ہے؟ وہ جائیداد، دکان، بینک بیلنس، اور بچوں کے کیریئر کی فکر کرتا ہے۔
-لیکن ایک پیغمبر اور سچے مومن باپ کا دل دیکھیے! حضرت یعقوب علیہ السلام نے اپنے بارہ بیٹوں کے مجمع میں ایک ہی سوال اٹھایا: "مَا تَعْبُدُونَ مِن بَعْدِي؟" (میرے دنیا سے چلے جانے کے بعد تم کس کے سامنے سر جھکاؤ گے؟)
-انہیں فکر تھی کہ کہیں ان کے بعد ان کی نسل دنیا کے بت کدوں میں بھٹک نہ جائے اور شرک کے اندھیروں میں نہ گر جائے۔
+## جب موت سامنے ہو، تو دل کو کس بات کی فکر ہوتی ہے؟
+آدمی جب بسترِ مرگ پر ہو، سانسیں دھیمی ہو رہی ہوں اور رخصتی کا وقت قریب ہو—اس لمحے ہر انسان کے منہ سے صرف وہی بات نکلتی ہے جس سے اس کا دل سب سے زیادہ بھرا ہو۔
 
---------------------------------------------------
-۵. فقہی اور بلاغتی نکتہ: چچا باپ کے قائم مقام ہے:
---------------------------------------------------
-بیٹوں نے جواب دیتے ہوئے کہا: "إِلَٰهَ آبَائِكَ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ" (آپ کے آباء ابراہیم، اسماعیل اور اسحاق کا معبود)۔
-یہاں ایک نہایت خوبصورت اور عمیق علمی نکتہ ہے:
-- حضرت ابراہیم علیہ السلام تو حضرت یعقوب کے دادا تھے۔
-- حضرت اسحاق علیہ السلام ان کے سگے والد تھے۔
-- حضرت اسماعیل علیہ السلام ان کے سگے چچا (والد کے بھائی) تھے۔
-لیکن قرآن نے چچا (اسماعیلؑ) کو بھی 'آباء' (باپوں) میں شمار فرمایا۔
-اس سے فقہاء اور مفسرین نے دو عظیم اصول اخذ کیے:
-۱. احترام، شفقت اور خاندانی مرتبے میں چچا باپ کے درجے پر ہوتا ہے۔
-۲. حدیثِ نبوی ﷺ میں بھی آیا: "عَمُّ الرَّجُلِ صِنْوُ أَبِيهِ" (انسان کا چچا اس کے باپ کی شاخ کی مانند ہوتا ہے)۔ نیز اس سے یہود کے اس نسلی تعصب پر بھی چوٹ پڑی جو حضرت اسماعیل علیہ السلام کو حقارت کی نگاہ سے دیکھتے تھے، قرآن نے دکھا دیا کہ خود یعقوب علیہ السلام کے بیٹوں نے اسماعیلؑ کو اپنا باپ اور امام تسلیم کیا۔
+مدینہ کے بعض یہودی یہ دعویٰ کرتے تھے کہ حضرت یعقوب علیہ السلام نے آخری وقت میں اپنی اولاد کو یہودیت کی وصیت کی تھی۔ قرآن نے نرمی مگر مضبوط دلیل سے سوال اٹھایا: **"کیا تم وہاں خود گواہ بن کر موجود تھے؟"** نہیں—یہ حقیقت بالکل مختلف تھی!
 
---------------------------------------------------
-۶. "إِلَٰهًا وَاحِدًا" — خالص توحید کا اقرار:
---------------------------------------------------
-بیٹوں نے صرف یہ نہیں کہا کہ ہم آپ کے معبود کی پوجا کریں گے، بلکہ خاص طور پر زور دے کر کہا: "إِلَٰهًا وَاحِدًا" (وہ معبود جو ایک اور یکتا ہے)۔
-اس میں مستقبل کے ان تمام فتنوں کی پیش بندی کر دی گئی جن میں بنی اسرائیل بعد میں مبتلا ہوئے:
-- نہ عزیر کو خدا کا بیٹا بنائیں گے،
-- نہ بچھڑے کی پوجا کریں گے،
-- اور نہ ہی عیسائیوں کی طرح تثلیث (تین خداؤں) کے جال میں پھنسیں گے۔
+آخری گھڑی میں حضرت یعقوب علیہ السلام نے اپنے بیٹوں کو قریب بلایا۔ انہوں نے یہ نہیں پوچھا: *"میرے بعد زمین کیسے بانٹو گے؟"* یا *"کاروبار کون سنبھالے گا؟"*
 
---------------------------------------------------
-۷. "وَنَحْنُ لَهُ مُسْلِمُونَ" — اسلام ہی تمام انبیاء کا دین تھا:
---------------------------------------------------
-بیٹوں نے اپنے عقیدے اور طرزِ زندگی کا جو نام منتخب کیا، وہ تھا: "مُسْلِمُونَ"۔
-اس سے روزِ روشن کی طرح ثابت ہو گیا کہ:
-۱. دنیا میں جتنے بھی انبیاء تشریف لائے، ان کا دین صرف اور صرف "اسلام" تھا (یعنی ایک اللہ کے آگے مکمل سر تسلیم خم کر دینا)۔
-۲. یہودیت اور عیسائیت تو بعد میں انسانوں کے بنائے ہوئے فرقہ وارانہ اور نسلی نام ہیں جن کا انبیائے کرام کے اصل دین سے کوئی تعلق نہیں۔
+ان کا واحد، لرزہ خیز اور محبت بھرا سوال تھا:
 
---------------------------------------------------
-۸. احادیثِ مبارکہ کی روشنی میں تربیتِ اولاد کی اہمیت:
---------------------------------------------------
-۱. صحیح بخاری و مسلم کی مشہور حدیث ہے، رسول اللہ ﷺ نے فرمایا: "كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ، فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ أَوْ يُمَجِّسَانِهِ" (ہر بچہ فطرتِ اسلام پر پیدا ہوتا ہے، پھر اس کے والدین اس کو یہودی، عیسائی یا مجوسی بنا دیتے ہیں)۔
-۲. حضرت یعقوب علیہ السلام کا یہ عمل ثابت کرتا ہے کہ والدین پر سب سے بڑا فرض یہ ہے کہ وہ اپنی اولاد کے دلوں میں اللہ کی محبت، توحید کی عظمت اور حلال و حرام کی تمیز پیدا کریں۔
+**"مَا تَعْبُدُونَ مِن بَعْدِي؟"** — *(میرے بعد تم کس کی عبادت کرو گے؟)*
 
---------------------------------------------------
-۹. والدین اور نوجوان نسل کے لیے عملی و تربیتی اسباق:
---------------------------------------------------
-۱. گفتگو کا رخ بدلیں: گھروں میں بچوں سے صرف یہ نہ پوچھیں کہ "سکول میں کتنے نمبر آئے؟ کتنے پیسے کمائے؟"، بلکہ یہ بھی پوچھیں کہ "آج نماز پڑھی؟ کیا اللہ کو راضی کیا؟"
-۲. وصیت کا اصل مفہوم: وصیت صرف پلاٹوں اور زیورات کی تقسیم کا نام نہیں ہے، بلکہ سب سے افضل وصیت یہ ہے کہ انسان اپنی اولاد کو دین، نماز اور اخلاق پر قائم رہنے کی تلقین کر کے جائے۔
+---
 
---------------------------------------------------
-۱۰. سوالات و جوابات اور اگلی آیت (۱۳۴) سے تسلسل:
---------------------------------------------------
-سوال: حضرت یعقوب علیہ السلام کی وفات کہاں ہوئی اور انہیں کہاں دفن کیا گیا؟
-جواب: روایات کے مطابق حضرت یعقوب علیہ السلام کا وصال مصر میں ہوا جہاں وہ اپنے بیٹے حضرت یوسف علیہ السلام کے پاس تشریف لے گئے تھے، اور ان کی وصیت کے مطابق ان کے جسدِ مبارک کو فلسطین (حبرون / الخلیل) لے جا کر ان کے دادا حضرت ابراہیم علیہ السلام کے پاس دفن کیا گیا۔
-اگلی آیت (۱۳۴) میں اللہ نے فرمایا کہ یہ وہ عظیم ہستیاں تھیں جو اپنا وقت گزار کر چلی گئیں، اب تمہیں اپنے اعمال کی فکر کرنی چاہیے!`,
-    tafseerEn: `Comprehensive Theological & Patriarchal Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 133 — Patriarch Jacob's Deathbed Covenant, Exposing Rabbinic Myths, and the Primordial Islamic Heritage
+## بیٹوں کا وہ خوبصورت جواب جس نے دل ٹھنڈا کر دیا
+ذرا تصور کیجیے، رخصت ہوتے ہوئے ایک بوڑھے باپ کے کانوں میں جب اپنے تمام بیٹوں کی ایک ساتھ آواز پڑی ہوگی تو ان کا دل کتنے سکون سے بھر گیا ہوگا!
 
-This deeply moving verse immortalizes the final moments of Patriarch Jacob (Israel), offering an unparalleled paradigm of spiritual fatherhood, generational transmission of faith, and radical monotheism. Below is an exhaustive analytical exploration in ten structured modules:
+انہوں نے کہا:
+**"ہم آپ کے معبود، اور آپ کے بزرگوں ابراہیم، اسماعیل اور اسحاق کے معبود کی عبادت کریں گے—ایک ہی اکیلے اللہ کی—اور ہم اسی کے آگے سر جھکانے والے مسلمان ہیں!"**
 
-1. Accessible Core Synthesis:
-The Almighty exposes the sectarian fabulation of the Jewish religious leadership:
-"Were you eyewitnesses, O rabbis of Medina, present in the private chamber when the agony of death approached Jacob?
-When he gathered his twelve sons at his bedside and asked them with deep pastoral tenderness: 'What will you worship after my departure from this world?'
-They answered in perfect, unanimous harmony: 'We shall worship your God, and the God of your noble patriarchs—Abraham, Ishmael, and Isaac—the One, Indivisible God; and unto Him alone do we surrender unconditionally as Muslims!'"
+اس جواب کی دو خاص خوبصورتیاں دیکھیے:
 
-2. Historical Context & The Demolition of Rabbinic Fabulation:
-The Jewish elite of Medina repeatedly claimed: "Jacob commanded his children on his deathbed to strictly maintain the sectarian customs of Judaism, forbidding them from embracing any other faith!"
-The Qur'an confronts this lie with forensic precision: "Am kuntum shuhada'a?" (Were you physical witnesses?).
-Neither the Torah nor surviving Hebrew records contained any such sectarian commandment. It was an outright fabrication concocted to prevent their followers from recognizing Prophet Muhammad ﷺ. Jacob did not mandate ethnic Judaism; he bound his progeny to universal Islam.
+1. **خالص توحید:** انہوں نے واضح کہا **"إِلَٰهًا وَاحِدًا"** — ایک ہی معبود! نہ کوئی شریک، نہ کوئی مورتی، نہ کوئی فرقہ وارانہ نام۔
+2. **چچا کا باپ جیسا مقام:** حضرت اسماعیل علیہ السلام دراصل حضرت یعقوب کے والد نہیں بلکہ **چچا** تھے، مگر بیٹوں نے انہیں بھی "آباء" (بزرگ باپوں) میں شمار کیا! اس سے معلوم ہوا کہ اسلام میں چچا اور خاندان کے بڑوں کا مقام باپ کی طرح محترم ہے، اور حضرت اسماعیلؑ اسی ایک ایمانی خاندان کا روشن ستارہ ہیں۔
 
-3. Detailed Linguistic & Morphological Analysis:
-- 'Am' (Or rather): Particle of polemical confrontation and rhetorical interrogation.
-- 'Shuhada'a' (Eyewitnesses): Plural of 'Shahid', denoting physical presence and sensory perception.
-- 'Ith Hadara Ya'qooba al-Mawt' (When death arrived upon Jacob): Portrays the solemn threshold of mortality when all worldly illusions vanish.
-- 'Ma Ta'budoona min Ba'dee' (What will you worship after me?): Use of 'Ma' (what) rather than 'Man' (whom) emphasizes the nature and essence of their devotion—probing whether any subtle idolatry might creep into their conceptualization of God.
-- 'Ilahan Wahida' (One Single God): Emphasizes absolute numerical and ontological singularity, obliterating dualism, polytheism, and the future Christian Trinity.
-- 'Wa Nahnu Lahu Muslimoon' (And unto Him we are Muslims): The sons identify themselves neither as Jews nor Israelites, but as 'Muslimoon' (those wholly surrendered to Allah).
+[سوال: کیا انبیاء کی اولاد نے واقعی خود کو 'مسلمان' کہا تھا؟ | جواب: جی ہاں! یہی اس آیت کا سب سے روشن ثبوت ہے۔ انہوں نے 'یہودی' یا 'عیسائی' کا نام نہیں لیا بلکہ واضح کہا: "وَنَحْنُ لَهُ مُسْلِمُونَ" — ہم ایک اللہ کے فرمانبردار ہیں۔ یہودیت اور عیسائیت کے فرقہ وارانہ نام بہت بعد میں بنے؛ تمام انبیاء کا اصل دین ہمیشہ سے اسلام ہی تھا۔]
 
-4. A Dying Prophet's Paramount Anxiety:
-At the terrifying threshold between temporal existence and eternity, when physical faculties decline and agonizing pain sets in, ordinary mortals fret over earthly empires, commercial assets, and dynastic succession.
-In stark contrast, Patriarch Jacob demonstrated the supreme priority of a prophetic soul: the theological safeguarding of his offspring. His sole preoccupation was whether the flame of pure monotheism would continue burning in their hearts after his demise.
+---
 
-5. Jurisprudential and Structural Nuance: The Paternal Status of the Uncle:
-The twelve sons responded: "The God of your fathers—Abraham, Ishmael, and Isaac."
-Observe the family genealogy:
-- Abraham was Jacob's paternal grandfather.
-- Isaac was Jacob's biological father.
-- Ishmael was Jacob's paternal uncle (brother of Isaac).
-Yet, the Qur'an includes Ishmael under the title 'Aba' (Fathers).
-From this, Islamic jurisprudence and linguistics derive two vital truths:
-1. In dignity, familial reverence, and emotional standing, a paternal uncle is regarded as a father figure.
-2. The Prophet Muhammad ﷺ affirmed: "A man's paternal uncle is an offshoot of his father." Moreover, this shattered the ethnic prejudice of the Israelites, who disparaged Ishmael's lineage; the Qur'an proved that Jacob's own sons revered Ishmael as a founding patriarch.
+## ہمارے گھروں میں کون سے سوال پوچھے جاتے ہیں؟
+یہ آیت ہر گھر، ہر ماں اور ہر باپ کے دل پر ایک نرم دستک دیتی ہے۔
 
-6. "Ilahan Wahida" — The Eradication of All Latent Shirk:
-By explicitly asserting "One God", the sons preemptively insulated their covenant against all subsequent Israelite corruptions:
-- Rejecting the pagan Golden Calf (Samiri's idolatry in Sinai).
-- Repudiating the future deification of Ezra (Uzair).
-- Rejecting Canaanite and Babylonian astrological idolatry.
+ذرا اپنے روز کے معمول پر نظر ڈالیے:
+- ہم روز پوچھتے ہیں: *"کھانا کھایا؟ امتحان کیسا ہوا؟ تنخواہ کتنی ملی؟"*
+- لیکن کیا ہم کبھی محبت سے بیٹھ کر یہ بھی پوچھتے ہیں: *"آج نماز پڑھی؟ اللہ سے کیسا تعلق چل رہا ہے؟ دل میں سکون ہے؟"*
 
-7. "And Unto Him We are Muslims" — The Universal Identity:
-The twelve founders of the Tribes of Israel proudly identified as 'Muslims'. This conclusively establishes that:
-1. Every authentic prophet from Adam to Muhammad ﷺ taught the identical religion: Islam (unconditional submission to the Creator).
-2. 'Judaism' and 'Christianity' were historical, sectarian, and ethnic terms coined centuries later by clergy, diverging from the pristine prophetic path.
+بے شک دنیا کی خیر خیریت پوچھنا ضروری ہے۔ مگر اس کے ساتھ ساتھ اگر ہم نے اپنی نسل کے دل میں توحید کا بیج بو دیا، تو پھر ہمارے دنیا سے رخصت ہونے کے بعد بھی وہ دعا کا چراغ جلائے رکھیں گے!
 
-8. Prophetic Traditions on Child Upbringing:
-1. The Primordial Nature (Fitrah):
-The Messenger of Allah ﷺ said: "Every newborn is born upon the natural disposition (Fitrah of Islam); it is their parents who subsequently make them Jewish, Christian, or Zoroastrian" (Sahih al-Bukhari).
-2. The Obligation of Spiritual Mentorship:
-Jacob's deathbed covenant exemplifies the divine mandate upon every Muslim parent to actively interrogate, mentor, and secure their children's theological convictions.
+[سوال: اگر بچے دین سے دور ہونے لگیں تو والدین کیا کریں؟ | جواب: سختی اور طعنوں کے بجائے حضرت یعقوب علیہ السلام جیسا پیار، صبر اور مکالمہ اختیار کریں، گھر کا ماحول نرمی اور رحمت سے بھریں، خود اچھا نمونہ بنیں، اور سجدوں میں دل سے ان کی ہدایت کی دعا مانگیں۔ دلوں کو بدلنا اللہ کے ہاتھ میں ہے۔]
 
-9. Transformative Lessons for Modern Families:
-1. Shifting Parental Priorities: Contemporary parents obsess over academic grades, career trajectories, and financial portfolios, while remaining tragically indifferent to whether their children pray, understand Tawheed, or read the Qur'an. Jacob's question challenges every parent: "What will your children worship after you are gone?"
-2. The True Essence of a Will (Wasiyyah): While distributing wealth according to Islamic inheritance laws is obligatory, the paramount testamentary duty is spiritual: leaving behind a solemn admonition to preserve faith, truth, and moral integrity.
+---
 
-10. Resolution of Classical Questions & Linkage to Ayah 134:
-- Q: Where did Jacob die and where was he buried? A: Historical and traditional accounts record that Jacob passed away in Egypt under the loving care of his son Joseph, and in accordance with his final testament, his body was transported back to Hebron (Al-Khalil) in Palestine to be interred alongside Abraham and Isaac.
-- Ayah 134 immediately follows to caution descendants that reciting Jacob's words without living Jacob's faith will avail them nothing on Judgment Day!`
+# زندگی کا سبق
+**ہم اپنے پیاروں کے لیے سب سے بڑا اطمینان اس دن پائیں گے جب ہم دیکھیں کہ ہمارے بعد بھی ان کے دل صرف ایک اللہ سے جڑے ہوئے ہیں۔**`,
+    tafseerEn: `# Ayah 133 — A Dying Father's Most Important Question
+
+### أَمْ كُنتُمْ شُهَدَاءَ إِذْ حَضَرَ يَعْقُوبَ الْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِن بَعْدِي قَالُوا نَعْبُدُ إِلَٰهَكَ وَإِلَٰهَ آبَائِكَ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ إِلَٰهًا وَاحِدًا وَنَحْنُ لَهُ مُسْلِمُونَ
+
+**Translation (meaning):**
+Or were you present when death approached Yaqub, when he asked his sons, "What will you worship after me?" They answered, "We will worship your God and the God of your fathers—Ibrahim, Ismail, and Ishaq—One God, and to Him we submit as Muslims."
+
+![Peaceful classical courtyard with open book — faith passed warmly across generations](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
+
+---
+
+## When Death Draws Near, Only What Matters Remains
+In the final hours of life, when energy fades and masks drop away, a person speaks only about what fills their heart most deeply.
+
+Some people in Medina claimed that Prophet Yaqub (AS) had commanded his children to follow Judaism. With calm precision, Allah confronts that claim: *"Were you actually there as eyewitnesses?"* No—history holds a far purer moment.
+
+Gathering his twelve sons around his bed, Prophet Yaqub (AS) did not ask: *"How will you divide the property?"* or *"Who will keep the family business running?"*
+
+His single, unforgettable question was:
+
+**"What will you worship after me?"**
+
+---
+
+## An Answer That Brought Peace to a Father's Heart
+Imagine the serenity that must have washed over an aging father's soul as all his sons answered together in one united voice:
+
+**"We will worship your God and the God of your fathers—Ibrahim, Ismail, and Ishaq—One God, and to Him we submit as Muslims."**
+
+Pause to admire two luminous details inside their reply:
+
+1. **Pure, undivided monotheism:** They explicitly named Him **"One God"**—leaving no room for idols, divided loyalties, or sectarian labels.
+2. **Respect for the entire family tree:** Prophet Ismail (AS) was actually Yaqub's **uncle**, not his biological father—yet the sons warmly placed him among their "fathers." In Islamic culture, a paternal uncle carries a father's dignity, and Ismail (AS) was honoured as an inseparable pillar of the prophetic heritage.
+
+[QUESTION: Did the sons of Yaqub (AS) really call themselves "Muslims"? | ANSWER: Yes! They never used tribal labels like "Jews" or "Christians"—they said "wa nahnu lahu muslimoon" ("to Him we are submitting / Muslims"). Those later labels emerged centuries afterward; every authentic prophet called people to the exact same path of wholehearted submission to One God.]
+
+---
+
+## The Questions We Ask Inside Our Own Homes
+This ayah speaks softly to every parent, elder sibling, and mentor:
+
+- Every day we ask: *"Did you eat? How were your grades? How is work going?"*
+- How often do we pause warmly and ask: *"How is your heart? Are you staying connected to Allah and your prayers?"*
+
+Caring about worldly life matters—but planting genuine love for Allah inside our children's hearts gives them a compass that guides them long after we are gone.
+
+[QUESTION: What should parents do if their children seem distant from faith? | ANSWER: Lead with Yaqub's gentleness instead of harsh lectures. Build a warm, trustworthy home, model calm honesty and prayer yourself, keep open conversations, and pour heartfelt dua into your prostrations—because Allah alone turns hearts.]
+
+---
+
+# Life Lesson
+**The deepest peace a loving parent can feel is knowing that long after they are gone, their children's hearts will still bow to One God alone.**`
   },
   134: {
     arabic: 'تِلْكَ أُمَّةٌ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ',
@@ -3080,142 +3675,158 @@ Jacob's deathbed covenant exemplifies the divine mandate upon every Muslim paren
       { arabic: 'عَمَّا', transliteration: '\'amma', translationEn: 'about what', translationUr: 'اس کے متعلق جو' },
       { arabic: 'كَانُوا يَعْمَلُونَ', transliteration: 'kanoo ya\'maloon', translationEn: 'they used to do', translationUr: 'وہ عمل کیا کرتے تھے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۴ — خاندانی تفاخر کا قلع قمع، شخصی عمل کی جوابدہی کا قرآنی قانون اور ابراہیمی وصیت کا حاصل
+    tafseerUr: `# آیت ۱۳۴ — ہر کسی کو اپنے ہی عمل کا جواب دینا ہے
 
-یہ آیتِ کریمہ ان تمام باطل فریبوں، جھوٹے سہاروں اور نسلی گھمنڈ کی دیواروں کو جڑ سے اکھاڑ پھینکتی ہے جن پر انسان اکثر اپنے برے اعمال کو چھپانے کے لیے بھروسا کرتا ہے۔ اس میں اللہ تعالیٰ نے نجات کا ایک اٹل، منصفانہ اور شفاف الٰہی قانون بیان فرمایا ہے۔ اس کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### تِلْكَ أُمَّةٌ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"وہ تمام عظیم الشان انبیاء (حضرت ابراہیم، اسماعیل، اسحاق اور یعقوب علیہم السلام) ایک پاکیزہ جماعت تھے جو اپنا مبارک وقت پورا کر کے دنیا سے رخصت ہو چکے۔
-انہوں نے جو عظیم قربانیاں دیں اور نیک اعمال کمائے، ان کا سارا ثواب اور اجر خاص انہی کے لیے ہے؛ اور تم جو کچھ اس دنیا میں کماؤ گے اس کا بدلہ تمہارے ہی کھاتے میں درج ہوگا۔ اور یاد رکھو! اللہ کے ہاں قیامت کے دن تم سے ان بزرگوں کے اعمال کے بارے میں کوئی سوال نہیں پوچھا جائے گا (کہ انہوں نے کیا کیا تھا)، بلکہ صرف اور صرف تمہارے اپنے اعمال اور رویوں کی بازپرس ہوگی!"
+**ترجمہ (مفہوم):**
+وہ ایک جماعت تھی جو گزر چکی؛ ان کے لیے وہی ہے جو انہوں نے کمایا، اور تمہارے لیے وہی ہے جو تم کماؤ گے۔ اور تم سے اس کے بارے میں کوئی سوال نہیں کیا جائے گا جو وہ کیا کرتے تھے۔
 
---------------------------------------------------
-۲. شانِ نزول اور بنو اسرائیل کا خود فریب نسلی غرور:
---------------------------------------------------
-مدینہ منورہ اور خیبر کے یہودی ایک سنگین روحانی اور اخلاقی بیماری میں مبتلا تھے۔ وہ کہتے تھے:
-"ہم تو حضرت ابراہیم، اسحاق، یعقوب اور یوسف علیہم السلام جیسی جلیل القدر ہستیوں کی اولاد ہیں! ہمارے خون میں نبوت کی رگیں دوڑ رہی ہیں۔ لہٰذا ہم چاہے تورات میں تحریف کریں، اللہ کے احکام پامال کریں یا گناہ کریں، دوزخ کی آگ ہمیں ہرگز نہیں چھو سکتی، سوائے چند گنتی کے دنوں کے۔ آخرت میں ہمارے یہ بزرگ انبیاء اللہ کے سامنے ڈٹ کر کھڑے ہو جائیں گے اور ہمیں بخشوا لیں گے!"
-اللہ رب العزت نے ان کے اس احمقانہ خواب کو ایک ہی جملے میں چکنا چور کر دیا کہ انبیاء کی اولاد ہونا اس وقت تک کوئی فائدہ نہیں دیتا جب تک انسان خود مومن اور نیکوکار نہ ہو۔
+![قرآنِ مجید کی روشنی — ہر انسان اپنے ایمان اور عمل کا خود ذمہ دار ہے](/src/assets/images/quran_recitation_light_1794589553927.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'تِلْكَ' (وہ): اشارۂ بعید ہے جو ان بزرگوں کے بلند مرتبہ اور ان کے زمانے کے گزر جانے کی طرف اشارہ کرتا ہے۔
-- 'أُمَّةٌ' (ایک جماعت / ایک گروہ): ایک ایسی منظم جماعت جو ایک ہی عقیدے اور مقصد پر متحد ہو۔
-- 'قَدْ خَلَتْ' (جو یقیناً گزر چکی): 'خَلا يَخْلُو' عربی میں کسی کے وقت پورا کر کے رخصت ہو جانے کو کہتے ہیں۔
-- 'لَهَا مَا كَسَبَتْ' (اسی کے لیے ہے جو اس نے کمایا): 'کسب' انسان کے ان ارادوں، اعمال اور کوششوں کو کہتے ہیں جن کا نتیجہ اس کے حق میں نکلتا ہے۔
-- 'وَلَكُم مَّا كَسَبْتُمْ' (اور تمہارے لیے ہے جو تم نے کمایا): یعنی تمہاری اپنی کمائی ہی تمہاری نجات یا ہلاکت کا فیصلہ کرے گی۔
-- 'وَلَا تُسْأَلُونَ' (اور تم سے سوال نہیں ہوگا): جوابدہی کا اصول اجتماعی نہیں بلکہ انفرادی ہے۔
+---
 
---------------------------------------------------
-۴. قرآنی تکرار کا پرحکمت راز (آیت ۱۳۴ اور آیت ۱۴۱ میں یکسانیت):
---------------------------------------------------
-قرآنِ مجید میں ٹھیک یہی الفاظ چند ہی آیات کے بعد آیت ۱۴۱ میں دوبارہ دہرائے گئے ہیں۔ اس تکرار میں زبردست اعجاز اور حکمت ہے:
-۱. پہلی جگہ (آیت ۱۳۴): یہ ان آیات کے اختتام پر آئی جہاں حضرت ابراہیم اور یعقوب علیہم السلام کی اپنی اولاد کو وصیتوں کا ذکر تھا۔ یہودیوں کا خیال تھا کہ چونکہ وصیت ان کے دادا کو کی گئی تھی اس لیے نجات ان کی جیب میں ہے۔ اللہ نے فرمایا: وصیت انہوں نے کی تھی اور عمل انہوں نے کیا، اس کا فائدہ تمہیں تب ہی ہوگا جب تم ان کے راستے پر چلو گے!
-۲. دوسری جگہ (آیت ۱۴۱): یہ پارہ ۱ کے بالکل آخری حصے میں آئی جہاں یہود و نصاریٰ کے اس جھوٹے دعوے کا رد کیا گیا کہ "ابراہیم، اسماعیل، اسحاق، یعقوب اور اسباط یہودی یا عیسائی تھے"۔ وہاں دہرانے کا مقصد یہ بتایا گیا کہ تاریخ پر بحثیں کرنے کے بجائے اپنے اعمال کی فکر کرو!
+## خاندانی نام نہیں، ذاتی عمل کام آئے گا
+مدینہ اور خیبر کے بعض یہودی ایک بہت بڑی خوش فہمی کا شکار تھے۔ وہ بڑے فخر سے کہتے تھے:
 
---------------------------------------------------
-۵. "لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ" — عدلِ الٰہی کا زریں قانون:
---------------------------------------------------
-اس قانون نے دنیا کے تمام مذہبی استحصال کو ختم کر دیا:
-- نیکی کوئی وراثتی جاگیر نہیں ہے جو باپ سے بیٹے کو خود بخود منتقل ہو جائے۔
-- کوئی شخص اپنے بزرگوں کی نیکیوں کی کمائی پر مفت میں جنت کی ٹکٹ حاصل نہیں کر سکتا۔
-- اگر باپ ولی اللہ، عالم، یا نبی بھی ہو لیکن بیٹا کافر یا فاسق ہو (جیسے حضرت نوح علیہ السلام کا بیٹا کنعان یا حضرت ابراہیم کے والد آزر)، تو باپ کی بزرگی بیٹے کے ذرہ برابر کام نہیں آ سکتی۔
+- "ہم حضرت ابراہیم، اسحاق اور یعقوب علیہم السلام کی اولاد ہیں۔"
+- "ہمارے بزرگ انبیاء اور نیک لوگ تھے۔"
+- "لہٰذا ہم چاہے جیسے بھی عمل کریں، ہمارے آباؤ اجداد قیامت کے دن ہمیں بخشوا لیں گے!"
 
---------------------------------------------------
-۶. "وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ" — شخصی جوابدہی کی بنیاد:
---------------------------------------------------
-اللہ تعالیٰ کے عدل کی شان دیکھئے:
-۱. نہ تو بزرگوں کے اعمال اور ان کی کمائی تم سے پوچھی جائے گی کہ تم پر اس کا بوجھ ڈالا جائے۔
-۲. اور نہ ان کے کارناموں کے بدلے تمہیں معاف کیا جائے گا۔
-اللہ تعالیٰ ہر شخص کے ساتھ اس کے اپنے کھاتۂ اعمال (Personal Ledger) کے مطابق معاملہ فرمائے گا۔ اس قانون نے انسان کو خوددار، باہوش اور اپنے ہر لمحے کا ذمہ دار بنا دیا۔
+اس آیت نے ان کے اس پورے فریب کو صرف ایک جملے میں ختم کر دیا۔
 
---------------------------------------------------
-۷. شفاعت کا صحیح مفہوم بمقابلہ مشرکانہ خوش فہمی:
---------------------------------------------------
-یہودیوں کا عقیدہ تھا کہ ان کے انبیاء اللہ پر دباؤ ڈال کر انہیں زبردستی بخشوا لیں گے۔ قرآن نے اس غلط عقیدے کو باطل قرار دیا:
-- اسلام میں شفاعت برحق ہے، لیکن شفاعت اللہ کے حکم اور اجازت کے تابع ہے ("مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ")۔
-- شفاعت صرف ان لوگوں کے لیے ہوگی جو ایمان کی دولت کے ساتھ دنیا سے رخصت ہوئے ہوں، کسی کافر، مشرک یا دشمنِ رسول کے لیے شفاعت کا کوئی دروازہ نہیں کھلے گا۔
+اللہ تعالیٰ فرماتا ہے: بے شک وہ انبیاء نہایت عظیم اور پاکیزہ ہستیاں تھیں۔ انہوں نے اپنی زندگی میں قربانیاں دیں، سچائی پر ڈٹے رہے اور اللہ کو راضی کیا۔ لیکن **وہ اپنا وقت پورا کر کے جا چکے۔** ان کے ایمان اور نیکیوں کا اجر انہی کے لیے محفوظ ہے۔
 
---------------------------------------------------
-۸. احادیثِ نبویہ ﷺ کی روشنی میں نسلی تفاخر کا ابطال:
---------------------------------------------------
-۱. رسول اللہ ﷺ کی اپنی لختِ جگر کو نصیحت:
-صحیح بخاری و مسلم میں حضرت ابو ہریرہ رضی اللہ عنہ سے روایت ہے کہ جب آیت "وَأَنذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ" نازل ہوئی تو رسول اللہ ﷺ نے کوہِ صفا پر کھڑے ہو کر اپنے قریبی رشتہ داروں کو پکارا اور فرمایا:
-"اے عباس بن عبد المطلب! میں اللہ کے ہاں آپ کے کچھ کام نہ آ سکوں گا۔ اے صفیہ (رسول اللہ کی پھوپھی)! میں اللہ کے ہاں آپ کے کچھ کام نہ آ سکوں گا۔ اور اے فاطمہ بنتِ محمد! مجھ سے جو مال چاہو مانگ لو، لیکن اللہ کی عدالت میں میں تمہارے کچھ کام نہ آ سکوں گا (لہٰذا اپنے اعمال خود سنوارو)!"
-۲. حسب و نسب بمقابلہ عمل:
-صحیح مسلم میں آپ ﷺ کا فرمانِ عالیشان ہے: "مَنْ بَطَّأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ" (جس شخص کو اس کے برے عمل نے پیچھے دھکیل دیا، اس کا اونچا نسب اور خاندانی نام اسے آگے نہیں بڑھا سکتا)۔
+تمہیں ان کا نام لینے سے جنت نہیں ملے گی۔ **تمہارے کھاتے میں وہی لکھا جائے گا جو تم نے خود کیا ہے۔**
 
---------------------------------------------------
-۹. عام انسان کے لیے تربیتی اور اصلاحی اسباق:
---------------------------------------------------
-۱. پیر پرستی اور اسلاف پرستی کی بیماری کا علاج: آج کل بہت سے مسلمان یہ سوچ کر نماز اور فرائض چھوڑ دیتے ہیں کہ "ہمارے فلاں دادا بزرگ تھے، یا ہم فلاں سلسلے سے وابستہ ہیں، وہ ہمیں بخشوا لیں گے"۔ یہ آیت پکار پکار کر کہہ رہی ہے کہ بزرگوں کا عمل ان کا تھا، تمہارا عمل تمہارا ہے!
-۲. سچی عزت عمل میں ہے: حضرت بلال حبشی رضی اللہ عنہ ایک حبشی غلام تھے مگر ایمان اور عمل نے انہیں عرش کے قریب کر دیا، جبکہ ابو لہب حضور ﷺ کا سگا چچا تھا مگر کفر کی وجہ سے قرآن میں ہمیشہ کے لیے لعنت کا حقدار ٹھہرا۔
+---
 
---------------------------------------------------
-۱۰. سوالات و جوابات اور سابقہ رکوع کی تکمیل:
---------------------------------------------------
-سوال: اگر ہر ایک کے لیے اس کا اپنا عمل ہے تو کیا بچوں یا والدین کو ایصالِ ثواب اور دعا کا فائدہ پہنچتا ہے؟
-جواب: جی ہاں! کیونکہ خود اولاد کا نیک ہونا والدین کے اپنے عمل اور تربیت کا نتیجہ ہوتا ہے (جیسا کہ حدیث میں آیا: "ولد صالح يدعو له")، اور مسلمانوں کا آپس میں ایک دوسرے کے لیے دعا و استغفار کرنا خود اللہ تعالیٰ کے حکم کی اطاعت ہے جو اللہ قبول فرماتا ہے۔ لیکن یہ سب تب ہے جب بنیادی ایمان موجود ہو، ایمان کے بغیر کوئی دعا یا ایصالِ ثواب کام نہیں آتا۔`,
-    tafseerEn: `Comprehensive Theological & Societal Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 134 — The Demolition of Hereditary Privilege, the Universal Law of Personal Accountability, and the Resolution of Ancestral Veneration
+## قرآن میں یہ الفاظ دو بار کیوں آئے؟
+آپ نے شاید غور کیا ہو کہ بالکل یہی الفاظ کچھ ہی آیات کے بعد دوبارہ (آیت ۱۴۱ میں) آتے ہیں۔ یہ محض تکرار نہیں بلکہ قرآن کی گہری حکمت ہے:
 
-This monumental verse shatters one of the most persistent and insidious human delusions: the belief that ancestral righteousness or lineage can serve as an automatic surrogate for personal faith and righteousness. Below is an exhaustive analytical exploration structured into ten definitive modules:
+1. **آیت ۱۳۴ میں:** یہاں حضرت ابراہیم اور یعقوب علیہما السلام کی ان وصیتوں کا اختتام ہے جو انہوں نے اپنی اولاد کو کی تھیں۔ پیغام یہ ہے کہ بزرگوں کی نصیحت صرف سننے یا فخر سے نقل کرنے سے فائدہ نہیں ہوتا، اس پر خود عمل کرنا پڑتا ہے۔
+2. **آیت ۱۴۱ میں:** وہاں یہود و نصاریٰ کی ان بے فائدہ بحثوں کا خاتمہ ہے کہ فلاں نبی یہودی تھے یا عیسائی۔ وہاں پیغام یہ ہے کہ تاریخ کے جھگڑوں میں پڑ کر اپنا وقت ضائع مت کرو، اپنے اعمال کی فکر کرو!
 
-1. Accessible Core Synthesis:
-The Almighty institutes the eternal charter of individual moral accountability:
-"That was a sublime prophetic community (Abraham, Ishmael, Isaac, Jacob, and the Patriarchs) that has already completed its appointed earthly term and passed into history.
-Unto them exclusively belongs the glorious recompense of the sacrifices and deeds they earned; and unto you exclusively belongs the reward or retribution of what you yourselves have earned! And on the Day of Reckoning, you shall never be questioned regarding what they used to do!"
+---
 
-2. Historical Context: The Narcissism of Hereditary Sanctity:
-The Israelite religious establishment in Medina was paralyzed by theological complacency rooted in ancestral vanity. They rationalized:
-"We are the biological progeny of the Patriarchs! The blood of Abraham, Isaac, Jacob, and Joseph courses through our veins. Regardless of our violations of the Torah, our usurious exploitation, or our persecution of prophets, hellfire cannot touch us except for a nominal period. On Judgment Day, our holy ancestors will step forward as impenetrable shields before God to demand our salvation!"
-This verse abruptly repudiates this hereditary hubris, declaring that prophetic parentage offers zero protection to a morally rebellious soul.
+## عدلِ الٰہی کا سنہری قانون
+اس آیت نے مذہبی تفاخر اور وراثتی نیکی کے تصور کو جڑ سے اکھاڑ دیا۔ اللہ کے دربار میں کوئی "مفت ٹکٹ" نہیں چلتا:
 
-3. In-Depth Linguistic & Morphological Analysis:
-- 'Tilka' (That): A demonstrative pronoun denoting temporal distance and transcendental reverence for the bygone prophetic epoch.
-- 'Ummah' (A unified nation / community): Signifies a cohesive collective bound together by shared monotheistic vision and righteous conduct.
-- 'Qad Khalat' (Has already passed away): Emphasizes the absolute closure of their earthly chapter; their records are sealed with the Creator.
-- 'Laha Ma Kasabat' (For it is what it earned): The noun 'Kasb' in Qur'anic Arabic refers to intentional moral acquisitions—faith, virtuous deeds, and sacrifices.
-- 'Walakum Ma Kasabtum' (And for you is what you earned): Establishes that the moral balance sheet is strictly non-transferable.
-- 'Wa La Tus'aloon' (And you will not be interrogated): Guarantees that divine judgment operates on strict individual responsibility, completely devoid of guilt-by-association or inherited virtue.
+- نیکی کوئی جائیداد نہیں ہے جو باپ سے بیٹے کے نام خود بخود منتقل ہو جائے۔
+- حضرت نوح علیہ السلام جیسے جلیل القدر نبی کے گھر میں بیٹا کنعان، اور حضرت ابراہیم کے گھر میں باپ آزر موجود تھا، مگر ذاتی ایمان کے بغیر رشتہ انہیں بچا نہ سکا۔
+- دوسری طرف حضرت بلالؓ ایک آزاد کردہ حبشی غلام تھے، مگر ایمان اور اخلاص نے انہیں جنت کی بشارت دلوائی۔
 
-4. The Divine Wisdom of Qur'anic Repetition (Ayah 134 vs. Ayah 141):
-This exact phrasing occurs twice within seven verses (here at Ayah 134 and at Ayah 141). Far from redundant, classical rhetoric reveals profound architectural precision:
-- At Ayah 134: It serves as the definitive epilogue to the personal legacies, testaments, and prayers of Abraham and Jacob to their children, warning their physical descendants that listening to a parent's dying advice is worthless unless implemented.
-- At Ayah 141: It concludes the entire opening Juz (Para 1), demolishing the polemical historical debates of Jews and Christians who claimed Abraham and his lineage as exclusively their own denominational members, directing them to cease useless sectarian debates and prepare for personal reckoning.
+صحیح مسلم میں رسول اللہ ﷺ کا نہایت واضح فرمان ہے:
 
-5. "For Them is What They Earned, For You What You Earned" (The Iron Law of Justice):
-This divine formulation permanently dismantles spiritual nepotism:
-- Righteousness cannot be inherited through chromosomes or wills.
-- If a biological parent is a Prophet or Saint, but the offspring chooses rebellion (as in the historical reality of Noah's drowned son or Abraham's idol-worshiping father Azar), parental sanctity cannot shield them from divine justice by even a fraction of an atom.
+**"جس شخص کو اس کا عمل پیچھے کر دے، اس کا اونچا نسب اسے آگے نہیں بڑھا سکتا۔"**
 
-6. "You Will Not Be Questioned Regarding Their Actions":
-Divine justice is exquisitely balanced:
-1. You will never be punished for the errors or shortcomings of previous generations.
-2. Conversely, you can never claim credit for their spiritual heroism.
-Every single human being will stand entirely stripped of worldly pedigree before the Almighty, evaluated solely by the contents of their individual scroll of deeds.
+اور کوہِ صفا پر اپنے قریبی رشتہ داروں کو بلا کر آپ ﷺ نے صاف فرمایا تھا کہ:
 
-7. Dismantling the Myth of Unconditional Intercession:
-The Israelites believed in compulsory intercession—that their ancestors had leverage to force God's hand. The Qur'an corrects this pagan corruption:
-- Intercession (Shafa'ah) in Islam is an honor granted solely by God's permission to whom He wills ("Man dhal-ladhi yashfa'u 'indahu illa bi-idhnihi").
-- It is reserved exclusively for souls who died upon uncompromised Tawheed (Monotheism); for those steeped in unrepentant polytheism or hypocrisy, the gates of intercession are slammed shut forever.
+**"اے عباس، اے صفیہ، اور اے فاطمہ بنتِ محمد! مجھ سے میرے مال میں سے جو چاہو مانگ لو، لیکن اللہ کے ہاں میں تمہارے کچھ کام نہ آ سکوں گا۔"**
 
-8. Prophetic Warnings Demolishing Lineage Chauvinism:
-1. The Ultimatum on Mount Safa (Sahih al-Bukhari & Muslim):
-When the verse "And warn your closest kin" was revealed, the Holy Prophet ﷺ stood atop Mount Safa and proclaimed:
-"O Abbas ibn Abd al-Muttalib (paternal uncle of the Prophet)! I cannot avail you anything before Allah! O Safiyyah (aunt of the Prophet)! I cannot avail you anything before Allah! O Fatimah bint Muhammad (beloved daughter of the Prophet)! Ask me whatever worldly wealth you wish from my possessions, but before Allah, I possess no power to protect you!"
-2. Conduct vs. Genealogy (Sahih Muslim):
-The Messenger of Allah ﷺ formulated the eternal maxim: "Whomsoever is slowed down by his own deeds cannot be accelerated forward by his noble lineage."
+یہ کتنی بڑی نصیحت ہے! جب خود نبی کریم ﷺ نے اپنی سب سے پیاری بیٹی کو عمل کی تلقین فرمائی، تو ہم میں سے کون یہ سمجھ سکتا ہے کہ کسی بزرگ کے نام پر اس کے گناہ معاف ہو جائیں گے؟
 
-9. Contemporary Lessons for the Modern Believer:
-1. Rejecting Spiritual Parasitism: Many Muslims today abandon daily prayers and religious duties under the complacent assumption that belonging to a Syed family or a pious Sufi lineage guarantees salvation. This verse warns against this exact spiritual suicide.
-2. Meritocracy in Islam: Bilal the Abyssinian was an emancipated African slave whose steadfast faith elevated his footsteps into Paradise, whereas Abu Lahab was of noble Hashimite royal blood yet earned eternal damnation in the Qur'an.
+---
 
-10. Classical Inquiries Clarified:
-- Q: If deeds are non-transferable, do supplications (Dua) or charity for deceased parents have any validity? A: Yes, because a righteous child is considered the direct spiritual outcome of the parents' investment and upbringing ("Waladun salihun yad'u lah"). Furthermore, supplication for fellow believers is an act commanded by God, which He accepts out of pure grace, entirely distinct from relying on ancestral deeds to exempt oneself from personal religious duties.`
+## شفاعت کے بارے میں صحیح سمجھ
+اکثر لوگ یہاں الجھ جاتے ہیں کہ کیا پھر شفاعت کا کوئی فائدہ نہیں؟
+
+اسلام میں شفاعت برحق ہے، لیکن اس کا مطلب زبردستی اللہ کا فیصلہ بدلنا نہیں۔ شفاعت صرف **اللہ کی اجازت سے** ہوگی اور صرف ان لوگوں کے حق میں ہوگی جن کے پاس **ایمان اور توحید** کی بنیادی دولت موجود ہو۔ جس شخص نے جان بوجھ کر ایمان چھوڑا یا گناہوں کو اپنا شیوہ بنا لیا اور بزرگوں پر تکیہ کر کے بیٹھ رہا، اس کے لیے یہ جھوٹا سہارا کسی کام نہیں آئے گا۔
+
+[سوال: اگر ہر کسی کے لیے اس کا اپنا عمل ہے تو کیا والدین کے لیے دعا اور ایصالِ ثواب پہنچتا ہے؟ | جواب: جی ہاں، بالکل پہنچتا ہے! نیک اولاد کی دعا درحقیقت والدین کی اپنی اچھی تربیت اور عمل کا ہی ثمر ہے، جیسا کہ حدیث میں آتا ہے: "والدین کے بعد نیک اولاد ان کے لیے دعا کرتی ہے"۔ اسی طرح مومنوں کی باہمی دعا خود اللہ کے حکم کی اطاعت ہے جسے وہ اپنے فضل سے قبول فرماتا ہے۔]
+
+---
+
+## آج کی زندگی میں ایک سچا محاسبہ
+آج بھی ہمارے معاشرے میں بہت سے لوگ یہی باتیں سوچتے ہیں:
+
+- "ہمارے دادا بہت نیک اور پرہیزگار تھے۔"
+- "ہمارا تعلق ایک دینی اور معزز گھرانے سے ہے۔"
+- "میری ماں ہر رات تہجد میں میرے لیے دعا کرتی ہے۔"
+
+بے شک نیک گھرانہ اور ماں باپ کی دعائیں بہت بڑی نعمت ہیں! ان کی قدر کیجیے۔ لیکن اپنی نماز، اپنے اخلاق، اپنی حلال کمائی اور اپنے قرآن کی ذمہ داری آپ کو خود اٹھانی پڑے گی۔ کل جب قیامت کے دن ہم اکیلے اللہ کے سامنے کھڑے ہوں گے تو یہ نہیں پوچھا جائے گا کہ "تمہارے دادا کتنی تسبیحات پڑھتے تھے؟" بلکہ یہ پوچھا جائے گا کہ **"تم نے اپنی زندگی کیسے گزاری؟"**
+
+[سوال: ہمیں اس آیت سے خوفزدہ ہونا چاہیے یا امید رکھنی چاہیے؟ | جواب: دونوں! خوف اس بات کا کہ ہم کسی کے نام پر غافل نہ ہوں، اور امید اس بات کی کہ ہم پر اپنے سے پہلے لوگوں کی غلطیوں کا بوجھ بھی نہیں ڈالا جائے گا۔ ہم اپنی محنت اور توبہ سے آج ہی ایک نئی اور روشن شروعات کر سکتے ہیں۔]
+
+---
+
+# زندگی کا سبق
+**دوسروں کی نیکیوں پر فخر کرنے کے بجائے اپنی نیکیوں کی کمائی جمع کرو، کیونکہ قیامت کے دن ہر دل اور ہر نامہِ اعمال صرف اپنا حساب دے گا۔**`,
+    tafseerEn: `# Ayah 134 — Every Soul Earns Only What It Does
+
+### تِلْكَ أُمَّةٌ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ
+
+**Translation (meaning):**
+That was a community that has already passed away. For them is what they earned, and for you is what you have earned. And you will not be questioned regarding what they used to do.
+
+![Open Qur'an glowing under warm lantern light — reflecting on personal accountability](/src/assets/images/quran_recitation_light_1794589553927.jpg)
+
+---
+
+## Lineage Cannot Replace Personal Faith
+Some communities in Medina lived under a comforting but dangerous illusion. Whenever truth confronted them, they leaned on their ancestry:
+
+- "We are the children of Ibrahim, Ishaq, and Yaqub!"
+- "Our forefathers were prophets and righteous saints!"
+- "Surely, because of who they were, Allah will forgive us and save us!"
+
+In one serene, decisive sentence, Allah dismantles that illusion.
+
+Yes, those prophets were a magnificent, radiant community. They sacrificed everything for truth, lived with pure devotion, and honoured their covenant with Allah. **And now their earthly chapter is complete.** The reward of their sincerity belongs to them—it is safely recorded with their Lord.
+
+Their greatness is inspiring, but it is **not transferable**. You cannot ride into Paradise on someone else's good deeds.
+
+---
+
+## Why Does the Qur'an Repeat These Words?
+You may notice that this exact ayah appears again only seven verses later, in Ayah 141. In the Qur'an, repetition is never accidental—each placement carries a distinct awakening:
+
+1. **Here in Ayah 134:** It closes the tender testaments of Ibrahim and Yaqub (AS) to their sons. The message is personal: hearing a righteous parent's advice is not enough; you must actually live by it yourself.
+2. **Later in Ayah 141:** It closes the opening Juz (Para 1) after heated arguments over whether the patriarchs belonged to Jews or Christians. The message there is collective: stop wasting your life arguing over history, and prepare for your own meeting with Allah!
+
+---
+
+## The Golden Law of Divine Justice
+This verse establishes one of the fairest principles in human history: **righteousness is not inherited through bloodlines.**
+
+- Faith cannot be passed down like a house or a family name.
+- Prophet Nuh (AS) had a son who drowned in disbelief; Prophet Ibrahim (AS) had a father who carved idols. Closeness of blood could not shield them from the choices they made.
+- Conversely, Bilal (RA) began life as an enslaved man with no noble tribe, yet his unshakeable faith raised his rank so high that the Prophet ﷺ heard his footsteps in Paradise.
+
+The Prophet Muhammad ﷺ stated this timeless truth with unforgettable clarity in Sahih Muslim:
+
+**"Whoever is slowed down by his own deeds will not be sped up by his noble lineage."**
+
+And when he stood atop Mount Safa warning his closest relatives, he told his uncle, his aunt, and even his beloved daughter Fatimah (RA): *"Ask me whatever you wish from my worldly wealth, but before Allah, I cannot save you from His judgement."*
+
+If the Messenger of Allah ﷺ reminded his very own family to build their own record of good deeds, none of us can afford to grow complacent.
+
+---
+
+## Understanding Intercession Correctly
+A sincere reader might ask: does this mean prayer and intercession have no place in Islam?
+
+Not at all. Intercession (Shafa'ah) is real, **but only by Allah's permission**, and only for those who met Allah with genuine faith and Tawheed. What this verse destroys is the arrogant assumption that a person can ignore Allah's commands today and expect famous ancestors to "guarantee" rescue tomorrow.
+
+[QUESTION: If everyone is rewarded only for what they earn, do prayers (Dua) and charity on behalf of deceased parents still benefit them? | ANSWER: Yes! The Prophet ﷺ taught that a righteous child who prays for their parents is part of the parents' own ongoing legacy ("waladun salihun yad'u lah")—a direct fruit of their love, upbringing, and faith. Prayers between believers are themselves acts of obedience that Allah accepts by His mercy.]
+
+---
+
+## An Honest Mirror for Our Lives
+Even today, it is surprisingly easy to borrow comfort from other people's piety:
+
+- "My parents are very religious."
+- "My family is respected in the community."
+- "My mother prays for me every single night."
+
+A pious family and loving prayers are treasures beyond price—be deeply grateful for them! Yet gratitude should inspire action, not laziness. You still have to build your own prayer life, your own honesty, your own kindness, and your own sincerity with Allah.
+
+[QUESTION: Should this ayah make us afraid or hopeful? | ANSWER: Both. It awakens healthy accountability—we cannot coast on someone else's faith. Yet it also brings immense relief: you will never be blamed for the mistakes of previous generations, and you can start writing a brighter chapter with Allah right now through sincere repentance and small, steady steps.]
+
+---
+
+# Life Lesson
+**Admire the righteous, learn from their footsteps, and walk your own path—because when you stand before Allah, only your own faith and choices will speak for you.**`
   },
   135: {
     arabic: 'وَقَالُوا كُونُوا هُودًا أَوْ نَصَارَىٰ تَهْتَدُوا ۗ قُلْ بَلْ مِلَّةَ إِبْرَاهِيمَ حَنِيفًا ۖ وَمَا كَانَ مِنَ الْمُشْرِكِينَ',
@@ -3235,144 +3846,144 @@ The Messenger of Allah ﷺ formulated the eternal maxim: "Whomsoever is slowed d
       { arabic: 'وَمَا كَانَ', transliteration: 'wa ma kana', translationEn: 'and he was not', translationUr: 'اور وہ ہرگز نہ تھے' },
       { arabic: 'مِنَ الْمُشْرِكِينَ', transliteration: 'minal-mushrikeen', translationEn: 'of the polytheists', translationUr: 'شرک کرنے والوں میں سے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۵ — یہود و نصاریٰ کی باطل فرقہ واریت کا رد، 'ملتِ حنیفی' کی روح اور شرک کی تمام صورتوں کی نفی
+    tafseerUr: `# آیت ۱۳۵ — فرقہ واریت سے بالاتر ہو کر ملتِ ابراہیم کی طرف آؤ
 
-یہ آیتِ کریمہ دنیا کے ان تمام مذہبی ٹھیکیداروں کے نظریے پر کاری ضرب لگاتی ہے جو ہدایت اور نجات کو کسی مخصوص نسل، قبیلے یا نام کا یرغمال سمجھتے ہیں۔ اس میں اللہ تعالیٰ نے تمام انسانوں کو اصل فطری توحید یعنی حضرت ابراہیم علیہ السلام کے سچے راستے کی طرف دعوت دی ہے۔ اس کی تفصیلی تشریح درج ذیل ۱۰ مفصل اور آسان فہم حصوں میں پیش کی جاتی ہے:
+### وَقَالُوا كُونُوا هُودًا أَوْ نَصَارَىٰ تَهْتَدُوا ۗ قُلْ بَلْ مِلَّةَ إِبْرَاهِيمَ حَنِيفًا ۖ وَمَا كَانَ مِنَ الْمُشْرِكِينَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"مدینہ کے یہودی اور عیسائی مسلمانوں سے کہتے تھے کہ اگر تم سیدھے راستے پر آنا چاہتے ہو اور نجات کے طلب گار ہو تو یا تو یہودی بن جاؤ یا پھر عیسائی بن جاؤ۔
-اے میرے محبوب نبی ﷺ! آپ ان کے اس جھوٹے دعوے کا دو ٹوک جواب دیجیے کہ:
-ہم تمہارے ان بگڑے ہوئے اور فرقہ وارانہ راستوں پر ہرگز نہیں چلیں گے! بلکہ ہم تو اس عظیم الشان پیغمبر حضرت ابراہیم علیہ السلام کے طریقے اور دین پر چلتے ہیں جو ہر طرح کے باطل اور جھوٹ سے منہ موڑ کر بالکل یکسو ہو کر اکیلے اللہ کے ہو گئے تھے؛ اور انہوں نے اپنی پوری زندگی میں کبھی کسی بھی درجے میں شرک نہیں کیا تھا!"
+**ترجمہ (مفہوم):**
+اور وہ کہتے ہیں: "یہودی یا عیسائی ہو جاؤ تو سیدھا راستہ پا لو گے۔" کہہ دو: "بلکہ ہم ابراہیم کے طریقے پر ہیں جو بالکل یکسو تھے، اور وہ شرک کرنے والوں میں سے نہیں تھے۔"
 
---------------------------------------------------
-۲. شانِ نزول اور تاریخی پس منظر:
---------------------------------------------------
-روایات (تفسیر ابن جریر اور قرطبی) میں آتا ہے کہ مدینہ منورہ کے سرکردہ یہودی علماء (جیسے عبداللہ بن صوریا اور کعب بن اشرف) اور نجران سے آئے ہوئے عیسائی وفد کے رہنما رسول اللہ ﷺ اور صحابہ کرام سے بحث کرتے ہوئے کہتے تھے:
-- یہودی کہتے: "ہمارا دین تمام دینوں سے افضل ہے، موسیٰ علیہ السلام کے بعد کوئی نبی نہیں، لہٰذا نجات پانے کے لیے یہودی بنو!"
-- عیسائی کہتے: "ہمارا مذہب سب سے برتر ہے، عیسیٰ علیہ السلام خدا کے بیٹے ہیں، اس لیے صرف عیسائیت ہی میں نجات ہے!"
-حیرت انگیز بات یہ تھی کہ آپس میں یہودی عیسائیوں کو کافر کہتے تھے اور عیسائی یہودیوں کو دوزخی سمجھتے تھے (جیسا کہ سورۃ البقرہ آیت ۱۱۳ میں فرمایا گیا)، لیکن اسلام کے مقابلے میں دونوں متفق ہو کر مسلمانوں کو مرتد کرنے کی کوشش کرتے تھے۔ اللہ نے اس آیت میں ان دونوں کو بے نقاب کر دیا۔
+![کعبہ شریف اور حرمِ ابراہیمی کا پرسکون منظر — خالص توحید کا مرکز](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی فصیح و سلیس لغوی تشریح:
---------------------------------------------------
-- 'هُودًا' (یہودی): حضرت یعقوب علیہ السلام کے چوتھے بیٹے 'یہودا' کی طرف نسبت ہے، یا 'ہَادَ يَهُودُ' (رجوع کرنا / توبہ کرنا) سے ماخوذ ہے۔
-- 'نَصَارَىٰ' (عیسائی): حضرت عیسیٰ علیہ السلام کے آبائی قصبے 'ناصِرہ' (Nazareth) کی نسبت سے ہے، یا عیسیٰ علیہ السلام کے حواریوں کے اس قول سے ہے: "نَحْنُ أَنصَارُ اللَّهِ" (ہم اللہ کے مددگار ہیں)۔
-- 'مِلَّةَ' (ملّت / طریقہ): وہ واضح شاہراہ اور شرعی نظامِ حیات جو کسی رسول کے ذریعے قائم کیا جائے۔
-- 'حَنِيفًا' (حنیف): عربی لغت میں 'حَنَف' کے اصل معنی کسی ٹیڑھی راہ سے رخ موڑ کر بالکل سیدھی سمت میں جم جانے کے ہیں۔ حنیف اس موحد کو کہتے ہیں جو پوری کائنات سے بے نیاز ہو کر تنہا اپنے رب کی طرف متوجہ ہو جائے۔
+---
 
---------------------------------------------------
-۴. 'حَنِیف' کا عمیق روحانی و قرآنی مفہوم:
---------------------------------------------------
-حضرت ابراہیم علیہ السلام کو قرآن نے خصوصی طور پر 'حنیف' کے لقب سے کیوں یاد فرمایا؟
-اس لیے کہ ان کے زمانے میں پوری دنیا شرک کے گھٹا ٹوپ اندھیروں میں ڈوبی ہوئی تھی:
-- ان کا اپنا باپ اور خاندان بت تراش اور بت پرست تھا۔
-- ان کا بادشاہ نمرود خود اپنی خدائی کا دعویٰ کرتا تھا۔
-- ان کی قوم چاند، سورج اور ستاروں کی پوجا کرتی تھی۔
-ایسے مکمل تاریک ماحول میں اکیلے حضرت ابراہیم علیہ السلام نے ہر طاغوت، ہر بت، اور ہر مادی طاقت کو ٹھکرا کر تاریخ ساز نعرہ بلند کیا:
-"إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا ۖ وَمَا أَنَا مِنَ الْمُشْرِكِينَ" (الانعام: ۷۹)
-(میں نے تو ہر طرف سے منہ موڑ کر یکسو ہو کر اپنا رخ اسی ایک ذات کی طرف کر لیا ہے جس نے زمین اور آسمانوں کو پیدا کیا، اور میں شرک کرنے والوں میں سے نہیں ہوں)۔
+## "یہودی یا عیسائی بن جاؤ" کا دو ٹوک جواب
+مدینہ منورہ میں یہودی اور عیسائی دونوں مسلمانوں کو اپنی اپنی طرف بلاتے تھے۔
 
---------------------------------------------------
-۵. "وَمَا كَانَ مِنَ الْمُشْرِكِينَ" — یہود و نصاریٰ پر کاری ضرب:
---------------------------------------------------
-آیت کے آخر میں ارشاد فرمایا: "اور ابراہیم ہرگز مشرکوں میں سے نہ تھے!"
-یہ چھوٹا سا جملہ یہود اور نصاریٰ کے جھوٹے غرور پر ایک زوردار طمانچہ ہے:
-۱. یہود نے اپنے پیغمبر حضرت عزیر علیہ السلام کو "اللہ کا بیٹا" قرار دے کر شرک کیا۔
-۲. نصاریٰ نے حضرت عیسیٰ علیہ السلام اور ان کی والدہ محترمہ کو معبود بنا کر تثلیث (Trinity: تین خداؤں کے عقیدے) کے ذریعے بدترین شرک کیا۔
-قرآن کہتا ہے: اے یہودیو اور عیسائیو! تم دونوں تو خود شرک کی دلدل میں گردن تک دھنسے ہوئے ہو، تم کس منہ سے یہ دعویٰ کرتے ہو کہ تم ابراہیم علیہ السلام کے وارث ہو؟ ابراہیم تو وہ عظیم موحد تھے جن کی پوری زندگی بت شکنی اور شرک کے خاتمے میں گزری!
+- یہودی کہتے تھے: "اصل ہدایت تو صرف یہودیت میں ہے!"
+- عیسائی کہتے تھے: "نجات کا دروازہ صرف عیسائیت ہے!"
 
---------------------------------------------------
-۶. اسلام اور ملتِ ابراہیمی کا باہمی تعلق:
---------------------------------------------------
-اسلام کوئی نیا یا انوکھا دین نہیں ہے، بلکہ اسلام درحقیقت حضرت ابراہیم علیہ السلام کے اسی خالص دینِ حنیف کی آخری اور مکمل ترین شکل ہے۔
-حضور اکرم ﷺ کی بعثت کا مقصد ہی یہ تھا کہ دینِ ابراہیمی کو بعد کے لوگوں کی خود ساختہ بدعات، شرکیہ آلائشوں اور تحریفات سے پاک کر کے اس کی اصل روشن شکل میں بحال کر دیا جائے۔ اس لیے حضور ﷺ اور آپ کے صحابہ ہی حضرت ابراہیم کے سچے جانشین ہیں۔
+حیرت کی بات یہ تھی کہ وہ آپس میں ایک دوسرے کو غلط مانتے تھے—لیکن مسلمانوں کے سامنے آ کر دونوں اپنا اپنا لیبل تھمانے لگتے تھے۔
 
---------------------------------------------------
-۷. احادیثِ نبویہ ﷺ کی روشنی میں دینِ حنیف کی فضیلت:
---------------------------------------------------
-۱. صحیح مسند احمد میں حضرت عبداللہ بن عباس رضی اللہ عنہما سے مروی ہے کہ رسول اللہ ﷺ سے پوچھا گیا: "أَيُّ الأَدْيَانِ أَحَبُّ إِلَى اللَّهِ؟" (اللہ تعالیٰ کو کون سا دین سب سے زیادہ پسندیدہ ہے؟)
-آپ ﷺ نے ارشاد فرمایا: "الْحَنِيفِيَّةُ السَّمْحَةُ" (وہ دینِ ابراہیمی جو شرک سے بالکل پاک اور یکسو ہو، اور احکام میں سراپا آسانی و وسعت والا ہو)۔
-۲. صحیح مسلم میں رسول اللہ ﷺ نے فرمایا کہ اللہ تعالیٰ فرماتا ہے: "میں نے اپنے تمام بندوں کو 'حنفاء' (خالص موحد اور سچائی پر قائم) پیدا کیا تھا، پھر شیاطین نے آ کر انہیں ان کے دین سے بھٹکا دیا اور جو چیزیں میں نے ان کے لیے حلال کی تھیں وہ ان پر حرام کر دیں اور انہیں میرے ساتھ شریک ٹھہرانے کا حکم دیا"۔
+اللہ تعالیٰ نے نبی کریم ﷺ کو سکھایا کہ ان کی اس بحث کا سب سے پیارا، پرسکون اور دو ٹوک جواب صرف ایک جملے میں دو:
 
---------------------------------------------------
-۸. فرقہ واریت اور نسلی اجارہ داری کی نفی:
---------------------------------------------------
-اس آیت سے ملنے والا سب سے بڑا اخلاقی اور فکری سبق یہ ہے کہ حق کسی خاندان، قبیلے، یا نام کے ساتھ مخصوص نہیں ہوتا۔
-یہود سمجھتے تھے کہ چونکہ وہ بنو اسرائیل کی نسل سے ہیں اس لیے وہ چاہے جو مرضی گناہ کریں بہشت صرف انہی کی ملکیت ہے۔ اللہ تعالیٰ نے واضح فرما دیا کہ نجات کا دارومدار کسی قومیت کے لیبل پر نہیں بلکہ سچے عقیدۂ توحید اور اخلاصِ عمل پر ہے۔
+**"بلکہ ہم حضرت ابراہیم کے طریقے کی پیروی کرتے ہیں—جو ہر جھوٹے سہارے سے کٹ کر بالکل یکسو ہو کر صرف ایک اللہ کے ہو گئے تھے!"**
 
---------------------------------------------------
-۹. عام اذہان کے اہم سوالات اور جوابات:
---------------------------------------------------
-سوال ۱: جب یہود و نصاریٰ آسمانی کتابوں والے تھے تو قرآن نے انہیں مشرک کیوں کہا؟
-جواب: قرآن نے اہلِ کتاب کے ان عقائد کو شرک قرار دیا جن میں انہوں نے اللہ کی صفات یا ذات میں غیر اللہ کو شریک کر لیا تھا، جیسے عزیر علیہ السلام اور عیسیٰ علیہ السلام کو خدا کا بیٹا کہنا، اور اپنے علماء و پادریوں کو حلال و حرام کا خود مختار مالک مان لینا۔
+یہ جواب بہت گہرا تھا، کیونکہ یہود اور عیسائی دونوں حضرت ابراہیم علیہ السلام کی عزت کرتے تھے اور خود کو ان کا ماننے والا کہتے تھے! قرآن نے انہیں آئینہ دکھایا کہ اگر تم سچ میں ابراہیمؑ کو مانتے ہو تو ان کی اصل پہچان دیکھو: وہ کسی تنگ فرقے یا شرک کے حامی نہ تھے۔
 
-سوال ۲: 'ملتِ ابراہیم' اور 'شریعتِ محمدیہ' میں کیا فرق ہے؟
-جواب: اصولِ دین، عقیدۂ توحید اور رسالت و آخرت کی بنیاد میں دونوں بالکل ایک ہیں۔ فرق صرف جزوی احکام اور عبادات کی تفصیلات میں ہے، جو وقت اور حالات کے لحاظ سے تبدیل ہوتی رہی ہیں، اور شریعتِ محمدیہ نے ان تمام پچھلی شریعتوں کو مکمل اور آخری شکل دے دی ہے۔
+---
 
---------------------------------------------------
-۱۰. اگلی آیت (۱۳۶) کے ساتھ فکری ربط:
---------------------------------------------------
-جب یہود و نصاریٰ نے کہا کہ "یہودی یا عیسائی بن جاؤ تو ہدایت پاؤ گے"، تو اس آیت (۱۳۵) میں اللہ نے فرمایا کہ ہم تو ملتِ ابراہیمی پر ہیں؛ اور فوراً اگلی آیت (۱۳۶) میں مسلمانوں کو حکم دیا کہ وہ کھل کر یہ اعلان کر دیں کہ ہم صرف ایک نبی پر نہیں بلکہ تمام انبیاء اور تمام آسمانی کتب پر ایمان رکھتے ہیں۔`,
-    tafseerEn: `Exhaustive Theological & Sociological Commentary (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 135 — Refutation of Sectarian Chauvinism, the Supremacy of "Millat-e-Ibrahim", and the Eradication of All Polytheistic Infiltration
+## "حنیف" کا خوبصورت اور گہرا مطلب
+عربی میں لفظ **"حنیف"** کا اصل مفہوم ہے: ہر ٹیڑھے اور باطل راستے سے رخ موڑ کر بالکل سیدھی راہ کی طرف یکسو ہو جانا۔
 
-This momentous verse demolishes the sectarian monopolies over salvation invented by medieval religious hierarchies. It summons all seekers of truth back to pristine primordial monotheism (Tawheed), embodied in the historical legacy of Prophet Abraham (peace be upon him). Below is an exhaustive analytical exploration in ten structured modules:
+ذرا حضرت ابراہیم علیہ السلام کا ماحول تصور کیجیے:
 
-1. Accessible Core Synthesis:
-The Almighty exposes the sectarian fallacy of contemporary religionists:
-"And the Jews and Christians said to the believers: 'Surrender your faith and become either Jews or Christians, only then will you be rightly guided!'
-Proclaim to them, O Prophet: 'Nay! Never shall we descend into your splintered tribal sects! Rather, we adhere unswervingly to the pristine creed of Abraham, the resolute, upright monotheist (Haneef); and never did he taint his worship by associating any partners with Allah!'"
+- ان کے گھر میں بت تراشے جاتے تھے۔
+- ان کا بادشاہ نمرود خدائی کا دعویدار تھا۔
+- ان کی قوم چاند، سورج اور ستاروں کو پوجتی تھی۔
 
-2. Historical Backdrop & Competing Monopolies on Salvation:
-Classical exegetes (such as Ibn Jarir at-Tabari and Al-Qurtubi) record that Jewish leaders in Medina (including Abdullah ibn Surya and Ka'b ibn al-Ashraf) and Christian delegations from Najran engaged the Prophet ﷺ and his companions in persistent theological debates:
-- The Jewish scholars asserted: "Our scripture precedes all; Moses is the final lawgiver; salvation belongs solely to those who embrace Judaism!"
-- The Christian clergy proclaimed: "Jesus Christ is the divine Redeemer; guidance is exclusive to the Christian fold!"
-Paradoxically, while the Jews considered the Christians infidels bound for hellfire, and the Christians condemned the Jews as cursed apostates (as highlighted in Surah Al-Baqarah 2:113), both formed a united front against Islam, demanding that Muslims abandon their universal faith to join their parochial camps.
+ایسے گہرے اندھیرے میں اکیلے کھڑے ہو کر ابراہیم علیہ السلام نے ہر باطل سے منہ موڑا اور دل کی پوری طاقت سے کہا:
 
-3. Detailed Linguistic & Morphological Analysis:
-- 'Hoodan' (Jews): Derived either from Judah (the fourth son of Jacob) or etymologically from 'Hada / Yahoodu' (to repent and return).
-- 'Nasara' (Christians): Derived from the town of Nazareth ('Nasirah') where Jesus spent his youth, or from the disciples' historic pledge: "Nahnu Ansarullah" (We are the helpers of Allah's cause).
-- 'Millah' (Creed / Religion): Denotes a codified divine path and comprehensive worldview instituted by a prophet.
-- 'Haneefan' (Upright Monotheist): Originates from 'Hanaf', which lexically signifies inclining away from crookedness to orient oneself entirely in one true direction. In theological terminology, a 'Haneef' is a soul who categorically repudiates every idolatrous system, philosophical fallacy, and worldly deity to devote himself exclusively to the One Sovereign Creator.
+**"بے شک میں نے اپنا رخ اس ذات کی طرف کر لیا ہے جس نے آسمانوں اور زمین کو پیدا کیا، بالکل یکسو ہو کر۔"** (سورۃ الانعام: ۷۹)
 
-4. The Transcendent Archetype of "Haneef" in Abraham's Life:
-Why is Prophet Abraham universally honored with the epithet "Haneef"?
-Because he emerged in a world completely saturated with polytheistic degeneracy:
-- His own father and household were professional idol-sculptors and pagan priests.
-- His imperial monarch, Nimrod, enforced compulsory emperor-worship.
-- His society worshiped astral bodies—the sun, moon, and planetary constellations.
-In this all-encompassing darkness, Abraham stood completely alone, boldly confronting the priests, shattering the idols in the temple, and declaring to his empire:
-"Indeed, I have turned my face toward Him who originated the heavens and the earth, as an upright monotheist (Haneefa), and I am not of the polytheists!" (Surah Al-An'am 6:79).
+---
 
-5. "And He was Never of the Polytheists" (Shattering Sectarian Hypocrisy):
-The verse concludes with a crushing refutation: "Wa ma kana minal-mushrikeen."
-Both Jews and Christians proudly claimed Abraham as their patron patriarch. The Qur'an exposes their blatant self-contradiction:
-1. The Jews committed overt polytheism (Shirk) by deifying Prophet Uzair (Ezra) as the "Son of God" and elevating their rabbis to legislative lords alongside God.
-2. The Christians institutionalized polytheism through the dogma of the Trinity (Father, Son, and Holy Ghost) and monastic hero-worship.
-The Qur'an confronts them: When your entire theological systems are riddled with Shirk, how dare you claim the spiritual lineage of Abraham, who risked martyrdom in Nimrod's blazing furnace precisely to eradicate Shirk?
+## ابراہیم علیہ السلام کا خالص توحیدی راستہ
+آیت کے آخری حصے میں فرمایا: **"وَمَا كَانَ مِنَ الْمُشْرِكِينَ"** — اور وہ ہرگز مشرکوں میں سے نہیں تھے۔
 
-6. The Organic Relationship Between Islam and the Abrahamic Legacy:
-Islam is neither an ethnic religion nor a novel invention; it is the definitive, pristine restoration of Abraham's original Haneef creed. The Prophet Muhammad ﷺ was sent not to introduce a competing sectarian club, but to purge the Abrahamic tradition of human accretions, distortions, and pagan corruptions. Hence, true Muslims are the only legitimate heirs to Abraham.
+یہ جملہ صرف تاریخ کی بات نہیں، بلکہ ایک کسوٹی ہے۔ اسلام کوئی نیا یا اجنبی دین نہیں ہے—یہ درحقیقت **ابراہیم علیہ السلام کے اسی خالص دین کی مکمل اور محفوظ شکل** ہے۔
 
-7. Prophetic Traditions Exalting the Haneef Way:
-1. The Most Beloved Religion to Allah (Musnad Ahmad):
-Abdullah ibn Abbas (r.a.) narrated that the Messenger of Allah ﷺ was asked: "Which religious path is most beloved to Allah?" The Prophet replied: "Al-Haneefiyyah as-Samhah" (The upright monotheistic faith characterized by purity from Shirk and gracious ease in practice).
-2. The Primordial Nature of Humanity (Sahih Muslim):
-The Prophet ﷺ reported that Allah Almighty said in a Hadith Qudsi: "I created all My servants as upright monotheists (Hunafa'), but the devils came to them, diverted them from their true faith, made unlawful what I made lawful, and commanded them to associate partners with Me."
+مسند احمد کی روایت میں رسول اللہ ﷺ سے پوچھا گیا کہ اللہ کے ہاں سب سے محبوب دین کون سا ہے؟ آپ ﷺ نے فرمایا:
 
-8. Denouncing Tribal Exclusivism and Spiritual Chauvinism:
-This verse provides an enduring moral blueprint: truth and salvation are never inherited through DNA, tribal banners, or institutional labels. Divine acceptance is anchored exclusively in radical fidelity to pure Tawheed and righteous conduct.
+**"الْحَنِيفِيَّةُ السَّمْحَةُ"** — *(یعنی شرک سے بالکل پاک، سیدھا، اور آسانی و وسعت والا ابراہیمی دین!)*
 
-9. Resolution of Classical Theological Queries:
-- Q: Why did the Qur'an classify the People of the Book as polytheists if they claimed monotheism? A: Because true monotheism demands absolute uniqueness of Allah in His essence, attributes, and sovereign legislation. By attributing divine sons to Allah and yielding legislative authority to clergy over God's law, they crossed into practical polytheism.
-- Q: What distinguishes the 'Millat of Abraham' from the 'Shari'ah of Muhammad'? A: In core theology (Tawheed, Prophethood, the Afterlife), they are completely identical. The difference lies only in operational laws and ritual details, which Allah adapted across eras, culminating in the comprehensive and finalized Shari'ah of Muhammad ﷺ.
+[سوال: کیا ملتِ ابراہیم اور شریعتِ محمدیہ میں کوئی فرق ہے؟ | جواب: عقیدہ اور بنیاد میں بالکل کوئی فرق نہیں! توحید، رسالت، آخرت اور اخلاص دونوں کا ایک ہی دل ہے۔ فرق صرف زمانے کے لحاظ سے عبادات اور قوانین کی کچھ تفصیلات میں ہے، جنہیں شریعتِ محمدیہ ﷺ نے قیامت تک کے لیے مکمل اور محفوظ فرما دیا۔]
 
-10. Seamless Organic Nexus to Ayah 136:
-Having refuted the demand to join sectarian Judaism or Christianity in Ayah 135 by pointing to the Abrahamic baseline, Allah immediately commands the Muslim community in Ayah 136 to announce their universal faith in all prophets without sectarian bias.`
+---
+
+## دینِ حنیف اور آج کا انسان
+شرک صرف پتھر کے بتوں کے سامنے جھکنے کا نام نہیں۔ آج کے دور میں لوگ پیسے، شہرت، طاقت، لوگوں کی خوشنودی اور اپنی خواہشات کو بھی دل کی مسند پر بٹھا لیتے ہیں۔
+
+یہ آیت ہم سے پیار سے پوچھتی ہے:
+
+- کیا میں اپنے دین کو صرف خاندانی لیبل یا شناخت کے طور پر رکھتا ہوں؟
+- یا میرا دل واقعی **حنیف** ہے—یعنی ہر دکھاوے اور غیر اللہ کی غلامی سے ہٹ کر سیدھا اپنے رب کی طرف جھکا ہوا؟
+
+[سوال: ہم روزمرہ زندگی میں تنگ نظری اور تعصب سے کیسے بچیں؟ | جواب: جب انسان کا رشتہ کسی قوم، فرقے یا ذاتی ضد کے بجائے براہِ راست اللہ کی سچائی سے جڑ جاتا ہے، تو اس کے دل میں عاجزی، سکون اور تمام انسانوں کے لیے خیر خواہی پیدا ہو جاتی ہے۔]
+
+---
+
+# زندگی کا سبق
+**نجات کسی لیبل، قبیلے یا نام میں نہیں۔ اصل ہدایت ایک ایسے یکسو دل میں ہے جو سب کچھ چھوڑ کر صرف ایک اللہ کی طرف لوٹ آئے۔**`,
+    tafseerEn: `# Ayah 135 — Beyond Labels: The Pure Way of Ibrahim (AS)
+
+### وَقَالُوا كُونُوا هُودًا أَوْ نَصَارَىٰ تَهْتَدُوا ۗ قُلْ بَلْ مِلَّةَ إِبْرَاهِيمَ حَنِيفًا ۖ وَمَا كَانَ مِنَ الْمُشْرِكِينَ
+
+**Translation (meaning):**
+They say, "Be Jews or Christians, and you will be guided." Say, "No—rather, we follow the way of Ibrahim, the upright monotheist; and he was never among those who associate partners with Allah."
+
+![Serene courtyard of the Sacred Mosque — the enduring sanctuary of pure monotheism](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
+
+---
+
+## An Answer to Every Exclusive Claim
+In Medina, Muslims constantly heard competing voices demanding their loyalty:
+
+- One group said: *"Become Jews, and you will find guidance."*
+- Another said: *"Become Christians, and you will find salvation."*
+
+Ironically, each group dismissed the other as misguided—yet both urged believers to abandon Islam and step inside their narrow labels.
+
+Allah taught His Messenger ﷺ to answer with quiet clarity:
+
+**"No—we follow the way of Ibrahim (AS), who turned completely away from every falsehood to stand upright before One God alone."**
+
+It was a deeply wise reply. Both communities revered Ibrahim (AS) and claimed him as their father. The Qur'an gently held up a mirror: if you truly love Ibrahim, look at the heart of his message—it was pure, undivided devotion, free of sectarian pride and free of shirk.
+
+---
+
+## The Deep Beauty of the Word "Haneef"
+In Arabic, **"Haneef"** describes a person who naturally leans away from every crooked path and turns wholeheartedly toward the straight truth.
+
+Picture the world Prophet Ibrahim (AS) was born into:
+
+- His own household carved and sold idols.
+- His king claimed absolute lordship over people's lives.
+- His society worshipped the sun, moon, and stars.
+
+Standing almost alone in that darkness, Ibrahim (AS) turned his face away from every false anchor and declared:
+
+**"Indeed, I have turned my face toward Him who created the heavens and the earth, uprightly—and I am not among those who associate partners with Him."** *(Surah Al-An'am 6:79)*
+
+---
+
+## Why Ibrahim (AS) Never Associated Partners With Allah
+The closing words—**"and he was never of the polytheists"**—are not a throwaway line. They are the test of truth.
+
+Islam is not a brand-new religion competing in a crowded marketplace. It is the living restoration and final perfection of Ibrahim's original, spotless monotheism.
+
+When someone asked the Prophet Muhammad ﷺ which religion is most beloved to Allah, he replied:
+
+**"Al-Haneefiyyah as-Samhah"**—*the pure, upright path of Ibrahim, free from shirk and marked by ease, warmth, and openness of heart.* *(Musnad Ahmad)*
+
+[QUESTION: What is the difference between the way of Ibrahim (AS) and the message of Prophet Muhammad ﷺ? | ANSWER: In core belief—One God, prophethood, accountability, and sincerity—they are identical. The only difference lies in practical laws and rituals tailored for different eras, culminating in the final, preserved Shari'ah of Muhammad ﷺ.]
+
+---
+
+## What Does This Teach Us Today?
+Shirk is not always bowing before carved stone. Sometimes, the heart quietly places money, popularity, pride, or social approval on the throne that belongs only to Allah.
+
+This ayah invites us to pause and ask honestly:
+
+- Do I wear faith merely as a cultural label or family tradition?
+- Or is my heart truly **Haneef**—turning away from distractions and orienting itself sincerely toward Allah?
+
+[QUESTION: How can a believer stay firm in truth without falling into arrogance or harshness? | ANSWER: By anchoring identity in Allah rather than ego. When your loyalty is to truth rather than tribal pride, your heart grows both stronger in conviction and gentler toward others.]
+
+---
+
+# Life Lesson
+**Guidance does not live inside labels or competing camps. It lives inside a sincere, undivided heart that turns fully toward One God.**`
   },
   136: {
     arabic: 'قُولُوا آمَنَّا بِاللَّهِ وَمَا أُنزِلَ إِلَيْنَا وَمَا أُنزِلَ إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَمَا أُوتِيَ مُوسَىٰ وَعِيسَىٰ وَمَا أُوتِيَ النَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُ مُسْلِمُونَ',
@@ -3399,140 +4010,204 @@ Having refuted the demand to join sectarian Judaism or Christianity in Ayah 135 
       { arabic: 'لَهُ', transliteration: 'lahu', translationEn: 'to Him alone', translationUr: 'خاص اسی کے آگے' },
       { arabic: 'مُسْلِمُونَ', transliteration: 'muslimoon', translationEn: 'are Muslims [submitting unconditionally]', translationUr: 'فرمانبردار اور مسلم ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۶ — ایمان بالرسالت کا عالمگیر اسلامی منشور، نبوی اعتدال اور تمام انبیائے کرام کی تعظیم
+    tafseerUr: `# آیت ۱۳۶ — تمام انبیاء پر ایمان کا عالمگیر اسلامی منشور
 
-یہ آیتِ مبارکہ اسلام کا وہ ہمہ گیر اور بین الاقوامی منشور ہے جس کی نظیر دنیا کے کسی اور مذہب میں نہیں ملتی۔ اسلام تنگ نظری کا قائل نہیں بلکہ وہ تمام سچے انبیاء اور آسمانی کتب کے تقدس کو تسلیم کرتا ہے۔ اس آیت کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش کی جاتی ہے:
+### قُولُوا آمَنَّا بِاللَّهِ وَمَا أُنزِلَ إِلَيْنَا وَمَا أُنزِلَ إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَمَا أُوتِيَ مُوسَىٰ وَعِيسَىٰ وَمَا أُوتِيَ النَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُ مُسْلِمُونَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"اے ایمان والو! تم یہودیوں اور عیسائیوں سے واضح طور پر کہہ دو:
-ہم صرف اپنے نبی پر نہیں، بلکہ اللہ پر اور اس کتاب (قرآن) پر بھی ایمان لائے ہیں جو ہم پر اتاری گئی؛ اور ہم اس وحی پر بھی ایمان لائے ہیں جو حضرت ابراہیم، حضرت اسماعیل، حضرت اسحاق، حضرت یعقوب اور ان کی اولاد (یعقوب کے بارہ بیٹوں کی نسل) پر نازل کی گئی؛ اور جو کتابیں اور معجزات حضرت موسیٰ (تورات) اور حضرت عیسیٰ (انجیل) کو عطا ہوئے، اور جو کچھ تمام سچے نبیوں کو ان کے پروردگار کی طرف سے دیا گیا، ہم ان سب کو اللہ کا برحق نبی اور سچا مانتے ہیں۔ ہم یہودیوں اور عیسائیوں کی طرح کسی نبی کو ماننے اور کسی کو جھٹلانے کا امتیازی سلوک نہیں کرتے؛ اور ہمارا طریقہ یہ ہے کہ ہم خالصتاً اسی ایک اللہ کے تابع دار، فرمانبردار اور مسلم ہیں۔"
+**ترجمہ (مفہوم):**
+کہہ دو: ہم ایمان لائے اللہ پر، اور اس پر جو ہماری طرف اتارا گیا، اور جو ابراہیم، اسماعیل، اسحاق، یعقوب اور ان کی اولاد کی طرف اتارا گیا، اور جو موسیٰ اور عیسیٰ کو دیا گیا، اور جو دوسرے نبیوں کو ان کے رب کی طرف سے دیا گیا۔ ہم ان میں سے کسی کے درمیان کوئی فرق نہیں کرتے، اور ہم اسی کے فرمانبردار ہیں۔
 
---------------------------------------------------
-۲. شانِ نزول اور سابقہ امتوں کا تعصب:
---------------------------------------------------
-اس آیت کے نزول کے وقت مدینہ منورہ میں دو بڑے مذہبی گروہ آباد تھے:
-۱. یہودی: وہ حضرت عیسیٰ علیہ السلام کو جھٹلاتے تھے اور حضور اکرم ﷺ کی نبوت کے شدید دشمن تھے۔
-۲. عیسائی: وہ حضرت عیسیٰ کو خدا کا بیٹا مانتے تھے لیکن آخری نبی حضرت محمد مصطفیٰ ﷺ کی نبوت کو ماننے سے انکاری تھے۔
-دونوں گروہ مسلمانوں سے کہتے تھے کہ اگر تم نجات پانا چاہتے ہو تو یا یہودی بن جاؤ یا عیسائی۔
-اللہ تعالیٰ نے مسلمانوں کو سکھایا کہ تم ان کی اس تنگ نظری کا شکار مت بنو۔ تم ان سے کہو کہ ہمارا دین تمام نبیوں کی عزت و تصدیق سکھاتا ہے۔ ہم اللہ کے کسی بھی نبی سے بغض نہیں رکھتے۔
+![قرآنِ مجید کا نور — تمام آسمانی وحیوں اور سچے انبیاء کی تصدیق](/src/assets/images/quran_recitation_light_1794589553927.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی اور انبیاء کے مقدس سلسلے کی وضاحت:
---------------------------------------------------
-- 'قُولُوا آمَنَّا' (تم سب کہو کہ ہم ایمان لائے): ایمان دل کے یقین کے ساتھ زبان کے اقرار کا نام ہے۔
-- 'الْأَسْبَاطِ' (الاسباط): 'سِبْط' عربی میں پوتے یا نواسے کو کہتے ہیں۔ یہاں اس سے مراد حضرت یعقوب علیہ السلام کے بارہ بیٹوں کی اولاد اور ان کے بارہ قبیلے ہیں جن میں آگے چل کر اللہ تعالیٰ نے بہت سے جلیل القدر انبیاء مبعوث فرمائے۔
-- 'وَمَا أُوتِيَ النَّبِيُّونَ مِن رَّبِّهِمْ' (اور جو کچھ تمام نبیوں کو ان کے رب کی طرف سے ملا): روایات کے مطابق دنیا میں کم و بیش ایک لاکھ چوبیس ہزار انبیاء تشریف لائے۔ قرآن نے تمام نامعلوم اور معلوم نبیوں پر اجمالی ایمان لانے کا حکم دے کر مومن کے دل کو کائنات کے ہر سچے نبی کی محبت سے بھر دیا۔
+---
 
---------------------------------------------------
-۴. الفاظ کے انتخاب میں بلاغتی اعجاز ('أُنزِلَ' بمقابلہ 'أُوتِيَ'):
---------------------------------------------------
-قرآنِ مجید کا ہر لفظ اپنی جگہ تراشا ہوا ہیرا ہے:
-- قرآن مجید اور حضرت ابراہیم و اسماعیل کے لیے "أُنزِلَ" (نازل کیا گیا) کا لفظ استعمال فرمایا کیونکہ وہ وحی اور صحیفے تھے جو اوپر سے آسمان سے اتارے گئے۔
-- لیکن حضرت موسیٰ اور حضرت عیسیٰ علیہم السلام کے لیے "أُوتِيَ" (عطا کیا گیا) فرمایا۔ مفسرین فرماتے ہیں کہ اس کی وجہ یہ ہے کہ حضرت موسیٰ اور عیسیٰ کو کتاب کے ساتھ ساتھ بہت بڑے حسی اور ظاہری معجزات بھی عطا کیے گئے تھے (جیسے موسیٰ علیہ السلام کا عصا جو اژدہا بن جاتا تھا، ان کا چمکتا ہاتھ 'یدِ بیضا'؛ اور عیسیٰ علیہ السلام کا مردوں کو زندہ کرنا، کوڑھیوں کو شفا دینا اور مٹی کے پرندے بنا کر اڑانا)۔ پس معجزات اور کتاب دونوں کو شامل کرنے کے لیے "أُوتِيَ" (دیا گیا) کا وسیع لفظ استعمال فرمایا۔
+## اسلام کا کشادہ اور خوبصورت دل
+یہ آیتِ مبارکہ اسلام کا وہ عالمگیر منشور ہے جس کی خوبصورتی بے مثال ہے۔
 
---------------------------------------------------
-۵. "لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ" کا صحیح شرعی مفہوم:
---------------------------------------------------
-اس مبارک فقرے کا مطلب یہ ہے کہ ہم ایمان لانے کے معاملے میں انبیاء کے درمیان کوئی فرق نہیں کرتے:
-- اگر کوئی شخص حضرت محمد ﷺ، حضرت موسیٰ اور دیگر تمام نبیوں کو مانے مگر صرف حضرت عیسیٰ علیہ السلام کی نبوت کا انکار کر دے، تو وہ مسلمان نہیں رہ سکتا، وہ کافر ہو جائے گا۔
-- اسی طرح اگر کوئی تمام انبیاء کو مانے مگر حضرت موسیٰ کی نبوت کا انکار کرے تو وہ بھی دائرۂ اسلام سے خارج ہو جائے گا۔
-لہٰذا، تمام انبیاء کو سچا ماننا ایمان کی بنیادی شرط ہے۔
+مدینہ منورہ میں ایک طرف یہودی حضرت عیسیٰ علیہ السلام اور نبی کریم ﷺ کا انکار کرتے تھے۔ دوسری طرف عیسائی حضرت عیسیٰ علیہ السلام کے بارے میں غلو کرتے اور آخری نبی ﷺ کو ماننے سے انکار کرتے تھے۔ ہر گروہ نے اپنے نبی کا دامن تھام کر باقی نبیوں کے لیے دل تنگ کر لیا تھا۔
 
---------------------------------------------------
-۶. انبیاء کی نبوت میں مساوات بمقابلہ درجات کی فضیلت:
---------------------------------------------------
-یہاں ایک نازک علمی فرق سمجھنا ضروری ہے:
-۱. اصلِ نبوت میں برابری: تمام انبیاء اللہ کے برگزیدہ، معصوم اور سچے بندے تھے، اس اعتبار سے کسی میں کوئی فرق نہیں۔
-۲. مراتب و درجات میں فرق: اللہ تعالیٰ نے اپنی حکمت سے بعض انبیاء کو بعض پر بلند درجات عطا فرمائے ہیں، جیسا کہ خود قرآن نے پارہ ۳ میں فرمایا: "تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَىٰ بَعْضٍ" (یہ وہ رسول ہیں جن میں سے ہم نے بعض کو بعض پر فضیلت دی)۔
-اور تمام امت کا اجماع ہے کہ ہمارے پیارے نبی سیدنا محمد مصطفیٰ ﷺ تمام نبیوں اور رسولوں کے سردار (سید الانبیاء والمرسلین) اور خاتم النبیین ہیں۔
+اللہ تعالیٰ نے مسلمانوں کو سکھایا کہ تمہارا دل تنگ نہیں، آسمانوں کی طرح کشادہ ہونا چاہیے! تم کھل کر اعلان کر دو:
 
---------------------------------------------------
-۷. احادیثِ مبارکہ کی روشنی میں اس آیت کے فضائل:
---------------------------------------------------
-۱. اہلِ کتاب کی روایات کے بارے میں نبوی اصول:
-صحیح بخاری میں حضرت ابو ہریرہ رضی اللہ عنہ سے روایت ہے کہ یہودی تورات کو عبرانی زبان میں پڑھتے تھے اور مسلمانوں کے سامنے عربی میں ترجمہ کر کے سناتے تھے۔ رسول اللہ ﷺ نے صحابہ کرام کو سنہری اصول دیا:
-"اہلِ کتاب کی باتوں کو نہ تو سچ مانو اور نہ فورا جھٹلاؤ (کیونکہ ممکن ہے وہ کوئی سچی بات کہہ رہے ہوں اور تم جھٹلا دو، یا جھوٹ بول رہے ہوں اور تم سچ مان لو)، بلکہ تم یہ آیت پڑھ کر کہہ دیا کرو: قُولُوا آمَنَّا بِاللَّهِ وَمَا أُنزِلَ إِلَيْنَا... (ہم اللہ پر اور اس کی تمام اتاری ہوئی کتابوں پر ایمان لائے)"۔
-۲. فجر کی سنتوں میں تلاوت:
-صحیح مسلم کی روایت کے مطابق، نبی کریم ﷺ اکثر فجر کی دو رکعت سنتوں کی پہلی رکعت میں یہی آیت (سورۃ البقرہ آیت ۱۳۶) اور دوسری رکعت میں سورۂ آلِ عمران کی آیت ۵۲ ("قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَىٰ كَلِمَةٍ...") تلاوت فرمایا کرتے تھے، جس سے اس آیت کی بے پناہ روحانی عظمت عیاں ہوتی ہے۔
+- ہم ایک اللہ پر ایمان رکھتے ہیں۔
+- ہم قرآن مجید پر ایمان رکھتے ہیں۔
+- ہم ابراہیم، اسماعیل، اسحاق، یعقوب اور ان کی نسل (الاسباط) کے انبیاء پر ایمان رکھتے ہیں۔
+- ہم موسیٰ کو دی گئی تورات اور عیسیٰ کو دی گئی انجیل (ان کی اصل وحی) پر ایمان رکھتے ہیں۔
+- اور دنیا کے ہر کونے میں بھیجے گئے تمام سچے انبیاء کو — چاہے ہم ان کا نام جانتے ہوں یا نہ جانتے ہوں — دل سے مانتے ہیں۔
 
---------------------------------------------------
-۸. "وَنَحْنُ لَهُ مُسْلِمُونَ" — اسلام کی حقیقی روح:
---------------------------------------------------
-آیت کا اختتام اس پرجوش اعتراف پر ہوتا ہے کہ: "اور ہم تو اسی کے مسلم (فرمانبردار) ہیں۔"
-مسلم کا مطلب ہے وہ انسان جو اپنی خواہشات، اپنی مرضی اور اپنی انا کو اللہ تعالیٰ کے احکام کے آگے قربان کر دے۔ ہمارا جھکاؤ کسی خاص نسل یا قومیت کی طرف نہیں بلکہ صرف اور صرف اللہ کی خوشنودی کی طرف ہے۔
+**یہی اسلام کا وقار ہے:** یہ کسی ایک قوم یا ایک نبی کا نام لے کر باقی انبیاء سے دشمنی نہیں سکھاتا، بلکہ تمام انبیاء کو ایک ہی روشن زنجیر کی کڑیاں قرار دیتا ہے۔
 
---------------------------------------------------
-۹. عام اذہان کے اہم سوالات اور جوابات:
---------------------------------------------------
-سوال ۱: اگر ہم تورات اور انجیل پر ایمان لاتے ہیں تو کیا آج بھی ان پر عمل کر سکتے ہیں؟
-جواب: نہیں! ہم اس بات پر ایمان لاتے ہیں کہ تورات اور انجیل اللہ کی طرف سے سچی کتابیں تھیں جو اپنے اپنے وقت میں نازل ہوئیں، لیکن بعد میں لوگوں نے ان میں تحریف (رد و بدل) کر دی۔ اب قرآنِ مجید کے آنے کے بعد پچھلی تمام کتابیں منسوخ ہو چکی ہیں اور عمل صرف اور صرف قرآن و سنت پر ہوگا!
+---
 
-سوال ۲: کیا کسی نبی کی توہین کرنے والا مسلمان رہ سکتا ہے؟
-جواب: ہرگز نہیں! اسلام میں کسی بھی سچے نبی کی ادنیٰ سی توہین یا گستاخی بھی کھلا کفر ہے اور انسان کو اسلام سے خارج کر دیتی ہے۔
+## "أُنزِلَ" اور "أُوتِيَ" کے انتخاب میں قرآنی خوبصورتی
+قرآن کا ہر لفظ موتی کی طرح چنا گیا ہے۔ ذرا غور کیجیے:
 
-سوال ۳: الاسباط سے کون لوگ مراد ہیں؟
-جواب: حضرت یعقوب علیہ السلام کے بارہ بیٹوں کی اولاد، جن میں اللہ تعالیٰ نے کثرت سے انبیاء مبعوث فرمائے۔
+- قرآن، حضرت ابراہیم، اسماعیل، اسحاق اور یعقوب کے لیے **"أُنزِلَ"** (اتارا گیا) فرمایا گیا، کیونکہ اس میں آسمان سے نازل شدہ وحی اور صحیفوں کی طرف اشارہ ہے۔
+- حضرت موسیٰ، حضرت عیسیٰ اور باقی نبیوں کے لیے **"أُوتِيَ"** (عطا کیا گیا) فرمایا گیا۔ مفسرین بتاتے ہیں کہ اس وسعت میں صرف کتابیں نہیں بلکہ ان کے عظیم معجزات بھی شامل ہیں—جیسے موسیٰ علیہ السلام کا عصا اور یدِ بیضا، اور عیسیٰ علیہ السلام کو عطا کی گئی شفا اور معجزے!
 
---------------------------------------------------
-۱۰. پچھلی اور اگلی آیات سے شاندار تسلسل:
---------------------------------------------------
-پچھلی آیت (۱۳۵) میں یہود و نصاریٰ نے کہا تھا کہ "یہودی یا عیسائی بن جاؤ تو ہدایت پاؤ گے"؛ اس آیت (۱۳۶) میں اللہ نے ان کی تنگ نظری کے مقابلے میں اسلام کی آفاقی تعلیم پیش فرمائی؛ اور اگلی آیت (۱۳۷) میں فرمایا کہ اگر وہ بھی صحابہ کی طرح ایسا ہی کامل ایمان لے آئیں تو ہدایت پا جائیں گے!`,
-    tafseerEn: `Comprehensive Theological & Ecumenical Exposition (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 136 — The Universal Manifesto of Prophetic Revelation & Complete Submission (Islam)
+---
 
-This majestic verse constitutes the foundational ecumenical and prophetic charter of Islam. While historical religions degenerated into tribal exclusivity, Islam expands the believer's consciousness to honor every authentic divine messenger across human history. Below is an exhaustive analytical exploration in ten structured modules:
+## تمام انبیاء کی تعظیم اور مراتب کا توازن
+**"لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ"** — اس کا کیا مطلب ہے؟
 
-1. Accessible Core Synthesis:
-The Almighty instructs the community of faith to proclaim:
-"Declare openly to all humanity: We believe in Allah, and in the glorious revelation sent down to us (the Qur'an); and in the sacred scriptures revealed to Abraham, Ishmael, Isaac, Jacob, and the twelve Tribes of Israel; and in the divine signs and scriptures granted to Moses (the Torah) and Jesus (the Gospel); and in all that was bestowed upon every prophet from their Cherisher. We make zero distinction between any of them in accepting their prophetic veracity, and unto Him alone do we submit unconditionally as Muslims."
+اس کا مطلب یہ ہے کہ **نبوت کی سچائی ماننے میں** ہم ذرا برابر فرق نہیں کرتے۔ اگر کوئی شخص سو انبیاء کو مانے لیکن صرف حضرت موسیٰ یا حضرت عیسیٰ کا انکار کر دے تو وہ مومن نہیں رہ سکتا۔ ہر نبی اللہ کا برگزیدہ، سچا اور معصوم پیغمبر ہے۔
 
-2. Historical Backdrop & Sectarian Narrowness:
-In Medina, sectarian polarization was acute:
-- The Jewish authorities vehemently repudiated Prophet Isa (Jesus) and waged active intellectual warfare against Prophet Muhammad ﷺ.
-- The Christian clerics proclaimed Jesus as the literal Son of God while denying the finality of Muhammad ﷺ.
-Both factions demanded that Muslims abandon their comprehensive faith and convert to their particular tribal sect. This ayah descended to elevate believers above this parochial dogmatism, uniting them under the universal canopy of divine revelation.
+ہاں، یہ ایک الگ حقیقت ہے کہ اللہ تعالیٰ نے اپنی حکمت سے بعض انبیاء کو دوسروں پر بلند درجات عطا فرمائے ہیں (جیسا کہ قرآن آیت ۲۵۳ میں فرماتا ہے)، اور تمام امت کا اتفاق ہے کہ ہمارے پیارے نبی محمد مصطفیٰ ﷺ تمام انبیاء کے سردار اور آخری نبی ہیں۔
 
-3. Detailed Linguistic & Scriptural Breakdown:
-- 'Qooloo Amanna' (Say: We have believed): Faith requires internal conviction coupled with public oral testimony.
-- 'Al-Asbat' (The Tribes / Descendants): Plural of 'Sibt' (grandchild or branch). Refers specifically to the twelve sons of Jacob (Israel) and the prophetic lineages that emerged from them over subsequent centuries.
-- 'Wa Ma Ootiya an-Nabiyyoona mir-Rabbihim': Captures all the estimated 124,000 unmentioned prophets sent to diverse civilizations across global geography, ensuring that a Muslim honors all authentic divine emissaries.
+[سوال: اگر ہم تورات اور انجیل پر ایمان رکھتے ہیں تو کیا آج ان کی موجودہ کتابوں پر عمل کر سکتے ہیں؟ | جواب: نہیں۔ ہمارا ایمان اس اصل تورات اور انجیل پر ہے جو اللہ نے حضرت موسیٰ اور عیسیٰ علیہما السلام پر اتاری تھیں۔ وقت کے ساتھ انسانوں نے ان میں تبدیلیاں کر دیں۔ اب آخری اور محفوظ کتاب قرآن مجید نازل ہو چکی ہے، اس لیے عمل صرف قرآن اور سنت پر ہی ہوگا۔]
 
-4. Breathtaking Lexical Nuance: "Unzila" vs. "Ootiya":
-The Qur'an's lexical selection is divinely calibrated:
-- For the Qur'an and the Abrahamic scrolls, the verb "Unzila" (sent down) is employed, emphasizing direct verbal textual descent from the heavenly realm.
-- For Moses and Jesus, the verb "Ootiya" (bestowed / granted) is deliberately selected. Classical authorities explain that both Moses and Jesus were endowed not merely with written texts, but with astonishing sensory miracles—Moses with the parting of the sea, the miraculous serpent-staff, and the radiant hand; Jesus with virgin birth, instant healing of lepers, restoring eyesight, and resurrection of the deceased. The term "Ootiya" encompasses both the scriptural canon and these extraordinary divine signs.
+---
 
-5. Deconstructing "We Make No Distinction Between Any of Them":
-This categorical prohibition against differentiation applies strictly to the obligation of belief (Tasdeeq and Iman):
-- To accept ninety-nine prophets while rejecting a single messenger constitutes absolute rejection of Allah. A Muslim cannot cherry-pick among God's emissaries.
-- This radically distinguishes Islam from historical religious traditions that selectively vilified or assassinated prophets sent to other communities.
+## نبی کریم ﷺ فجر کی سنتوں میں یہ آیت کیوں پڑھتے تھے؟
+صحیح مسلم کی روایت میں آتا ہے کہ نبی کریم ﷺ اکثر **فجر کی دو رکعت سنتوں** کی پہلی رکعت میں یہی آیت (البقرہ: ۱۳۶) تلاوت فرمایا کرتے تھے!
 
-6. Equality in Prophethood vs. Differentiation in Divine Rank (Tafadul):
-A vital theological demarcation must be maintained:
-- Ontological Status of Prophethood: All prophets are equal in their truthfulness, infallibility (Ismah), and divine commission.
-- Spiritual Elevation and Cosmic Precedence: Allah Himself affirms in the Qur'an: "Those messengers—We caused some of them to excel others" (Surah Al-Baqarah 2:253).
-The Prophet Muhammad ﷺ is unanimously revered across orthodox theology as Sayyid al-Anbiya (the Master of all Prophets) and the universal Seal of the Prophets (Khatam an-Nabiyyin).
+سوچنے کی بات ہے: دن کی سب سے پہلی صبح، جب انسان نیند سے اٹھ کر نیا دن شروع کرتا ہے، رسول اللہ ﷺ کی زبان پر یہ الفاظ ہوتے تھے کہ: "ہم اللہ پر اور اس کے تمام نبیوں پر ایمان لائے، اور ہم اسی کے فرمانبردار ہیں۔"
 
-7. Prophetic Traditions and Ritual Stature:
-1. The Hadith of Scriptural Verification (Sahih al-Bukhari):
-Abu Hurairah (r.a.) reported that the People of the Book recited the Hebrew scriptures and interpreted them to Muslims in Arabic. The Holy Prophet ﷺ commanded: "Neither validate them as gospel nor summarily reject them [lest you affirm a falsehood or deny an authentic truth]. Rather proclaim: 'We believe in Allah and what was revealed to us...'" (reciting Ayah 136).
-2. The Sunnah of the Dawn Prayer:
-Sahih Muslim documents that the Holy Prophet ﷺ consistently recited this exact verse (2:136) in the first unit (Rak'ah) of the two Sunnah cycles of Fajr, demonstrating its central theological significance.
+اور صحیح بخاری کے مطابق، جب اہلِ کتاب تورات کی کوئی بات سنائیں تو نبی کریم ﷺ نے فرمایا کہ نہ فوراً جھوٹ کہو اور نہ آنکھ بند کر کے سچ مانو—بلکہ اعتدال اور ادب کے ساتھ یہی آیت پڑھو۔ کتنا متوازن، باوقار اور پُر امن رویہ!
 
-8. "And Unto Him We are Muslims" (The Archetype of Islam):
-The verse culminates in unconditional surrender: "Wa nahnu lahu muslimoon."
-Islam is not a racial club or cultural heritage; it is the radical surrender of the human will to the divine commands of the Creator.
+---
 
-9. Clarifying Essential Inquiries:
-- Q: If we believe in the Torah and Gospel, do we follow their current texts? A: We believe in the original, divine revelations granted to Moses and Jesus. However, over centuries, human interpolations altered those original texts. With the arrival of the final, universally preserved Qur'an, all previous dispensations were abrogated for practice.
-- Q: What is the ruling on someone who insults Prophet Moses or Jesus? A: Under Islamic jurisprudence, disrespecting any genuine prophet constitutes blatant blasphemy and apostasy.
+## ہماری روزمرہ زندگی میں اس کا عملی پیغام
+یہ آیت ہمیں تین بہت پیارے اخلاق سکھاتی ہے:
 
-10. Seamless Organic Connection to Adjoining Verses:
-Ayah 135 cited the sectarian challenge ("Be Jews or Christians"); Ayah 136 answers with the universal prophetic creed; and Ayah 137 establishes that adopting this comprehensive faith is the sole guarantee of divine guidance.`
+1. **دل کی وسعت:** تنگ نظری، تعصب اور نفرت سے باہر نکل کر حق اور سچائی کو خوش دلی سے پہچاننا۔
+2. **باوقار شناخت:** کسی سے جھگڑے کے بغیر، نرمی مگر یقین کے ساتھ اپنی ایمانی پہچان بیان کرنا۔
+3. **مسلسل فرمانبرداری:** آیت کا اختتام پھر اسی حسین کلمے پر ہوتا ہے: **"وَنَحْنُ لَهُ مُسْلِمُونَ"** — ہم اللہ کے آگے سر جھکانے والے ہیں۔
+
+[سوال: اس آیت میں "الْأَسْبَاط" سے کون مراد ہیں؟ | جواب: عربی میں 'سِبْط' پوتے یا نواسے کو کہتے ہیں۔ یہاں مراد حضرت یعقوب علیہ السلام کے بارہ بیٹوں کی نسل اور قبیلے ہیں جن میں اللہ نے بہت سے جلیل القدر انبیاء مبعوث فرمائے۔]
+
+---
+
+# زندگی کا سبق
+**سچا ایمان دل کو چھوٹا نہیں بلکہ بڑا بناتا ہے۔ یہ ہر سچے نبی کی عزت کرتا ہے، ہر حق بات کو تسلیم کرتا ہے، اور صرف ایک اللہ کے آگے جھکنا سکھاتا ہے۔**
+
+---
+
+## آیات ۱۳۱ تا ۱۳۶ کے ۶ سنہری اسباق
+1. جب اللہ کا حکم واضح ہو جائے تو تاخیر، بہانے اور بحث کے بغیر سر جھکا دینا ہی حقیقی اسلام ہے۔
+2. والدین کے لیے سب سے قیمتی وراثت جائیداد نہیں بلکہ بچوں کے دل میں ایمان اور توحید کی فکر ہے۔
+3. جس حال میں انسان جیتا ہے، اسی حال پر اس کا خاتمہ ہوتا ہے—اس لیے ہر دن اسلام پر جم کر جیو۔
+4. کسی نیک خاندان کا نام کافی نہیں؛ قیامت کے دن ہر انسان کے اپنے اعمال دیکھے جائیں گے۔
+5. مذہبی لیبلوں اور فرقہ واریت سے بڑھ کر اصل چیز ابراہیم علیہ السلام جیسی خالص اور یکسو توحید ہے۔
+6. مومن تمام سچے انبیاء کا احترام کرتا ہے اور کسی ایک کا بھی انکار نہیں کرتا۔
+
+---
+
+## خوبصورت دعائیں جو دل میں بسائی جائیں
+1. **رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ**
+   *(اے ہمارے رب! ہم سے قبول فرما، بے شک تو سب سننے والا اور سب جاننے والا ہے۔)*
+2. **يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ**
+   *(اے دلوں کو پھیرنے والے! میرے دل کو اپنے دین پر ثابت قدم رکھ۔)*
+3. **تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ**
+   *(اے اللہ! مجھے مسلمان ہونے کی حالت میں موت دے اور نیک بندوں میں شامل فرما۔)*
+
+---
+
+## خود سے پوچھنے کے لیے چند لمحے
+- جب اللہ کا کوئی حکم میری خواہش کے خلاف ہو، تو کیا میرا دل "أَسْلَمْتُ" کہتا ہے؟
+- میں اپنے گھر اور بچوں میں پیسوں کے ساتھ ساتھ ایمان کی کتنی فکر کر رہا ہوں؟
+- کیا میں اپنے خاندان یا نسبت پر بھروسا کر کے بیٹھا ہوں، یا اپنے اعمال سنوار رہا ہوں؟
+- کیا میرا دل اللہ کے تمام نبیوں کی محبت اور حق بات کے احترام سے بھرا ہوا ہے؟
+
+**اللہ تعالیٰ ہم سب کو ابراہیم علیہ السلام جیسی سچی فرمانبرداری، استقامتِ ایمان، حسنِ خاتمہ اور تمام انبیاء کی سچی محبت عطا فرمائے۔ آمین!**`,
+    tafseerEn: `# Ayah 136 — A Faith That Honours Every Prophet
+
+### قُولُوا آمَنَّا بِاللَّهِ وَمَا أُنزِلَ إِلَيْنَا وَمَا أُنزِلَ إِلَىٰ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَمَا أُوتِيَ مُوسَىٰ وَعِيسَىٰ وَمَا أُوتِيَ النَّبِيُّونَ مِن رَّبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ وَنَحْنُ لَهُ مُسْلِمُونَ
+
+**Translation (meaning):**
+Say: "We believe in Allah, and in what has been revealed to us, and in what was revealed to Ibrahim, Ismail, Ishaq, Yaqub, and the Descendants, and in what was given to Musa and Isa, and in what was given to the prophets from their Lord. We make no distinction between any of them, and to Him we submit."
+
+![Open Qur'an in soft lantern glow — embracing every authentic revelation sent by Allah](/src/assets/images/quran_recitation_light_1794589553927.jpg)
+
+---
+
+## The Spacious Heart of Islam
+This ayah is one of the most breathtaking declarations of faith ever revealed.
+
+In Medina, religious communities had pulled truth into narrow, competing corners. Some rejected Prophet Isa (AS) and Prophet Muhammad ﷺ. Others exalted Isa (AS) beyond human bounds while refusing to accept the final Messenger. Everyone wanted to claim a private corner of God's mercy.
+
+Allah taught the believers to answer with a heart wide enough to hold the entire story of divine guidance:
+
+- We believe in Allah—the One Lord of all creation.
+- We believe in the Qur'an revealed to us.
+- We believe in the revelations given to Ibrahim, Ismail, Ishaq, Yaqub, and the prophets among their descendants.
+- We believe in what was granted to Musa (AS) and Isa (AS).
+- And we believe in every genuine prophet ever sent by Allah across all nations and eras—even those whose names we never learned.
+
+**That is the dignity of Islam:** it does not ask you to tear down earlier prophets to love your own. It teaches you to see every true prophet as one luminous chain leading to the same One God.
+
+---
+
+## The Subtle Beauty of "Unzila" and "Ootiya"
+Notice how precisely the Qur'an chooses its words:
+
+- For the Qur'an and the Abrahamic revelations, Allah uses **"Unzila"** (*sent down*), highlighting pure revelation descending from above.
+- For Musa (AS), Isa (AS), and the other prophets, Allah uses **"Ootiya"** (*given / bestowed*). Classical scholars note how beautifully this broader word encompasses both their scriptures and the extraordinary sensory miracles granted to them—like the staff and radiant hand of Musa, and the healing of the sick and raising of the dead by Isa (AS).
+
+---
+
+## Equal in Prophethood, Distinct in Honour
+**"We make no distinction between any of them."**
+
+What does this mean? In **accepting their truth**, a believer refuses to pick and choose. If someone accepted every prophet in history except Musa (AS) or Isa (AS), they would lose their faith. Every single prophet was truthful, honoured, and sent by Allah.
+
+At the same time, Allah informs us elsewhere in the Qur'an (2:253) that He raised some messengers above others in spiritual rank and responsibility—and Prophet Muhammad ﷺ stands as the Seal and Leader of all prophets. Equal in truthfulness; varied in honour.
+
+[QUESTION: If we believe in the Torah and the Gospel, why don't Muslims follow today's versions of them? | ANSWER: We believe in the original, unaltered revelations Allah sent to Musa and Isa (AS). Over the centuries, human edits altered those texts, and Allah revealed the final, fully preserved Qur'an as the complete guide for all humanity until the end of time.]
+
+---
+
+## Why the Prophet ﷺ Recited This Ayah at Dawn
+Sahih Muslim records that the Prophet Muhammad ﷺ regularly recited this very ayah in the first unit of his two Sunnah prayers before Fajr.
+
+Pause and imagine that: at the quietest opening of a brand-new day, before the world wakes up, the Prophet ﷺ greeted the dawn by renewing his loyalty to Allah and honouring every prophet who had walked the earth before him.
+
+And in Sahih al-Bukhari, when the companions heard stories from the People of the Book, the Prophet ﷺ gave them a remarkably graceful rule: neither blindly confirm nor hastily deny—simply respond with calm conviction through this verse.
+
+---
+
+## Living This Verse in Our World
+Even without debating theology, this ayah shapes the way we treat people every day:
+
+1. **A Generous Spirit:** Reject arrogance, tribalism, and narrow-mindedness. Recognize truth wherever it shines.
+2. **Calm Confidence:** You don't need to shout to stand firmly in your faith. Speak with clarity, respect, and peace.
+3. **Complete Surrender:** The verse closes with the exact theme running through all six ayahs: **"And to Him we submit."**
+
+[QUESTION: Who are "al-Asbat" (the Descendants) mentioned in this verse? | ANSWER: The Arabic word 'sibt' refers to a grandchild or branch of a family tree. Here it refers to the lineages descending from the twelve sons of Yaqub (AS), from which Allah raised numerous noble prophets.]
+
+---
+
+# Life Lesson
+**True faith never shrinks your heart—it widens it. It honours every true messenger, welcomes every truth, and bows humbly to One God alone.**
+
+---
+
+## 6 Key Lessons From Ayahs 131–136
+1. Real Islam means responding to Allah's command with a willing heart, without excuses or endless delay.
+2. The greatest inheritance parents can pass to their children is a living bond with Allah—not just wealth or status.
+3. Since we never know when life will end, the only way to die as a Muslim is to live each day as one.
+4. Family heritage cannot carry us into Paradise; every soul stands responsible for its own faith and deeds.
+5. Truth rises above cultural labels and sectarian pride—its heart is the pure, undivided devotion of Ibrahim (AS).
+6. A believer honours every genuine prophet of Allah and refuses to divide God's messengers.
+
+---
+
+## Beautiful Duas to Carry in Your Heart
+1. **رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ**
+   *(Our Lord, accept this from us. Indeed, You are the All-Hearing, the All-Knowing.)*
+2. **يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَىٰ دِينِكَ**
+   *(O Turner of hearts, keep my heart firm upon Your religion.)*
+3. **تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ**
+   *(Cause me to die in submission to You, and join me with the righteous.)*
+
+---
+
+## Final Reflection: Ask Yourself
+- When Allah's guidance challenges my comfort, does my heart answer "I submit"?
+- Am I caring for my family's faith as deeply as I care for their worldly future?
+- Am I leaning on my background, or building my own honest record with Allah?
+- Does my faith make me gentler, broader-hearted, and more truthful?
+
+**May Allah grant us the instant obedience of Ibrahim (AS), steadfast hearts until our final breath, sincere deeds of our own, and deep love for every prophet He sent. Ameen.**`
   },
   137: {
     arabic: 'فَإِنْ آمَنُوا بِمِثْلِ مَا آمَنتُم بِهِ فَقَدِ اهْتَدَوا ۖ وَّإِن تَوَلَّوْا فَإِنَّمَا هُمْ فِي شِقَاقٍ ۖ فَسَيَكْفِيكَهُمُ اللَّهُ ۚ وَهُوَ السَّمِيعُ الْعَلِيمُ',
@@ -3559,165 +4234,115 @@ Ayah 135 cited the sectarian challenge ("Be Jews or Christians"); Ayah 136 answe
       { arabic: 'السَّمِيعُ', transliteration: 'as-Samee\'u', translationEn: 'the All-Hearing', translationUr: 'سب کچھ خوب سننے والا' },
       { arabic: 'الْعَلِيمُ', transliteration: 'al-\'Aleemu', translationEn: 'the All-Knowing', translationUr: 'سب کچھ جاننے والا ہے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۷ — ایمانِ صحابہؓ کا معیارِ حق ہونا، شِقاق (ضد و عداوت) کا انجام اور غیبی حفاظت کی عظیم پیشین گوئی
+    tafseerUr: `# آیت ۱۳۷ — صحابہؓ جیسا ایمان، ضد کا انجام اور اللہ کی کافی ہونے والی مدد
 
-یہ آیتِ مبارکہ اسلام کی تاریخ، عقائد اور مومن کے توکل کا ایک عظیم مینار ہے۔ اس میں اللہ تعالیٰ نے نجات کا قطعی معیار مقرر فرمایا ہے اور حضور اکرم ﷺ اور ان کے ماننے والوں کو دشمنوں کی ہر سازش سے بے خوف رہنے کی بشارت دی ہے۔ آئیے اس کو ۱۰ مفصل، آسان فہم اور ایمان افروز حصوں میں سمجھتے ہیں:
+### فَإِنْ آمَنُوا بِمِثْلِ مَا آمَنتُم بِهِ فَقَدِ اهْتَدَوا ۖ وَّإِن تَوَلَّوْا فَإِنَّمَا هُمْ فِي شِقَاقٍ ۖ فَسَيَكْفِيكَهُمُ اللَّهُ ۚ وَهُوَ السَّمِيعُ الْعَلِيمُ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"اے میرے حبیب ﷺ! آپ کے جانثار ساتھی (صحابہ کرام) جس طرح سچے دل سے تمام نبیوں، تمام آسمانی کتابوں اور آپ کی لائی ہوئی شریعت پر ایمان لائے ہیں، اگر یہ یہودی اور عیسائی بھی بالکل انہی کی طرح سچا اور بے لوث ایمان لے آئیں تو وہ بھی سیدھے راستے پر آ جائیں گے اور نجات پا جائیں گے۔
-لیکن اگر وہ اپنی ہٹ دھرمی پر اڑے رہیں اور منہ پھیر لیں، تو سمجھ لو کہ ان کے پاس کوئی عقلی دلیل نہیں ہے بلکہ وہ صرف ضد، حسد، انا اور دشمنی کی بیماری میں مبتلا ہیں۔ اور اے نبی! آپ ان کی سازشوں، دھمکیوں اور مالی طاقت سے بالکل پریشان نہ ہوں؛ ان کے ہر شر اور فتنہ پردازی سے نمٹنے کے لیے اکیلا اللہ ہی آپ کے لیے کافی ہے! اور اللہ ان کی خفیہ باتیں سننے والا اور ان کے دلوں کے بھید خوب جاننے والا ہے۔"
+**ترجمہ (مفہوم):**
+پھر اگر وہ بھی ویسے ہی ایمان لے آئیں جیسے تم ایمان لائے ہو، تو یقیناً وہ سیدھے راستے پر آ جائیں گے۔ اور اگر وہ منہ موڑیں، تو وہ صرف ضد اور مخالفت میں پڑے ہوئے ہیں۔ پس اللہ عنقریب ان کے مقابلے میں تمہارے لیے کافی ہوگا، اور وہ سب سننے والا اور سب جاننے والا ہے۔
 
---------------------------------------------------
-۲. ایمانِ صحابہؓ — قیامت تک کے لیے معیارِ حق:
---------------------------------------------------
-اس آیت کا سب سے بڑا انقلابی کلمہ "بِمِثْلِ مَا آمَنتُم بِهِ" ہے:
-- 'آمَنتُم' (تم ایمان لائے): مفسرین کا اس پر اجماع ہے کہ اس آیت میں براہِ راست مخاطب حضور اکرم ﷺ کے پاکیزہ اور مخلص صحابہ کرام رضی اللہ عنہم اجمعین ہیں۔
-- اللہ تعالیٰ نے کسی فلسفے، کسی پادری، کسی ربی یا کسی نسل کے ایمان کو معیار نہیں بنایا، بلکہ سیدنا ابو بکر صدیق، عمر فاروق، عثمان غنی، علی المرتضیٰ اور تمام صحابہ کرامؓ کے ایمان کو ساری کائنات کے لیے "سیدھی راہ کی کسوٹی" قرار دیا ہے۔
-- جو شخص صحابہ کرام کے طرز پر توحید، رسالت، آخرت اور احکامِ الٰہی کو تسلیم کرے گا وہ ہدایت یافتہ ہوگا؛ اور جو صحابہ کے راستے سے کترائے گا وہ گمراہی کی کھائی میں گرے گا۔
+![قدیم مکہ کی وادی پر طلوعِ سحر — کمزوری کے عالم میں اللہ کے وعدۂ نصرت کی یادگار](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی سلیس لغوی تشریح:
---------------------------------------------------
-- 'فَقَدِ اهْتَدَوا' (تو یقیناً وہ ہدایت پا گئے): اس میں لفظ 'قد' تاکید کے لیے آیا ہے، یعنی ان کی نجات میں کوئی شک نہیں رہے گا۔
-- 'تَوَلَّوْا' (وہ منہ موڑ لیں): یعنی دلائل واضح ہو جانے کے بعد بھی حق کو تسلیم کرنے سے انکار کر دیں۔
-- 'فِي شِقَاقٍ' (وہ ضد اور پھوٹ میں مبتلا ہیں): عربی زبان میں 'شِقّ' کسی چیز کے دو ٹکڑے ہونے یا دو مخالف کنارے بن جانے کو کہتے ہیں۔ جب انسان حق کو پہچان لینے کے باوجود محض عناد اور تکبر کی وجہ سے مخالفت پر اتر آئے تو اسے 'شقاق' کہتے ہیں۔
-- 'فَسَيَكْفِيكَهُمُ اللَّهُ' (پس عنقریب اللہ آپ کی طرف سے ان کے لیے کافی ہوگا): اس ایک کلمے نے تاریخ کے دھارے بدل دیے۔
+---
 
---------------------------------------------------
-۴. "فَسَيَكْفِيكَهُمُ اللَّهُ" کا معجزاتی اعجاز اور پیشین گوئی:
---------------------------------------------------
-عربی زبان کی بلاغت دیکھئے کہ یہ پورا جملہ ایک ہی کلمے میں سمو دیا گیا ہے:
-- 'فَ' (پس)
-- 'سَ' (عنقریب)
-- 'يَكْفِي' (کفایت فرمائے گا)
-- 'کَ' (اے حبیب! آپ کے لیے)
-- 'ھُمُ' (ان تمام دشمنوں کے مقابلے میں)
-- 'اللَّهُ' (خود پروردگارِ عالم)
-جب یہ آیت نازل ہوئی تو بظاہر مسلمان ہجرت کے بعد مدینہ میں معاشی طور پر کمزور اور تعداد میں کم تھے، جبکہ مدینہ اور خیبر کے یہودی زبردست عسکری قلعوں، بیش بہا دولت اور خاندانی رعب داب کے مالک تھے۔
-لیکن اللہ کا یہ وعدہ اتنا اٹل تھا کہ چند ہی سالوں کے اندر:
-۱. مدینہ میں یہودیوں کے خائن قبائل (بنو قینقاع، بنو نضیر اور بنو قریظہ) اپنی بدعہدیوں کی وجہ سے ذلیل و رسوا ہو کر نکالے گئے۔
-۲. خیبر کے ناقابلِ تسخیر سمجھے جانے والے مضبوط ترین قلعے مسلمانوں کے قدموں میں فتح ہو گئے۔
-۳. اسلام پورے جزیرہ نمائے عرب پر فتح یاب ہو گیا اور کوئی طاقت رسول اللہ ﷺ کے مشن کو نہ روک سکی۔
+## ایمان کی وہ کسوٹی جو اللہ نے خود مقرر کی
+پچھلی آیت (۱۳۶) میں اللہ تعالیٰ نے تمام انبیاء اور تمام آسمانی وحیوں پر ایمان لانے کا خوبصورت اعلان سکھایا تھا۔ اب اس آیت میں فرمایا کہ اگر اہلِ کتاب بھی **ویسا ہی سچا اور بے لوث ایمان** لے آئیں جیسا نبی کریم ﷺ اور صحابہ کرامؓ لائے ہیں، تو وہ بھی ہدایت پا جائیں گے۔
 
---------------------------------------------------
-۵. تاریخ کا روح پرور واقعہ (مصحفِ عثمانی اور قطرۂ خون):
---------------------------------------------------
-اسلامی تاریخ کا ایک نہایت دردناک اور سبق آموز واقعہ یہ ہے کہ جب باغیوں نے امیر المؤمنین خلیفہ سوم حضرت عثمان غنی رضی اللہ عنہ کے گھر کا محاصرہ کر کے انہیں حالتِ روزہ میں شہید کیا، تو اس وقت آپ قرآن مجید کی تلاوت فرما رہے تھے۔
-روایات میں آتا ہے کہ جب تلوار کا وار ہوا تو حضرت عثمان غنیؓ کی پیشانی اور گردن سے نکلنے والے خون کے مبارک قطرے قرآن مجید کے اسی مبارک جملے پر گرے:
-"فَسَيَكْفِيكَهُمُ اللَّهُ ۚ وَهُوَ السَّمِيعُ الْعَلِيمُ"
-اور تاریخ شاہد ہے کہ اللہ تعالیٰ نے حضرت عثمان غنیؓ کے اس مظلومانہ خون کا ایسا بدلہ لیا کہ اس فتنے میں ملوث ایک ایک باغی اور قاتل چند ہی سالوں کے اندر نہایت دردناک اور عبرت ناک انجام سے دوچار ہوا۔
+ذرا اس بات کی عظمت محسوس کیجیے! اللہ تعالیٰ نے کسی فلسفے، کسی قومیت یا کسی بڑے نام کو معیار نہیں بنایا—بلکہ **صحابہ کرامؓ کے ایمان** کو قیامت تک کے لیے معیارِ حق قرار دیا۔
 
---------------------------------------------------
-۶. "وَهُوَ السَّمِيعُ الْعَلِيمُ" — بے خوفی اور توکل کا سرچشمہ:
---------------------------------------------------
-اللہ تعالیٰ فرماتا ہے: "وہ سننے والا اور جاننے والا ہے۔"
-- وہ دشمنوں کی راتوں کو چھپ کر کی جانے والی سرگوشیوں، ان کے زہریلے فقروں اور ان کے سازشی مشوروں کو بھی سنتا ہے۔
-- اور وہ ان کے دلوں کے حسد، منافقت اور گندے ارادوں کو بھی جانتا ہے۔
-جب کائنات کا مالک سب کچھ سن اور جان رہا ہے اور وہی اپنے بندے کا ضامن ہے، تو پھر کسی مومن کو دنیا کی کسی بڑی سے بڑی سپر پاور یا ظالم کا خوف نہیں ہونا چاہیے۔
+ان کے ایمان کی خوبصورتی کیا تھی؟
+- انہوں نے اپنی مرضی کے نبی نہیں چنے، ہر سچے نبی کو مانا۔
+- انہوں نے اللہ کا حکم سن کر حیلے بہانے نہیں کیے، فوراً دل و جان سے عمل کیا۔
+- انہوں نے حق کی خاطر گھر، مال اور آرام قربان کیا مگر سچائی کا دامن نہ چھوڑا۔
 
---------------------------------------------------
-۷. عقائد اور فقہی مسائل کا عمیق فہم:
---------------------------------------------------
-مسئلہ ۱: صحابہ کرام رضی اللہ عنہم کی عدالت اور حجت:
-اس آیت سے اہلِ سنت والجماعت کا یہ بنیادی عقیدہ ثابت ہوتا ہے کہ صحابہ کرام کا متفقہ فہمِ دین حجت ہے، کیونکہ اللہ نے ان کے ایمان کی مانند ایمان لانے کو ہدایت کی ضمانت قرار دیا ہے۔
-مسئلہ ۲: بغضِ حق کا نفسیاتی مرض:
-یہ آیت بتاتی ہے کہ دنیا میں بہت سے لوگ حق کے دلائل نہ ہونے کی وجہ سے نہیں بھٹکتے، بلکہ صرف اپنی انا (Ego) اور خاندانی ضد کی وجہ سے سچ کو ماننے سے انکار کر دیتے ہیں۔
-مسئلہ ۳: دین کے راستے میں نصرتِ الٰہی کا ضابطہ:
-جو بندہ خالص ہو کر اللہ کے دین پر چلتا ہے، اللہ تعالیٰ غیبی طور پر اس کے مخالفین کے لیے کافی ہو جاتا ہے اور اس کی حفاظت فرماتا ہے۔
+---
 
---------------------------------------------------
-۸. ہماری روزمرہ زندگی کے لیے ۱۰ عملی اسباق:
---------------------------------------------------
-۱. صحابہ کرام جیسی قربانی اور خلوص پیدا کریں: اپنے ایمان کو صرف رسمی نہ رکھیں بلکہ دل سے اللہ اور اس کے رسول کے فیصلوں پر راضی ہوں۔
-۲. ضد اور ہٹ دھرمی (شقاق) سے بچیں: اگر بحث کے دوران سامنے والے کی بات سچی ثابت ہو جائے تو فوراً اپنی انا کو مار کر حق تسلیم کر لیں۔
-۳. دشمنوں اور حاسدوں سے نہ ڈریں: جب آپ حق پر ہوں تو لوگوں کے حسد اور باتوں کی پروا نہ کریں، کیونکہ "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ"۔
-۴. زبان اور دل کو پاک رکھیں: یاد رکھیں کہ اللہ سب کچھ سن رہا ہے اور سب کچھ جانتا ہے۔
-۵. مظلوم کی آہ سے ڈریں: حضرت عثمانؓ کی شہادت کا واقعہ ہمیں سبق دیتا ہے کہ اللہ مظلوم کا بدلہ ضرور لیتا ہے۔
+## جب انسان دلیل سے نہیں، ضد سے انکار کرتا ہے
+**"وَإِن تَوَلَّوْا فَإِنَّمَا هُمْ فِي شِقَاقٍ"** — اگر وہ پھر بھی منہ موڑیں، تو جان لو کہ وہ صرف **"شِقاق"** یعنی کھلی ضد اور عداوت میں مبتلا ہیں۔
 
---------------------------------------------------
-۹. عام اذہان میں پیدا ہونے والے اہم سوالات اور جوابات:
---------------------------------------------------
-سوال ۱: کیا اس آیت کا مطلب یہ ہے کہ ہم صحابہ کی عبادت کریں؟
-جواب: نعوذ باللہ، ہرگز نہیں! صحابہ کرام نے خود شرک کو مٹایا اور صرف ایک اللہ کی عبادت سکھائی۔ آیت کا مطلب یہ ہے کہ جس طرح صحابہ نے اللہ، رسول اور آخرت کو مانا، ہم بھی اسی پاکیزہ طریقے سے مانیں۔
+یہ انسان کی ایک بہت پرانی نفسیاتی حقیقت ہے: بہت سے لوگ سچائی کے دلائل کم ہونے کی وجہ سے انکار نہیں کرتے۔ وہ حقیقت کو اندر ہی اندر پہچان چکے ہوتے ہیں، لیکن **انا (Ego)، حسد، خوف یا لوگوں کے دباؤ** کی وجہ سے سچ کے سامنے جھکنے کو تیار نہیں ہوتے۔
 
-سوال ۲: اگر اللہ نے کہا کہ وہ آپ کے لیے کافی ہے، تو رسول اللہ ﷺ کو جنگیں کیوں لڑنی پڑیں؟
-جواب: اس لیے تاکہ انسانوں کو عملی جدوجہد، تدبیر اور صبر کا سبق دیا جائے اور باطل کے سامنے کلمۂ حق بلند کرنے کا اجر ملے۔ اللہ نے جنگوں میں بھی فرشتوں اور غیبی مدد کے ذریعے ہمیشہ مسلمانوں کو فتح عطا فرمائی۔
+---
 
-سوال ۳: اگر کوئی شخص سچ جاننے کے باوجود ضد پر اڑا رہے تو اسے کیا کہیں؟
-جواب: قرآن کی اصطلاح میں ایسے شخص کو 'فی شقاق' (کھلی ضد اور عداوت میں مبتلا) کہا جاتا ہے۔
+## "فَسَيَكْفِيكَهُمُ اللَّهُ" — ایک لفظ میں پوری تسلی
+عربی زبان کے اس ایک خوبصورت لفظ **"فَسَيَكْفِيكَهُمُ"** میں اللہ نے پوری تاریخ کی ضمانت رکھ دی: *"پس عنقریب آپ کی طرف سے ان سب کے مقابلے میں کافی ہو جائے گا—اللہ!"*
 
---------------------------------------------------
-۱۰. آیات کا تسلسل:
---------------------------------------------------
-پچھلی آیت (۱۳۶) میں تمام انبیائے کرام پر ایمان لانے کا جامع اعلان تھا؛ اس آیت (۱۳۷) میں بتایا گیا کہ اس ایمان کی کسوٹی صحابہ کا ایمان ہے؛ اور اگلی آیت (۱۳۸) میں بتایا گیا کہ یہی سچا ایمان دراصل 'صِبْغَةَ اللَّهِ' یعنی اللہ کا اصل اور دائمی رنگ ہے!`,
-    tafseerEn: `Comprehensive Theological & Historical Exposition (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 137 — The Faith of the Sahabah as the Universal Benchmark, The Anatomy of "Shiqaq", and the Miraculous Promise of Divine Sufficiency
+جب یہ آیت اتری تو مسلمان مدینہ میں بہت تھوڑے، کمزور اور بے سہارا نظر آتے تھے، جبکہ مخالفین کے پاس قلعے، مال، اثر و رسوخ اور طاقت تھی۔ لیکن چند ہی برسوں میں دنیا نے دیکھ لیا کہ اللہ کا یہ وعدہ حرف بہ حرف پورا ہوا اور اسلام کو کوئی طاقت نہ روک سکی۔
 
-This monumental verse serves as an enduring milestone in Islamic creed, history, and spiritual trust. It explicitly defines the standard of genuine guidance and offers a stunning, historically vindicated prophecy regarding divine protection against all hostile confederacies. Below is an exhaustive analytical study across ten structured modules:
+اور اسلامی تاریخ کا وہ رقت انگیز منظر بھی دلوں کو ہلا دیتا ہے جب تیسرے خلیفہ حضرت عثمان غنی رضی اللہ عنہ روزے کی حالت میں قرآن کی تلاوت کر رہے تھے اور باغیوں نے انہیں شہید کیا—تو روایات کے مطابق ان کے مبارک خون کے قطرے اسی آیت کے الفاظ **"فَسَيَكْفِيكَهُمُ اللَّهُ"** پر گرے!
 
-1. Accessible Core Synthesis:
-The Almighty declares to the Holy Prophet Muhammad ﷺ:
-"If the disbelieving factions come to embrace faith in the exact manner that your noble Companions have believed—wholeheartedly, without selective reservation, ethnic bias, or theological distortion—then they have truly attained salvation and guidance. But if they turn away in stubborn refusal, know that their opposition does not stem from intellectual confusion; it is driven purely by malicious schism, wounded pride, and chronic hostility (Shiqaq). Therefore, do not grieve over their schemes, for Allah alone will soon suffice you against their combined might. And He is the All-Hearing, the All-Knowing."
+**"وَهُوَ السَّمِيعُ الْعَلِيمُ"** — اور وہ سب سننے والا، سب جاننے والا ہے۔
+وہ بند کمروں میں ہونے والی سرگوشیاں بھی سنتا ہے اور دلوں میں چھپے حسد کو بھی جانتا ہے۔ جب اللہ خود آپ کی طرف سے کھڑا ہو جائے، تو پھر کسی خوف کی جگہ باقی نہیں رہتی۔
 
-2. The Faith of the Sahabah (Companions) as the Permanent Criterion of Truth:
-The phrase "bi-mithli ma amantum bihi" (in the likeness of that which you have believed) carries decisive doctrinal weight:
-- Exegetes unanimously confirm that the direct addressees of "amantum" are the Prophet ﷺ and his blessed Companions (Sahabah)—foremost among them Abu Bakr, Umar, Uthman, Ali, and the Muhajiroon and Ansar.
-- This divine decree establishes that the unadulterated monotheism, unwavering self-sacrifice, and pure devotion modeled by the Companions serve as the eternal golden yardstick for all subsequent generations.
-- Any theological path that deviates from the consensus and character of the Sahabah inevitably wanders into spiritual ruin.
+[سوال: اگر اللہ نے کافی ہونے کا وعدہ فرمایا، تو مسلمانوں کو پھر بھی صبر، تدبیر اور محنت کیوں کرنی پڑی؟ | جواب: اللہ کی نصرت سستی نہیں بلکہ سچی کوشش، صبر اور توکل کے ساتھ آتی ہے۔ اسباب اختیار کرنا انسان کی ذمہ داری ہے، اور نتائج میں برکت اور حفاظت عطا فرمانا اللہ کا کرم ہے۔]
 
-3. Detailed Linguistic & Rhetorical Breakdown:
-- 'Faqad-ihtadaw' (Then indeed they have attained right guidance): Employs the particle 'qad' to denote absolute certainty and validation.
-- 'Tawallaw' (If they turn away): Indicates willful turning of one's back after the truth has become self-evident.
-- 'Fee Shiqaq' (In schism and enmity): Linguistically derived from 'Shiqq' (a deep fissure or opposing faction). In Quranic psychology, it designates hostility born of arrogance, where a party consciously wages war against acknowledged truth.
-- 'Fasayakfeekahumullah': A rhetorical and grammatical miracle in Arabic, packing an entire complex sentence into a single fluid term.
+---
 
-4. The Miraculous Term "Fasayakfeekahumullah" & Its Prophetic Fulfillment:
-Linguistic anatomy of the term:
-- 'Fa' (consequential particle: "so / therefore")
-- 'Sa' (particle of impending near future: "soon")
-- 'Yakfee' (imperfect verb of sufficiency: "He shall suffice")
-- 'Ka' (direct object pronoun: "you, O Muhammad")
-- 'Hum' (second direct object pronoun: "them, the enemy conspirators")
-- 'Allahu' (the majestic agent / subject: "Allah the Almighty")
-When this verse was revealed, the Muslims were an embattled, impoverished minority in Medina, surrounded by fortified Jewish citadels possessing immense wealth, weaponry, and regional alliances.
-Within less than a decade, this divine guarantee unfolded with breathtaking literal precision:
-- The treacherous confederacies within Medina were dismantled after repeatedly violating their covenants.
-- The impregnable citadels of Khaybar fell decisively before the forces of Islam.
-- All opposition across Arabia dissolved, and the Prophet's mission achieved total triumph.
+## روزمرہ زندگی میں اس آیت کا حوصلہ
+جب کبھی آپ سچائی پر قائم ہوں اور لوگ آپ کے خلاف باتیں کریں، آپ کو کمزور سمجھیں یا پیچھے بیٹھ کر سازشیں کریں—تو گھبرانے کے بجائے دل سے یہ آیت دہرائیں: **"فَسَيَكْفِيكَهُمُ اللَّهُ ۚ وَهُوَ السَّمِيعُ الْعَلِيمُ"**۔
 
-5. Historical Legacy: The Martyrdom of Caliph Uthman (r.a.) and the Blood-Stained Codex:
-One of the most poignant episodes in early Islamic history involves the third Rightly Guided Caliph, Uthman ibn Affan (r.a.). When besieged in his home while fasting and reciting from the master copy of the Qur'an (the Mushaf of Medina), the rebel assassins struck him down.
-Historical chronicles record that as his sanctified blood gushed onto the open pages of the codex, the first drops landed directly upon this very phrase:
-"Fasayakfeekahumullah wa Huwas-Samee'ul-'Aleem"
-Divine justice operated swiftly: historical annals document that every single conspirator involved in his assassination perished in utter disgrace within a few short years.
+اور اپنے دل پر بھی نظر رکھیں: کہیں بحث یا زندگی کے کسی فیصلے میں میں خود تو حق بات جان کر **ضد (شِقاق)** پر نہیں اڑا ہوا؟ سچ کی سب سے بڑی طاقت یہ ہے کہ غلطی نظر آتے ہی جھک کر اسے مان لیا جائے!
 
-6. "And He is the All-Hearing, the All-Knowing": The Anchor of Tawakkul:
-The closing divine attributes provide ultimate emotional and psychological solace to the believers:
-- He hears every whisper, every secret council, and every poisoned slander uttered behind closed doors.
-- He is infinitely aware of every hidden motive, treacherous scheme, and concealed envy.
-When the Lord of the universe undertakes one's defense, human anxiety becomes utterly redundant.
+[سوال: صحابہؓ کے ایمان کی پیروی کا مطلب کیا ہے؟ | جواب: اس کا مطلب وہی خلوص، قربانی، ادب اور مکمل اطاعت پیدا کرنا ہے جو صحابہؓ نے اللہ اور اس کے رسول ﷺ سے رکھی—نہ کسی نبی کی شان گھٹانا، نہ دین میں اپنی طرف سے کمی بیشی کرنا۔]
 
-7. Doctrinal and Jurisprudential Ramifications:
-- The Authority of the Sahabah (Hujjiyyat Fahm al-Sahabah): The Companions' understanding of the Qur'an and Sunnah constitutes an authoritative standard against deviant sects.
-- The Psychology of Willful Denial: Unbelief is often an ethical and psychological sickness of the heart rather than a lack of logical evidence.
-- The Sunnah of Divine Vindication: Allah grants respite to oppressors, but His ultimate retribution is infallible.
+---
 
-8. Practical Lessons for Daily Living:
-- Model personal faith after the sincerity, brotherhood, and moral courage of the Companions.
-- Subdue the ego (Nafs): Never reject a valid truth simply because it was articulated by an opponent or someone younger.
-- Rely upon Allah in times of personal persecution or workplace slander; the All-Hearing Guardian is ever watchful.
-- Maintain heightened mindfulness that every spoken word and concealed malice is registered in the divine record.
+# زندگی کا سبق
+**جب تم حق پر ہو تو لوگوں کی مخالفت سے مت ڈرو—جو رب سب سنتا اور جانتا ہے، وہی تمہارے لیے کافی ہے۔ اور اگر تم غلط ہو تو ضد چھوڑ کر فوراً سچ کے آگے جھک جاؤ۔**`,
+    tafseerEn: `# Ayah 137 — The Benchmark of Faith and the Promise of Divine Sufficiency
 
-9. Clarifying Common Inquiries:
-- Q: Does following the faith of the Companions imply worshipping them? A: God forbid. The Sahabah dedicated their lives to demolishing idolatry; following them means emulating their pristine worship of Allah alone.
-- Q: If Allah sufficed the Prophet ﷺ, why were physical battles (Badr, Uhud) fought? A: To establish the universal law of human effort, moral trial, and collective discipline in resisting oppression, accompanied by divine aid.
+### فَإِنْ آمَنُوا بِمِثْلِ مَا آمَنتُم بِهِ فَقَدِ اهْتَدَوا ۖ وَّإِن تَوَلَّوْا فَإِنَّمَا هُمْ فِي شِقَاقٍ ۖ فَسَيَكْفِيكَهُمُ اللَّهُ ۚ وَهُوَ السَّمِيعُ الْعَلِيمُ
 
-10. Harmonious Flow with Adjoining Verses:
-Ayah 136 established universal belief in all divine revelations; Ayah 137 validates that belief through the paradigm of the Sahabah; and Ayah 138 introduces the crowning glory of this faith as 'Sibghatullah'—the indelible, pure color of God.`
+**Translation (meaning):**
+So if they believe in the same way that you have believed, they are truly guided. But if they turn away, they are only in stubborn opposition. Allah will suffice you against them—and He is the All-Hearing, the All-Knowing.
+
+![Golden dawn rising over the ancient valley of Makkah — trusting Allah's promise when outnumbered](/src/assets/images/ancient_makkah_valley_1794589556130.jpg)
+
+---
+
+## The Standard of Faith Allah Himself Set
+In the previous ayah (136), Allah taught believers to honour every true prophet and every authentic revelation. Here, He gently draws the line of guidance: if others come to believe **in the same sincere way you (the Prophet ﷺ and his Companions) have believed**, they have found the straight path.
+
+Think about how remarkable that is. Allah didn't point to a tribe, a bloodline, or a clever philosophy as the measure of guidance. He pointed to the **pure, lived faith of the Sahabah**.
+
+Their faith was simple, wholehearted, and real:
+- They accepted every messenger of Allah without picking and choosing.
+- They obeyed Allah's commands with courage instead of excuses.
+- They stood firm for truth even when it cost them comfort, wealth, and home.
+
+---
+
+## When Denial Comes From Pride, Not Confusion
+**"But if they turn away, they are only in stubborn opposition (*shiqaq*)."**
+
+*Shiqaq* describes a split born of ego—choosing to oppose truth even after recognizing it. It is a timeless human weakness: many times, people don't reject what is right because they lack proof. They reject it because of **pride, envy, comfort, or fear of losing status**.
+
+---
+
+## "Fasayakfeekahumullah" — An Entire Promise in One Word
+In Arabic, **"Fasayakfeekahumullah"** packs breathtaking comfort into a single phrase: *"Allah will soon suffice you against them."*
+
+When these words descended, the Muslims in Medina looked small, poor, and surrounded by powerful fortresses and wealth. Yet within just a few years, every hostile pact unraveled and the message of Islam spread across the entire peninsula—exactly as Allah promised.
+
+History also remembers a deeply moving moment years later: when the third Caliph, Uthman ibn Affan (RA), was fasting and quietly reciting the Qur'an as rebels attacked his home, his blood fell upon the very page bearing this phrase: **"Allah will suffice you against them—and He is the All-Hearing, the All-Knowing."**
+
+**He hears** every whispered scheme behind closed doors. **He knows** every hidden motive inside the human heart. When the All-Hearing, All-Knowing Creator takes responsibility for protecting His servant, fear loses its power.
+
+[QUESTION: If Allah promised to suffice the believers, why did they still have to work hard, plan carefully, and endure hardship? | ANSWER: Because trust in Allah (*tawakkul*) never means sitting idle. Allah asks us to put in sincere effort, patience, and wisdom—and then He blesses our efforts and protects us in ways beyond our strength.]
+
+---
+
+## Carrying This Courage Into Everyday Life
+Whenever you are standing on honesty and people misunderstand you, mock you, or quietly plot against you, breathe deeply and remember: **"Allah will suffice you—He is the All-Hearing, the All-Knowing."**
+
+And turn the mirror inward too: in my own disagreements, am I searching honestly for truth—or am I clinging to **stubborn opposition** just to protect my pride?
+
+[QUESTION: What does it mean to follow the faith of the Companions today? | ANSWER: It means loving Allah and His Messenger ﷺ sincerely, accepting all prophets with respect, keeping worship pure, and putting obedience into action rather than turning faith into empty slogans.]
+
+---
+
+# Life Lesson
+**When you stand with truth, never panic over who stands against you—the One who hears and knows everything is more than enough. And when you see you are wrong, let go of pride and return to truth right away.**`
   },
   138: {
     arabic: 'صِبْغَةَ اللَّهِ ۖ وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً ۖ وَنَحْنُ لَهُ عَابِدُونَ',
@@ -3734,153 +4359,113 @@ Ayah 136 established universal belief in all divine revelations; Ayah 137 valida
       { arabic: 'لَهُ', transliteration: 'lahu', translationEn: 'to Him alone', translationUr: 'خاص اسی کی' },
       { arabic: 'عَابِدُونَ', transliteration: '\'abidoon', translationEn: 'are worshippers / obedient servants', translationUr: 'عبادت و بندگی کرنے والے ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۸ — 'صِبْغَةَ اللَّهِ' (اللہ کا رنگ)، مصنوعی رسوم کی تردید اور حقیقی تقویٰ کا نکھار
+    tafseerUr: `# آیت ۱۳۸ — صِبْغَةَ اللَّهِ: اللہ کے رنگ سے بہتر کس کا رنگ ہو سکتا ہے؟
 
-یہ آیت مبارکہ قرآن مجید کے خوبصورت ترین اور دل موہ لینے والے استعاروں میں سے ایک ہے۔ اس میں ظاہری، کھوکھلی مذہبی رسومات کے مقابلے میں دل اور زندگی کی حقیقی پاکیزگی کو بیان کیا گیا ہے۔ آئیے اس کو ۱۰ مفصل، آسان فہم اور دل نشین حصوں میں سمجھیں:
+### صِبْغَةَ اللَّهِ ۖ وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً ۖ وَنَحْنُ لَهُ عَابِدُونَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے:
-"تم اللہ کے رنگ کو اختیار کرو! اور سوچو تو سہی، اللہ کے رنگ سے بہتر اور خوبصورت رنگ بھلا کس کا ہو سکتا ہے؟ اور ہم تو خالص دل سے اسی کی بندگی اور عبادت کرنے والے ہیں۔"
-اس کا مطلب یہ ہے کہ انسان کا اصل حسن کسی پیلے پانی میں نہانے یا باہر کے رنگ روپ سے نہیں نکلتا، بلکہ اصل خوبصورتی اور پاکیزگی یہ ہے کہ انسان کے دل، دماغ، سوچ، بول چال اور اخلاق پر اللہ کی محبت، سچائی، ایمان اور بندگی کا سچا رنگ چڑھ جائے؛ اور ایسا انسان ہر جگہ اپنی خوشبو اور نیکی سے پہچانا جائے۔
+**ترجمہ (مفہوم):**
+اللہ کا رنگ اختیار کرو! اور اللہ کے رنگ سے بہتر کس کا رنگ ہو سکتا ہے؟ اور ہم تو اسی کی عبادت کرنے والے ہیں۔
 
---------------------------------------------------
-۲. شانِ نزول اور عیسائیوں کی رسمِ بپتسمہ (Baptism):
---------------------------------------------------
-عیسائیوں میں ایک قدیم مذہبی رسم تھی (جو آج بھی مختلف طریقوں سے رائج ہے) جسے 'بپتسمہ' یا عربی میں 'معمودیہ' کہا جاتا ہے۔ جب کوئی نیا شخص عیسائی بنتا یا ان کے ہاں کوئی بچہ پیدا ہوتا، تو وہ پیلے رنگ کے ایک خاص خوشبودار پانی میں اسے غوطہ دیتے تھے۔ ان کا عقیدہ تھا کہ ہر انسان پیدائشی طور پر گناہ گار پیدا ہوتا ہے (Original Sin)، اور جب اسے اس خاص رنگین پانی میں ڈبو دیا جائے تو اس کے گناہ دھل جاتے ہیں اور وہ سچا عیسائی بن جاتا ہے۔
-اللہ تعالیٰ نے اس آیت میں اعلان فرمایا کہ انسان کی روح، نیت اور کردار کسی رنگین پانی میں غوطہ لگانے سے پاک نہیں ہوتے۔ یہ ایک مصنوعی اور کھوکھلا ڈھونگ ہے۔ سچی پاکیزگی تو وہ ہے جو دل کے اندر ایمان سے اور زندگی کے اندر نیک اعمال سے پیدا ہوتی ہے، جسے قرآن نے 'صِبْغَةَ اللَّهِ' یعنی "اللہ کا رنگ" قرار دیا ہے۔
+![حرمِ کعبہ کا روشن اور پرسکون صحن — اللہ کے پکے اور خوبصورت رنگ کی علامت](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
---------------------------------------------------
-۳. لفظ 'صِبْغَہ' کی گہری لغوی تحقیق:
---------------------------------------------------
-عربی زبان میں 'صبغ' کپڑے کو کسی پکے رنگ میں رنگنے کو کہتے ہیں۔
-جب کپڑے پر اچھا اور پکا رنگ چڑھایا جاتا ہے تو دو باتیں ہوتی ہیں:
-اوّل: وہ رنگ کپڑے کے ایک ایک دھاگے اور ریشے کے اندر سما جاتا ہے، وہ محض اوپر اوپر کی تہہ نہیں ہوتا۔
-دوم: وہ کپڑے کی اصلی بے رونقی اور عیب کو چھپا کر اسے ایک نیا، شاندار اور دلکش روپ بخش دیتا ہے۔
-قرآنِ مجید نے کتنا پیارا استعارہ استعمال کیا کہ جس طرح پکا رنگ کپڑے میں سما جاتا ہے، اسی طرح سچے مومن کے اندر اللہ کا دین اور قرآن کا نور اس کی رگ رگ میں دوڑنے لگتا ہے!
+---
 
---------------------------------------------------
-۴. 'صبغت اللہ' (اللہ کے رنگ) سے کیا مراد ہے؟
---------------------------------------------------
-حضرت عبداللہ بن عباس رضی اللہ عنہما، حضرت حسن بصریؒ، قتادہؒ اور مجاہدؒ جیسے جلیل القدر مفسرین نے فرمایا کہ 'صبغۃ اللہ' سے مراد:
-۱. "دینِ اسلام" ہے جو تمام انبیاء کا سچا راستہ ہے۔
-۲. "فطرتِ الٰہی" ہے جس پر اللہ نے تمام انسانوں کو پیدا فرمایا۔
-۳. "ایمان اور توحید" ہے جو انسان کے باطن کو منور کرتی ہے۔
+## دل اور کردار کا پکا رنگ
+قرآن مجید کی سب سے خوبصورت اور دل کو چھو لینے والی تشبیہوں میں سے ایک یہ چھوٹی سی آیت ہے: **"صِبْغَةَ اللَّهِ"** — *اللہ کا رنگ!*
 
---------------------------------------------------
-۵. "وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً" کا بلاغتی اعجاز:
---------------------------------------------------
-قرآن نے کمالِ فصاحت سے سوال کیا: "اللہ کے رنگ سے اچھا رنگ کس کا ہو سکتا ہے؟"
-یہاں دنیا کی تمام تہذیبوں، نظریات اور انسانی رسوم کو چیلنج کیا گیا ہے:
-- انسان کے بنائے ہوئے تمام رنگ اور قوانین وقتی اور کمزور ہیں؛ کچھ عرصے بعد ان کی خوبصورتی ماند پڑ جاتی ہے اور ان کے اندر تعصبات ظاہر ہونے لگتے ہیں۔
-- لیکن اللہ کا دیا ہوا اسلام ایک ایسا آفاقی رنگ ہے جو صدیوں سے انسان کے اخلاق کو امن، حیا، انصاف اور محبت بخشتا چلا آ رہا ہے۔
+مدینہ کے دور میں عیسائیوں میں ایک رسم تھی جسے **بپتسمہ (Baptism)** کہتے ہیں: بچے یا نئے آنے والے کو خاص رنگین پانی میں غوطہ دیا جاتا تھا، اور یہ سمجھا جاتا تھا کہ اب وہ پیدائشی گناہوں سے پاک ہو گیا اور اس پر مذہب کا رنگ چڑھ گیا۔
 
---------------------------------------------------
-۶. "وَنَحْنُ لَهُ عَابِدُونَ" — زبانی دعویٰ نہیں بلکہ عملی بندگی:
---------------------------------------------------
-عیسائیوں کا گمان تھا کہ بس ایک بار زرد پانی میں ڈبکی لگاؤ اور پھر زندگی بھر جو مرضی گناہ کرتے پھرو، تم بخشے جاؤ گے۔
-قرآن نے اس سستی نجات کو یکسر رد کیا اور فرمایا کہ ہم صرف نام کے مسلمان نہیں، بلکہ "وَنَحْنُ لَهُ عَابِدُونَ" (اور ہم تو ہر گھڑی عملاً اس کی عبادت اور اطاعت کرنے والے ہیں)۔
-رنگ اسی وقت پکا رہتا ہے جب اسے روزانہ نماز، تلاوت، حلال کمائی اور اچھے اخلاق کے پانی سے تازہ رکھا جائے۔ اگر بندگی چھوٹ جائے تو ایمان کا رنگ بھی پھیکا پڑ جاتا ہے۔
+اللہ تعالیٰ نے فرمایا: انسان کی روح کسی رنگین پانی میں ڈبکی لگانے سے پاک نہیں ہوتی! اسلام میں ہر بچہ **پیدائشی طور پر پاک اور فطرتِ سلیمہ پر** پیدا ہوتا ہے۔ اصل رنگ وہ نہیں جو جسم کو باہر سے دھوئے—اصل رنگ وہ ہے جو **ایمان بن کر دل میں اتر جائے** اور انسان کی سوچ، زبان اور کردار کو اندر سے حسین بنا دے!
 
---------------------------------------------------
-۷. ایک سچے مومن میں 'اللہ کے رنگ' کی ۱۰ روشن نشانیاں:
---------------------------------------------------
-جب کسی انسان پر واقعی اللہ کا رنگ چڑھتا ہے تو اس میں یہ صفات نمایاں ہو جاتی ہیں:
-۱. سچی زبان: وہ کبھی جھوٹ، دھوکا اور غیبت نہیں کرتا۔
-۲. پاکیزہ نظر: اس کی آنکھ میں حیا ہوتی ہے اور وہ حرام سے نگاہ چرا لیتا ہے۔
-۳. حلال لقمہ: وہ حرام کے کروڑوں روپے ٹھکرا دیتا ہے اور حلال کے چند لقموں پر شکر کرتا ہے۔
-۴. دل میں نرمی و عفو: وہ لوگوں کو معاف کرنے والا اور غصہ پینے والا ہوتا ہے۔
-۵. سجدوں کی لذت: تنہائی میں نماز اور تلاوت اس کے دل کا سکون بن جاتی ہے۔
-۶. والدین اور رشتہ داروں سے حسنِ سلوک۔
-۷. انصاف کا علمبردار: اپنے سگے بھائی یا اولاد کے خلاف بھی سچی گواہی دیتا ہے۔
-۸. دکھاوے اور غرور سے پاک: اس میں عاجزی اور انکساری ہوتی ہے۔
-۹. اللہ کی رضا پر راضی: ہر مصیبت پر صبر اور نعمت پر شکر گزار۔
-۱۰. ہر حال میں اسلام پر فخر: وہ کسی بھی مغربی یا جاہلانہ فیشن کے سامنے اپنے اسلامی تشخص کو شرمندگی کا سبب نہیں سمجھتا۔
+---
 
---------------------------------------------------
-۸. عقائد اور فقہی مسائل کا عمیق مطالعہ:
---------------------------------------------------
-مسئلہ ۱: اسلام میں ہر بچہ پیدائشی پاک ہے:
-عیسائیت کے عقیدہ "پیدائشی گناہ" (Original Sin) کے برعکس، رسول اللہ ﷺ نے فرمایا: "ہر بچہ فطرتِ سلیمہ (اسلام کی پاکیزہ حالت) پر پیدا ہوتا ہے، پھر اس کے ماں باپ اسے یہودی، عیسائی یا مجوسی بنا دیتے ہیں۔"
-مسئلہ ۲: طہارتِ باطن اصل مقصود ہے:
-وضو اور غسل کے احکام فرض ہیں، لیکن وہ باطنی نیت اور تقویٰ کے ساتھ جڑے ہوئے ہیں؛ محض کوئی رسمی جادوئی پانی انسان کو جنتی نہیں بنا سکتا۔
-مسئلہ ۳: غیر اسلامی رسوم و رواج سے اجتناب:
-مسلمانوں کو چاہیے کہ وہ ہندوانہ یا مغربی غیر اسلامی رسومات (جیسے شادی بیاہ یا پیدائش کے موقع پر خرافات) سے بچیں اور خالص قرآنی و نبوی طریقے اختیار کریں۔
+## لفظ "صِبْغَہ" کی خوبصورتی
+عربی میں **"صِبْغَہ"** کپڑے پر چڑھائے جانے والے **پکے رنگ** کو کہتے ہیں۔
 
---------------------------------------------------
-۹. عام اذہان میں پیدا ہونے والے اہم سوالات اور جوابات:
---------------------------------------------------
-سوال ۱: کیا کپڑے رنگنے کی طرح انسان کا دل بھی رنگا جا سکتا ہے؟
-جواب: جی ہاں! جب انسان برے ماحول اور برے دوستوں کی سنگت چھوڑ کر نیک لوگوں، قرآن کی محفلوں اور ذکرِ الٰہی میں بیٹھتا ہے تو دل پر نور اور نیکی کا رنگ چڑھنے لگتا ہے۔
+غور کیجیے کہ جب کسی کپڑے پر پکا رنگ چڑھتا ہے تو کیا ہوتا ہے؟
+1. وہ صرف اوپر اوپر نہیں رہتا، بلکہ کپڑے کے **ہر دھاگے اور ریشے** میں سما جاتا ہے۔
+2. اسے جتنا بھی دھویا جائے وہ آسانی سے نہیں اترتا۔
+3. وہ کپڑے کو ایک نئی، نکھری ہوئی پہچان دیتا ہے۔
 
-سوال ۲: اگر کسی پر اللہ کا رنگ چڑھ جائے تو کیا وہ دنیا کے کام چھوڑ دے؟
-جواب: بالکل نہیں! صحابہ کرام تجارت بھی کرتے تھے، شادیاں بھی کرتے تھے، حکومت بھی چلاتے تھے؛ لیکن ان کے ہر دنیاوی کام پر اللہ کی شریعت کا رنگ غالب ہوتا تھا۔
+اسی طرح جب کسی انسان پر **اللہ کا رنگ** چڑھ جائے، تو وہ صرف مسجد کے اندر ہی نمازی نہیں ہوتا—اس کے گھر، دکان، دفتر، دوستی، غصے اور تنہائی ہر جگہ پر ایمان کا نور جھلکتا ہے۔
 
-سوال ۳: ہم اپنے گھر میں اللہ کا رنگ کیسے لائیں؟
-جواب: گھر میں نماز کی پابندی کرائیں، سچ بولنے کی عادت ڈالیں، گانے باجے اور جھوٹ سے بچیں اور بچوں کو سیرت النبی ﷺ سکھائیں۔
+---
 
---------------------------------------------------
-۱۰. آیات کا تسلسل:
---------------------------------------------------
-پچھلی آیت (۱۳۷) میں فرمایا تھا کہ اگر وہ تمہاری طرح ایمان لائیں تو ہدایت پائیں گے، پھر اس آیت (۱۳۸) میں اس ہدایت کی خوبصورتی کو 'صبغۃ اللہ' فرمایا، اور اگلی آیت (۱۳۹) میں واضح کیا کہ اس رنگ کو پکا رکھنے والی چیز صرف اور صرف 'اخلاص' ہے!`,
-    tafseerEn: `Comprehensive & Masterful Exposition (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 138 — "Sibghatullah" (The Divine Hue)
-The Deconstruction of Superficial Sacramentalism and the True Metamorphosis of Faith
+## دنیا کے رنگ بمقابلہ اللہ کا رنگ
+قرآن نے کتنا پیارا سوال اٹھایا: **"وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً"** — *اللہ کے رنگ سے اچھا رنگ بھلا کس کا ہو سکتا ہے؟*
 
-This verse presents one of the most radiant, poetic, and profound spiritual allegories found within divine revelation. It directly contrasts mechanical ecclesiastical baptism with the organic, soul-transforming immersion of genuine monotheistic faith. Below is an exhaustive analytical breakdown in ten structured modules:
+انسانوں کے بنائے ہوئے رنگ—فیشن، دولت کی دوڑ، شہرت کی خواہش، قومیت کا غرور—کچھ عرصہ چمکتے ہیں اور پھر پھیکے پڑ جاتے ہیں۔ لیکن اللہ کا رنگ انسان کو:
+- **زبان میں سچائی** دیتا ہے۔
+- **آنکھوں میں حیا** بخشتا ہے۔
+- **رزق میں حلال کا سکون** دیتا ہے۔
+- **غصے کے وقت معافی اور نرمی** سکھاتا ہے۔
+- **مصیبت میں صبر اور نعمت میں شکر** دیتا ہے۔
+- **غرور کے بجائے عاجزی** کا حسن عطا کرتا ہے۔
 
-1. Accessible Core Synthesis:
-The Almighty directs the faithful to proclaim:
-"Embrace the immaculate Dye of God! And who can possibly bestow a color more radiant, pure, and enduring than the Creator Himself? And we are His devoted, obedient worshippers."
-The core takeaway is unmistakable: True human dignity and moral refinement do not emerge from dipping infants into colored ritual waters, but from saturating the mind, intellect, conscience, tongue, and physical conduct with the living principles of divine guidance.
+**"وَنَحْنُ لَهُ عَابِدُونَ"** — اور ہم اسی کی عبادت کرنے والے ہیں۔
+کیونکہ یہ رنگ کسی ایک دن کی رسم سے پکا نہیں ہوتا! اسے ہر روز کی نماز، تلاوت، ذکر، توبہ اور اچھے اخلاق سے تازہ رکھنا پڑتا ہے۔
 
-2. Historical Context & The Sacrament of Baptism:
-In ecclesiastical Christian traditions, infants and converts underwent baptism ('Ma'moodiyyah') via immersion in sanctified, yellowish tinted water. Under the dogma of Original Sin, every child was deemed spiritually tainted from birth. The ecclesiastical hierarchy claimed that physical immersion magically wiped away ancestral guilt and imprinted the "Christian seal."
-The Holy Qur'an arrived to demystify and dismantle this superstitious ritualism. It established that human beings are born pristine upon the unblemished primordial nature (Fitrah), and that authentic purity is achieved solely through conscious moral conviction and virtuous deeds.
+[سوال: کیا اس کا مطلب ہے کہ دنیا کے رنگوں اور کامیابی کو چھوڑ دینا چاہیے؟ | جواب: بالکل نہیں! اسلام دنیا سے بھاگنے کا نام نہیں۔ صحابہ کرام تجارت بھی کرتے تھے اور زندگی بھی بھرپور گزارتے تھے—مگر ان کی تجارت، خوشی اور غم سب پر اللہ کی سچائی اور حلال کا رنگ غالب ہوتا تھا۔]
 
-3. Detailed Linguistic & Rhetorical Investigation:
-- 'Sibghah' (Dye / Color): Root 's-b-gh' denotes an indelible pigment that thoroughly penetrates every strand and fiber of a garment, transforming its exterior appearance and inner composition.
-- The Qur'anic Metaphor: Just as an exquisite dye permeates cloth so deeply that it cannot be peeled away, living faith saturates the thoughts, desires, ethics, business transactions, and familial dealings of a genuine believer.
-- Grammatical Accusative ('Sibghatallah'): In classical Arabic grammar, this serves as a verbal noun functioning as an imperative (Maf'ool Mutlaq)—"Hold steadfast to the Color of Allah!"
+[سوال: میں اپنے دل پر اللہ کا رنگ کیسے گہرا کر سکتا ہوں؟ | جواب: تین آسان کام شروع کیجیے: روز قرآن کی چند آیات سمجھ کر پڑھیں، بری صحبت کے بجائے نیک لوگوں سے قریب رہیں، اور ہر چھوٹے بڑے فیصلے سے پہلے خود سے پوچھیں: "اس میں اللہ کس بات سے خوش ہوگا؟"]
 
-4. Authoritative Classical Commentary on "Sibghatullah":
-Grand exegetes such as Abdullah ibn Abbas, Hasan al-Basri, Mujahid, and Qatadah interpreted "Sibghatullah" across three complementary dimensions:
-- The Pristine Religion of Islam (Dinullah).
-- The Inherent Primordial Monotheistic Nature (Fitrah).
-- Pure Sincere Faith and Righteous Practice (Iman wa 'Amal Salih).
+---
 
-5. The Rhetorical Challenge: "And Who is Better than Allah in Imparting Color?"
-This rhetorical inquiry operates as an absolute universal negation:
-All human ideologies, philosophical constructs, societal customs, and political dogmas are flawed, transient, and prone to prejudice. Their colors quickly fade and degenerate into oppression. The divine dye of divine revelation alone produces a balanced, noble, compassionate, and enduring moral civilization.
+# زندگی کا سبق
+**دکھاوے کی رسوم نہیں، اندر کا بدلاؤ اصل چیز ہے۔ اللہ کا رنگ وہ ہے جو تمہیں تنہائی میں بھی سچا اور لوگوں کے درمیان بھی رحم دل بنا دے۔**`,
+    tafseerEn: `# Ayah 138 — Sibghatullah: The Most Beautiful Color Any Soul Can Wear
 
-6. "And We Are His Worshippers": Action Over Empty Claims:
-The verse concludes with "wa nahnu lahu 'abidoon." While sacramentalism promised automatic salvation through a one-time physical dip, Islam demands active, lifelong moral vigilance. Faith without prayer, ethical commerce, charity, and self-restraint is an empty illusion. Worship is the living water that continuously preserves the luster of the divine color.
+### صِبْغَةَ اللَّهِ ۖ وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً ۖ وَنَحْنُ لَهُ عَابِدُونَ
 
-7. Ten Hallmark Indicators of the Divine Hue in Daily Life:
-1. Truthful speech untainted by deceit, slander, or gossip.
-2. Modest gazes that respect boundaries and guard chastity.
-3. Strict adherence to lawful (Halal) sustenance, rejecting unlawful wealth.
-4. Forgiving hearts that pardon injuries and suppress vindictive wrath.
-5. Sincere prayer (Salah) performed as an intimate spiritual sanctuary.
-6. Dutifulness and tenderness toward parents and kin.
-7. Uncompromising justice, upholding truth even against one's own self or relatives.
-8. Humility (Tawadu') devoid of ostentation and arrogance.
-9. Patience in hardship and profound gratitude in abundance.
-10. Unapologetic Islamic identity, refusing to compromise divine principles to accommodate prevailing cultural fashions.
+**Translation (meaning):**
+We take on the coloring of Allah! And who is better than Allah in coloring? And it is Him alone whom we worship.
 
-8. Doctrinal and Jurisprudential Insights:
-- Demolition of Original Sin: Islam categorically affirms that humanity is born spiritually pure and free of inherited guilt.
-- Rejection of Mechanical Salvation: No baptismal waters or priestly absolutions substitute for personal repentance and moral effort.
-- Purifying Culture: Islamic identity cleanses societal customs from harmful pagan elements while preserving beneficial human traditions.
+![Radiant courtyard of the Sacred Mosque — a symbol of the enduring beauty of faith](/src/assets/images/kabah_sacred_sanctuary_1794589556284.jpg)
 
-9. Clarifying Everyday Questions:
-- Q: How can a modern individual acquire this divine color? A: By immersing one's mind in daily Qur'anic reflection, maintaining righteous companionship, and bringing all worldly affairs into harmony with Islamic ethics.
-- Q: Does taking on the color of Allah require abandoning worldly success? A: Absolutely not. The noble Companions were merchants, diplomats, and statesmen; however, their trade and governance were completely governed by divine integrity.
+---
 
-10. Thematic Cohesion with Adjoining Verses:
-Ayah 137 verified that true guidance follows prophetic precedent; Ayah 138 defines this transformation as 'Sibghatullah'; and Ayah 139 establishes that the indispensable core of this hue is unwavering sincerity (Ikhlas).`
+## A Dye That Reaches the Soul
+Few metaphors in the entire Qur'an are as gentle and unforgettable as **"Sibghatullah"**—*the coloring of Allah.*
+
+At the time of revelation, a common Christian ceremony involved baptism: dipping a newborn or new convert into tinted, blessed water to wash away "original sin" and imprint a religious identity from the outside.
+
+Allah answers with radiant simplicity: a human soul is **born pure**—it doesn't need tinted water to erase inherited guilt. What transforms a person isn't a ritual splashed on the skin. It is **living faith absorbed deep inside the heart**, colouring how you think, speak, love, and behave.
+
+---
+
+## The Deep Meaning of "Sibghah"
+In Arabic, **"Sibghah"** refers to a rich, permanent dye for fabric.
+
+When cloth is truly dyed:
+1. The colour doesn't sit lightly on the surface—it soaks into **every single thread**.
+2. Ordinary wear and washing cannot easily fade it away.
+3. The entire garment takes on a calm, unified beauty.
+
+That is how genuine Islam works. A person coloured by Allah isn't just gentle inside the mosque and harsh at home. The light of faith glows quietly through their marriage, their work, their friendships, their anger, and their solitude.
+
+---
+
+## Human Trends Fade—Allah's Color Lasts
+Allah asks a question that lingers in the heart: **"And who is better than Allah in coloring?"**
+
+The colours society sells us—status, applause, pride, passing trends—look dazzling for a season and then quietly fade. The colour Allah gives a sincere heart brings a beauty time cannot touch:
+- **Honesty** on the tongue, even when lying feels easier.
+- **Modesty** in the eyes and manners.
+- **Peace** in lawful (*halal*) earnings.
+- **Gentleness** and forgiveness when anger wants revenge.
+- **Patience** during storms and **gratitude** during blessings.
+- **Humility** instead of arrogance.
+
+And the closing words remind us how to keep that colour bright: **"And it is Him alone whom we worship."** A lasting colour isn't stamped once and forgotten—it is refreshed every day through prayer, remembrance, repentance, and steady goodness.
+
+[QUESTION: Does taking on "the coloring of Allah" mean giving up career, family, or worldly joy? | ANSWER: Not at all! The Companions traded, farmed, built families, and laughed with friends—they simply let Allah's honesty, kindness, and limits colour every part of the lives they lived.]
+
+[QUESTION: What is a simple first step to deepen Allah's color in my heart? | ANSWER: Spend a few quiet minutes each day reflecting on a few verses of the Qur'an, stay close to good-hearted company, and pause before daily choices to ask: "Which option pleases Allah most?"]
+
+---
+
+# Life Lesson
+**Outward rituals cannot change a heart—sincere devotion does. Wear the color of Allah so deeply that it makes you truthful when alone and merciful among people.**`
   },
   139: {
     arabic: 'قُلْ أَتُحَاجُّونَنَا فِي اللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ وَنَحْنُ لَهُ مُخْلِصُونَ',
@@ -3901,140 +4486,126 @@ Ayah 137 verified that true guidance follows prophetic precedent; Ayah 138 defin
       { arabic: 'لَهُ', transliteration: 'lahu', translationEn: 'to Him / for Him alone', translationUr: 'خاص اسی کے لیے' },
       { arabic: 'مُخْلِصُونَ', transliteration: 'mukhlisoon', translationEn: 'sincerely devoted / purified in faith', translationUr: 'خالص اخلاص رکھنے والے / یکسو بندے ہیں' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۳۹ — نسلی تفاخر کا خاتمہ، ربوبیتِ عامہ اور اخلاصِ نیت کی تفصیلی تشریح
+    tafseerUr: `# آیت ۱۳۹ — وہ ہمارا بھی رب ہے، تمہارا بھی: اخلاص ہی اصل معیار ہے
 
-اس آیت کریمہ میں اللہ تعالیٰ نے تمام انسانوں کے درمیان نسلی اور خاندانی برتری کے جھوٹے بتوں کو پاش پاش کر دیا ہے اور بندگی کا اصل راز "اخلاص" کو قرار دیا ہے۔ آئیے اس آیت کے مفاہیم کو نہایت سلیس، آسان اور جامع ۱۰ حصوں میں سمجھتے ہیں:
+### قُلْ أَتُحَاجُّونَنَا فِي اللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ وَنَحْنُ لَهُ مُخْلِصُونَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت کا آسان ترین مطلب یہ ہے کہ:
-"اے نبی ﷺ! آپ ان یہودیوں اور عیسائیوں سے فرمائیے: کیا تم ہم سے اللہ کے بارے میں اس بات پر جھگڑ رہے ہو کہ اس نے بنو اسرائیل کے بجائے ایک عرب (حضرت محمد ﷺ) کو اپنا آخری نبی کیوں بنا دیا؟ ذرا سوچو تو سہی! اللہ صرف تمہارا اکیلا رب تو نہیں ہے، وہ تو ہم سب کا، پوری دنیا اور تمام کائنات کا پروردگار ہے۔ اس کی مرضی ہے کہ وہ جس بندے کو چاہے اپنے دین کی رہنمائی کے لیے چن لے۔ اور یاد رکھو! اللہ کے ہاں کوئی رشتہ داری یا سفارش نہیں چلتی؛ ہمارے کاموں کا بدلہ ہمیں ملے گا اور تمہارے کرتوتوں کا بدلہ تمہیں ملے گا۔ اور ہمارا حال یہ ہے کہ ہم کسی دنیاوی دکھاوے یا نسلی غرور کے بغیر، خالص دل سے صرف اور صرف اسی ایک اللہ کی بندگی کرتے ہیں۔"
+**ترجمہ (مفہوم):**
+کہہ دو: کیا تم ہم سے اللہ کے بارے میں جھگڑتے ہو، حالانکہ وہ ہمارا بھی رب ہے اور تمہارا بھی رب ہے؟ ہمارے لیے ہمارے اعمال ہیں اور تمہارے لیے تمہارے اعمال، اور ہم تو خالص اسی کے وفادار ہیں۔
 
---------------------------------------------------
-۲. شانِ نزول اور مدینہ کے یہود کا حسد:
---------------------------------------------------
-جب مدینہ منورہ میں حضور اکرم ﷺ کی دعوت پھیلنے لگی تو یہودیوں کو سخت تکلیف ہوئی۔ ان کا خیال تھا کہ چونکہ حضرت اسحاق اور یعقوب علیہما السلام کے بعد سینکڑوں سال تک انبیاء بنو اسرائیل میں آتے رہے، اس لیے نبوت گویا ان کے خاندان کی موروثی جائیداد بن چکی ہے۔
-جب انہوں نے دیکھا کہ آخری نبی حضرت اسماعیل علیہ السلام کی اولاد اور قریشِ مکہ میں سے تشریف لائے ہیں، تو وہ حسد کی آگ میں جل بھن گئے اور مسلمانوں سے تکرار کرنے لگے:
-"خدا صرف ہمارے ساتھ ہے، نبوت صرف ہمارا حق ہے، تم پر وحی کیسے آ سکتی ہے؟"
-اس آیت میں اللہ پاک نے ان کی اس جہالت بھری سوچ کا پردہ چاک فرمایا۔
+![سنہری دھوپ میں چمکتے صحرائی پہاڑ — ایک ہی رب جو سب کا پالنے والا ہے](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی گہری اور آسان وضاحت:
---------------------------------------------------
-- 'أَتُحَاجُّونَنَا' (کیا تم ہم سے حجت بازی اور تکرار کرتے ہو): لفظ 'حجاج' اس بحث کو کہتے ہیں جو بلاوجہ کی ضد اور ہٹ دھرمی پر قائم ہو۔
-- 'فِي اللَّهِ' (اللہ کے معاملے میں): یعنی اللہ کے فیصلے اور اس کے رسول کے انتخاب کے بارے میں۔
-- 'وَهُوَ رَبُّنَا وَرَبُّكُمْ' (حالانکہ وہی ہمارا بھی رب ہے اور تمہارا بھی رب ہے): اس میں حکمت کا سمندر ہے کہ اگر وہ تمہارا بھی پیدا کرنے والا ہے اور ہمارا بھی، تو پھر وہ اپنے کسی بھی بندے کو عزت دے سکتا ہے۔ تم اس کے فیصلوں پر اعتراض کرنے والے کون ہوتے ہو؟
-- 'وَلَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ' (ہمارے اعمال ہمارے لیے اور تمہارے اعمال تمہارے لیے): قیامت کے دن نجات خاندانی شجرے سے نہیں بلکہ اپنے ذاتی نامۂ اعمال سے ملے گی۔
-- 'وَنَحْنُ لَهُ مُخْلِصُونَ' (اور ہم تو خالص اسی کے وفادار ہیں): اس میں مسلمانوں کی وہ صفت بیان فرمائی جو انہیں ہر قوم سے ممتاز کرتی ہے، یعنی شرک، ریاکاری اور دنیاوی لالچ سے پاک خالص عبادت۔
+---
 
---------------------------------------------------
-۴. اخلاص کیا ہے؟ اور اس کی اہمیت:
---------------------------------------------------
-'اخلاص' کا آسان لفظوں میں مطلب ہے "خالص پن"۔ جیسے اگر دودھ میں ایک قطرہ بھی ناپاکی کا مل جائے تو وہ خراب ہو جاتا ہے، اسی طرح اگر نیکی کے اندر ذرہ برابر بھی یہ نیت آ جائے کہ لوگ میری تعریف کریں، مجھے عزت ملے، مجھے نیک سمجھا جائے تو وہ نیکی اللہ کے ہاں برباد ہو جاتی ہے۔
-مفتی محمد شفیعؒ فرماتے ہیں: اخلاص روح کی طرح ہے اور عمل جسم کی طرح۔ جس طرح روح کے بغیر جسم ایک بے جان لاش بن جاتا ہے، اسی طرح اخلاص کے بغیر بڑی سے بڑی نماز، روزہ اور صدقہ اللہ کے ہاں بے وزن اور مردہ ہو جاتا ہے۔
+## "نبوت صرف ہمارا حق ہے" کی ضد کا پرسکون جواب
+مدینہ میں بہت سے یہودیوں کو اس بات سے سخت حسد تھا کہ آخری نبی ﷺ بنو اسرائیل میں سے نہیں بلکہ حضرت اسماعیل علیہ السلام کی نسل (عربوں) میں سے کیوں تشریف لائے!
 
---------------------------------------------------
-۵. احادیثِ نبویہ ﷺ کی روشنی میں اخلاص کی حقیقت:
---------------------------------------------------
-۱. صحیح بخاری کی پہلی ہی حدیث ہے:
-"إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ"
-(تمام اعمال کی قبولیت اور ان کا دارومدار صرف اور صرف نیتوں پر ہے)۔
-۲. حدیثِ قدسی میں اللہ تعالیٰ فرماتا ہے:
-"میں شرک سے تمام شریکوں سے زیادہ بے نیاز ہوں۔ جس شخص نے کوئی ایسا عمل کیا جس میں میرے ساتھ کسی اور کو بھی شریک کیا (یعنی لوگوں کو دکھانے کے لیے کیا)، میں اس عمل کو اور اس کے شرک دونوں کو چھوڑ دیتا ہوں اور ٹھکرا دیتا ہوں۔" (صحیح مسلم)۔
-۳. رسول اللہ ﷺ نے فرمایا:
-"اللہ تعالیٰ تمہاری صورتوں اور تمہارے مالوں کو نہیں دیکھتا، بلکہ وہ تمہارے دلوں اور تمہارے اعمال کو دیکھتا ہے۔"
+وہ بحث اور جھگڑا کرنے لگے، گویا نبوت ان کے خاندان کی جاگیر تھی۔
 
---------------------------------------------------
-۶. نسلی برتری کے بت کا خاتمہ (The Death of Racial Elitism):
---------------------------------------------------
-یہودی اپنے آپ کو "اللہ کے چہیتے بیٹے" سمجھتے تھے۔ آج بھی بہت سے لوگ اس بیماری میں مبتلا ہیں کہ ہم فلاں اچھے قبیلے کے ہیں، ہم سید ہیں، ہم چوہدری ہیں، ہم مغل ہیں یا پٹھان ہیں۔
-قرآنِ مجید نے اس آیت میں اعلان فرما دیا کہ اللہ کے ہاں کسی نسل کی کوئی قیمت نہیں۔
-اگر کوئی فرعون کے گھر میں پیدا ہو کر بھی حضرت آسیہ رضی اللہ عنہا جیسا سچا ایمان لے آئے تو وہ جنتی ہے؛ اور اگر کوئی نبی کے گھر میں پیدا ہو کر کنعان کی طرح نافرمانی کرے تو وہ جہنمی ہے۔
-اللہ کی ترازو میں صرف ایک ہی چیز وزنی ہے: ایمان، نیک عمل اور اخلاص!
+اللہ تعالیٰ نے نبی کریم ﷺ کو کتنا باوقار، نرم اور لاجواب جملہ سکھایا:
 
---------------------------------------------------
-۷. عقائد اور فقہی مسائل کا عمیق فہم:
---------------------------------------------------
-اس آیت سے اہلِ علم نے یہ بنیادی مسائل اخذ کیے ہیں:
-مسئلہ ۱: نبوت وہبی ہے، کسبی نہیں:
-یعنی نبوت کوئی ایسی چیز نہیں جسے انسان اپنی محنت، عبادت یا خاندانی سفارش سے حاصل کر سکے۔ یہ خالص اللہ تعالیٰ کا انعام ہے، وہ اپنی حکمت سے جس بندے کو چاہتا ہے نبوت عطا فرماتا ہے۔
-مسئلہ ۲: غیر مسلموں کے ساتھ مناظرے کا قرآنی ادب:
-قرآن مجید نے بد زبانی اور طعنے دینے کے بجائے ٹھوس عقلی اور منطقی دلائل دیے ہیں کہ جب خدا ایک ہے، تو پھر اس کے فضل پر تعصب کیسا؟
-مسئلہ ۳: ریاکاری (Show-off) شرکِ اصغر ہے:
-اگر کوئی شخص نیکی اس لیے کرے تاکہ لوگ اسے پارسا کہیں، تو حدیث میں اسے "چھوٹا شرک" قرار دیا گیا ہے اور اس سے سختی سے بچنے کی تاکید کی گئی ہے۔
+**"وہ ہمارا بھی رب ہے اور تمہارا بھی رب ہے!"**
 
---------------------------------------------------
-۸. ہماری روزمرہ زندگی کے لیے عملی اسباق:
---------------------------------------------------
-۱. اپنی نیت کی روزانہ نگرانی: ہر نماز، نیکی، صدقہ اور اچھے کام سے پہلے اپنے دل سے پوچھیں کہ کیا میں یہ صرف اللہ کو راضی کرنے کے لیے کر رہا ہوں یا لوگوں میں واہ واہ سمیٹنے کے لیے؟
-۲. تعصب اور نسل پرستی سے توبہ: کبھی کسی انسان کو اس کی ذات، رنگ، نسل یا زبان کی بنیاد پر حقیر نہ سمجھیں۔
-۳. اعتراض کرنے کے بجائے اپنی فکر: دوسروں کی غلطیاں نکالنے اور ان سے الجھنے کے بجائے اپنے گریبان میں جھانکیں کہ میرا اپنا نامۂ اعمال کیسا تیار ہو رہا ہے۔
+یعنی اللہ کسی ایک قبیلے، ایک زبان یا ایک نسل کا ذاتی رب نہیں ہے—وہ پوری کائنات کا خالق ہے! وہ اپنی حکمت سے جس بندے کو چاہے ہدایت دے اور جسے چاہے رسالت کا تاج پہنا دے۔ تم اس کے فیصلے پر اعتراض کرنے والے کون ہو؟
 
---------------------------------------------------
-۹. عام اذہان میں پیدا ہونے والے اہم سوالات اور جوابات:
---------------------------------------------------
-سوال ۱: کیا نیکی کرتے وقت دل میں ثواب کی امید رکھنا اخلاص کے خلاف ہے؟
-جواب: ہرگز نہیں! اللہ تعالیٰ سے ثواب اور جنت کی امید رکھنا اور جہنم سے پناہ مانگنا عین ایمان اور اخلاص کا حصہ ہے، کیونکہ یہ بھی اللہ ہی کے سامنے مانگنا ہے۔ اخلاص کے خلاف صرف یہ ہے کہ انسان بندوں سے داد و تحسین چاہے۔
+---
 
-سوال ۲: یہود نے حضور ﷺ پر کیا اعتراض کیا تھا؟
-جواب: انہوں نے کہا کہ جب ہم بنو اسرائیل میں اتنے انبیاء آ چکے ہیں، تو آخری نبی بنو اسماعیل (عربوں) میں سے کیوں آئے؟
+## دو جملے جو جھگڑا ختم کر دیتے ہیں
+ذرا اس آیت کی حکمت اور ادب پر غور کیجیے۔ جب سامنے والا بحث صرف ضد کے لیے کرے، تو گالی یا طعنے دینے کے بجائے قرآن یہ تہذیب سکھاتا ہے:
 
-سوال ۳: "وَلَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ" کا کیا مطلب ہے؟
-جواب: اس کا مطلب یہ ہے کہ بحث اور جھگڑا چھوڑو، کل قیامت کو سب دودھ کا دودھ اور پانی کا پانی ہو جائے گا، تم اپنے اعمال کا مزا چکھو گے اور ہم اپنے اعمال کا بدلہ پائیں گے۔
+1. **"لَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ"** — ہمارے اعمال ہمارے کھاتے میں، اور تمہارے اعمال تمہارے کھاتے میں۔ یعنی فضول جھگڑے میں وقت ضائع کرنے سے بہتر ہے کہ ہر کوئی اپنے کردار اور نیت کی فکر کرے!
+2. **"وَنَحْنُ لَهُ مُخْلِصُونَ"** — اور ہم تو **خالص اسی کے** ہیں۔
 
---------------------------------------------------
-۱۰. پچھلی اور اگلی آیات سے شاندار ربط:
---------------------------------------------------
-پچھلی آیت (۱۳۸) میں 'صبغۃ اللہ' (اللہ کا رنگ) اختیار کرنے کا حکم دیا گیا تھا، اس آیت (۱۳۹) میں بتایا گیا کہ اللہ کے رنگ میں رنگنے کی سب سے بڑی نشانی "اخلاص" ہے؛ اور اگلی آیت (۱۴۰) میں ان کے اس تاریخی مغالطے کی تردید کی گئی کہ حضرت ابراہیم وغیرہ یہودی یا عیسائی تھے۔`,
-    tafseerEn: `Comprehensive Theological Exposition (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 139 — The Annihilation of Theological Monopoly and the Supremacy of Pure Devotion (Ikhlas)
+---
 
-This magnificent verse delivers a crushing blow to sectarian elitism, establishing that salvation is governed by universal divine sovereignty and moral integrity rather than tribal heritage. Below is an exhaustive study across ten structured modules:
+## "مُخْلِصُونَ" — وہ راز جو ہر نیکی کو جان بخشتا ہے
+پچھلی آیت (۱۳۸) میں بات ہوئی تھی **"صِبْغَةَ اللَّهِ"** (اللہ کے رنگ) کی—اور اب اس آیت میں بتایا گیا کہ اس رنگ کی جان کیا ہے؟ **اخلاص!**
 
-1. Accessible Core Synthesis:
-The Almighty instructs the Holy Prophet ﷺ to present a straightforward, decisive argument to the disputing clerics:
-"Do you argue with us regarding the sovereignty of God, when He is equally our Cherisher and your Cherisher? He is the Lord of all humanity, not the tribal patron of a single lineage. He selects His messengers purely through divine wisdom. Each of us shall bear the consequences of our own deeds—our righteousness belongs to us, and your transgressions belong to you. And unlike those who mix faith with ethnic arrogance, our worship and devotion are consecrated exclusively to Him alone."
+اخلاص کا مطلب بالکل سیدھا ہے: خالص پن۔ جیسے خالص دودھ میں گندگی کا ایک قطرہ بھی اسے خراب کر دیتا ہے، اسی طرح اگر کسی نیکی میں دکھاوا، تعریف کی بھوک یا لوگوں کو متاثر کرنے کی نیت آ جائے، تو وہ عمل اللہ کے ہاں بے وزن ہو جاتا ہے۔
 
-2. Historical Context & Rabbinic Resentment:
-When the final Messenger ﷺ was raised from the descendants of Ishmael, Jewish theologians experienced intense jealousy. Having enjoyed an era where scores of prophets were sent to the House of Israel, they had begun to view divine election as an irrevocable hereditary entitlement. They contended:
-"Divine revelation is exclusively our heritage. How can an unlettered Arab be favored over the children of Israel?"
-This ayah confronts this arrogant sentiment with undeniable theological logic.
+صحیح بخاری کی پہلی حدیث ہے: **"اعمال کا دارومدار نیتوں پر ہے۔"**
 
-3. Detailed Linguistic & Rhetorical Breakdown:
-- 'A-Tuhajjoonana' (Do you dispute with us): From 'Hujjah', denoting contentious debate driven by stubbornness rather than genuine truth-seeking.
-- 'Wa Huwa Rabbuna wa Rabbukum' (While He is our Lord and your Lord): The universal attribution of 'Rabb' (Cherisher/Sustainer) levels all human pretension. God has no family tree and no chosen race; all are His created servants.
-- 'Wa Lana A'maluna wa Lakum A'malukum': Moral accountability is individualized. Lineage cannot absorb personal spiritual bankruptcy.
-- 'Wa Nahnu Lahu Mukhlisoon' (And we are sincerely devoted to Him): The crowning virtue of the believers—liberated from polytheism, spiritual ostentation, and sectarian bias.
+اور حدیثِ قدسی (صحیح مسلم) میں اللہ تعالیٰ فرماتا ہے: *"میں شرک سے سب سے زیادہ بے نیاز ہوں؛ جو کوئی ایسا عمل کرے جس میں میرے ساتھ کسی اور کو شریک کر دے، میں اسے اور اس کے شریک کو چھوڑ دیتا ہوں۔"*
 
-4. The Principle of Ikhlas (Pure Sincerity):
-Linguistically, 'Ikhlas' means absolute purification from impurities. Just as pure milk is ruined by a single drop of contamination, worship is rendered void if contaminated with vanity, arrogance, or a desire for public applause. Mufti Shafi notes: deeds are the physical vessel, but Ikhlas is the animating soul. Without sincere intent, the grandest exterior rituals are empty husks.
+اور اللہ پاک کا قانون کتنا پیارا ہے:
+**"اللہ تمہاری شکلوں اور تمہارے مالوں کو نہیں دیکھتا، بلکہ وہ تمہارے دلوں اور تمہارے اعمال کو دیکھتا ہے۔"**
 
-5. Prophetic Traditions on Sincerity:
-1. Sahih al-Bukhari: "Actions are judged solely by intentions."
-2. Sahih Muslim (Hadith Qudsi): "I am the most independent of partners. Whoever performs a deed wherein he associates a partner with Me, I abandon both him and his association."
-3. Prophetic Admonition: "Allah does not look at your outward appearances or wealth, but rather He gazes into your hearts and your deeds."
+[سوال: اگر میں کسی نیک کام پر جنت یا ثواب کی امید رکھوں، تو کیا یہ اخلاص کے خلاف ہے؟ | جواب: بالکل نہیں! اللہ کے انعام، مغفرت اور جنت کی چاہت رکھنا تو عین ایمان اور محبت کی علامت ہے۔ اخلاص کے خلاف یہ ہے کہ انسان اللہ کے بجائے لوگوں کی واہ واہ، شہرت یا دنیاوی تعریف کے لیے نیکی کرے۔]
 
-6. Dismantling Racial Supremacy:
-The Qur'an shatters the concept of hereditary privilege. Biological descent from prophets provides zero immunity from divine justice, as evidenced by Noah's son and Abraham's father. The sole metric of honor in the presence of God is conscious God-fearing piety (Taqwa).
+---
 
-7. Doctrinal & Juristic Corollaries:
-- Prophethood is Divine Grace (Wahbi), not Earned (Kasbi): Human beings cannot demand or earn the prophetic mantle through lineage or personal asceticism; it is conferred purely by divine election.
-- Method of Interfaith Discourse: Quranic debates avoid vitriol and instead employ disarming rational equity.
-- Minor Polytheism (Shirk Asghar): Ostentation in worship (Riya) is identified by the Prophet ﷺ as a concealed spiritual poison.
+## آج کے دور میں اخلاص کی آزمائش
+آج کل سوشل میڈیا اور دکھاوے کے دور میں یہ آیت اور بھی زیادہ اہم ہو گئی ہے۔
 
-8. Practical Transformation for Daily Life:
-- Regularly interrogate your intentions prior to every righteous deed.
-- Eradicate ethnic, nationalistic, and ancestral pride from personal social interactions.
-- Focus energy on personal moral self-rectification rather than engaging in fruitless sectarian polemics.
+ہر بار کچھ اچھا کرنے سے پہلے ایک سیکنڈ رک کر دل سے پوچھیے:
+- اگر کسی کو پتا نہ چلے، تو کیا میں پھر بھی یہ نیکی کروں گا؟
+- اگر کوئی شکریہ نہ کہے اور کوئی "لائک" نہ ملے، تو کیا پھر بھی میرا دل خوش رہے گا؟
+- کیا میں اپنی عبادت، صدقے اور حسنِ سلوک میں واقعی صرف اللہ کو راضی کر رہا ہوں؟
 
-9. Clarifying Theological Q&A:
-- Q: Does desiring paradise contradict Ikhlas? A: No, yearning for Allah's grace and salvation is an intrinsic pillar of sincere faith. Ikhlas forbids seeking the praise and validation of human creation.
-- Q: What did the Jews contest? A: The divine prerogative to confer the final universal revelation upon an Arab messenger.
+[سوال: جب کوئی جان بوجھ کر بحث میں الجھنا چاہے تو قرآن کیا طریقہ سکھاتا ہے؟ | جواب: نرمی اور وقار سے اپنی بات کہو، فضول تکرار سے پیچھے ہٹ جاؤ، اپنا وقت اپنی اصلاح میں لگاؤ اور فیصلہ اللہ کے حوالے کر دو۔]
 
-10. Harmonious Flow with Adjacent Verses:
-Ayah 138 introduced the vibrant metaphor of 'Sibghatullah' (the divine hue); Ayah 139 defines that hue as pure Ikhlas; and Ayah 140 systematically dismantles the false historical claims of their sectarian identity.`
+---
+
+# زندگی کا سبق
+**دوسروں سے بحث جیتنے کی کوشش چھوڑ دو، اپنے دل کی نیت جیتنے میں لگ جاؤ—کیونکہ آخر میں ہر انسان کو صرف اپنا خالص عمل ہی کام آئے گا۔**`,
+    tafseerEn: `# Ayah 139 — Our Lord and Your Lord: Why Sincerity Changes Everything
+
+### قُلْ أَتُحَاجُّونَنَا فِي اللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ وَنَحْنُ لَهُ مُخْلِصُونَ
+
+**Translation (meaning):**
+Say, "Do you argue with us about Allah, when He is our Lord and your Lord? For us are our deeds, and for you are your deeds—and we are sincerely devoted to Him alone."
+
+![Golden sunlight streaming over vast desert peaks — One Lord nourishing all of creation](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
+
+---
+
+## A Graceful Reply to Jealousy and Gatekeeping
+In Medina, some leaders resented the fact that the final Prophet ﷺ was chosen from the descendants of Ismail (AS) rather than their own lineage. They argued as if prophethood were a family heirloom that belonged only to them.
+
+Allah taught His Prophet ﷺ to respond with calm dignity instead of anger:
+
+**"He is our Lord and your Lord!"**
+
+Allah does not belong to one nation, one race, or one language. He is the Lord of every human being who has ever breathed. He chooses whom He wills out of infinite wisdom—and nobody gets to dictate where His mercy should fall.
+
+---
+
+## Two Calm Lines That End Endless Arguments
+Notice the extraordinary manners the Qur'an models when faced with stubborn disputes:
+
+1. **"For us are our deeds, and for you are your deeds."** Instead of wasting life in hostile back-and-forth, step back gracefully and take responsibility for your own record.
+2. **"And we are sincerely devoted to Him alone."**
+
+---
+
+## "Mukhlishoon" — The Secret That Brings Good Deeds to Life
+In Ayah 138, Allah showed us **"Sibghatullah"** (the coloring of Allah). Here, He reveals what keeps that colour real and luminous: **Ikhlas (sincerity).**
+
+Sincerity means purity of motive—doing good *only* for Allah. Just as one drop of impurity spoils a glass of clean milk, chasing applause, flattery, or status quietly hollows out even the biggest act of worship.
+
+The very first hadith in Sahih al-Bukhari reminds us: **"Actions are judged by their intentions."**
+
+And the Prophet ﷺ taught us in Sahih Muslim:
+**"Indeed, Allah does not look at your appearances or your wealth; He looks at your hearts and your deeds."**
+
+[QUESTION: Does hoping for Paradise or Allah's reward break sincerity (Ikhlas)? | ANSWER: Not at all! Longing for Allah's mercy, forgiveness, and Paradise is part of loving Him. What harms sincerity is performing good deeds to win admiration, praise, or status from people instead of Allah.]
+
+---
+
+## Testing Our Sincerity in a World of Showing Off
+In an age of constant posting, praise, and public visibility, this ayah is a quiet superpower.
+
+Before your next good deed, pause for just one second and ask your heart:
+- Would I still do this if nobody ever found out?
+- Would I still feel peaceful if nobody said "thank you" or applauded?
+- Am I truly trying to please the One who sees everything in secret?
+
+[QUESTION: How should we handle someone who only wants to argue about religion to prove they are right? | ANSWER: Speak gently and clearly, refuse to get dragged into bitter ego battles, turn your energy toward your own growth, and leave judgement peacefully to Allah.]
+
+---
+
+# Life Lesson
+**Stop trying to win arguments with people—focus on purifying your heart before Allah. In the end, only your sincere deeds will stand beside you.**`
   },
   140: {
     arabic: 'أَمْ تَقُولُونَ إِنَّ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطَ كَانُوا هُودًا أَوْ نَصَارَىٰ ۗ قُلْ أَأَنتُمْ أَعْلَمُ أَمِ اللَّهُ ۗ وَمَنْ أَظْلَمُ مِمَّن كَتَمَ شَهَادَةً عِندَهُ مِنَ اللَّهِ ۗ وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ',
@@ -4065,142 +4636,177 @@ Ayah 138 introduced the vibrant metaphor of 'Sibghatullah' (the divine hue); Aya
       { arabic: 'بِغَافِلٍ', transliteration: 'bi-ghafileen', translationEn: 'unaware', translationUr: 'بے خبر / غافل' },
       { arabic: 'عَمَّا تَعْمَلُونَ', transliteration: '\'amma ta\'maloon', translationEn: 'of what you do', translationUr: 'اس سے جو تم کرتے ہو' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۴۰ — یہود و نصاریٰ کی تاریخ سازی کا پردہ چاک اور کتمانِ حق کا ابطال
+    tafseerUr: `# آیت ۱۴۰ — کیا تم زیادہ جانتے ہو یا اللہ؟ سچ چھپانا سب سے بڑا ظلم ہے
 
-یہ آیت مبارکہ یہود و نصاریٰ کے سب سے بڑے تاریخی دعوے کو عقل، تاریخ اور الٰہی گواہی سے جڑ سے اکھاڑ پھینکتی ہے۔ اس آیت کی مفصل اور انتہائی آسان فہم تشریح درج ذیل ۱۰ جامع حصوں میں پیش ہے:
+### أَمْ تَقُولُونَ إِنَّ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطَ كَانُوا هُودًا أَوْ نَصَارَىٰ ۗ قُلْ أَأَنتُمْ أَعْلَمُ أَمِ اللَّهُ ۗ وَمَنْ أَظْلَمُ مِمَّن كَتَمَ شَهَادَةً عِندَهُ مِنَ اللَّهِ ۗ وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ
 
---------------------------------------------------
-۱. آسان اور عام فہم خلاصہ (ہر قاری کے لیے):
---------------------------------------------------
-اس آیت میں اللہ تعالیٰ فرماتا ہے:
-"اے پیغمبر! کیا یہ یہودی اور عیسائی یہ دعویٰ کرتے ہیں کہ حضرت ابراہیم، حضرت اسماعیل، حضرت اسحاق، حضرت یعقوب اور ان کے بارہ قبیلوں کے بزرگ (نعوذ باللہ) یہودی یا عیسائی تھے؟ آپ ان سے پوچھیے کہ بھلا تم زیادہ جانتے ہو یا کائنات کا خالق اللہ تعالیٰ؟ اور اس شخص سے بڑھ کر ظالم کون ہوگا جس کے پاس اللہ کی طرف سے سچی گواہی موجود ہو مگر وہ اپنے ذاتی مفاد اور ضد کی وجہ سے اسے چھپا لے؟ اور جو کچھ تم کر رہے ہو، اللہ اس سے ذرہ برابر بھی بے خبر نہیں ہے۔"
-اس کا آسان ترین مطلب یہ ہے کہ جب حضرت ابراہیم علیہ السلام کے دور میں نہ تورات تھی، نہ انجیل، نہ یہودیت کا نام و نشان تھا اور نہ عیسائیت کا، تو وہ یہودی یا عیسائی کیسے ہو سکتے تھے؟ وہ تو صرف اور صرف ایک اللہ کے فرمانبردار بندے (مسلم) تھے۔
+**ترجمہ (مفہوم):**
+یا تم یہ کہتے ہو کہ ابراہیم، اسماعیل، اسحاق، یعقوب اور ان کی اولاد یہودی یا عیسائی تھے؟ کہہ دو: کیا تم زیادہ جانتے ہو یا اللہ؟ اور اس سے بڑھ کر ظالم کون ہوگا جس کے پاس اللہ کی طرف سے ایک گواہی ہو اور وہ اسے چھپائے؟ اور اللہ تمہارے کاموں سے بے خبر نہیں۔
 
---------------------------------------------------
-۲. شانِ نزول اور تاریخی پس منظر:
---------------------------------------------------
-مدینہ منورہ میں جب یہود کے علماء اور نجران کے عیسائی پادری رسول اللہ ﷺ سے مناظرہ کرنے آئے تو دونوں میں آپس میں بھی شدید اختلاف تھا لیکن اسلام کی مخالفت میں وہ ایک ہو جاتے تھے۔
-یہودی کہتے تھے: "حضرت ابراہیم علیہ السلام ہمارے تھے، وہ یہودی تھے۔"
-عیسائی کہتے تھے: "نہیں! وہ ہمارے تھے، وہ نصرانی (عیسائی) تھے۔"
-دونوں فریق سیدنا ابراہیم علیہ السلام کی عظیم الشان شخصیت کو ہائی جیک کر کے اپنا فرقہ وارانہ لیبل لگانا چاہتے تھے تاکہ عوام کو یہ تاثر دیں کہ ان کا مذہب ہی سب سے پرانا اور سچا ہے۔
-اللہ تعالیٰ نے اس آیت میں ان دونوں کو بے نقاب کر دیا اور بتایا کہ یہ دونوں جھوٹے ہیں، کیونکہ اصل حقیقت ان کی اپنی کتابوں میں لکھی ہوئی ہے مگر وہ حسد کی وجہ سے اسے چھپا رہے ہیں۔
+![اسلامی صحن کی کھلی کتاب اور روشن محرابیں — علم کی امانت اور سچ کی گواہی کا پیغام](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
 
---------------------------------------------------
-۳. تاریخی اور عقلی مسکت جواب (Chronological Truth):
---------------------------------------------------
-اللہ تعالیٰ نے نبی کریم ﷺ کے ذریعے ان سے ایسا سوال پوچھا جس کا ان کے پاس کوئی جواب نہ تھا: "أَأَنتُمْ أَعْلَمُ أَمِ اللَّهُ" (کیا تم زیادہ جانتے ہو یا اللہ؟)
-تاریخی حقیقت یہ ہے کہ:
-۱. حضرت ابراہیم علیہ السلام کا زمانہ حضرت موسیٰ علیہ السلام سے تقریباً ایک ہزار سال پہلے کا ہے!
-۲. اور حضرت عیسیٰ علیہ السلام سے تقریباً دو ہزار سال پہلے کا ہے!
-۳. لفظ 'یہودی' حضرت یعقوب علیہ السلام کے چوتھے بیٹے 'یہودا' (Judah) کے نام سے صدیوں بعد اس وقت رائج ہوا جب بنی اسرائیل کی سلطنت تقسیم ہوئی۔
-۴. لفظ 'نصرانی' یا 'عیسائی' حضرت عیسیٰ علیہ السلام کے سینکڑوں سال بعد پکارا جانے لگا۔
-اب ایک عام عقل کا انسان بھی سمجھ سکتا ہے کہ جو مذہب اور اصطلاح کسی نبی کے گزرنے کے ایک یا دو ہزار سال بعد وجود میں آئی ہو، وہ گزرا ہوا نبی اس مذہب کا پیروکار کیسے ہو سکتا ہے؟
-جیسے کوئی آج یہ دعویٰ کرے کہ "علامہ اقبال یا مغل بادشاہ بابر کسی موجودہ سیاسی پارٹی کے ممبر تھے!" تو ہر ذی ہوش ہنس پڑے گا کہ جب وہ پارٹی ہی ان کے بعد بنی تو وہ اس کے ممبر کیسے ہو سکتے ہیں؟
+---
 
---------------------------------------------------
-۴. لفظ 'الْأَسْبَاطَ' کی تحقیق:
---------------------------------------------------
-'الاسباط' عربی زبان میں 'سبط' کی جمع ہے۔
-جس طرح حضرت اسماعیل علیہ السلام کی اولاد میں خاندانوں کو 'قبیلہ' کہا جاتا ہے، اسی طرح حضرت اسحاق اور یعقوب علیہم السلام کی اولاد میں خاندانوں کو 'سبط' کہا جاتا ہے۔
-حضرت یعقوب علیہ السلام کے بارہ بیٹے تھے جن سے بنو اسرائیل کے بارہ بڑے قبائل وجود میں آئے۔ قرآن نے واضح فرمایا کہ وہ بارہ قبائل اور ان کے درمیان آنے والے کثرت سے انبیاء بھی کسی فرقے پر نہیں بلکہ خالص دینِ توحید (اسلام) پر تھے۔
+## ایک سادہ سوال جس نے تاریخ کا جھوٹ بے نقاب کر دیا
+مدینہ کے یہودی اور نجران کے عیسائی دونوں حضرت ابراہیم علیہ السلام اور ان کے خاندان پر اپنا اپنا لیبل لگانے کی کوشش کر رہے تھے۔ ایک کہتا: *"وہ یہودی تھے!"* دوسرا کہتا: *"نہیں، وہ عیسائی تھے!"*
 
---------------------------------------------------
-۵. کتمانِ شہادت (سچی گواہی چھپانے) کا سنگین جرم:
---------------------------------------------------
-"وَمَنْ أَظْلَمُ مِمَّن كَتَمَ شَهَادَةً عِندَهُ مِنَ اللَّهِ"
-(اور اس سے بڑا ظالم کون ہوگا جس نے اس گواہی کو چھپایا جو اس کے پاس اللہ کی طرف سے تھی؟)
-یہود و نصاریٰ کے علماء یہ اچھی طرح جانتے تھے اور تورات و انجیل کے اصل نسخوں میں پڑھتے تھے کہ:
-- اوّل: حضرت ابراہیم علیہ السلام موحد اور مسلم تھے، کسی فرقے کے پابند نہ تھے۔
-- دوم: حضرت اسماعیل علیہ السلام کی اولاد میں سے آخری نبی حضرت محمد ﷺ مبعوث ہوں گے جن پر ایمان لانا فرض ہوگا۔
-لیکن ان علماء نے دیکھا کہ اگر ہم نے یہ سچ مان لیا تو ہماری چودھراہٹ، سرداری، مذہبی اجارہ داری اور نذرانے ختم ہو جائیں گے۔ لہٰذا انہوں نے جان بوجھ کر سچائی پر پردہ ڈال دیا۔
-مفتی محمد شفیعؒ فرماتے ہیں: دنیا میں کسی کا مال چھیننا یا جان لینا بہت بڑا ظلم ہے، لیکن حق اور سچائی کو چھپا کر انسانوں کو گمراہی میں ڈالنا کائنات کا سب سے بڑا ظلم ہے، اسی لیے فرمایا: "اس سے بڑھ کر ظالم کون ہو سکتا ہے!"
+اللہ تعالیٰ نے ان سے صرف ایک سادہ مگر لاجواب سوال پوچھا:
 
---------------------------------------------------
-۶. "وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ" کی قرآنی تنبیہ:
---------------------------------------------------
-آیت کے آخر میں ایک لرزہ خیز جملہ فرمایا: "اور اللہ تمہارے کرتوتوں سے ہرگز بے خبر نہیں ہے!"
-اس میں ان بددیانت علماء کے لیے سخت وعید ہے کہ تم دنیا میں اپنی چرب زبانی، جھوٹے فتووں اور مصلحتوں سے سادہ لوح عوام کو تو دھوکا دے سکتے ہو، لیکن اس پروردگار سے کیسے بچو گے جو دلوں کے بھید اور نیتوں کے ارادوں تک کو جانتا ہے؟
+**"أَأَنتُمْ أَعْلَمُ أَمِ اللَّهُ؟"** — *کیا تم زیادہ جانتے ہو یا اللہ؟*
 
---------------------------------------------------
-۷. عقائد اور فقہی مسائل کا بیان:
---------------------------------------------------
-اس آیت مبارکہ سے علمائے امت نے درج ذیل اہم احکام اخذ فرمائے ہیں:
-۱. گواہی چھپانا حرامِ قطعی ہے: اگر کسی شخص کے پاس کسی مظلوم کے حق میں سچی گواہی ہو اور وہ بغیر کسی شرعی عذر کے اسے چھپائے تو وہ سخت گناہ گار اور ظالم ہے۔
-۲. دینی مسائل میں خیانت: اگر کوئی عالم محض دنیا کمانے یا لوگوں کو خوش کرنے کے لیے قرآن و حدیث کے صحیح حکم کو چھپائے تو اس پر اللہ کی اور تمام فرشتوں کی لعنت برستی ہے۔
-۳. اسلام ہی تمام انبیاء کا مشترکہ دین ہے: آدم علیہ السلام سے لے کر خاتم النبیین محمد ﷺ تک تمام انبیاء کا بنیادی عقیدہ ایک ہی تھا یعنی توحید اور اللہ کی رضا کے آگے سر تسلیم خم کرنا۔
+ذرا تاریخ پر ہی ایک نظر ڈال لیجیے:
+- حضرت ابراہیم علیہ السلام، حضرت موسیٰ علیہ السلام سے تقریباً **ایک ہزار سال پہلے** گزرے تھے!
+- اور حضرت عیسیٰ علیہ السلام سے تقریباً **دو ہزار سال پہلے**!
+- "یہودی" اور "عیسائی" کے نام تو ان کے کئی صدیوں بعد وجود میں آئے!
 
---------------------------------------------------
-۸. عصرِ حاضر کے انسان کے لیے عملی اسباق:
---------------------------------------------------
-- فرقہ واریت اور تنگ نظری سے پرہیز: ہمیں دین کو کسی خاص قوم، برادری یا فرقے کی جاگیر نہیں سمجھنا چاہیے، بلکہ حق جہاں بھی ملے اسے کھلے دل سے تسلیم کرنا چاہیے۔
-- سچائی کا ساتھ دینا: ذاتی فائدے، نوکری، یا سیاسی مفاد کی خاطر حق بات کو چھپانا یا توڑ مروڑ کر پیش کرنا شدید گناہ ہے۔
-- قرآنی تعلیمات کا عام فہم پرچار: ہمیں چاہیے کہ اللہ کے سچے دین کو چھپانے کے بجائے زیادہ سے زیادہ آسان اور عام فہم انداز میں لوگوں تک پہنچائیں۔
+جو نام کسی نبی کے جانے کے ایک دو ہزار سال بعد بنے ہوں، وہ گزرا ہوا نبی اس نام کا کیسے ہو سکتا ہے؟ ان سب کا دین صرف ایک تھا: **خالص توحید اور اللہ کی فرمانبرداری (اسلام)!**
 
---------------------------------------------------
-۹. عام اذہان میں پیدا ہونے والے اہم سوالات اور جوابات:
---------------------------------------------------
-سوال ۱: یہودی اور عیسائی حضرت ابراہیم کو اپنا کیوں کہتے تھے؟
-جواب: کیونکہ حضرت ابراہیم علیہ السلام کا مقام پوری دنیا اور تمام ادیان میں اتنا بلند اور محترم تھا کہ ہر کوئی ان کی عظمت کا سہارا لے کر اپنے آپ کو برحق ثابت کرنا چاہتا تھا۔
+---
 
-سوال ۲: کیا تورات اور انجیل میں حضور ﷺ کا ذکر موجود تھا؟
-جواب: بالکل! قرآن مجید نے سورۃ الاعراف (آیت ۱۵۷) میں صراحت کے ساتھ فرمایا کہ وہ لوگ رسول اللہ ﷺ کا نام اور صفات اپنی کتابوں تورات اور انجیل میں لکھی ہوئی پاتے تھے۔
+## سچائی چھپانا کتنا بڑا ظلم ہے؟
+پھر قرآن نے ایک اور پردہ اٹھایا جو بہت ہی سنگین ہے:
 
-سوال ۳: اگر کوئی شخص حق جاننے کے باوجود خاموش رہے تو کیا وہ بھی گناہ گار ہے؟
-جواب: جی ہاں! حدیث شریف میں آتا ہے کہ حق بات سے خاموش رہنے والا شخص 'گونگا شیطان' (الساكت عن الحق شيطان أخرس) ہے۔
+**"وَمَنْ أَظْلَمُ مِمَّن كَتَمَ شَهَادَةً عِندَهُ مِنَ اللَّهِ"**
+*(اور اس سے بڑا ظالم کون ہوگا جس کے پاس اللہ کی طرف سے کوئی سچی گواہی ہو اور وہ اسے چھپا لے؟)*
 
---------------------------------------------------
-۱۰. اگلی آیت (۱۴۱) سے ربط:
---------------------------------------------------
-جب یہود و نصاریٰ کے اس جھوٹے دعوے کی دھجیاں بکھیر دی گئیں تو اگلی ہی آیت (۱۴۱) میں اللہ تعالیٰ نے آخری فیصلہ فرما دیا کہ وہ بزرگ تو گزر چکے، ان کے نعرے لگانا چھوڑو اور اپنے اعمال کی فکر کرو!`,
-    tafseerEn: `Exhaustive Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 140 — Dismantling Sectarian Anachronisms and Exposing the Concealment of Divine Truth
+کچھ علماء حق کو جانتے تھے۔ انہیں اپنی اصل کتابوں میں حضرت ابراہیمؑ کی سچی پہچان بھی معلوم تھی اور آخری نبی ﷺ کی نشانیاں بھی! لیکن انہیں ڈر تھا کہ اگر سچ بول دیا تو ان کی سرداری، عزت، عہدہ اور آمدنی ختم ہو جائے گی۔
 
-This pivotal verse delivers an insurmountable rational and scriptural rebuttal to Jewish and Christian historical revisionism. Below is a comprehensive exposition in ten systematic sections:
+**ذاتی فائدے کے لیے حق کو چھپا لینا صرف ایک چھوٹی غلطی نہیں—قرآن کی نظر میں یہ بہت بڑا ظلم ہے، کیونکہ اس سے بے شمار معصوم لوگ گمراہی میں رہ جاتے ہیں۔**
 
-1. Accessible Core Synthesis:
-The verse addresses the religious controversy surrounding the identity of earlier prophets:
-"Do you dare claim that Abraham, Ishmael, Isaac, Jacob, and the twelve patriarch tribes were Jews or Christians? Say to them: Who knows better—you or the Almighty God? And who is more tyrannical than the one who conceals a clear testimony he holds from Allah? And Allah is never oblivious to what you do."
-The essence is clear: Monotheism and divine surrender (Islam) preceded all sectarian labels by centuries.
+اور آخر میں دل ہلا دینے والی یاددہانی ہے:
+**"وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ"** — اور اللہ تمہارے کاموں سے ذرہ برابر بے خبر نہیں! انسان دنیا کو دھوکا دے سکتا ہے، اپنے رب کی نظر سے نہیں بچ سکتا۔
 
-2. Historical Context & The Madinan Debates:
-In Madinah, Jewish rabbis and Christian envoys from Najran debated passionately before the Prophet ﷺ. Each sect claimed that Abraham was the forefather of their specific denominational dogma. They sought to monopolize spiritual legitimacy to persuade the Arab populace that salvation was exclusive to their clerical club.
+[سوال: اس آیت میں "الْأَسْبَاط" سے کون مراد ہیں؟ | جواب: حضرت یعقوب علیہ السلام کے بارہ بیٹوں کی نسلیں اور قبیلے، جن میں اللہ نے بہت سے نیک انبیاء بھیجے۔ یہ سب کسی بعد کے فرقے پر نہیں بلکہ خالص توحید پر قائم تھے۔]
 
-3. The Decisive Chronological Refutation:
-"Say: Are you more knowing, or is Allah?"
-Historical chronology provides an absolute refutation:
-- Patriarch Abraham lived approximately 1,000 years prior to Moses and the revelation of the Torah.
-- He lived approximately 2,000 years prior to Jesus and the revelation of the Gospel.
-- The term "Judaism" emerged centuries later, derived from Judah (the fourth son of Jacob).
-- The term "Christianity" was coined generations after the ascension of Christ.
-Attributing post-exilic sectarian designations to foundational pre-Mosaic monotheists is a glaring historical absurdity.
+[سوال: عام مسلمان کی زندگی میں سچی گواہی چھپانے کا کیا مطلب ہے؟ | جواب: عدالت میں کسی مظلوم کے حق میں سچ نہ بولنا، نوکری یا تعلق کی خاطر جھوٹ کا ساتھ دینا، یا علم ہونے کے باوجود لوگوں کو صحیح دینی یا اخلاقی بات بتانے سے جان بوجھ کر گریز کرنا—یہ سب سچائی چھپانے کی صورتیں ہیں۔]
 
-4. Research on "Al-Asbat" (The Twelve Tribes):
-'Al-Asbat' is the plural of 'Sibt', designating the twelve grand patriarchal branches that stemmed from the twelve sons of Jacob. Dozens of righteous prophets were raised among them. All walked upon the unblemished path of pure Tawhid.
+---
 
-5. The Heinous Crime of Concealing Sacred Truth:
-"And who is more unjust than one who conceals a testimony he has from Allah?"
-The clerical elite possessed undeniable documentation in their authentic scripture:
-- That Abraham was an unadulterated monotheist ('Hanif').
-- Prophecies detailing the universal mission of the final Prophet Muhammad ﷺ from the line of Ishmael.
-Terrified of losing their social prestige, political leverage, and ecclesiastical tithes, they deliberately concealed this testimony. Mufti Shafi notes that hiding divine truth to preserve worldly status is the highest tier of spiritual crime.
+## ہمارے دلوں کے لیے سچا محاسبہ
+آج بھی ہم میں سے ہر شخص کسی نہ کسی وقت اس امتحان سے گزرتا ہے:
 
-6. The Divine Warning: "Allah is Not Unaware":
-The verse concludes with an uncompromising declaration. Corrupt religious leaders may mislead naive congregations, but they cannot escape the divine gaze. Divine justice will exact absolute accountability.
+- جب سچ بولنے سے میرا ذاتی نقصان یا ناراضگی کا ڈر ہو—تو کیا میں سچ کہتا ہوں؟
+- جب کسی کی غلطی کی وجہ سے کوئی بے گناہ پھنس رہا ہو—تو کیا میں خاموش رہتا ہوں یا گواہی دیتا ہوں؟
+- جب اللہ کے دین کا کوئی حکم میری عادت کے خلاف ہو—تو کیا میں اسے چھپاتا ہوں یا ایمانداری سے قبول کرتا ہوں؟
 
-7. Doctrinal & Juristic Corollaries:
-- Suppression of Legal Testimony: Concealing truth in judicial or moral matters is strictly prohibited in Islamic jurisprudence.
-- Academic Integrity in Faith: Distorting divine scripture for political or financial convenience incurs divine condemnation.
-- Universal Monotheism: All genuine prophets preached one indivisible religion: total submission to the One True God.
+---
 
-8. Practical Lessons for the Modern Believer:
-- Reject sectarian exclusivity and bigotry.
-- Champion truth fearlessly, refusing to compromise integrity for temporary worldly advantage.
-- Communicate sacred knowledge openly and with clarity.
+# زندگی کا سبق
+**سچائی کو اپنی انا یا مفاد کی خاطر کبھی مت چھپاؤ۔ یاد رکھو، تم لوگوں کی نظروں سے بات چھپا سکتے ہو، مگر اللہ ہر حال سے باخبر ہے۔**
 
-9. Clarifying Theological Questions:
-- Q: Why did both groups claim Abraham? A: Because his moral stature was universally revered across Arabia and the Near East.
-- Q: How does this relate to the next verse? A: Once this historical deceit is exposed, Ayah 141 delivers the ultimate verdict: ancestors do not save descendants; personal deeds alone determine destiny.`
+---
+
+## آیات ۱۳۶ تا ۱۴۰ کے ۵ سنہری اسباق
+1. مومن تمام سچے انبیاء اور تمام آسمانی وحیوں کا احترام کرتا ہے اور کسی میں تفریق نہیں کرتا۔
+2. صحابہؓ جیسا سچا، بے لوث ایمان ہی ہدایت کی کسوٹی ہے، اور ضد (شقاق) انسان کو سچ سے دور رکھتی ہے۔
+3. اللہ کا رنگ (صِبْغَۃ اللَّہ) صرف ظاہری رسم نہیں، بلکہ دل، زبان اور کردار کی اندرونی خوبصورتی ہے۔
+4. اللہ سب کا رب ہے—نسلی غرور یا فضول بحثوں کے بجائے اپنے عمل اور نیت کو خالص (مخلص) بناؤ۔
+5. سچی گواہی اور حق بات کو ذاتی فائدے کے لیے چھپانا بہت بڑا ظلم ہے، اور اللہ سب دیکھ رہا ہے۔
+
+---
+
+## خوبصورت دعائیں جو دل میں بسائی جائیں
+1. **حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ**
+   *(ہمارے لیے اللہ ہی کافی ہے اور وہ بہترین کارساز ہے۔)*
+2. **رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً**
+   *(اے ہمارے رب! ہدایت دینے کے بعد ہمارے دلوں کو ٹیڑھا نہ کر، اور ہمیں اپنے پاس سے رحمت عطا فرما۔)*
+3. **اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ**
+   *(اے اللہ! میں تیری پناہ چاہتا ہوں اس سے کہ جان بوجھ کر تیرے ساتھ شریک ٹھہراؤں، اور جو انجانے میں ہو جائے اس کی معافی مانگتا ہوں۔)*
+
+---
+
+## خود سے پوچھنے کے لیے چند لمحے
+- جب لوگ میرے خلاف ہوں، تو کیا مجھے "فَسَيَكْفِيكَهُمُ اللَّهُ" پر پورا یقین ہوتا ہے؟
+- کیا میرے کردار، گھر اور معاملات پر واقعی اللہ کا رنگ جھلک رہا ہے؟
+- کیا میری نیکیاں دکھاوے سے پاک اور صرف اللہ کے لیے ہیں؟
+- کیا میں نے کبھی کسی مفاد یا ڈر کی وجہ سے سچائی کو چھپایا ہے؟
+
+**اللہ تعالیٰ ہمیں صحابہؓ جیسا سچا ایمان، اللہ کے رنگ میں رنگے ہوئے دل، خالص نیت اور ہر حال میں حق کا ساتھ دینے کی توفیق عطا فرمائے۔ آمین!**`,
+    tafseerEn: `# Ayah 140 — Who Knows Better: You or Allah?
+
+### أَمْ تَقُولُونَ إِنَّ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطَ كَانُوا هُودًا أَوْ نَصَارَىٰ ۗ قُلْ أَأَنتُمْ أَعْلَمُ أَمِ اللَّهُ ۗ وَمَنْ أَظْلَمُ مِمَّن كَتَمَ شَهَادَةً عِندَهُ مِنَ اللَّهِ ۗ وَمَا اللَّهُ بِغَافِلٍ عَمَّا تَعْمَلُونَ
+
+**Translation (meaning):**
+Or do you claim that Ibrahim, Ismail, Ishaq, Yaqub, and the Descendants were Jews or Christians? Say, "Do you know better, or does Allah?" And who is more unjust than someone who hides a testimony he has from Allah? And Allah is never unaware of what you do.
+
+![Open book in a serene classical courtyard — honouring truth and honest testimony](/src/assets/images/islamic_courtyard_wisdom_1794589557218.jpg)
+
+---
+
+## One Simple Question That Ends the Debate
+Competing communities in Medina each tried to put their own label on Prophet Ibrahim (AS) and his noble family. One insisted, *"He was a Jew!"* Another insisted, *"He was a Christian!"*
+
+Allah answers with a single, razor-clear question:
+
+**"Do you know better, or does Allah?"**
+
+Even basic history settles the matter:
+- Prophet Ibrahim (AS) lived roughly **1,000 years before Musa (AS)**!
+- He lived roughly **2,000 years before Isa (AS)**!
+- The labels *"Jew"* and *"Christian"* didn't even exist until centuries *after* those prophets had passed away!
+
+Claiming Ibrahim (AS) belonged to labels invented centuries later makes no historical sense. What united all of those prophets was pure, timeless devotion to One God: **wholehearted submission (Islam).**
+
+---
+
+## Why Hiding the Truth Is Called the Greatest Injustice
+Then the ayah goes even deeper, exposing the motive behind the distortion:
+
+**"And who is more unjust than someone who hides a testimony he has from Allah?"**
+
+Some scholars *knew* the truth. Inside their own preserved writings, they recognized Ibrahim's pure monotheism and the signs of the final Messenger ﷺ. Yet speaking honestly threatened their prestige, influence, and income—so they quietly buried the truth.
+
+**Concealing a clear truth to protect your ego, job, or status is not a harmless shortcut.** The Qur'an calls it a severe injustice, because it leaves innocent people walking in the dark.
+
+And the closing warning lands gently but unmistakably:
+**"And Allah is never unaware of what you do."** We may fool crowds with clever excuses, yet nothing ever escapes the sight of Allah.
+
+[QUESTION: Who are "al-Asbat" mentioned in this verse? | ANSWER: The twelve tribal lineages descending from the twelve sons of Yaqub (AS), through which Allah sent many faithful prophets—every one of them calling people to pure worship of One God.]
+
+[QUESTION: How can an ordinary person accidentally fall into "hiding testimony" today? | ANSWER: Staying silent when an innocent person is falsely blamed, bending the truth at work to protect money or connections, or knowing what is morally right and keeping quiet just to avoid awkwardness.]
+
+---
+
+## An Honest Pause for Our Own Hearts
+This ayah isn't only about ancient scholars. It checks each of us in quiet, everyday moments:
+
+- When telling the truth might cost me comfort or approval, do I still speak honestly?
+- When someone is treated unfairly and I know the facts, do I step up or stay quiet?
+- When a clear truth from Allah challenges my habits, do I accept it openly or try to hide from it?
+
+---
+
+# Life Lesson
+**Never bury the truth to protect your comfort or image. People can be fooled by silence, but Allah is fully aware of everything we do.**
+
+---
+
+## 5 Key Lessons From Ayahs 136–140
+1. True faith honours every authentic prophet and revelation sent by Allah without picking and choosing.
+2. The sincere faith of the Companions is our guiding standard; stubborn pride (*shiqaq*) is what blinds a heart to truth.
+3. Taking on the "coloring of Allah" (*Sibghatullah*) means letting faith transform your inner character—not just outward rituals.
+4. Allah is the Lord of all humanity; drop tribal pride and focus on purifying your own deeds and intentions (*Ikhlas*).
+5. Hiding a clear truth for personal gain is a grave injustice—and nothing ever escapes Allah's awareness.
+
+---
+
+## Beautiful Duas to Carry in Your Heart
+1. **حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ**
+   *(Allah is sufficient for us, and He is the best Disposer of affairs.)*
+2. **رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً**
+   *(Our Lord, do not let our hearts deviate after You have guided us, and grant us mercy from Yourself.)*
+3. **اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أُشْرِكَ بِكَ وَأَنَا أَعْلَمُ وَأَسْتَغْفِرُكَ لِمَا لَا أَعْلَمُ**
+   *(O Allah, I seek refuge in You from knowingly associating anything with You, and I ask Your forgiveness for what I do unknowingly.)*
+
+---
+
+## Final Reflection: Ask Yourself
+- When others stand against me, do I truly trust that Allah is enough?
+- Does the colour of Allah show in my home, my speech, and my private choices?
+- Are my good deeds done purely for Allah, or quietly seeking human praise?
+- Have I ever stayed silent or hid the truth just to protect my comfort?
+
+**May Allah bless us with sincere faith like the Companions, hearts dyed in His beauty, pure intentions untainted by pride, and the courage to always stand by the truth. Ameen.**`
   },
   141: {
     arabic: 'تِلْكَ أُمَّةٌ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ',
@@ -4218,168 +4824,101 @@ The verse concludes with an uncompromising declaration. Corrupt religious leader
       { arabic: 'عَمَّا', transliteration: '\'amma', translationEn: 'about what', translationUr: 'اس کے بارے میں جو' },
       { arabic: 'كَانُوا يَعْمَلُونَ', transliteration: 'kanoo ya\'maloon', translationEn: 'they used to do', translationUr: 'وہ عمل کیا کرتے تھے' }
     ],
-    tafseerUr: `تفسیر معارف القرآن و جامع تفہیم القرآن:
-مقام و ربط: سورۃ البقرہ آیت ۱۴۱ — پارہ اول (الم) کا پرشکوہ اختتام، نجات کا آفاقی ضابطہ اور عمل کی اہمیت
+    tafseerUr: `# آیت ۱۴۱ — پہلے پارے (الم) کا سنہری اختتام: ہر کوئی اپنے ہی عمل سے جیتے گا
 
-یہ آیت مبارکہ قرآن مجید کے پہلے پارے کی آخری اور فیصلہ کن آیت ہے۔ اس آیت میں اللہ تعالیٰ نے دین، ایمان اور نجات کا ایسا بنیادی سنہری اصول بیان فرمایا ہے جس نے انسانی تاریخ کے سب سے بڑے فریب اور وہم کی جڑیں کاٹ کر رکھ دی ہیں۔ آئیے اس آیت مبارکہ کو دس مفصل، آسان فہم اور دل نشین حصوں میں سمجھیں:
+### تِلْكَ أُمَّةٌ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ
 
---------------------------------------------------
-۱. آسان ترین عام فہم خلاصہ اور آیت کا مرکزی پیغام:
---------------------------------------------------
-اس آیت کا سب سے آسان اور سیدھا مطلب یہ ہے کہ:
-"جو لوگ پہلے اس دنیا میں آئے—چاہے وہ انبیاء ہوں، نیک لوگ ہوں یا تمہارے بزرگ—وہ اپنا وقت گزار کر اللہ کے پاس جا چکے ہیں۔ انہوں نے جو نیکیاں کمائیں ان کا صلہ اور انعام اللہ انہی کو دے گا۔ اور تم جو کچھ اس دنیا میں کرو گے، اس کا پھل صرف تمہیں ملے گا۔ قیامت کے دن تم سے یہ نہیں پوچھا جائے گا کہ تمہارے باپ دادا یا پچھلے بزرگ کیا کرتے تھے، بلکہ تم سے صرف یہ پوچھا جائے گا کہ تم نے اپنی زندگی میں اللہ کے حکموں پر کتنا عمل کیا اور کیسی نیکی کمائی۔"
-یہ آیت واضح کرتی ہے کہ اللہ کے ہاں نہ تو کسی کا خاندانی شجرہ دیکھا جاتا ہے، نہ باپ دادا کے نیک اعمال کسی دوسرے کے کھاتے میں ٹرانسفر ہوتے ہیں، اور نہ ہی محض اچھے خاندان میں پیدا ہو جانا کسی کو جنت میں لے جا سکتا ہے۔ ہر انسان کو اپنا بیج خود بونا ہے اور اپنی فصل خود کاٹنی ہے۔
+**ترجمہ (مفہوم):**
+وہ ایک جماعت تھی جو گزر چکی؛ ان کے لیے وہ ہے جو انہوں نے کمایا، اور تمہارے لیے وہ ہے جو تم کماؤ گے۔ اور تم سے اس کے بارے میں کچھ نہیں پوچھا جائے گا جو وہ کیا کرتے تھے۔
 
---------------------------------------------------
-۲. شانِ نزول اور تاریخی پس منظر:
---------------------------------------------------
-جب نبی کریم ﷺ مدینہ منورہ تشریف لائے تو وہاں یہودیوں اور عیسائیوں کے علماء رہتے تھے۔ ان لوگوں کی ایک بہت بڑی روحانی بیماری یہ تھی کہ وہ عملی طور پر ہر قسم کے گناہوں، سود خوری، جھوٹ اور نافرمانیوں میں ڈوبے ہوئے تھے، لیکن دل ہی دل میں خوش فہمی کا شکار تھے کہ:
-"ہم تو حضرت ابراہیم، حضرت اسحاق، حضرت یعقوب اور حضرت داؤد و سلیمان علیہم السلام کی اولاد ہیں! اللہ کے پیاروں کے پوتے پوتیاں ہیں! ہمیں جہنم کی آگ کبھی نہیں چھو سکتی، اور اگر چھوئے گی بھی تو محض چند دن آزمائش کے لیے، اس کے بعد ہمارے بزرگ آ کر ہمیں چھڑا لیں گے۔"
-اس کے ساتھ ساتھ پچھلی آیت (آیت ۱۴۰) میں انہوں نے یہ جھوٹا دعویٰ بھی کیا تھا کہ حضرت ابراہیم اور ان کی اولاد سب یہودی یا عیسائی تھے۔
-اللہ تعالیٰ نے ان کے اس سارے تفاخر، گھمنڈ اور غلط فہمی کو اس ایک جملے سے پاش پاش فرما دیا کہ وہ بزرگ تو اپنی نیکیوں کا توشہ لے کر گزر چکے، اب تمہاری نجات ان کے نام پر نعرے لگانے سے نہیں بلکہ خود نیک بننے سے ہوگی۔
+![صحرا اور پہاڑوں پر ڈھلتا سنہرا سورج — پہلے پارے کے اختتام پر عمل کی یاددہانی](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
---------------------------------------------------
-۳. کلماتِ قرآنی کی گہری اور آسان لغوی وضاحت:
---------------------------------------------------
-اس آیت کا ایک ایک لفظ حکمت کا سمندر ہے:
-- 'تِلْكَ' (وہ): عربی میں اشارہ بعید ہے، یعنی وہ مقدس جماعت جس کی عظمت، بلندی اور روحانی مقام بہت اونچا ہے۔
-- 'أُمَّةٌ' (ایک جماعت / امت): اس سے مراد حضرت ابراہیم، اسماعیل، اسحاق، یعقوب علیہم السلام اور ان کے سچے تابعداروں کی وہ پاکیزہ جماعت ہے جو دنیا میں توحید کا پرچم لہراتی رہی۔
-- 'قَدْ خَلَتْ' (جو گزر چکی): یعنی ان کا دورِ امتحان مکمل ہو گیا۔ وہ اس دار العمل (دنیا) سے رخصت ہو کر دار الجزا (آخرت) میں پہنچ چکے ہیں۔ لفظ 'خلا' کا مطلب ہے وقت کا بیت جانا اور گزر جانا۔
-- 'لَهَا مَا كَسَبَتْ' (انہی کے لیے ہے جو انہوں نے کمایا): لفظ 'کسب' عربی میں اس عمل کو کہتے ہیں جو انسان قصد، ارادے، محنت اور مشقت کے ساتھ حاصل کرے۔ نیکی کو کسب اس لیے کہا گیا کہ نیکی کرنے میں نفس کی مخالفت کرنی پڑتی ہے اور محنت لگتی ہے۔ تو فرمایا کہ ان بزرگوں کی قربانیوں کا ثواب خالص انہی کے لیے محفوظ ہے۔
-- 'وَلَكُم مَّا كَسَبْتُمْ' (اور تمہارے لیے ہے جو تم نے کمایا): تم جتنی بھی باتیں بنا لو، نعرے لگا لو، جب تک تم اپنے ہاتھ سے ایمان اور نیکی نہیں کماؤ گے، تمہیں کچھ حاصل نہ ہوگا۔
-- 'وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ' (اور تم سے ان کے اعمال کی بابت بازپرس نہ ہوگی): اس میں یہ باریک نقطہ ہے کہ جب تم سے ان کے عمل کے بارے میں سوال ہی نہیں ہونا، تو پھر تم ان کے عمل پر بھروسہ کر کے کیوں بیٹھے ہو؟
+---
 
---------------------------------------------------
-۴. آیت نمبر ۱۳۴ اور ۱۴۱ کے تکرار کا کمالِ اعجاز:
---------------------------------------------------
-اگر آپ غور فرمائیں تو یہی پوری آیت ہو بہو سورۃ البقرہ کی آیت نمبر ۱۳۴ میں بھی آئی ہے، اور صرف سات آیات کے وقفے سے دوبارہ آیت ۱۴۱ میں دہرائی گئی ہے۔ سوال پیدا ہوتا ہے کہ قرآنِ مجید جیسے فصیح کلام میں یہ تکرار کیوں ہے؟
-مفسرین کرام (جیسے امام رازی، ابن کثیر اور مفتی محمد شفیعؒ) نے اس کے دو نہایت خوبصورت جواب دیے ہیں:
-اوّل: پہلی مرتبہ (آیت ۱۳۴ میں) یہ آیت یہودیوں کے خاندانی تکبر اور نسلی غرور کو توڑنے کے لیے لائی گئی تھی، کیونکہ وہ کہتے تھے کہ ہم 'شعب اللہ المختار' (اللہ کی چہیتی قوم) ہیں اور انبیاء کے خون کا تعلق ہمیں جہنم سے بچا لے گا۔ وہاں فرمایا گیا کہ تمہارا خون اور نسل کوئی کام نہیں آئے گی، عمل کام آئے گا۔
-دوم: دوسری مرتبہ (آیت ۱۴۱ میں) یہ آیت یہود و نصاریٰ کے فرقہ وارانہ نظریے کو ختم کرنے کے لیے لائی گئی، جس میں وہ ابراہیم علیہ السلام اور دیگر انبیاء کو اپنی جماعت (یہودیت یا عیسائیت) کا لیبل لگانا چاہتے تھے۔ وہاں فرمایا گیا کہ وہ بزرگ کسی پارٹی اور فرقے کے محتاج نہ تھے، وہ اللہ کے مخلص بندے تھے اور اپنا عمل لے کر جا چکے، لہٰذا ان کے نام پر جھوٹے فرقے بنانے کے بجائے ان جیسا موحد بنو۔
-نیز قرآن کا اسلوب ہے کہ جس بنیادی بات پر نجات کا دارومدار ہو اور جس غلط فہمی میں انسان بار بار گرتا ہو، اللہ تعالیٰ اس کی بار بار تاکید فرماتا ہے تاکہ دل کے اندر کوئی شک و شبہ باقی نہ رہے۔
+## وہ دور گزر گیا، اب تمہارا وقت شروع ہے
+اس خوبصورت آیت پر **قرآن مجید کا پہلا پارہ (الم)** مکمل ہوتا ہے!
 
---------------------------------------------------
-۵. بزرگوں کی کمائی پر تکیہ کرنے کا باطل گمان:
---------------------------------------------------
-انسان کی کمزوری ہے کہ وہ مفت کی نجات ڈھونڈتا ہے۔ وہ چاہتا ہے کہ نمازیں نہ پڑھنی پڑیں، روزے نہ رکھنے پڑیں، حرام حلال کی تمیز نہ کرنی پڑے، بس کسی بڑے شیخ، پیر، پیرزادے، سید یا نبی کا دامن پکڑ لیں اور وہ ہمیں سیدھا جنت میں لے جائیں۔
-قرآن کریم نے اس آیت میں اعلان فرما دیا کہ یہ سوچ شیطانی دھوکا ہے!
-حضرت ابراہیم علیہ السلام کے والد آزر بت تراش تھے، کیا ابراہیم علیہ السلام کی نبوت ان کے والد کے کام آئی؟ ہرگز نہیں!
-حضرت نوح علیہ السلام کا سگا بیٹا کنعان کفر کی حالت میں ڈوب کر ہلاک ہوا، کیا نبی کا سگا باپ ہونا اسے غرقاب ہونے سے بچا سکا؟ ہرگز نہیں!
-حضرت لوط علیہ السلام کی بیوی کفر پر قائم رہی اور عذاب کا شکار ہوئی، نبی کی زوجیت بھی اس کے کام نہ آ سکی!
-دوسری طرف حضرت بلال حبشی رضی اللہ عنہ، حضرت سلمان فارسی رضی اللہ عنہ اور حضرت صہیب رومی رضی اللہ عنہ جن کا قریش سے کوئی خاندانی تعلق نہ تھا، انہوں نے اپنے سچے ایمان اور ذاتی عمل سے وہ مقام پایا کہ رسول اللہ ﷺ نے فرمایا کہ جنت ان کے لیے مشتاق ہے۔
-پس ثابت ہوا کہ اللہ کی عدالت میں خون، نسل، رنگ اور زبان کا کوئی وزن نہیں، صرف تقویٰ اور ذاتی عمل ہی کامیابی کا واحد معیار ہے۔
+ذرا سوچیے، پورے پہلے پارے میں اللہ تعالیٰ نے توحید، قرآن کی رہنمائی، پچھلی امتوں کے تجربات، حضرت ابراہیم علیہ السلام کی قربانیاں، اور بنی اسرائیل کی تاریخ سنائی—اور آخر میں یہ ایک نہایت سادہ مگر طاقتور جملہ رکھ دیا:
 
---------------------------------------------------
-۶. احادیثِ نبویہ ﷺ کی روشنی میں تفصیلی تشریح:
---------------------------------------------------
-حضور خاتم النبیین ﷺ نے اس قرآنی اصول کو اپنی عملی زندگی میں جس وضاحت کے ساتھ سمجھایا، اس کی چند روشن مثالیں ملاحظہ فرمائیں:
+**"وہ ایک جماعت تھی جو گزر چکی۔ ان کے حصے میں وہی ہے جو انہوں نے کمایا، اور تمہارے حصے میں وہی ہوگا جو تم کماؤ گے!"**
 
-۱. صحیح مسلم کی مشہور حدیث ہے، نبی کریم ﷺ نے ارشاد فرمایا:
-"وَمَنْ بَطَّأَ بِهِ عَمَلُهُ، لَمْ يُسْرِعْ بِهِ نَسَبُهُ"
-(جس شخص کو اس کے عمل نے پیچھے چھوڑ دیا، اس کا اونچا نسب اور خاندانی نام اسے کبھی آگے نہیں بڑھا سکتا!)۔
+---
 
-۲. جب سورۃ الشعراء کی آیت نازل ہوئی: "اور اپنے قریبی رشتہ داروں کو ڈرائیے"، تو آپ ﷺ نے صفا پہاڑی پر چڑھ کر اپنے خاندان بنو ہاشم، بنو عبد مناف، اپنی پھوپھی حضرت صفیہ اور اپنی لختِ جگر حضرت فاطمۃ الزہراء رضی اللہ عنہا کو نام لے کر پکارا اور فرمایا:
-"یا فاطمۃ بنت محمد! سلینی من مالی ما شئت، لا أغنی عنکِ من اللہ شیئاً"
-(اے محمد کی بیٹی فاطمہ! مجھ سے میرا جتنا مال چاہو مانگ لو، لیکن اللہ کی عدالت میں میں تمہارے کوئی کام نہیں آ سکوں گا اگر تمہارے پاس اپنا نیک عمل نہ ہوا!)۔
-سوچیے! جب سیدۃ نساء اہل الجنت حضرت فاطمہ رضی اللہ عنہا کو خود رسول اللہ ﷺ یہ فرما رہے ہیں، تو دنیا کا کون سا ایسا انسان ہو سکتا ہے جو بغیر عمل کے محض اپنے باپ دادا کے نام پر بخشش کی امید لگائے بیٹھا رہے؟
+## یہ آیت دوسری بار کیوں دوہرائی گئی؟
+آیت ۱۳۴ میں بھی بالکل یہی الفاظ آئے تھے—اور صرف سات آیات بعد یہاں دوبارہ آئے۔ کیوں؟
 
---------------------------------------------------
-۷. عقائد اور فقہی مسائل کا عمیق مطالعہ:
---------------------------------------------------
-اس آیت سے اہلِ علم اور فقہاء نے درج ذیل اہم ترین مسائل اخذ فرمائے ہیں:
-مسئلہ نمبر ۱: انفرادی جوابدہی کا اصول (Individual Accountability):
-اسلام میں عیسائیت کے عقیدہ کفارہ کی کوئی گنجائش نہیں کہ کوئی دوسرا آ کر تمہارے گناہ اپنے سر لے لے۔ ہر جان اپنے کیے کا بدلہ پائے گی۔
-مسئلہ نمبر ۲: شفاعت کا درست اسلامی مفہوم:
-شفاعت برحق ہے، لیکن شفاعت کا یہ مطلب ہرگز نہیں کہ انسان نماز، روزہ اور فرائض کو چھوڑ کر آزاد ہو جائے اور شفاعت کے آسرے پر بیٹھ جائے۔ شفاعت صرف اسی شخص کے حق میں ہوگی جو کم از کم توحید اور ایمان کی بنیادی پونجی لے کر آئے گا اور جس کے لیے اللہ تعالیٰ اجازت فرمائے گا۔
-مسئلہ نمبر ۳: ایصالِ ثواب اور صدقہ جاریہ:
-اس آیت کے تحت بعض لوگوں نے شبہ کیا کہ کیا کسی دوسرے کو دعا یا صدقے کا ثواب نہیں پہنچتا؟ علماء کرام نے واضح کیا کہ دعا اور ایصالِ ثواب زندہ لوگوں کا اپنا عمل ہے اور اس سے اللہ کی رحمت متوجہ ہوتی ہے، لیکن اصل نجات اور درجات کی بلندی انسان کے اپنے ایمان ہی سے مشروط ہے۔
+1. **پہلی بار (آیت ۱۳۴):** وہاں یہ بات خاندانی غرور توڑنے کے لیے تھی—یعنی صرف کسی نبی کی اولاد ہونے سے جنت نہیں ملتی۔
+2. **دوسری بار (آیت ۱۴۱):** یہاں یہ بات تاریخ پر ہونے والے فرقہ وارانہ جھگڑے ختم کرنے کے لیے ہے—یعنی *"فلاں نبی یہودی تھے یا عیسائی"* کی بحثوں میں وقت ضائع مت کرو! وہ بزرگ اپنا عمل لے کر رب کے حضور جا چکے۔ **اب سوال یہ ہے کہ تم خود کیا کر کے جا رہے ہو؟**
 
---------------------------------------------------
-۸. دورِ حاضر کے انسان کے لیے عملی اسباق اور تزکیۂ نفس:
---------------------------------------------------
-اس آیت کو پڑھنے اور سمجھنے کے بعد ہماری روزمرہ زندگی میں درج ذیل انقلابی تبدیلیاں آنی چاہییں:
-۱. خود اعتمادی اور محنت کا جذبہ: ہمیں دوسروں پر تکیہ کرنے کے بجائے اپنی نمازوں، اپنے اخلاق، اپنی روزی کی پاکیزگی اور اپنے معاملات کو درست کرنے کی فکر کرنی چاہیے۔
-۲. تکبر اور برتری کا خاتمہ: کسی کو اپنے حسب و نسب، خاندان، برادری یا قوم پر فخر کرنے کا حق نہیں۔ رسول اللہ ﷺ نے حجۃ الوداع کے موقع پر فرمایا تھا کہ کسی گورے کو کالے پر اور کسی عربی کو عجمی پر کوئی فضیلت نہیں سوائے تقویٰ کے۔
-۳. توبہ میں جلدی: کل پر نیکی کو نہ ٹالیں، کیونکہ جو لمحہ گزر گیا وہ 'قد خلت' کی طرح ماضی کا حصہ بن گیا، ہمارے پاس صرف موجودہ گھڑی ہے جس میں ہم نے نیکی کمانی ہے۔
+---
 
---------------------------------------------------
-۹. عام اذہان میں پیدا ہونے والے اہم سوالات اور ان کے جوابات:
---------------------------------------------------
-سوال ۱: اگر پچھلے بزرگوں کا عمل ہمارے کام نہیں آتا، تو پھر قرآن میں ان کے واقعات اتنی تفصیل سے کیوں سنائے گئے؟
-جواب: قرآن مجید نے ان کے واقعات اس لیے نہیں سنائے کہ تم ان کے نام پر فخر کرو، بلکہ اس لیے سنائے ہیں کہ تم ان کے نقشِ قدم پر چلو، ان جیسا ایمان لاؤ اور ان کی طرح قربانیاں دو۔ وہ ہمارے لیے 'رول ماڈل' ہیں، تکیہ کرنے کا سہارا نہیں۔
+## خاندان اور نسبت نہیں، اپنا کردار کام آئے گا
+انسانی دل ہمیشہ کوئی آسان راستہ ڈھونڈتا ہے—کاش کسی نیک دادا، کسی بڑے نام یا کسی خاندانی نسبت سے بخشش مل جائے!
 
-سوال ۲: کیا اولاد کے نیک عمل سے والدین کو قبر میں فائدہ پہنچتا ہے؟
-جواب: جی ہاں! حدیث میں آتا ہے کہ نیک اولاد والدین کے لیے صدقہ جاریہ ہوتی ہے۔ مگر غور کریں کہ یہ بھی والدین کی اپنی کمائی ہے کیونکہ انہوں نے اولاد کی نیک تربیت پر محنت کی تھی، لہٰذا یہ 'لَهَا مَا كَسَبَتْ' کے تحت ہی آتا ہے۔
+مگر قرآن نے پورے دوٹوک انداز میں آئینہ دکھا دیا:
+- حضرت ابراہیمؑ کے والد آزر بت تراش تھے—نبی کے بیٹے ہونے کے باوجود ایمان کے بغیر نہ بچ سکے۔
+- حضرت نوحؑ کا بیٹا کنعان طوفان میں ڈوب گیا۔
+- دوسری طرف حضرت بلالؓ، حضرت سلمانؓ اور حضرت صہیبؓ جیسے مخلص صحابہ اپنے ذاتی ایمان اور عمل سے آسمان جیسی بلندی پا گئے!
 
-سوال ۳: یہودی انبیاء کی اولاد تھے، پھر وہ گمراہ کیوں ہوئے؟
-جواب: ان کی گمراہی کا سب سے بڑا سبب ہی یہ جھوٹا زعم تھا کہ وہ اپنے آپ کو اللہ کے چہیتے سمجھتے تھے اور عمل کو چھوڑ بیٹھے تھے۔ اللہ نے انہیں اسی لیے ذلت کا شکار کیا۔
+نبی کریم ﷺ نے صاف فرمایا (صحیح مسلم): **"جس شخص کو اس کا عمل پیچھے کر دے، اس کا اونچا نسب اسے آگے نہیں بڑھا سکتا۔"**
 
-سوال ۴: کیا سید زادہ یا بڑے خاندان کا فرد ہونے کی کوئی فضیلت نہیں؟
-جواب: اگر خاندان کی شرافت کے ساتھ تقویٰ اور عملِ صالح بھی ہو تو نور علی نور ہے، لیکن اگر عمل اور تقویٰ نہ ہو تو اکیلا نسب دوزخ کی آگ سے نہیں بچا سکتا، جیسا کہ ابو لہب جو حضور ﷺ کا سگا چچا تھا، کفر کی وجہ سے ہمیشہ کے لیے ملعون قرار پایا۔
+[سوال: اگر بزرگوں کے اعمال ہمارے کھاتے میں نہیں آتے، تو قرآن نے ان کے واقعات اتنے شوق سے کیوں سنائے؟ | جواب: اس لیے نہیں کہ ہم ان کے نام پر فخر کر کے ہاتھ پر ہاتھ رکھ کر بیٹھ جائیں—بلکہ اس لیے کہ ہم ان کی سچائی، صبر اور قربانی کو اپنا نمونہ بنا کر خود ویسی ہی زندگی گزاریں!]
 
-سوال ۵: پہلے پارے کے آخری کلمات میں ہمیں کیا پیغام ملتا ہے؟
-جواب: پہلا پارہ ہمیں یہ سبق دے کر رخصت ہوتا ہے کہ تاریخ سے سبق سیکھو، توہمات سے نکلو، اور خالص بن کر اللہ کے سامنے اپنے ذاتی نامہ اعمال کو سنوارنے میں لگ جاؤ۔
+[سوال: پہلے پارے کے آخر میں اس آیت کا سب سے بڑا پیغام کیا ہے؟ | جواب: تاریخ سے سبق لو، نسلی اور فرقہ وارانہ غرور چھوڑ دو، اور آج ہی سے اپنی نماز، سچائی، نیت اور اخلاق کو سنوارنے میں لگ جاؤ—کیونکہ جو وقت گزر گیا وہ لوٹ کر نہیں آتا۔]
 
---------------------------------------------------
-۱۰. پہلے پارے کا اختتامی تبصرہ:
---------------------------------------------------
-الحمد للہ، اس آیت پر سورۃ البقرہ کا سولہواں رکوع اور قرآنِ مجید کا پہلا پارہ (الم) اپنے انجام کو پہنچتا ہے۔ اس پارے نے ہمیں الف سے لے کر ی تک توحید، اطاعت اور بندگی کا سچا درس دیا ہے۔ اللہ تعالیٰ ہمیں اس قرآنی پیغام کو سمجھ کر اپنی زندگیوں میں نافذ کرنے کی توفیق عطا فرمائے۔ آمین!`,
-    tafseerEn: `Comprehensive & Multi-Dimensional Exegesis (Ma'ariful Qur'an & Tafheem-ul-Qur'an):
-Surah Al-Baqarah Ayah 141 — The Monumental Conclusion of Para 1 (Alif Lam Meem)
-The Universal Charter of Moral Autonomy and Individual Accountability
+---
 
-Ayah 141 marks the grand theological culmination of the entire First Juz (Para 1). It articulates a cardinal divine principle that obliterates one of the oldest and most destructive spiritual fallacies of mankind: dynastic salvation and vicarious righteousness. Below is an exhaustive, lucid, and systematic study in ten comprehensive sections:
+# زندگی کا سبق
+**جو گزر گئے، ان کی کہانی ان کے عمل سے ختم ہوئی۔ تمہاری کہانی ابھی کھلی ہے—آج ہی ایسا کچھ کماؤ جو اللہ کے سامنے تمہارا چہرہ روشن کر دے۔**
 
-1. Accessible Core Synthesis:
-In the simplest, clearest terms, this ayah proclaims:
-"Those great ancestors—Prophets, righteous guides, and saintly elders—were an honored generation that lived their destined era and passed on to their Creator. They shall receive the magnificent rewards of their own sincere devotions and sacrifices; and you shall receive the precise fruits of your personal beliefs and deeds. On the Day of Judgment, you will never be questioned concerning their accomplishments, nor can you shelter behind their titles."
-Salvation is strictly non-transferable. God examines hearts, convictions, and individual deeds—not genealogies, tribal badges, or honorary bloodlines.
+*(الحمد للہ، اس آیت پر قرآنِ مجید کا پہلا پارہ "الم" مکمل ہوتا ہے۔)*`,
+    tafseerEn: `# Ayah 141 — The Close of Para 1: Their Story Is Written, Yours Is Still Open
 
-2. Occasion of Revelation & Historical Setting:
-When the Prophet Muhammad ﷺ settled in Madinah, the entrenched rabbinic and ecclesiastical establishments indulged in habitual moral corruption while harboring a dangerous delusion: "We are the descendants of Abraham, Isaac, and Jacob! The Fire cannot touch us except for a brief respite; our illustrious forebears will intercede and rescue us regardless of how we live."
-Coupled with their sectarian assertion in Ayah 140 that the great Patriarchs were partisan Jews or Christians, Allah revealed this decisive verdict to expose their spiritual complacency.
+### تِلْكَ أُمَّةٌ قَدْ خَلَتْ ۖ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ ۖ وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ
 
-3. Detailed Linguistic & Rhetorical Analysis:
-- 'Tilka' (That): A distal demonstrative pronoun conveying majestic elevation and temporal distance.
-- 'Ummatun' (A community / nation): Denoting the pristine, unified monotheistic fellowship of Abraham, Ishmael, Isaac, and Jacob.
-- 'Qad Khalat' (Has passed away): Signifying that their probationary worldly trial has irrevocably concluded; they have transitioned from the realm of action (Dar al-'Amal) to the realm of retribution (Dar al-Jaza).
-- 'Laha Ma Kasabat' (To them belongs what they earned): The Arabic root 'k-s-b' indicates deliberate, effortful acquisition. Righteousness requires striving against egoistic impulses.
-- 'Wa Lakum Ma Kasabtum' (And to you belongs what you earn): An emphatic mirror warning—without personal spiritual investment, hereditary pride is zero.
-- 'Wa La Tus'aloona 'Amma Kanoo Ya'maloon': Since you are not accountable for their actions, resting upon their legacy is utter foolishness.
+**Translation (meaning):**
+That was a nation that has passed away. For them is what they earned, and for you is what you have earned. And you will not be questioned about what they used to do.
 
-4. The Profound Rhetorical Purpose of Repetition (Ayah 134 vs. Ayah 141):
-Why does the Holy Qur'an replicate this exact sentence within the span of seven verses?
-- In Ayah 134, it dismantled racial entitlement and genetic supremacy (the claim of being the biologically chosen children of prophets immune from punishment).
-- In Ayah 141, it dismantles theological sectarian revisionism (the sectarian claim that Abraham and his lineage belonged to post-Mosaic or post-Christ sectarian denominations).
-- Pedagogically, critical truths subject to human self-deception are deliberately reinforced in revelation to leave no room for complacency.
+![Golden sunset over silent desert ridges — a peaceful closing reflection to Para 1](/src/assets/images/desert_blessings_sunset_1794589554842.jpg)
 
-5. Dismantling Dynastic Salvation & Familial Presumption:
-Human ego naturally seeks effortless salvation through proximity to saintly figures. The Qur'an systematically demolishes this fantasy across prophetic history:
-- Patriarch Abraham's biological father Azar was an idolator and died in polytheism; Abraham's prophetic stature could not rescue him.
-- Prophet Nuh's (Noah's) biological son drowned as a disbeliever before his father's eyes.
-- Prophet Lut's (Lot's) wife perished under divine chastisement despite sleeping in a prophet's home.
-Conversely, Bilal from Abyssinia, Salman from Persia, and Suhayb from Rome attained eternal glory through pure personal submission.
+---
 
-6. Corroborating Prophetic Traditions (Hadith):
-The Prophet ﷺ relentlessly reiterated this principle:
-1. Sahih Muslim: "Whoever is slowed down by his own deficient deeds will never be accelerated by his noble lineage."
-2. Mount Safa Proclamation: Upon the descent of the verse commanding warning to relatives, the Prophet ﷺ publicly proclaimed to his clan, his aunt Safiyyah, and his beloved daughter Fatimah: "O Fatimah bint Muhammad! Ask of my wealth whatever you wish, but I cannot avail you anything against Allah on the Day of Judgment! Let it not be that others arrive laden with good deeds while you arrive carrying only your lineage!"
+## Their Chapter Is Closed—Now It Is Your Turn
+With this serene, unforgettable verse, the **first Juz (Para 1 — Alif Lam Meem)** of the Qur'an comes to a close.
 
-7. Doctrinal and Juristic Corollaries:
-- Rejection of Vicarious Atonement: Islam outright rejects the Christian dogma of universal vicarious redemption. Each soul bears its own burden.
-- The Reality of Intercession (Shafa'ah): Valid prophetic intercession is conditional upon the divine pleasure and genuine basic monotheistic faith, not a blank license for disobedience.
-- Conveyance of Reward (Isal ath-Thawab): Voluntary prayers and charity dedicated to deceased parents benefit them as a direct fruit of their own upbringing of righteous offspring.
+Think of everything this opening chapter walked us through: the beauty of guidance, the stories of past communities, the courage of Ibrahim (AS), and the call to pure sincerity. And then it closes by gently placing our feet right back in the present moment:
 
-8. Practical Spiritual Transformation for the Contemporary Reader:
-- Cultivate proactive personal devotion rather than passive reliance on family reputation.
-- Annihilate caste, ethnic, and racial arrogance. In the words of the Farewell Pilgrimage: "No Arab has superiority over a non-Arab except through piety."
-- Seize the fleeting present moment before our own lifetime becomes 'Qad Khalat' (a bygone chapter).
+**"That was a nation that has passed away. For them is what they earned, and for you is what you have earned."**
 
-9. Critical Theological Q&A:
-- Q: Why study past prophets if their deeds do not save us? A: They are moral paradigms and exemplars to emulate, not shields to excuse personal sloth.
-- Q: Does noble descent possess any virtue? A: Nobility of lineage combined with personal piety is double illumination ('Nur 'ala Nur'); without piety, lineage is completely inconsequential, as demonstrated by Abu Lahab.
+---
 
-10. Epilogue to the First Juz:
-Para 1 concludes having laid the immaculate foundations of Tawhid, obedience, human purpose, and moral responsibility. May the Almighty grant us the resolve to translate these timeless truths into steadfast action. Ameen.`
+## Why Does Allah Close Para 1 With These Exact Words Again?
+Just seven verses earlier (Ayah 134), we read this exact same ayah. Repeating it right here carries profound wisdom:
+
+1. **In Ayah 134,** it shattered **family pride**—reminding descendants that prophetic blood alone cannot save anyone.
+2. **Here in Ayah 141,** it ends **endless historical arguments**—telling everyone arguing over whether Ibrahim (AS) was Jewish or Christian to pause and wake up. Those noble souls finished their test and moved on. **The only real question left is: what are *you* earning with the breath you still have?**
+
+---
+
+## History Inspires Us—It Never Replaces Our Effort
+Every heart is tempted to look for an easy shortcut: hoping a famous ancestor, a respected family name, or a religious background will cover up personal carelessness.
+
+The Qur'an keeps the standard refreshingly honest:
+- A righteous father could not force belief into Nuh's son.
+- A righteous prophet could not save his own father Azar when he refused truth.
+- Yet Bilal, Salman, and Suhayb (RA)—coming from humble or distant origins—rose to breathtaking honor through pure faith and sincere deeds.
+
+As the Prophet ﷺ declared in Sahih Muslim: **"Whoever is slowed down by his own deeds will never be rushed forward by his lineage."**
+
+[QUESTION: If past prophets' deeds don't transfer to us, why does the Qur'an tell us their stories so often? | ANSWER: Because they are role models to walk after, not cushions to lean on. Their stories show us what courage, patience, and honesty look like—so we can live that spirit in our own time.]
+
+[QUESTION: What is the single biggest takeaway to carry from the end of Para 1 into Para 2? | ANSWER: Let go of boasting about the past and arguing over labels. Cherish the time you still have today, purify your heart, and build your own honest record of faith and kindness.]
+
+---
+
+# Life Lesson
+**Those who came before us finished their journey. Your pages are still blank—start writing something today that will make your heart smile when you meet Allah.**
+
+*(With this verse, the First Juz — Para 1 "Alif Lam Meem" — concludes.)*`
   }
 };
